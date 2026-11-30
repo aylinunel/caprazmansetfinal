@@ -96,6 +96,14 @@ def stable_ids(groups: list[list[str]], previous: dict[str, list[str]], taken: s
     return ids  # type: ignore[return-value]
 
 
+def frozen_events(previous: dict[str, list[str]], arts: dict[str, dict], cutoff: str, skip: set[str]) -> dict[str, list[str]]:
+    """Previous events that ended before cutoff (YYYY-MM-DD): no new headline can link to them (48 h window), so
+    they are kept as they were instead of being re-clustered, where reweighting by later days would reshuffle them.
+    An event with a member no longer in the data is left to clustering."""
+    return {pid: ms for pid, ms in previous.items()
+            if pid not in skip and ms and all(m in arts for m in ms) and max(arts[m]["d"] for m in ms)[:10] < cutoff}
+
+
 def build_events(arts: dict[str, dict], groups: list[list[str]], hand: list[dict],
                  previous: dict[str, list[str]], lean: dict[str, float], active: dict[str, int],
                  active_set: set[str], df: Counter, n_docs: int) -> list[dict]:

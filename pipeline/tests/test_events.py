@@ -2,7 +2,7 @@ import unittest
 
 from collections import Counter
 
-from capraz_pipeline.events import binom_cdf, blind_spot, keywords, near_duplicates, stable_ids
+from capraz_pipeline.events import binom_cdf, blind_spot, frozen_events, keywords, near_duplicates, stable_ids
 
 
 class EventsTest(unittest.TestCase):
@@ -39,6 +39,15 @@ class EventsTest(unittest.TestCase):
         self.assertEqual(ids[0], "s7")       # Jaccard 3/5 = 0.6
         self.assertEqual(ids[1], "s10")      # new: next free number after s9
         self.assertEqual(ids[2], "s11")      # Jaccard 1/6 < 0.5: not a continuation
+
+    def test_finished_events_are_frozen_and_keep_their_ids(self):
+        arts = {"a": {"d": "2026-11-10T09:00"}, "b": {"d": "2026-11-11T09:00"},   # s1 ended 11 Nov
+                "c": {"d": "2026-11-10T09:00"}, "d": {"d": "2026-11-20T09:00"},   # s2 still within 3 days
+                "h": {"d": "2026-11-01T09:00"}}
+        prev = {"s1": ["a", "b"], "s2": ["c", "d"], "s3": ["a", "gone"], "s4": ["h"]}
+        frozen = frozen_events(prev, arts, "2026-11-19", skip={"s4"})
+        self.assertEqual(frozen, {"s1": ["a", "b"]})   # s2 recent, s3 lost a member, s4 hand-checked
+        self.assertEqual(stable_ids([["c", "d", "e"]] + list(frozen.values()), prev, set()), ["s2", "s1"])
 
 
 if __name__ == "__main__":

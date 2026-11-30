@@ -13,7 +13,7 @@ import gzip
 import json
 import time
 from collections import Counter, defaultdict
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -132,22 +132,28 @@ def build(root: Path, ref: Path, out: Path, since: str | None = None, until: str
 
     # events
     locked = {m for h in refev["hand"] for m in h["members"]}
+    prev_path = out / "events-members.json"
+    previous_pub = json.loads(prev_path.read_text()) if prev_path.exists() else {
+        k: ["h" + m[:11] for m in v] for k, v in editorial["_eventMembers"].items()}
+    cutoff = (date.fromisoformat(days[-1]) - timedelta(days=3)).isoformat()
+    frozen = ev.frozen_events(previous_pub, by_i, cutoff, {h["refId"] for h in refev["hand"]})
+    report["frozenEvents"] = len(frozen)
+    frozen_store = {by_i[m]["_id"] for ms in frozen.values() for m in ms}
     cl_input = [{"id": a["_id"], "source": a["s"], "title": a["t"], "d": a["d"]} for a in arts]
-    found, rejected = cluster.cluster(cl_input, locked)
+    found, rejected = cluster.cluster(cl_input, locked | frozen_store)
     groups = [[cl_input[k]["id"] for k in g] for g in found]
     if validate:
         labelled = {json.loads(l)["id"] for l in gzip.open(ref / "labels.jsonl.gz", "rt")}
         report["cluster"] = cluster.pair_scores(groups, [t["members"] for t in refev["topics"]], labelled - locked)
     act_set, act = an.active_outlets(arts, lean, len(days))
-    prev_path = out / "events-members.json"
-    previous_pub = json.loads(prev_path.read_text()) if prev_path.exists() else {
-        k: ["h" + m[:11] for m in v] for k, v in editorial["_eventMembers"].items()}
     df = Counter(w for a in arts for w in set(WORD.findall(tr_words(a["t"]))) if w not in STOP)
     pub = lambda ms: ["h" + m[:11] for m in ms]
     hand = [{**h, "members": [by_store[m]["i"] for m in h["members"] if m in by_store],
              "rep": {by_store[k]["i"]: by_store[v]["i"] for k, v in h.get("rep", {}).items()
                      if k in by_store and v in by_store}} for h in refev["hand"]]
-    E = ev.build_events(by_i, [pub(g) for g in groups], hand, previous_pub, lean, act, act_set, df, len(arts))
+    # frozen events go in as groups too: stable_ids gives each its own previous id back (Jaccard 1)
+    E = ev.build_events(by_i, [pub(g) for g in groups] + list(frozen.values()), hand, previous_pub, lean, act, act_set,
+                        df, len(arts))
 
     # event topics (hand events keep supplied topics)
     tr_docs = [" ".join(by_store[m]["t"] for m in t["members"] if m in by_store) for t in refev["topics"]]
