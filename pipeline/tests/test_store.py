@@ -43,6 +43,15 @@ class StoreTest(unittest.TestCase):
             self.assertEqual(store.days(), ["2026-09-28"])
             self.assertEqual(store.read_day("2026-09-28")[0]["summary"], "Spot.")
 
+    def test_copies_a_few_hours_apart_keep_the_first_one_read(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(Path(tmp, "store"))
+            row = '{"source":"cnn","url":"https://cnn.com/x","title":"Deprem","published_at":"%s"}'
+            Path(tmp, "src").mkdir()
+            Path(tmp, "src", "articles.jsonl").write_text("\n".join([row % "2026-11-20T19:24:00+00:00", row % "2026-11-20T16:24:00+00:00"]))
+            ingest(store, Path(tmp, "src"))
+            self.assertEqual(store.read_day("2026-11-20")[0]["published_at"], "2026-11-20T19:24:00+00:00")
+
     def test_a_later_copy_fills_a_missing_lede_and_nothing_else(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp, "store"))

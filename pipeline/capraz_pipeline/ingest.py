@@ -10,6 +10,7 @@ from __future__ import annotations
 import gzip
 import json
 from collections import Counter, defaultdict
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from .store import Store, article_id, local_day, local_minute
@@ -31,9 +32,9 @@ def collector_files(root: Path) -> list[Path]:
 
 def ingest(store: Store, root: Path, since: str | None = None, until: str | None = None) -> dict:
     stats: Counter = Counter()
-    # Earliest copy wins: sitemaps re-list old pages with a new date, and routes can disagree on the time zone near
-    # midnight. File order must not decide (the collector's recent/ folder sorts before its older runs).
-    # A record already in the store keeps its day.
+    # First copy wins: routes can disagree on the time zone by a few hours, and a shift near midnight would otherwise
+    # store one story under two days. A copy more than a day earlier wins instead: sitemaps re-list old pages with a
+    # new date, and the collector's recent/ folder sorts before its older runs. A stored record keeps its day.
     home = store.homes()
     seen: dict[str, tuple[str, dict]] = {}
     for path in collector_files(root):
@@ -69,7 +70,7 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
             if rid in seen:
                 stats["duplicate"] += 1
                 t, kept = seen[rid]
-                if minute < t and rid not in home:
+                if datetime.fromisoformat(minute) < datetime.fromisoformat(t) - timedelta(days=1) and rid not in home:
                     rec["summary"] = rec["summary"] or kept["summary"]
                     seen[rid] = (minute, rec)
                 else:  # a later copy may only fill a missing lede
