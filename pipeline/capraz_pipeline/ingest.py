@@ -12,7 +12,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from .store import Store, article_id, local_day
+from .store import Store, article_id, local_day, local_minute
 
 REQUIRED = ("source", "url", "title", "published_at")
 
@@ -31,10 +31,11 @@ def collector_files(root: Path) -> list[Path]:
 
 def ingest(store: Store, root: Path, since: str | None = None, until: str | None = None) -> dict:
     stats: Counter = Counter()
-    by_day: dict[str, dict[str, dict]] = defaultdict(dict)
-    # First copy wins across days too: routes can disagree on the time zone, and a few hours'
-    # shift near midnight would otherwise store one story under two days.
+    # Earliest copy wins: sitemaps re-list old pages with a new date, and routes can disagree on the time zone near
+    # midnight. File order must not decide (the collector's recent/ folder sorts before its older runs).
+    # A record already in the store keeps its day.
     home = store.homes()
+    seen: dict[str, tuple[str, dict]] = {}
     for path in collector_files(root):
         for line in _lines(path):
             stats["read"] += 1
@@ -47,7 +48,7 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
                 stats["incomplete"] += 1
                 continue
             try:
-                day = local_day(raw["published_at"])
+                day, minute = local_day(raw["published_at"]), local_minute(raw["published_at"])
             except ValueError:
                 stats["bad_time"] += 1
                 continue
@@ -55,22 +56,29 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
                 stats["out_of_window"] += 1
                 continue
             rid = article_id(raw["url"])
-            day = home.setdefault(rid, day)
-            if rid in by_day[day]:
-                stats["duplicate"] += 1
-                kept = by_day[day][rid]  # first copy wins; a later one may only fill its missing lede
-                kept["summary"] = kept["summary"] or " ".join(str(raw.get("summary") or "").split())
-                continue
-            by_day[day][rid] = {
+            rec = {
                 "id": rid,
                 "source": str(raw["source"]).strip().lower(),
                 "url": str(raw["url"]).strip(),
                 "title": " ".join(str(raw["title"]).split()),
                 "summary": " ".join(str(raw.get("summary") or "").split()),
                 "published_at": raw["published_at"],
-                "day": day,
+                "day": home.get(rid, day),
                 "method": raw.get("method") or "",
             }
+            if rid in seen:
+                stats["duplicate"] += 1
+                t, kept = seen[rid]
+                if minute < t and rid not in home:
+                    rec["summary"] = rec["summary"] or kept["summary"]
+                    seen[rid] = (minute, rec)
+                else:  # a later copy may only fill a missing lede
+                    kept["summary"] = kept["summary"] or rec["summary"]
+                continue
+            seen[rid] = (minute, rec)
+    by_day: dict[str, dict[str, dict]] = defaultdict(dict)
+    for _, rec in seen.values():
+        by_day[rec["day"]][rec["id"]] = rec
     for day, recs in sorted(by_day.items()):
         added, total = store.merge_day(day, recs.values())
         stats["added"] += added

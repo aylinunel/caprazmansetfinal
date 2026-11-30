@@ -31,6 +31,18 @@ class StoreTest(unittest.TestCase):
             self.assertEqual(ingest(store, src, "2026-09-01", "2026-09-30")["added"], 0)
             self.assertEqual(store.day_hash("2026-09-01"), h)  # byte-identical on re-run
 
+    def test_a_page_re_dated_by_a_sitemap_keeps_its_first_publication_day(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(Path(tmp, "store"))
+            row = '{"source":"ys","url":"https://ys.com/x","title":"Araç yandı","published_at":"%s","summary":"%s"}'
+            for name, line in (("recent", row % ("2026-11-24T06:00:00+00:00", "")),   # read first
+                               ("run-1", row % ("2026-09-28T14:22:29+00:00", "Spot."))):
+                Path(tmp, "src", name).mkdir(parents=True)
+                Path(tmp, "src", name, "articles.jsonl").write_text(line)
+            ingest(store, Path(tmp, "src"))
+            self.assertEqual(store.days(), ["2026-09-28"])
+            self.assertEqual(store.read_day("2026-09-28")[0]["summary"], "Spot.")
+
     def test_a_later_copy_fills_a_missing_lede_and_nothing_else(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp, "store"))
