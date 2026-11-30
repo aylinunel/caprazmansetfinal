@@ -6,17 +6,17 @@
    "id": "veri",
    "tag": "yeni",
    "title": "Bir hafta daha veri",
-   "claim": "Pencere 2026-11-13 yerine 2026-11-22 tarihinde bitiyor. Başlık 388.760 → 487.003, olay 9.230 → 12.185, kurum 51 → 53.",
+   "claim": "Pencere 2026-11-13 yerine 2026-11-30 tarihinde bitiyor. Başlık 388.760 → 575.835, olay 9.230 → 15.078, kurum 51 → 53.",
    "rows": [
     [
      "Başlık",
      "388.760",
-     "487.003"
+     "575.835"
     ],
     [
      "Olay",
      "9.230",
-     "12.185"
+     "15.078"
     ],
     [
      "Kurum (veri alınan)",
@@ -26,10 +26,10 @@
     [
      "Dönem",
      "2026-09-01 – 2026-11-13",
-     "2026-09-01 – 2026-11-22"
+     "2026-09-01 – 2026-11-30"
     ]
    ],
-   "note": "2.832 olay 2026-11-14 ve sonrasında başladı. İlk kez dahil olan kurumlar: Haber Global, Nefes.",
+   "note": "5.425 olay 2026-11-14 ve sonrasında başladı. İlk kez dahil olan kurumlar: Haber Global, Nefes.",
    "cols": [
     "8.2",
     "9"
@@ -39,17 +39,17 @@
    "id": "benzerlik",
    "tag": "sürüyor",
    "title": "Başlık dili benzerliği ve yerleşim",
-   "claim": "Mantel r 0,24 → 0,26: ilişki neredeyse aynı kaldı. 9’daki sonuç anlamlı (p 0,009).",
+   "claim": "Mantel r 0,24 → 0,23: ilişki neredeyse aynı kaldı. 9’daki sonuç anlamlı (p 0,031).",
    "rows": [
     [
      "Mantel r",
      "0,244",
-     "0,260"
+     "0,226"
     ],
     [
      "p",
      "0,012",
-     "0,009"
+     "0,031"
     ]
    ],
    "note": "Benzer yerleşimdeki kurumların benzer sözcükler seçtiğini ölçer; niyet göstermez.",
@@ -62,17 +62,17 @@
    "id": "gundem",
    "tag": "sürüyor",
    "title": "Gündem seçimi ve yerleşim",
-   "claim": "Mantel r 0,04 → 0,05: ilişki neredeyse aynı kaldı. 9’daki sonuç anlamlı değil (p 0,357).",
+   "claim": "Mantel r 0,04 → 0,05: ilişki neredeyse aynı kaldı. 9’daki sonuç anlamlı değil (p 0,380).",
    "rows": [
     [
      "Mantel r",
      "0,036",
-     "0,052"
+     "0,053"
     ],
     [
      "p",
      "0,505",
-     "0,357"
+     "0,380"
     ]
    ],
    "note": "Hangi olayların haberleştirildiğinin yerleşimle ilişkisini ölçer.",
@@ -83,19 +83,19 @@
   },
   {
    "id": "uslup",
-   "tag": "sürüyor",
+   "tag": "değişti",
    "title": "Yazım üslubu ve yerleşim",
-   "claim": "Üslup eksenindeki Spearman ρ 0,49 → 0,47: bağ neredeyse aynı kaldı. 9’daki sonuç anlamlı (p 0,020).",
+   "claim": "Üslup eksenindeki Spearman ρ 0,49 → 0,45: bağ azaldı. 9’daki sonuç anlamlı (p 0,025).",
    "rows": [
     [
      "ρ (1. eksen)",
      "0,487",
-     "0,470"
+     "0,454"
     ],
     [
      "p (1. eksen)",
      "0,016",
-     "0,020"
+     "0,025"
     ]
    ],
    "note": "",
@@ -108,12 +108,12 @@
    "id": "kornokta",
    "tag": "sürüyor",
    "title": "Kör nokta olayları",
-   "claim": "Bir tarafın belirgin biçimde az haberleştirdiği olay 79 → 106; bütün olayların içindeki payı %0,9 → %0,9 (neredeyse aynı kaldı).",
+   "claim": "Bir tarafın belirgin biçimde az haberleştirdiği olay 79 → 133; bütün olayların içindeki payı %0,9 → %0,9 (neredeyse aynı kaldı).",
    "rows": [
     [
      "Kör nokta olayı",
      "79",
-     "106"
+     "133"
     ],
     [
      "Pay",
@@ -123,7 +123,7 @@
     [
      "2026-11-14 sonrası kör nokta",
      "—",
-     "26"
+     "62"
     ]
    ],
    "note": "",
@@ -136,32 +136,32 @@
    "id": "yuk",
    "tag": "sürüyor",
    "title": "Yüklü dil",
-   "claim": "İki sürümde de bulunan 51 kurumun yük ortalaması kurum başına ortalama 0,07 puan değişti.",
+   "claim": "İki sürümde de bulunan 51 kurumun yük ortalaması kurum başına ortalama 0,14 puan değişti.",
    "rows": [
-    [
-     "Demirören Haber Ajansı",
-     "7,1",
-     "6,8"
-    ],
     [
      "Diriliş Postası",
      "8,4",
-     "8,2"
+     "8,0"
     ],
     [
-     "Haber7",
-     "9,8",
-     "10,1"
+     "Halk TV",
+     "9,4",
+     "9,1"
+    ],
+    [
+     "TELE1",
+     "6,9",
+     "7,1"
+    ],
+    [
+     "Yeni Şafak",
+     "6,0",
+     "6,2"
     ],
     [
      "Onedio",
      "6,2",
-     "6,5"
-    ],
-    [
-     "CNN Türk",
-     "8,8",
-     "9,2"
+     "6,6"
     ]
    ],
    "note": "Tabloda en çok düşen iki ve en çok yükselen üç kurum.",
@@ -174,22 +174,22 @@
    "id": "yz",
    "tag": "değişti",
    "title": "AI incelemesi yeni olaylarla güncellendi",
-   "claim": "En çok kurumun haberleştirdiği 150 olay yeniden seçildi: 56 olay listeye yeni girdi, 31 olayın başlıkları ya da bağlamı değiştiği için yeniden incelendi, geri kalanların 8.2 incelemesi aynen korundu. Davranışsal bulgu 387 → 248.",
+   "claim": "En çok kurumun haberleştirdiği 150 olay yeniden seçildi: 82 olay listeye yeni girdi, 30 olayın başlıkları ya da bağlamı değiştiği için yeniden incelendi, geri kalanların 8.2 incelemesi aynen korundu. Davranışsal bulgu 387 → 178.",
    "rows": [
     [
      "Davranışsal bulgu",
      "387",
-     "248"
+     "178"
     ],
     [
      "Doğrulanmış alıntı",
      "1.763",
-     "1.056"
+     "753"
     ],
     [
      "Medya tekniği bulgusu (canlı)",
      "18",
-     "10"
+     "8"
     ]
    ],
    "note": "Her olay ayrı seçici, savunucu ve kuşkucu ajanlarca incelendi; bulgular aynı biçimde, AI imzalı gösterilir.",
@@ -214,8 +214,23 @@
    "id": "olaylar",
    "tag": "yeni",
    "title": "Yeni haftanın en çok kurumca haberleştirilen olayları",
-   "claim": "Uzayan pencerede 2.832 olay başladı; en geniş yankı bulan: Fon soruşturması: AKP'li Hayati Yazıcı'nın oğlu Mustafa Yazıcı ifadeye çağrıldı (36 kurum).",
+   "claim": "Uzayan pencerede 5.425 olay başladı; en geniş yankı bulan: Eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verildi (41 kurum).",
    "rows": [
+    [
+     "Eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verildi",
+     "41",
+     "s15035"
+    ],
+    [
+     "Valiler kararnamesi Resmi Gazete'de yayımlandı! 14 vali merkeze çekildi, 27 ilin valisi değişti",
+     "39",
+     "s14570"
+    ],
+    [
+     "Fatma Betül Sayan Kaya ev hapsi ile tahliye edildi",
+     "38",
+     "s14401"
+    ],
     [
      "Fon soruşturması: AKP'li Hayati Yazıcı'nın oğlu Mustafa Yazıcı ifadeye çağrıldı",
      "36",
@@ -227,34 +242,19 @@
      "s10961"
     ],
     [
+     "Muğla'da 4,6 büyüklüğünde deprem",
+     "36",
+     "s13809"
+    ],
+    [
      "CHP kurultay davasında karar: Ekrem İmamoğlu'na siyasi yasak",
      "36",
      "s11789"
     ],
     [
-     "Eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni talebi",
+     "Eski CHP Genel Başkanı Hikmet Çetin hayatını kaybetti",
      "36",
-     "s11782"
-    ],
-    [
-     "Fon soruşturması: Şahap Kavcıoğlu'na yurt dışı çıkış yasağı",
-     "35",
-     "s11906"
-    ],
-    [
-     "Fon soruşturmasında aranan Serdar Altınbaş Çekya’da yakalandı",
-     "35",
-     "s12475"
-    ],
-    [
-     "2026 KPSS Ortaöğretim sonuçları açıklandı mı? KPSS Ortaöğretim sonuçları ne zaman açıklanacak?",
-     "34",
-     "s11040"
-    ],
-    [
-     "Fon soruşturmasında yeni gelişme: 7 şüpheli daha tutuklandı",
-     "33",
-     "s11065"
+     "s13957"
     ]
    ],
    "events": true,
@@ -272,7 +272,7 @@
    "rows": [
     [
      "Son gün",
-     "2026-11-22 sonrası henüz eksik toplandığı için dışarıda",
+     "2026-11-30 sonrası henüz eksik toplandığı için dışarıda",
      ""
     ],
     [
