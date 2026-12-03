@@ -65,6 +65,13 @@ NODE_PATH=$(npm root -g) node site/tests/smoke.cjs public /tmp/smoke
 NODE_PATH=$(npm root -g) node site/tests/blind.cjs public /tmp/blind
 ```
 
+```bash
+NODE_PATH=$(npm root -g) node site/tests/artifact.cjs dist/artifact
+```
+
+The last line loads the artifact build (base64 packs and split parts) and checks that every article, link and
+summary counted in `core` arrives in the page. It fails on a missing part file.
+
 3. Commit `public runs/bg9 runs/bgm9 data/reference docs/provenance/packs.json docs/build-report.json` (use
    `git add -A` on those paths: the run deletes outputs of changed events) with the message
    `daily: data through <until>`, and push to `claude/gallant-noether-sz2o7v`. Nothing changed: stop here.
