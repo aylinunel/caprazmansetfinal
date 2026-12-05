@@ -3365,7 +3365,12 @@ function methodSecs() {
     "site haritaları (XML sitemap) üzerinden derlenmiştir. Her site haritasından pencereye düşen adresler seçilmiş, adres yolu haber dışı " +
     "bir bölümü (spor, magazin, burç, ilan vb.) gösteren kayıtlar dışlanmış, kalan sayfalardan başlık ve yayın zamanı okunmuştur. " +
     "Toplama robots.txt kurallarına uyularak ve istekler aralıklandırılarak yapılmıştır; gün sınırları Türkiye saatine (UTC+3) göredir. " +
-    "12 karakterden kısa başlıklar ve aynı kurumda yinelenen adresler çıkarılmıştır.</p>" +
+    "12 karakterden kısa başlıklar ve aynı kurumda yinelenen adresler çıkarılmıştır. " +
+    /* scraper run 47550127220, capped days listed in its capped.csv on backfill-data */
+    "Kısmi toplanan 37 kurum için 1 Eylül–4 Aralık 2026 dönemi 5 Aralık'ta ek bir taramayla tamamlanmıştır. Bu tarama yalnızca haber " +
+    "bölümlerini kapsamış ve kurum başına günde en çok 30 haber kaydetmiştir. 14 kurumda (10haber, ANKA, Cumhuriyet, Diken, Habertürk, " +
+    "Milli Gazete, Mynet, NTV, Sabah, Sözcü, Star, Takvim, Yeni Şafak, Yeni Yaşam) bu sınıra her gün ulaşılmıştır; bu kurumların günlük " +
+    "başlık sayıları gerçek yayın hacminin altında kalabilir, kurumlar arası hacim karşılaştırmaları bu yüzden temkinle okunmalıdır.</p>" +
     '<figure class="fig" style="margin-top:20px">' + diaPipeline() + '<figcaption class="fig-take">Şekil 1. Veri hattı. Her kutudaki sayı o aşamadan sonra kalan birim sayısıdır.</figcaption></figure>' +
     "<h3>2.3 Kapsama</h3><p>" + (D.FD || []).length + " kurumdan " + D.meta.sources.length + " tanesinden veri alınabilmiştir. " +
     (V2.missing || []).length + " kurumun arşivine ulaşılamamıştır (sunucunun istekleri reddetmesi ya da bulunabilir bir arşiv site " +
