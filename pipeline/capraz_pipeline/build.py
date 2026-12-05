@@ -86,6 +86,20 @@ def pack_month(arts: list[dict], sources: list[str], cats: list[str], keys: list
     return {"hosts": hosts, **col}
 
 
+def outlet_totals(arts: list[dict]) -> dict[str, list]:
+    """Per outlet [headlines, political, sum of political scores, {day: headlines}] over the whole season,
+    so the page shows season totals before it has loaded every month's articles."""
+    st: dict[str, list] = {}
+    for a in arts:
+        x = st.setdefault(a["s"], [0, 0, 0, {}])
+        x[0] += 1
+        x[3][a["d"][:10]] = x[3].get(a["d"][:10], 0) + 1
+        if a["p"]:
+            x[1] += 1
+            x[2] += a["v"]
+    return st
+
+
 def review_keys(out: Path) -> dict:
     """Optional AI-review keys, each added only when its file exists, so a plain build still works.
 
@@ -224,7 +238,7 @@ def build(root: Path, ref: Path, out: Path, since: str | None = None, until: str
         "packs": {"months": sorted(months), "sources": sources, "cats": cats, "keys": keys, "bands": BANDS,
                   "bytes": sizes},
     }
-    core = {"meta": meta, "E": E, "FD": an.feed_table(editorial["_feeds"], arts), "OM": om, "ADV": ADV,
+    core = {"meta": meta, "E": E, "ST": outlet_totals(arts), "FD": an.feed_table(editorial["_feeds"], arts), "OM": om, "ADV": ADV,
             "TP": an.topic_list(E, editorial["_topicNames"], lean), "V5": V5,
             **{k: v for k, v in editorial.items() if not k.startswith("_")}}
     # 7.0: BiasGuard event reviews (python -m biasguard.news apply --out <out>/biasguard.json), plus the

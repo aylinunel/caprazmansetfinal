@@ -1,35 +1,28 @@
 ## ADDED Requirements
 
-### Requirement: Start with the newest month
-The page SHALL start with `core` and the newest month's article pack only.
+### Requirement: Start with recent months where that is safe
+When the first page is home, or an event whose headlines all fall in the last 30 days, the page SHALL start with
+`core` and the months that cover the last 30 days only.
 
 #### Scenario: Home page on a fresh visit
 - **WHEN** a reader opens `#/`
-- **THEN** only `core` and `a-<newest month>` are fetched before the page renders
-- **AND** no `u-` or `l-` pack for an older month is fetched
+- **THEN** only `core` and the recent months' `a-`, `u-` and `l-` packs are fetched
+- **AND** the page shows the same text as with every month loaded
+
+#### Scenario: Old event opened directly
+- **WHEN** a reader opens an event from an older month
+- **THEN** every month loads before the page renders
+
+### Requirement: Other pages get every month
+A page that is not on the recent-only list SHALL be shown with every month loaded.
+
+#### Scenario: Leaving home
+- **WHEN** a reader on a recent-only home page opens Kurumlar
+- **THEN** the page reloads with every month and shows season-wide numbers
 
 ### Requirement: Season-wide numbers do not depend on loaded months
-Every number shown as covering the whole season SHALL be the same whether one month or every month is loaded.
+Every number shown as covering the whole season SHALL be the same whether recent months or every month is loaded.
 
-#### Scenario: Outlet counts before older months load
-- **WHEN** the home page shows an outlet's headline count with only the newest month loaded
-- **THEN** the count equals the count shown after every month is loaded
-
-### Requirement: Pages that need every month wait for them
-A page that reads the whole headline list SHALL load every month before it renders, and SHALL show that it is
-loading.
-
-#### Scenario: Search
-- **WHEN** a reader opens search with only the newest month loaded
-- **THEN** a "Önceki aylar yükleniyor" line shows, every month loads, and the results match a full load
-
-#### Scenario: Old event
-- **WHEN** a reader opens an event from an older month
-- **THEN** that event's months load and its headlines all show
-
-### Requirement: A failed month can be retried
-A month whose pack fails to load SHALL be fetched again the next time a page asks for it.
-
-#### Scenario: Network drop
-- **WHEN** an older month's pack fails and the reader opens the page again
-- **THEN** the month is fetched again
+#### Scenario: Outlet counts
+- **WHEN** a page shows an outlet's headline count with only recent months loaded
+- **THEN** the count comes from `core` and equals the count with every month loaded

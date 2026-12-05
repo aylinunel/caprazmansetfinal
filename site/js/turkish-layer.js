@@ -477,7 +477,8 @@ function notices(D, rulesIn) {
     });
     D.E.forEach(function (e) {
       var il = 0, outs = {};
-      e.a.forEach(function (i) { if (byArt[i]) il++; else outs[ix.ART[i].s] = 1; });
+      /* an older event's articles are absent while only recent months are loaded (loader.js); such pages show none */
+      e.a.forEach(function (i) { if (byArt[i]) il++; else if (ix.ART[i]) outs[ix.ART[i].s] = 1; });
       var news = Object.keys(outs), all = e.a.length, share = all ? il / all : 0;
       events[e.i] = { all: all, ilan: il, haber: all - il, share: share,
         isIlan: all > 0 && share >= PARAMS.ilanEventShare,
@@ -575,6 +576,7 @@ function clusters(D) {
     var ix = index(D), byEvent = {}, copyOf = {}, flowsAll = {}, flowsKnown = {}, blocAll = {}, blocKnown = {};
     var total = 0, copies = 0, perOutlet = {}, perOutletAll = {};
     D.E.forEach(function (e) {
+      if (!e.a.every(function (i) { return ix.ART[i]; })) return;  /* not loaded yet (loader.js recent months) */
       total += e.a.length;
       e.a.forEach(function (i) { var s = ix.ART[i].s; perOutletAll[s] = (perOutletAll[s] || 0) + 1; });
       var groups = {};

@@ -12,7 +12,7 @@ const srv = http.createServer((q, s) => {
   // vendor/ 404s are expected: index.html tries a local copy, then the CDN
   p.on("response", (r) => { if (r.status() >= 400 && !r.url().includes("/vendor/")) errs.push(r.status() + " " + r.url()); });
   try {
-  await p.goto(`http://127.0.0.1:${srv.address().port}/index.html#/`);
+  await p.goto(`http://127.0.0.1:${srv.address().port}/index.html#/olaylar`);  // a page that loads every month
   await p.waitForFunction(() => window.CM_ART && window.cmUrls && window.DATA, null, { timeout: 120000 });
   const got = await p.evaluate(async () => {
     await window.cmUrls(); const L = await window.cmLedes(), A = Object.values(window.CM_ART), c = window.DATA.meta.counts;

@@ -32,7 +32,9 @@ var WIN = (function () {
     stored: st ? " (" + f(a) + " – " + f(st) + " verisi)" : "" };
 })();
 var STAT = {};
-D.A.forEach(function (a) {
+/* season totals from core (ST), so they hold while only recent months are loaded; older packs: count here */
+if (D.ST) Object.keys(D.ST).forEach(function (k) { var x = D.ST[k]; STAT[k] = { n: x[0], pol: x[1], sum: x[2], days: x[3] }; });
+else D.A.forEach(function (a) {
   var s = STAT[a.s] || (STAT[a.s] = { n: 0, pol: 0, sum: 0, days: {} }), d = a.d.slice(0, 10);
   s.n++; s.days[d] = (s.days[d] || 0) + 1;
   if (a.p) { s.pol++; s.sum += a.v; }

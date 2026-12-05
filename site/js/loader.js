@@ -66,7 +66,7 @@
   /* URLs: u-YYYY-MM.bin, fetched once after the page is up; resolves when every article has a.u. */
   var urls = null;
   window.cmUrls = function () {
-    if (!urls) urls = Promise.all(window.DATA.meta.packs.months.map(function (m) { return load("u-" + m + ".bin"); }))
+    if (!urls) urls = Promise.all(window.DATA.meta.packs.loaded.map(function (m) { return load("u-" + m + ".bin"); }))
       .catch(function (e) { urls = null; throw e; })  /* a failed load can be retried */
       .then(function (ps) {
         var by = window.CM_ART;  /* the app's id -> article map (app.js ART); no second 388k-key map */
@@ -77,7 +77,7 @@
   };
   var ledes = null;
   window.cmLedes = function () {
-    if (!ledes) ledes = Promise.all(window.DATA.meta.packs.months.map(function (m) { return load("l-" + m + ".bin"); }))
+    if (!ledes) ledes = Promise.all(window.DATA.meta.packs.loaded.map(function (m) { return load("l-" + m + ".bin"); }))
       .catch(function (e) { ledes = null; throw e; })  /* a failed load can be retried */
       .then(function (ps) {
         var map = new Map();
@@ -89,8 +89,25 @@
 
   status("Veri yükleniyor", "Olaylar ve kurumlar hazırlanıyor…");
   window.CM_LOGO = JSON.parse(document.getElementById("cm-logo").textContent);
+  /* Only recent months when the first page needs nothing older: home, or an event inside those months.
+     Opening any other page reloads with every month, so the app never sees D.A change under its caches. */
+  function recentOnly(core, recent) {
+    var h = location.hash.replace(/^#/, "") || "/", q = h.indexOf("?"), p = q < 0 ? h : h.slice(0, q);
+    if (p === "/") return true;
+    if (p !== "/olay") return false;
+    var id = new URLSearchParams(q < 0 ? "" : h.slice(q + 1)).get("e"), e = core.E.filter(function (x) { return x.i === id; })[0];
+    return !!e && recent.indexOf(e.f.slice(0, 7)) >= 0 && recent.indexOf(e.l.slice(0, 7)) >= 0;
+  }
+
   load("core.bin").then(function (core) {
-    var months = core.meta.packs.months, done = 0, member = {};
+    var all = core.meta.packs.months, days = Object.keys(core.meta.perDay).sort();
+    var since = new Date(Date.parse(days[days.length - 1]) - 30 * 864e5).toISOString().slice(0, 7);
+    var recent = all.filter(function (m) { return m >= since; });
+    var partial = !!core.ST && recent.length < all.length && !/[?&]all\b/.test(location.search) && recentOnly(core, recent);  /* ?all: every month */
+    var months = core.meta.packs.loaded = partial ? recent : all, done = 0, member = {};
+    if (partial) addEventListener("hashchange", function (ev) {  /* added before the app's own listener */
+      if (!recentOnly(core, recent)) { ev.stopImmediatePropagation(); location.reload(); }
+    });
     core.E.forEach(function (e) { e.a.forEach(function (i) { member[i] = e.i; }); });
     status("Veri yükleniyor", "Başlıklar yükleniyor: 0 / " + months.length + " ay");
     return Promise.all(months.map(function (m) {

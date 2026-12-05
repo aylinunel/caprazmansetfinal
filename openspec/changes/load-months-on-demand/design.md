@@ -14,24 +14,22 @@ Non-goals: rewriting route functions to work on partial data; changing pack form
 
 ## Decisions
 
-1. **Append, don't replace.** `cmMonths(list)` loads missing months, unpacks them as today, pushes into `D.A` and
-   updates `ART`, `POL`, `POLBY` in place. Callers keep their references. One promise per month, so two pages
-   asking at once load each month once; a failed load resets that month's promise so it can be retried.
-2. **Route-level wait, not per-function.** The router knows which routes need all months (a small list next to
-   the route table). Before rendering one, it awaits `cmAll()` and shows a status line. The 13 functions stay
-   synchronous. Simpler than making each one async, and only one place can forget.
-3. **`STAT` from core.** It is needed on almost every page (outlet names, counts), so it must not wait for months.
-   The pipeline already has every article; it writes `ST` = `{outlet: [n, pol, sum, {day: n}]}` (~72 × 90 entries).
-   `app.js` reads `ST` when present and falls back to the loop, so old packs still work.
-4. **Event pages** compute months from the event's first and last article date (already in `E`), then
-   `cmMonths(those)`.
-5. **Fragile shared state.** `FOLD5` (search index) and other caches built from `D.A` are cleared when months are
-   added.
+1. **Reload instead of appending.** The app builds about a dozen caches from `D.A` (search index, notice table,
+   event details, copy clusters…). Patching each when months arrive is fragile. So a page that needs older months
+   reloads with every month (`hashchange` listener added by the loader before the app's own), and `D.A` never
+   changes while the app runs. The browser cache makes the reload cheap.
+2. **Allow-list, not deny-list.** Only home (`/`) and an event whose first and last headline fall in the loaded
+   months start with recent months. A page missing from the list is slower, never wrong.
+3. **Recent = the months covering the last 30 days**, so the first days of a month still have the previous one.
+4. **`STAT` from core.** The pipeline writes `ST` = `{outlet: [n, pol, sum, {day: n}]}`. Without `ST` (old packs) the
+   loader loads every month, as before.
+5. **Season-wide shared functions** (`notices`, `clusters`) skip events whose articles are not loaded. Recent-only
+   pages show only events whose articles are all loaded, so what they show is unchanged (checked by `months.cjs`).
+6. **`index.html?all`** loads every month at start. Tests that hop between pages in one tab use it.
 
 ## Risks / Trade-offs
 
-- A route missing from the "needs all months" list renders with only the newest month and shows wrong totals,
-  silently. Mitigation: a smoke test opens every route with only the newest month loaded and compares key
-  numbers to a run with `cmAll()` first.
-- Visitors who open a season-wide page first see one extra wait. Total data is the same as today.
-- Saving today is ~40% of the first load (November is the biggest month). It grows each month.
+- A recent-only page that shows a season-wide number computed from `D.A` would show a partial one. `months.cjs`
+  compares home and a recent event page with a full load, text for text; a new recent-only route must be added there.
+- The reload costs one extra load for visitors who go from home to a season-wide page: what every visit costs today.
+- Measured on home (2026-12-05 data): 72.4 → 47.9 MB served in the first 6 s, heap 376 → 263 MB, ready 4.1 → 3.0 s.

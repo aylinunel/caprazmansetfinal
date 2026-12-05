@@ -29,7 +29,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const page = await ctx.newPage(), tag = `${route} ${w} ${theme}`;
     page.on("pageerror", (e) => fails.push(`${tag}: pageerror ${e.message}`));
     page.on("console", (m) => { if (m.type() === "error") fails.push(`${tag}: console ${m.text()}`); if (/Too many active WebGL contexts/.test(m.text())) fails.push(`${tag}: WebGL context leak: ${m.text()}`); });
-    await page.goto(`http://127.0.0.1:${port}/index.html${route}`);
+    await page.goto(`http://127.0.0.1:${port}/index.html?all${route}`);
     await sleep(first ? 9000 : 2500); first = false;
     await page.waitForFunction(() => !document.getElementById("app").classList.contains("intro"), null, { timeout: 6000 }).catch(() => {}); /* measure after the intro zoom */
     if (w === 390 && await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) fails.push(`${tag}: horizontal scroll`);
@@ -423,7 +423,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
     const page = await ctx.newPage();
     page.on("pageerror", (e) => fails.push(`touch: pageerror ${e.message}`));
-    await page.goto(`http://127.0.0.1:${port}/index.html#/oruntu?q=secim`); await sleep(2500);
+    await page.goto(`http://127.0.0.1:${port}/index.html?all#/oruntu?q=secim`); await sleep(2500);
     const row = await page.$(".vz-r[data-vtip]");
     if (!row) fails.push("touch: no .vz-r[data-vtip] on #/oruntu?q=secim");
     else {
@@ -464,7 +464,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   }
   /* Motion runtime (GSAP, ScrollTrigger, Lenis): lifecycle, races, offline fallback, scroll boxes. */
   {
-    const url = (r) => `http://127.0.0.1:${port}/index.html${r}`;
+    const url = (r) => `http://127.0.0.1:${port}/index.html?all${r}`  /* every month: these steps hop between pages in one tab */;
     const open = async (tag, vh, offline) => {
       const ctx = await browser.newContext({ viewport: { width: 1280, height: vh || 800 } }), page = await ctx.newPage();
       /* offline: the browser itself logs each aborted script as "Failed to load resource"; only app errors count */

@@ -1,17 +1,15 @@
 ## 1. Pipeline
-- [ ] 1.1 `site.py`: write core key `ST` (per outlet n, political, sum of v, per-day counts); unit test against a loop over the articles
+- [x] 1.1 `build.py`: core key `ST` (per outlet n, political, sum of v, per-day counts); test against the article pack
 
 ## 2. Loader
-- [ ] 2.1 `loader.js`: start with the newest month; `cmMonths(list)` / `cmAll()` with one promise per month, retry on failure, append into `D.A`, `ART`, `POL`, `POLBY`
-- [ ] 2.2 `cmUrls` / `cmLedes`: load `u-` / `l-` only for loaded months; extend as months are added
+- [x] 2.1 `loader.js`: start with the last 30 days' months on home and recent events; reload with every month on any other page; `?all` switch
+- [x] 2.2 `cmUrls` / `cmLedes`: only the loaded months
 
 ## 3. App
-- [ ] 3.1 `STAT` from `D.ST` with the old loop as fallback
-- [ ] 3.2 Route list "needs all months" + await `cmAll()` with a status line; clear `FOLD5` and similar caches on append
-- [ ] 3.3 Event page: `cmMonths` for the event's months
-- [ ] 3.4 v7 `kurum.js`, `oruntu.js` behind the same wait
+- [x] 3.1 `STAT` from `D.ST` with the old loop as fallback
+- [x] 3.2 `notices` and `clusters` skip events whose articles are not loaded
 
 ## 4. Tests
-- [ ] 4.1 `artifact.cjs`: call `cmAll()` before counting
-- [ ] 4.2 New check: every route with one month vs all months shows the same key numbers; fresh home fetches no older packs
-- [ ] 4.3 smoke, blind, logic, pipeline tests pass; heap measured before and after on the home page
+- [x] 4.1 `artifact.cjs` opens a page that loads every month
+- [x] 4.2 `months.cjs`: home and a recent event match a full load text for text and fetch no older pack; leaving home reloads with every month; an old event loads every month
+- [x] 4.3 smoke (`?all`), blind, logic, pipeline tests pass; heap measured before and after on home

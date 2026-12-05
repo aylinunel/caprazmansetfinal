@@ -69,8 +69,13 @@ NODE_PATH=$(npm root -g) node site/tests/blind.cjs public /tmp/blind
 NODE_PATH=$(npm root -g) node site/tests/artifact.cjs dist/artifact
 ```
 
+```bash
+NODE_PATH=$(npm root -g) node site/tests/months.cjs dist/artifact
+```
+
 The last line loads the artifact build (base64 packs and split parts) and checks that every article, link and
-summary counted in `core` arrives in the page. It fails on a missing part file.
+summary counted in `core` arrives in the page. It fails on a missing part file. `months.cjs` checks that home and
+a recent event, which load only the last 30 days, show the same text as with every month.
 
 3. Commit `public runs/bg9 runs/bgm9 data/reference docs/provenance/packs.json docs/build-report.json` (use
    `git add -A` on those paths: the run deletes outputs of changed events) with the message

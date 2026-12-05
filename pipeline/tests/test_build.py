@@ -62,6 +62,14 @@ class BuildTest(unittest.TestCase):
             pack = json.loads(gzip.decompress((out / f"a-2026-09.bin").read_bytes()))
             self.assertEqual(len(pack["i"]), len(rows))
             self.assertEqual(sorted(core["meta"]["perDay"]), ["2026-09-01", "2026-09-02", "2026-09-03"])
+            # ST: per-outlet season totals match the article pack
+            st = {s: [0, 0, 0, {}] for s in core["ST"]}
+            src = core["meta"]["packs"]["sources"]
+            for j in range(len(pack["i"])):
+                x, d = st[src[pack["s"][j]]], pack["d"][j][:10]
+                x[0] += 1; x[3][d] = x[3].get(d, 0) + 1
+                if pack["p"][j]: x[1] += 1; x[2] += pack["v"][j]
+            self.assertEqual(st, core["ST"])
             # Second build reuses event ids.
             ids1 = sorted(e["i"] for e in core["E"])
             build(tmp / "root", ref, out, validate=False)
