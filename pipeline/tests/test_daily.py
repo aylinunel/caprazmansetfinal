@@ -43,6 +43,18 @@ class NoLossTest(unittest.TestCase):
             with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 0 articles"):
                 check_no_loss(live, build)
 
+    def test_dropped_service_pages_are_not_a_loss(self):
+        with tempfile.TemporaryDirectory() as d:
+            live, build = Path(d) / "live", Path(d) / "build"
+            live.mkdir(), build.mkdir()
+            _pack(live / "a-2026-10.bin", 5), _pack(build / "a-2026-10.bin", 3)
+            (live / "u-2026-10.bin").write_bytes(gzip.compress(json.dumps(
+                {"u": ["haber/1", "namaz-vakitleri/istanbul", "x/hava-durumu", "haber/2", "haber/3"]}).encode()))
+            check_no_loss(live, build)  # 5 live minus 2 service pages = 3
+            _pack(build / "a-2026-10.bin", 2)
+            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 2 articles, the live site has 3"):
+                check_no_loss(live, build)
+
 
 class RefreshRunsTest(unittest.TestCase):
     def test_only_unchanged_events_keep_their_agent_files(self):

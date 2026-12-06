@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import gzip
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -16,6 +17,10 @@ from pathlib import Path
 from .store import Store, article_id, local_day, local_minute
 
 REQUIRED = ("source", "url", "title", "published_at")
+# Auto-updating service pages (prayer times, league tables, weather, TV guides, stock quotes): their sitemaps re-date
+# them on every fetch, so they read as daily headlines. Same list as the collector's proposed sitemap filter.
+NON_NEWS = re.compile(r"/(?:hava-durumu|namaz-vakitleri|nobetci-eczane|puan-durumu|fikstur|burclar|yayin-akisi|canli-yayin"
+                      r"|canli-izle)(?:/|$)|/borsa/hisse/", re.I)
 
 
 def _lines(path: Path):
@@ -50,6 +55,9 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
                 continue
             if any(not raw.get(k) for k in REQUIRED) or not str(raw["url"]).startswith(("http://", "https://")):
                 stats["incomplete"] += 1
+                continue
+            if NON_NEWS.search("/" + str(raw["url"]).split("://", 1)[1].partition("/")[2].split("?")[0]):
+                stats["non_news"] += 1
                 continue
             try:
                 day, minute = local_day(raw["published_at"]), local_minute(raw["published_at"])

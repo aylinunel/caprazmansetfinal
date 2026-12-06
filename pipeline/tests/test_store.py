@@ -62,6 +62,19 @@ class StoreTest(unittest.TestCase):
             ingest(store, Path(tmp, "src"))
             self.assertEqual(store.read_day("2026-11-10")[0]["published_at"], "2026-11-10T16:24:00+00:00")
 
+    def test_service_pages_are_dropped(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(Path(tmp, "store"))
+            row = '{"source":"ys","url":"%s","title":"Başlık","published_at":"2026-11-10T10:00:00+03:00"}'
+            Path(tmp, "src").mkdir()
+            Path(tmp, "src", "articles.jsonl").write_text("\n".join(row % u for u in (
+                "https://ys.com/namaz-vakitleri/istanbul", "https://bht.com/borsa/hisse/thyao", "https://o.com/hava-durumu",
+                "https://ys.com/gundem/hava-durumu-uyarisi-1", "https://ys.com/gundem/haber-2?x=/fikstur")))
+            stats = ingest(store, Path(tmp, "src"))
+            self.assertEqual(stats["non_news"], 3)
+            self.assertEqual(sorted(r["url"] for r in store.read_day("2026-11-10")),
+                             ["https://ys.com/gundem/haber-2?x=/fikstur", "https://ys.com/gundem/hava-durumu-uyarisi-1"])
+
     def test_a_later_copy_fills_a_missing_lede_and_nothing_else(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp, "store"))
