@@ -1,0 +1,256 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski CHP'li milletvekili Mustafa Sarıgül",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erzincan Milletvekili Mustafa Sarıgül",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi bir kurumda parti geçmişiyle, diğerinde seçim bölgesiyle anılıyor; bunlardan birinin tanımlamanın ötesinde değer yargısı taşıdığı kanıtlanmıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında sıcak gelişme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "dev bir operasyon için düğmeye basıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon: 17 gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "ahaber 'sıcak gelişme' ve 'dev bir operasyon' gibi değerlendirici sözcükleri kendi sesiyle kullanıyor; ntv aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül ailesi soruşturmasında 18 kişiye gözaltı kararı verildi, 16 kişi yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga operasyon: 15 kişi gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturması: 19 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı operasyon bir kurumda verilen gözaltı kararı sayısı, diğerinde fiilen gözaltına alınan sayı öne çıkarılarak sunuluyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga operasyon: 15 kişi gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aralarında Ömer Sarıgül'ün de bulunduğu 27 kişi daha önce tutuklanmıştı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Başlık 'yeni dalga' ile olayı sürmekte olan bir soruşturma serisine, evrensel girişi ise önceki tutuklamalara bağlıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eş zamanlı baskınlarda",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon: 17 gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül ailesi soruşturmasında 16 kişi yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "ahaber 'baskın' ve sondakika 'yakalandı' derken ntv 'operasyon' ve 'gözaltı' diyor; sözcükler aynı eylem için farklı çağrışım taşıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve girişlerde nedensellik bildiren açık bir ifade bulunmuyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  }
+ ]
+}

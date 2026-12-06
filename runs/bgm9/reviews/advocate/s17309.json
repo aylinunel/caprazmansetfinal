@@ -1,0 +1,204 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da İETT otobüsü ile servis aracı çarpıştı! Çok sayıda yaralı var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa’da yolcusu bulunmayan İETT otobüsü ile özel servis aracı çarpıştı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber7 aynı Gaziosmanpaşa kazasında 'çok sayıda yaralı' ile ağırlığı öne çıkarırken DHA 'yolcusu bulunmayan' otobüs ayrıntısını öne çıkarıyor.",
+   "alternative_explanation": "Bunlar aynı haberin farklı ayrıntıları olabilir; yaralı sayısı 7 olarak tutarlı.",
+   "missing_context": [
+    "Yaralı sayısının 'çok' sayılıp sayılmayacağı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mecidiyeköy'de İETT otobüsü kaza yaptı: 10 kişi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mecidiyeköy'de İETT otobüsü ile otomobil çarpıştı: 10 kişi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sabah aynı kazayı 'İETT otobüsü kaza yaptı' diye, diğer kurumlar 'çarpıştı' diye aktarıyor; ilk ifade eylemi otobüse atfeden bir çağrışım taşıyor.",
+   "alternative_explanation": "Bu yalnızca başlığı kısaltma tercihi olabilir.",
+   "missing_context": [
+    "Kaza sorumluluğunun belirlenip belirlenmediği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da korkutan kaza! İETT otobüsü ile otomobil çarpıştı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mecidiyeköy'de İETT otobüsü ile otomobil çarpıştı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber başlığı kazayı kendi sesiyle 'korkutan' diye niteliyor; Sözcü aynı olguyu değerlendirici sözcük olmadan aktarıyor.",
+   "alternative_explanation": "'Korkutan' sıfatı olayın etkisini betimleyen bir ifade olabilir.",
+   "missing_context": [
+    "Kazanın ciddiyetine dair bilgi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın koşullarını karşılayan gözlemlenebilir bir unsur yok; haberler kazayı olgusal aktarıyor.",
+   "alternative_explanation": "Kaza haberi olağan aktarımdır.",
+   "missing_context": [
+    "Kurumların kendi sesiyle yaptığı değerlendirme"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde payda/pay belirlenebilen bir oran ya da yüzde sunulmuyor; yalnızca yaralı sayıları var.",
+   "alternative_explanation": "Sayısal farklar ilk haber akışındaki güncellemelerden kaynaklanabilir.",
+   "missing_context": [
+    "Oran içeren bir iddia"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve ledler kazayı tek olay olarak bildiriyor; bir eğilim/süreç bağlamına yerleştirmiyor.",
+   "alternative_explanation": "Hürriyet'in 'sabah trafiği' ifadesi yalnızca zaman bilgisidir.",
+   "missing_context": [
+    "Önceki kazalar veya kurumsal süreç"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev'in davetine icabetle, 8 Kasım 2026 tarihinde Karabağ'ı ziyaret edecek.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan Azerbaycan yolcusu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star aynı ziyareti 'Karabağ'ı ziyaret edecek' diye, CNN Türk/Diken ise 'Azerbaycan yolcusu' diye adlandırıyor; yer adı seçimi farklı.",
+   "alternative_explanation": "Karabağ, ziyaretin fiili gerçekleştiği bölgeyi belirtiyor olabilir; çağrışım farkı kanıtlanmış değil.",
+   "missing_context": [
+    "Sözcüklerin resmi açıklamadan alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'li Cumhurbaşkanı Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile görüşmek üzere Azerbaycan'a gitti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Azerbaycan'da! Aliyev ile ikili görüşme",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı aktör bazı kurumlarda 'Başkan Erdoğan', Yeni Yaşam'da 'AKP'li Cumhurbaşkanı Tayyip Erdoğan' olarak anılıyor; unvan ve partili nitelemesi farklı.",
+   "alternative_explanation": "'AKP'li' ifadesi tanımlayıcı olabilir; meşruiyete dair bir değerlendirme olduğu doğrulanamıyor.",
+   "missing_context": [
+    "Etiketlerin değerlendirme taşıyıp taşımadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Erdoğan gerilim sonrası Azerbaycan'da: Aliyev havalimanında karşıladı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Azerbaycan'da onuruna verilen yemeğe katıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Evrensel başlığı ziyareti gerilim sonrası bağlamıyla öne çıkarırken Hürriyet aynı ziyareti onuruna verilen yemek boyutuyla aktarıyor.",
+   "alternative_explanation": "Farklı gün ve aşamalarda yayımlanmış başlıklar doğal olarak farklı ayrıntı seçebilir.",
+   "missing_context": [
+    "Başlıkların yayın anındaki gelişme düzeyi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakü ile okullarda başörtüsü yasağı üzerinden başlayan gerilim sonrası",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Evrensel ledi ziyareti başörtüsü yasağı üzerinden başlayan gerilim sürecinin içine yerleştiriyor.",
+   "alternative_explanation": "Bu bağlam haberin gerçek arka planı olabilir.",
+   "missing_context": [
+    "Gerilimin ziyaretin gerçek nedeni olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan Azerbaycan'a gitti: Aliyev ile kritik görüşme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Azerbaycan'da",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar başlığı görüşmeyi kendi sesiyle 'kritik' diye niteliyor; DHA aynı olguyu değerlendirici sözcük olmadan aktarıyor.",
+   "alternative_explanation": "'Kritik' kelimesi ikili gerilim bağlamında betimleyici sayılabilir.",
+   "missing_context": [
+    "'Kritik' niteliğinin kaynağı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın koşullarını karşılayan gözlemlenebilir bir unsur yok; haberler ziyareti olgusal aktarıyor.",
+   "alternative_explanation": "Protokol haberi olağan aktarımdır.",
+   "missing_context": [
+    "Kurumların kendi sesiyle yaptığı değerlendirme"
+   ]
+  }
+ ]
+}

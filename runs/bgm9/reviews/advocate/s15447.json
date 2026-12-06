@@ -1,0 +1,224 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'a gelen Yunanistan Cumhurbaşkanı soluğu orada aldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yunanistan Cumhurbaşkanı Tasulas, Beyoğlu'nda sergi açılışına katıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulas ile İstanbul'da görüşecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı Tasulas ziyaretini Akit kilise/ayin boyutuyla, DHA sergi açılışıyla, AA ise Erdoğan ile görüşme boyutuyla öne çıkarıyor.",
+   "alternative_explanation": "Ziyaretin birden çok programı olduğundan her kurum farklı programı haberleştirmiş olabilir.",
+   "missing_context": [
+    "Ziyaret programının tamamı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Yunanistan Cumhurbaşkanı Tasulas'ı kabul etti!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulas’la bir araya geldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber aynı görüşmeyi 'kabul etti' diye, Karar 'bir araya geldi' diye aktarıyor; 'kabul etmek' hiyerarşik bir çağrışım taşıyor.",
+   "alternative_explanation": "Farklar protokol dilindeki üslup farkı olabilir.",
+   "missing_context": [
+    "'Kabul' ifadesinin resmi açıklamada geçip geçmediği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Atina'dan İstanbul'a kritik ziyaret: Tasulas, Cumhurbaşkanı Erdoğan ile görüşecek",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Yunanistan Cumhurbaşkanı Tasulas ile İstanbul'da görüşecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star ve Haber7 başlığı ziyareti kendi sesiyle 'kritik' diye niteliyor; AA aynı olguyu bu sözcük olmadan aktarıyor.",
+   "alternative_explanation": "'Kritik' ikili ilişkiler bağlamında betimleyici kullanılmış olabilir.",
+   "missing_context": [
+    "'Kritik' niteliğinin dayanağı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Yunanistan Cumhurbaşkanı Tasulas'ı kabul etti!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber başlığında 'kabul etti' ve Erdoğan'ın mesajının seçilmesi birlikte görülüyor; yön birliği tam doğrulanamıyor.",
+   "alternative_explanation": "Bu, resmi açıklamanın standart aktarımı olabilir.",
+   "missing_context": [
+    "Tercihlerin aynı yönü gösterip göstermediği"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "en son Türkiye-Libya'nın Akdeniz için vardığı mutabakatın da ele alınacağı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "TGRT ledi görüşmeyi Türkiye-Libya Akdeniz mutabakatı bağlamına yerleştiriyor.",
+   "alternative_explanation": "Bu bağlam yetkili beklentisi olarak aktarılmış olabilir.",
+   "missing_context": [
+    "Gündem bilgisinin kaynağı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın koşullarını karşılayan gözlemlenebilir bir unsur yok; haberler görüşme programını olgusal aktarıyor.",
+   "alternative_explanation": "Protokol haberi olağan aktarımdır.",
+   "missing_context": [
+    "Kurumların kendi sesiyle yaptığı değerlendirme"
+   ]
+  }
+ ]
+}

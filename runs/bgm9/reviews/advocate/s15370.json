@@ -1,0 +1,230 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İş insanı Cafer Mahiroğlu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Halk TV'nin sahibi Cafer Mahiroğlu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi bir kurumda 'iş insanı', diğerinde 'Halk TV'nin sahibi' diye anılıyor; ancak etiketlerden birinin tanımlamanın ötesinde değer yargısı taşıdığı kanıtlanmıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "gözaltı kararı verildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Gözaltı kararı' ile 'gözaltına alındı' farklı sözcüklerdir; ancak bunlar kısmen farklı olguları (12 karar, 9 gözaltı) anlatabilir, çağrışım farkı kanıtlanmıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bu kez gazeteciler hedef alındı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "'rüşvet', 'ihaleye fesat karıştırma' ve 'suçtan kaynaklanan malvarlığı değerlerini aklama' suçlarından",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı operasyon bir kurumda gazetecilerin hedef alınması, diğerinde isnat edilen suçlar vurgusuyla sunuluyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Halk TV'ye yönelik soruşturmada üçüncü dalga operasyon",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Başlık, olayı 'üçüncü dalga' diyerek bir soruşturma serisinin parçası olarak konumlandırıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, ancak başlık dili belirli bir aktöre kusur yüklemiyor; 'gözaltına alındı' bir işlem bildirimidir.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bu kez gazeteciler hedef alındı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kurumun başlık ve girişinde aynı yönde birden çok sunum tercihi net biçimde gösterilemiyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  }
+ ]
+}
