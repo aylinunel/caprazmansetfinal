@@ -1,0 +1,208 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 19:16] Son dakika! Malatya'da kahreden haber!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit \"kahreden haber\" ifadesiyle duygu yüklü dil kullanıyor, ancak bu duygu bir risk/fayda tahminine ya da karara bağlanmıyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 07:24] Malatya'da kaza kırıma uğrayan S-70 tipi helikopterdeki 4 asker şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[sol · 16:56] Malatya'da askeri helikopter düştü: Dört asker yaşamını yitirdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olgu (4 askerin ölümü) AA'da \"şehit oldu\", Sol'da \"yaşamını yitirdi\" ile sunuluyor; olgusal denklik var, ancak bu farkın bir yargıya bağlandığı belirtilmiyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir yardım/kaynak dağıtım kararı ve karar vericisi metinde yok; kurbanlar kimliklendirilmiş değil, yalnızca sayı veriliyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 19:16] Son dakika! Malatya'da kahreden haber!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz içerik olayın kendisinden gelir; olumsuz kanıtın karşılaştırılabilir olumlu kanıta göre orantısız ağırlıklandırıldığı gösterilmiyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 19:16] Son dakika! Malatya'da kahreden haber! Askeri helikopter düştü: 4 asker şehit oldu — Malatya'nın Yeşilyurt ilçesinde askeri bir helikopter düştü. Helikopterin düştüğü bölgede yangın çıkarken, alevler yakındaki bir eve de sıçradı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[milliyet · 21:40] Malatya'da askeri helikopter düştü! Uzman isim CNN Türk'te açıkladı: İşte 4 askerin şehit olduğu kazaya neden olan ihtimaller..",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit çarpıcı ayrıntıyı (alevlerin eve sıçraması) öne çıkarıyor; bu seçimin bir yargıya bağlandığına dair açık ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "4 askerimiz şehit oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Askerimiz\" ifadesi aidiyet kullanımıdır; ancak grup üyeliğine bağlı bir güvenilirlik, suçlama ya da fayda farkı gösterilmiyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adım adım sahtecilik süreci",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay temyiz başvurusunu reddetti: Ekrem İmamoğlu'nun diplomasının iptali kesinleşti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı süreci 'sahtecilik' sözcüğüyle niteliyor; sol aynı olayı bu nitelemeden vermiş.",
+   "alternative_explanation": "Dava konusu yatay geçişin 'açık hata' bulgusu özetleniyor olabilir; aktör etiketi doğrudan değil.",
+   "missing_context": [
+    "'Sahtecilik' sözcüğünün kaynağı ve atfı."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adım adım sahtecilik süreci",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay temyiz başvurusunu reddetti: Ekrem İmamoğlu'nun diplomasının iptali kesinleşti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığında 'sahtecilik' değerlendirici sözcüğü kurumun kendi cümlesinde geçiyor; sol aynı olguyu bu sözcük olmadan veriyor.",
+   "alternative_explanation": "Mahkeme gerekçesindeki 'açık hata' ifadesinin serbest özeti olabilir.",
+   "missing_context": [
+    "Kararın tam metni."
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İmamoğlu’nun diploma iptali adaylığına engel mi?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bu başlık imzalı yazı/köşe niteliğinde ve soru biçiminde; kart kapsamı dışında kalıyor.",
+   "alternative_explanation": "Köşe yazısı, değerlendirme dili beklenen bir tür.",
+   "missing_context": [
+    "Yazının türü ve yazarı."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Karar UYAP'a yüklendi! İmamoğlu'nun diploma iptali kesinleşti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "dosya AYM'ye taşınacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay noktayı koydu: İmamoğlu'nun diplomasının iptalini onandı... Adım adım sahtecilik süreci",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı karar için aksam usul adımını (UYAP), kisadalga sonraki itiraz yolunu (AYM), takvim ise süreci 'sahtecilik' ekseninde öne çıkarıyor.",
+   "alternative_explanation": "Başlıklar farklı saatlerde ve farklı bilgi kaynaklarıyla yazılmış olabilir.",
+   "missing_context": [
+    "Kurumların yayın akışı."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ekrem İmamoğlu'nun diploması iptal edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay temyiz başvurusunu reddetti: Ekrem İmamoğlu'nun diplomasının iptali kesinleşti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı karar 'iptal edildi' ve 'iptali kesinleşti' gibi farklı sözcüklerle veriliyor; kesinlik/nihailik çağrışımı farklı.",
+   "alternative_explanation": "Hukuki terimlerin eşanlamlı kullanımı olabilir.",
+   "missing_context": [
+    "Kurum üslup kuralları."
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Danıştay noktayı koydu: İmamoğlu'nun diplomasının iptalini onandı... Adım adım sahtecilik süreci",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay temyiz başvurusunu reddetti: Ekrem İmamoğlu'nun diplomasının iptali kesinleşti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığında 'noktayı koydu' (kesinlik) ve 'sahtecilik' etiketi aynı yönde birlikte kullanılıyor; sol aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Kesinleşme vurgusu ve gerekçe özeti olağan haber dili olabilir.",
+   "missing_context": [
+    "Takvim'in tam haber metni."
+   ]
+  }
+ ]
+}

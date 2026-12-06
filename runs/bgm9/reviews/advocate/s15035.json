@@ -1,0 +1,247 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[diken · 09:05] Şahap Kavcıoğlu hakkında soruşturma izni — Şahap Kavcıoğlu hakkında soruşturma izni 26.11.2026 DikenFon vurgunu soruşturmasında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 09:06] Bakan Şimşek, eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Diken kendi cümlesinde soruşturmayı \"vurgun\" sözcüğüyle adlandırıyor (değerlendirici sözcük); AA aynı olguyu bu sözcük olmadan veriyor.",
+   "alternative_explanation": "Diken'in ifadesi soruşturmanın yaygın adı olarak benimsenmiş olabilir.",
+   "missing_context": [
+    "Soruşturmanın resmî adı ve diğer kurumların bu adı kullanma sıklığı."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 09:08] Bakan Şimşek onayladı! Şahap Kavcıoğlu hakkında soruşturma izni",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 09:06] Bakan Şimşek, eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı eylem Akit başlığında \"onayladı\", AA başlığında \"izni verdi\" ile anlatılıyor; sözcükler farklı ama çağrışım farkı belirgin değil.",
+   "alternative_explanation": "Fark üslup ya da başlık uzunluğundan kaynaklanabilir.",
+   "missing_context": [
+    "Sözcük farkının çağrışım düzeyinde okunma biçimi."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[mynet · 09:06] Son dakika! Bakan Şimşek, eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verdi — Son dakika! Adı fon soruşturmasına karışan eski BDDK Başkanı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[hurriyet · 09:02] Son dakika... Bakan Şimşek, eski BDDK Başkanı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet lede'inde aktör \"adı fon soruşturmasına karışan eski BDDK Başkanı\" diye anılıyor; Hürriyet \"eski BDDK Başkanı\" demekle yetiniyor. Mynet etiketi kimlik belirtmenin ötesinde bir nitelik içeriyor olabilir.",
+   "alternative_explanation": "\"Adı karışan\" ifadesi haberin soruşturma bağlamını anlatan betimleme olabilir.",
+   "missing_context": [
+    "Etiketin kurumun kendi sesi mi olduğu ve okur algısı."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[t24 · 09:03] Fon krizinin ardından istifa etmişti: Bakan Şimşek, eski BDDK Başkanı Kavcıoğlu hakkında soruşturma izni verdi!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[aksam · 09:06] Ön inceleme tamamlandı: Kavcıoğlu hakkında soruşturma izni",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 09:05] Fon soruşturması bürokrasinin tepesine uzandı: Şahap Kavcıoğlu hakkında soruşturma izni",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu üç başlıkta farklı boyutu öne çıkarıyor: T24 istifayı, Akşam ön inceleme sürecini, Karar soruşturmanın ulaştığı kademeyi.",
+   "alternative_explanation": "Farklı boyut seçimi başlık alanının sınırlılığından olabilir.",
+   "missing_context": [
+    "Başlıkların okuyucu üzerindeki etkisine dair veri."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[birgun · 09:00] Fon soruşturmasında yeni gelişme: Şahap Kavcıoğlu hakkında soruşturma izni — Hazine ve Maliye Bakanlığı Teftiş Başkanlığı'nın yürüttüğü ön incelemenin ardından eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verildi. Kararı Hazine ve Maliye Bakanı Mehmet Şimşek onayladı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay soruşturma izni olup sorumluluk belirsiz (koşul 0); ancak başlıklarda Kavcıoğlu'na suç atfeden etken yapı yok, etken özne yalnızca izni veren bakan.",
+   "alternative_explanation": "Etken özne izin kararını veren makamı belirtmek içindir; suçlama içermez.",
+   "missing_context": [
+    "Başlıklarda kişiye atfedilen sorumluluk ifadesi."
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[birgun · 09:00] Fon soruşturmasında yeni gelişme: Şahap Kavcıoğlu hakkında soruşturma izni",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[dwturkce · 09:14] Şahap Kavcıoğlu hakkında soruşturma izni verildi — Eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verildi. Kavcıoğlu'na daha önce yurt dışına çıkış yasağı getirilmişti.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Olay (izin verilmesi) haber olarak sunuluyor; BirGün başlığı bunu süren fon soruşturmasının \"yeni gelişmesi\" olarak, DW lede'i ise önceki yurt dışı çıkış yasağıyla birlikte daha geniş bir sürece yerleştiriyor.",
+   "alternative_explanation": "Süreç göndermeleri okura bilgi vermek için eklenmiş olabilir.",
+   "missing_context": [
+    "Soruşturmanın zaman çizelgesi."
+   ]
+  }
+ ]
+}

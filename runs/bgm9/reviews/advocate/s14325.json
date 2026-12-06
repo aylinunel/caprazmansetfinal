@@ -1,0 +1,234 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eskişehir'de askeri helikopter düştü: 5 asker hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Eskişehir'de kaza kırıma uğrayan helikopterde 5 asker şehit oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kayıp, sol'da 'hayatını kaybetti', aa'da 'şehit oldu' sözcüğüyle veriliyor; çağrışım farkı var.",
+   "alternative_explanation": "Kurum üslubu ve resmî dil alışkanlığı farkı olabilir.",
+   "missing_context": [
+    "Kurumların üslup kılavuzları."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Askeri helikopter düştü! 5 kahraman şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Eskişehir'de askeri helikopter düştü: 5 asker hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit başlığında 'kahraman' değerlendirici sözcüğü kurumun kendi cümlesinde geçiyor; sol aynı olguyu bu sözcük olmadan veriyor.",
+   "alternative_explanation": "Şehit haberlerinde geleneksel saygı dili olabilir.",
+   "missing_context": [
+    "Kurumun editoryal çizgisi."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "5 kahraman askerimizin şehit düştüğü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Eskişehir'de askeri helikopter düştü: 5 asker hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı asker grubu tgrt'de 'kahraman askerimiz', sol'da yalın 'asker' olarak anılıyor; 'kahraman' tanımlamanın ötesinde değer yüklüyor.",
+   "alternative_explanation": "Saygı ve yas ifadesi olarak kullanılan yerleşik bir kalıp olabilir.",
+   "missing_context": [
+    "Kurumların haber dili politikası."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eskişehir'den havalanan askeri helikopter kaza kırıma uğradı: Enkazına ulaşıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Eskişehir'de askeri helikopter düştü... 5 askerimiz şehit oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı enkaza ulaşılmasını öne çıkarırken diğer başlık ölü sayısını öne çıkarıyor.",
+   "alternative_explanation": "Başlıklar gelişen haberin farklı anlarında yazılmış olabilir.",
+   "missing_context": [
+    "Takvim'in sonraki başlık/güncellemeleri."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "helikopterin düşmesi sonucu 5 asker şehit oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Sonucu' nedensel bağlaç var, ancak bağ MSB açıklamasına dayanıyor ve yalnız eşzamanlılık değil.",
+   "alternative_explanation": "Kaza ile ölüm arasındaki bağ olgusal ve kaynaklı.",
+   "missing_context": [
+    "Kaza nedeni resmen açıklanmadı."
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MSB'den helikopter kazaları açıklaması",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "BBC başlığındaki çoğul 'kazaları' daha geniş bir seriye işaret ediyor olabilir.",
+   "alternative_explanation": "Çoğul kullanım yalnız bu kazanın birden fazla yönünü kastediyor olabilir.",
+   "missing_context": [
+    "Önceki kazalara açık atıf yok."
+   ]
+  }
+ ]
+}
