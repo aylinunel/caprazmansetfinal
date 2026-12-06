@@ -1,0 +1,196 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 22:13] 41 ilin valisi değişti: Fon vurgununda adı geçen Muğla Valisi merkeze çekildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ensonhaber · 00:00] Valiler Kararnamesi Resmi Gazete'de yayımlandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 00:08] Başkan Erdoğan imzaladı: 41 ilin valisi değişti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kararname bir kurumda Muğla Valisi'nin fon vurgunuyla ilişkisi, diğerinde yalnızca yayımlanma, bir başkasında Erdoğan'ın imzası öne çıkarılarak veriliyor; olgu aynı, vurgu farklı.",
+   "alternative_explanation": "Vurgu farkı okurun yargısını değiştirdiğine dair bir veri yok; kurumlar farklı okur ilgilerine göre haber değeri taşıyan ayrıntıyı seçmiş olabilir.",
+   "missing_context": [
+    "Farklı başlıkların okur yargısını değiştirdiğine dair karşılaştırmalı veri",
+    "Muğla Valisi hakkındaki iddiaların resmi durumu"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 22:13] 41 ilin valisi değişti: Fon vurgununda adı geçen Muğla Valisi merkeze çekildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Fon vurgunu ayrıntısı bazı başlıklarda öne çıkıyor, ancak metin bu çarpıcı ayrıntıyı bir yargı ya da seçimle açıkça ilişkilendirmiyor.",
+   "alternative_explanation": "Muğla Valisi'nin merkeze çekilmesi kamuoyunda tartışılan bir iddiayla ilgili olduğu için haber değeri yüksek; öne çıkarılması orantılı bir editoryal karar olabilir.",
+   "missing_context": [
+    "Ayrıntıya verilen ağırlığın bir yargıyı haksız biçimde etkilediğini gösteren kanıt"
+   ]
+  },
+  {
+   "card_id": "illusory-correlation",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'li Şamil Tayyar, fon vurgununa karışan isimler nedeniyle kararnamenin",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Merkeze alınlar arasında, fon vurgununa adı karışan Muğla Valisi İdris Akbıyık da yer aldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin fon vurgunu ile kararname arasında bir ilişkiyi ancak AKP'li Şamil Tayyar'a atfederek ve kesik bir cümleyle aktarıyor; kurumun kendi sesiyle ilişki iddiası yok.",
+   "alternative_explanation": "Kurumlar yalnızca merkeze alınanlar arasında adı iddialarla anılan bir valinin bulunduğunu bildiriyor; bu birliktelik bildirimi bir nedensellik ya da yanıltıcı ilişki iddiası değil.",
+   "missing_context": [
+    "Tayyar'ın açıklamasının tam metni",
+    "Merkeze çekilme gerekçesine ilişkin resmi açıklama"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde açıkça belirtilmiş bir ön kanı ya da hipotez ve kanıtın asimetrik değerlendirilmesi yok.",
+   "alternative_explanation": "Haber başlıkları bir karar vericinin akıl yürütmesini değil, kurumların aynı resmi duyuruyu farklı ayrıntı düzeylerinde aktarmasını gösteriyor; farklılık editoryal seçim ya da yer kısıtıyla açıklanabilir.",
+   "missing_context": [
+    "Herhangi bir aktörün açıkça ifade edilmiş ön kanısı",
+    "Karşıt kanıtın göz ardı edildiğini gösteren bilgi"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "19 ilin valisi değişti. 11 vali İçişleri Bakanlığı emrine alındı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "14 vali merkeze çekildi, 27 valinin görev yeri değişti, 15 yeni vali atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar sayılar ve ayrıntılar arasında farklı seçimler yapıyor (ör. 19 il / 41 il), ancak bu, mevcut bilginin dikkat eşitsizliğiyle haksız bir sonuca götürüldüğünü göstermiyor.",
+   "alternative_explanation": "Sayı farkı farklı yayın saatlerinde eksik ya da güncellenmemiş bilgi kullanılmasından kaynaklanabilir.",
+   "missing_context": [
+    "Hürriyet'teki 19 il / 11 vali sayısının kaynağı ve güncellenip güncellenmediği",
+    "Kurumların erişebildiği bilgi kayıtları"
+   ]
+  }
+ ]
+}

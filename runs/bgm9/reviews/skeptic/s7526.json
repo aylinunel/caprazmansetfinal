@@ -1,0 +1,300 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Soykırımcı Netanyahu için yolun sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Katil Netanyahu dönemi bitiyor!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 22:40] İsrail'de hükümet kurma yetkisi Eisenkot'a verildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "ahaber ve takvim başlıklarında kurumun kendi sesinde 'Soykırımcı' ve 'Katil' gibi değerlendirici sözcükler yer alıyor; haberler aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Bu sözcükler bir kaynağa atfedilmemiş, ancak kurum İsrail hükümetinin Gazze'deki eylemlerine ilişkin genel bir yaygın nitelemeyi tekrarlıyor olabilir; yine de olgusal başlıkta gerekli değildir.",
+   "missing_context": [
+    "Başlığın bir köşe yazısı ya da yorum içeriği olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "katil Netanyahu'nun en güçlü rakibi Gadi Eisenkot'a verdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başbakan Netanyahu'nun rakibi Eisenkot'a verildiğini duyurdu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Soykırımcı Netanyahu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı aktör Netanyahu, tgrt'de 'Başbakan', ahaber ve takvimde 'katil' ya da 'Soykırımcı' olarak adlandırılıyor; son iki etiket tanımlamanın ötesinde bir yargı taşıyor.",
+   "alternative_explanation": "Etiketler bir kişiye atfedilmeden kullanılıyor; ancak kurum yayın politikası olarak bu nitelemeyi süreklileştirmiş olabilir. Bu, tekniğin varlığını değiştirmez.",
+   "missing_context": [
+    "Etiketin bir yorum yazısında mı haber metninde mi kullanıldığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Netanyahu’ya soğuk duş!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail'de Netanyahu'ya büyük darbe!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 22:40] İsrail'de hükümet kurma yetkisi Eisenkot'a verildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu (görevin Eisenkot'a verilmesi) bazı kurumlarda 'soğuk duş', 'büyük darbe' gibi Netanyahu açısından olumsuz çağrışımlı sözcüklerle, bazılarında yalnızca 'verildi' ile anlatılıyor.",
+   "alternative_explanation": "'Darbe' ve 'soğuk duş' Türkçe haber dilinde kalıplaşmış ifadeler olabilir; çağrışım farkı yine de gözlemlenebilir.",
+   "missing_context": [
+    "Bu kalıpların ilgili kurumlarda ne kadar rutin kullanıldığı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Soykırımcı Netanyahu için yolun sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yeni hükümeti kurma görevini katil Netanyahu'nun en güçlü rakibi Gadi Eisenkot'a verdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 22:34] İsrail Cumhurbaşkanı Herzog, hükümeti kurma görevini Gadi Eisenkot'a verdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "ahaber'in başlığı ve girişi birden çok seçimi (değerlendirici etiket, 'yolun sonu' vurgusu, 'katil' nitelemesi) aynı olumsuz yöne bağlıyor; t24 aynı olguyu bu bileşim olmadan veriyor.",
+   "alternative_explanation": "Kurumun yayın çizgisi tutarlı bir üslup yaratıyor olabilir; bu kart yalnızca bağlamsal etki olarak değerlendirilir ve niyet hakkında bir şey söylemez.",
+   "missing_context": [
+    "Girişin kesilmiş olması nedeniyle haberin tam metni"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Katil Netanyahu dönemi bitiyor! İsrail'de hükümeti kurma görevi Gadi Eisenkot'a verildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail'de Netanyahu dönemi bitiyor. Hükümet kurma görevi Eisenkot'a verildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bazı başlıklar 'dönemi bitiyor' gibi bir öngörüyle açılıyor, ancak olayın kendisi (görevin verilmesi) aynı başlıkta yer alıyor; kartın olayın yalnızca girişte bulunması koşulu sağlanmıyor.",
+   "alternative_explanation": "Öngörü ile olay aynı başlıkta birlikte verildiği için başlık olayın yerine sonucu koymuyor; sonucu olayın yanına ekliyor.",
+   "missing_context": [
+    "Başlıkta olayın hiç yer almadığı bir örnek"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ntv · 03:39] İsrail Cumhurbaşkanı, hükümet kurma görevi için Eisenkot'u işaret etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[aksam · 00:12] Netanyahu'ya kötü haber!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Netanyahu'dan darbe girişimi gibi çağrı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu ntv'de Herzog'un kararı olarak, aksam'da Netanyahu'nun kaybı olarak, haber7'de Netanyahu'nun tepkisi üzerinden öne çıkarılıyor.",
+   "alternative_explanation": "Haberlerin bir kısmı farklı saatlerde ve gelişmenin farklı anlarında (açıklama, karar, tepki) yayımlandı; vurgu farkının bir bölümü buna bağlı olabilir.",
+   "missing_context": [
+    "Kurumların aynı anda aynı bilgiye sahip olup olmadığı"
+   ]
+  }
+ ]
+}

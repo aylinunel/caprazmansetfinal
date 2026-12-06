@@ -1,0 +1,216 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 23:24] Kanser tedavisi görüyordu! İş adamı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 23:23] İş dünyasının acı kaybı: Ahmet Nazif Zorlu vefat etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 23:29] Zorlu Holding Yönetim Kurulu Başkanı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı ölüm haberini bir kurum hastalık boyutuyla, biri iş dünyası kaybı olarak, diğerleri kurumsal unvanla başlığa taşıyor; başlıklar olayın farklı boyutlarını öne çıkarıyor.",
+   "alternative_explanation": "Farklılık, ajans metninin farklı cümlelerinin başlığa alınmasından ve okur ilgisine göre kısaltmadan kaynaklanıyor olabilir; boyutlar birbirini dışlamıyor ve olgular aynı.",
+   "missing_context": [
+    "Kurumların aynı ajans metnini mi kullandığı",
+    "Başlıkların sonradan güncellenip güncellenmediği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sondakika · 20:16] İş insanı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İş adamı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Zorlu Holding Yönetim Kurulu Başkanı Ahmet Nazif Zorlu vefat etti!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar 'iş insanı' / 'iş adamı' ve 'hayatını kaybetti' / 'vefat etti' / 'yaşamını yitirdi' gibi farklı sözcükler kullanıyor.",
+   "alternative_explanation": "Bu farklar çağrışımdan çok üslup ve kurum yazım kılavuzu farkıdır; hepsi aynı olguyu nötr ya da saygılı biçimde aktarıyor.",
+   "missing_context": [
+    "Kurumların yazım kılavuzlarında bu sözcüklere dair tercihleri",
+    "Sözcük farkının okur algısında anlam farkı yarattığına dair kanıt"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İş dünyasının acı kaybı: Ahmet Nazif Zorlu vefat etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ünlü iş adamından acı haber...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[bloomberght · 23:14] Zorlu Holding Yönetim Kurulu Başkanı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Bazı kurumlar 'acı kaybı', 'acı haber' gibi değerlendirici sözcükler kullanırken diğerleri aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Vefat haberlerinde 'acı haber' taziye geleneğidir; olayı olguların ötesinde olumsuz sunmaktan çok türün alışılmış dilidir.",
+   "missing_context": [
+    "Bu kurumların diğer vefat haberlerinde de aynı kalıbı kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: AHMET NAZİF ZORLU HAYATINI KAYBETTİ!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Tekstil sektöründe başladığı iş hayatında Vestel, Korteks ve Zorlu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber tekil bir vefat olayı; biyografik bilgi dışında olayı bir eğilim, süreç veya kurumsal bağlama yerleştiren başlık ya da giriş yok.",
+   "alternative_explanation": "Biyografik özet, olayı bir eğilime yerleştirmekten çok kişiyi tanıtma işlevi görüyor.",
+   "missing_context": [
+    "Holdingin yönetim devri gibi kurumsal sürece dair haberler"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: AHMET NAZİF ZORLU HAYATINI KAYBETTİ!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay tekrarlayan veya yapısal bir sorun değil, bir kişinin ölümü; tek vakayla yapısal bir sorunu sunma koşulu oluşmuyor.",
+   "alternative_explanation": "Bir kişinin vefatı doğal olarak tek kişi üzerinden haberleştirilir.",
+   "missing_context": []
+  }
+ ]
+}

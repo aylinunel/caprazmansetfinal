@@ -1,0 +1,220 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ahaber · 09:32] Kırklareli'de mama fabrikasında şiddetli patlama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 09:38] Kırklareli'nde mama fabrikasındaki patlamada 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bazı kurumlar başlıkta \"şiddetli\" gibi çarpıcı bir ayrıntıyı öne çıkarırken diğerleri aynı olayı yalın veriyor; ancak bu ayrıntının bir yargıyı haksız biçimde belirlediği metinde gösterilmiyor.",
+   "alternative_explanation": "Patlamanın şiddeti görgü tanığı ya da hasar bilgisine dayanıyor olabilir; başlık uzunluğu ve okur ilgisi gibi gündelik editoryal tercihler de farkı açıklayabilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'de fabrikada patlama! 7 işçi yaralandı!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler olumsuz bir olayı aktarıyor; olumlu kanıtla kıyaslanabilir bir değerlendirme ya da orantısız ağırlıklandırma metinde yok.",
+   "alternative_explanation": "Bir iş kazasının yaralanmalarla verilmesi olayın doğasından kaynaklanır, olumsuz kanıta orantısız ağırlık anlamına gelmez.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama: 7 işçi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli OSB'de korkutan patlama",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olgu (patlama ve yedi yaralı) farklı vurgu ve sözcüklerle sunuluyor; ancak bu sunum farkına bağlı bir tercih ya da yargı metinde yer almıyor.",
+   "alternative_explanation": "Farklı başlıklar haberin geldiği saat ve elde edilen bilgi düzeyinden kaynaklanabilir; okur yargısı ölçülmemiştir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri",
+    "Okurların farklı başlıklara verdiği tepkiye dair veri"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olayı vermeyen etkin kurumlar: akit, karar, milligazete",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sozcu · 09:33] Kırklareli'de fabrikada patlama! Yaralılar var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bağlam, etkin bazı kurumların olayı hiç vermediğini gösteriyor; bu karşılaştırmalı bir dikkat farkıdır, ancak bunun belirli haksız bir sonuca bağlandığı gösterilmiyor.",
+   "alternative_explanation": "Haberi vermeyen kurumlar yerel bir iş kazasını gündem önceliği, kaynak eksikliği ya da zamanlama nedeniyle atlamış olabilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri",
+    "Haberi vermeyen kurumların aynı saatlerdeki gündemi"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin yalnızca başlık ve spotlardan oluşuyor; bir karar vericinin akıl yürütmesi metinde yer almıyor. Hatırlanabilirliğin bir olasılık tahmini için gerekçe yapıldığı görülmüyor.",
+   "alternative_explanation": "Haberler tek bir olayı aktarıyor; sıklık ya da risk tahmini yapılmıyor.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir alandaki olumlu izlenimin başka bir alandaki yargıya taşındığını gösteren ifade yok.",
+   "alternative_explanation": "Haberler olgusal kaza bildirimi niteliğinde; herhangi bir aktör hakkında olumlu değerlendirme bulunmuyor.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  }
+ ]
+}

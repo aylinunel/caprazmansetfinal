@@ -1,0 +1,264 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 22:13] 41 ilin valisi değişti: Fon vurgununda adı geçen Muğla Valisi merkeze çekildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ensonhaber · 00:00] Valiler Kararnamesi Resmi Gazete'de yayımlandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 00:08] Başkan Erdoğan imzaladı: 41 ilin valisi değişti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "14 ilin valisi merkeze çekildi: Aralarında, fon vurgununda adı geçen Muğla valisi de var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı kararnameyi sol ve birgun başlıkta fon vurgununda adı geçen Muğla Valisi üzerinden, akit Erdoğan'ın imzası üzerinden, ensonhaber yalnızca yayımlanma olgusu üzerinden veriyor; başlıklar aynı olgunun farklı boyutlarını öne çıkarıyor.",
+   "alternative_explanation": "Muğla Valisi ayrıntısı aynı kararnamenin içindeki somut bir olgu; bazı kurumlar bunu haber değeri en yüksek unsur olarak seçmiş olabilir, diğerleri ise ajans diliyle genel duyuruyu vermiş olabilir.",
+   "missing_context": [
+    "Tek başlık-spot düzeyinde değerlendirme; kurumun tam metni ve sonraki güncellemeleri görülmedi.",
+    "Muğla Valisi hakkındaki iddiaların resmi soruşturma durumu"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Valiler Kararnamesi Başkan Erdoğan'ın imzasıyla Resmi Gazete'de yayımlandı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlanan atama kararıyla 14 vali merkeze alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Merkeze alınlar arasında, fon vurgununa adı karışan Muğla Valisi İdris Akbıyık da yer aldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "aralarında Muğla Valisi'nin de bulunduğu 14 vali merkeze çekildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Erdoğan bazı kurumlarda 'Başkan Erdoğan', diğerlerinde 'Cumhurbaşkanı Recep Tayyip Erdoğan' olarak; Muğla Valisi bir kısmında 'fon vurgununa adı karışan', ntv'de yalnızca 'Muğla Valisi' olarak anılıyor.",
+   "alternative_explanation": "'Başkan' unvanı parti genel başkanlığına da karşılık gelen kısa bir tanımlayıcı olabilir; 'adı geçen/adı karışan' ifadesi suç isnadı değil, kamuoyundaki iddialara yapılan bir atıf olarak okunabilir. Etiketlerin meşruiyet yargısı taşıdığı tek başına metinden kesinleşmiyor.",
+   "missing_context": [
+    "'Başkan' kullanımının kurumların yerleşik yazım kuralı olup olmadığı",
+    "Fon vurgunu iddialarının kaynağı ve resmi durumu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Resmi Gazete'de yayımlanan atama kararlarına göre 41 ile yeni vali atanırken, 14 vali İçişleri Bakanlığı emrine alındı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasıyla Resmi Gazete'de yayımlanan atama kararıyla 14 vali merkeze alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar 'merkeze çekildi', 'merkeze alındı' ve 'İçişleri Bakanlığı emrine alındı' gibi farklı ifadeler kullanıyor, ancak bunlar aynı idari işlemin eş anlamlı karşılıkları.",
+   "alternative_explanation": "Farklı sözcükler yalnızca üslup ya da uzunluk farkı; yan anlam farkı taşımıyor.",
+   "missing_context": [
+    "Tek başlık-spot düzeyinde değerlendirme; kurumun tam metni ve sonraki güncellemeleri görülmedi."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 22:13] 41 ilin valisi değişti: Fon vurgununda adı geçen Muğla Valisi merkeze çekildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Merkeze alınlar arasında, fon vurgununa adı karışan Muğla Valisi İdris Akbıyık da yer aldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "aralarında Muğla Valisi'nin de bulunduğu 14 vali merkeze çekildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "sol, birgun ve karar kendi seslerinde 'fon vurgunu' ifadesini kullanıyor; ntv aynı valiyi bu sözcük olmadan, yalnızca 'Muğla Valisi' olarak veriyor.",
+   "alternative_explanation": "'Fon vurgunu' kamuoyunda bilinen bir dosyanın yerleşik adı olabilir; bu durumda değerlendirici değil tanımlayıcı bir etiket işlevi görür. Sözcük, valinin kendisi hakkında değil, iddia konusu dosya hakkında kullanılıyor.",
+   "missing_context": [
+    "'Fon vurgunu' adının dosya için yaygın ve yerleşik bir ad olup olmadığı",
+    "İddiaların resmi bir soruşturmaya konu olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'li Şamil Tayyar, fon vurgununa karışan isimler nedeniyle kararnamenin",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Tek nedensellik ifadesi ('fon vurgununa karışan isimler nedeniyle') AKP'li Şamil Tayyar'a atfediliyor ve cümle kesik; kurumun kendi sesiyle kurduğu bir nedensellik iddiası görünmüyor.",
+   "alternative_explanation": "Kurum bir siyasetçinin değerlendirmesini aktarıyor; bu, karttaki 'konuşmacıya atfedilen ifade' istisnasına giriyor.",
+   "missing_context": [
+    "Tayyar'ın açıklamasının tam metni",
+    "Kararnamenin resmi gerekçesi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurumun başlık ya da spotunda yalnızca iki seçenek sunan bir ifade yok; haberler bir atama kararnamesinin içeriğini aktarıyor.",
+   "alternative_explanation": "Haber bir karar seçeneği tartışmıyor, gerçekleşmiş bir idari işlemi bildiriyor.",
+   "missing_context": [
+    "Tek başlık-spot düzeyinde değerlendirme; kurumun tam metni ve sonraki güncellemeleri görülmedi."
+   ]
+  }
+ ]
+}

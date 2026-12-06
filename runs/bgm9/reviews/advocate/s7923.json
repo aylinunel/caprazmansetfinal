@@ -1,0 +1,277 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[10haber · 15:42] Fon soygunu: BDDK daire başkanı Bilal Soysal tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[evrensel · 14:40] Fon vurgunu soruşturması: BDDK Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haber7 · 14:27] Fon soruşturmasında BDDK 3. Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "10haber ve Evrensel kendi başlıklarında \"soygun\" ve \"vurgun\" gibi değer yüklü sözcükler kullanıyor; haber7 aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Kamuoyunda soruşturma bu adlarla anılıyorsa sözcükler yerleşik bir kısaltma olarak kullanılmış olabilir.",
+   "missing_context": [
+    "Soruşturmada iddia edilen zararın niteliğine dair resmî açıklama metinde yok."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "BDDK Daire Başkanı Bilal Soysal tutuklandı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "BDDK Uygulama 3. Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar Bilal Soysal için yalnızca unvan farkları (Daire Başkanı / Uygulama 3. Daire Başkanı) kullanıyor; değerlendirme içeren bir etiket yok.",
+   "alternative_explanation": "Unvan farkları kısaltma ve başlık uzunluğu tercihinden kaynaklanıyor.",
+   "missing_context": [
+    "Soysal için değerlendirici bir sıfat kullanan başka haber metni sağlanmamış."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[10haber · 15:42] Fon soygunu: BDDK daire başkanı Bilal Soysal tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dha · 14:41] Sermaye piyasası soruşturmasında BDDK 3. Daire Başkanı tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "'Fon' vurgunuyla ilgili soruşturma kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma \"fon soygunu\", \"fon vurgunu\" ve \"sermaye piyasası soruşturması\" sözcükleriyle anılıyor; ilk ikisi suç ve zarar çağrışımı taşırken üçüncüsü nötr.",
+   "alternative_explanation": "Farklı kurumlar soruşturmanın resmî adını ya da kamuoyundaki yaygın adını tercih etmiş olabilir.",
+   "missing_context": [
+    "Soruşturmanın resmî adı ve iddianame içeriği metinde yok."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[dwturkce · 11:04] Fon soruşturması: BDDK daire başkanı tutuklandı, tutuklu sayısı 118'e yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[milligazete · 18:05] Fon soruşturmasında tutuklanan Bilal Soysal kim? BDDK Daire Başkanı'nın eğitimi, yaşı ve memleketi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı tutuklama DW Türkçe başlığında toplam tutuklu sayısıyla, Milli Gazete başlığında ise kişinin eğitimi, yaşı ve memleketiyle öne çıkarılıyor (sayı ve kişi).",
+   "alternative_explanation": "Kurumlar okur ilgisine göre farklı bilgi türlerini (toplam tablo / biyografi) seçmiş olabilir.",
+   "missing_context": [
+    "Kurumların bu başlıklar dışında hangi ayrıntıları verdiği bilinmiyor."
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında son dakika gelişme: BDDK 3. Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "sermaye piyasalarındaki usulsüzlükler ve fon vurgununa yönelik yürüttüğü soruşturmada çember daralıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haber7 · 14:27] Fon soruşturmasında BDDK 3. Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit'in haberinde \"fon vurgunu\" etiketi ve \"çember daralıyor\" eğretilemesi aynı haberde birleşerek soruşturmanın şüphelilere yaklaştığı yönünde tek bir değerlendirme kuruyor; haber7 aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "İfadeler soruşturmanın genişlediğine dair genel bir özet olarak kullanılmış olabilir.",
+   "missing_context": [
+    "Soruşturmanın sonraki aşamalarına dair resmî bilgi yok."
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Önceki gün de BDDK Uygulama 4. Daire Başkanı Mustafa Alper Taş hakkında tutuklama kararı verilmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Böylece soruşturma kapsamında tutuklananların sayısı 118'e yükseldi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak ve DW Türkçe tutuklamayı önceki tutuklamalar ve toplam tutuklu sayısı içine yerleştirerek bir dizinin parçası olarak sunuyor.",
+   "alternative_explanation": "Süren bir soruşturmada önceki gelişmeleri hatırlatmak olağan bağlam vermedir.",
+   "missing_context": [
+    "Soruşturmanın genel zaman çizelgesi metinde yok."
+   ]
+  }
+ ]
+}

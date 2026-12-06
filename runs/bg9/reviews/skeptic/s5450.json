@@ -1,0 +1,151 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kanser tedavisi görüyordu! İş adamı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ahmet Nazif Zorlu öldü mü, yaşıyor mu, hastalığı ne, sağlık durumu nasıl?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bazı başlıklar hastalık ve ölüm nedenini öne çıkarıyor; ancak metinde bu çarpıcı ayrıntının bir yargıyı veya seçimi orantısız biçimde etkilediğini gösteren açık bir bağ yok.",
+   "alternative_explanation": "Ünlü bir iş insanının ölümünde hastalık ve ölüm nedeninin merak edilmesi olağan haber değeri ve okur ilgisiyle açıklanabilir; bu bir akıl yürütme hatası değildir.",
+   "missing_context": [
+    "Hangi bilginin hangi karar için ağırlık kazandığına dair editoryal kayıt",
+    "Hastalık vurgusunun başka bir yargıyı çarpıttığını gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ahmet Nazif Zorlu Neden Öldü, Hastalığı Neydi? Ahmet Nazif Zorlu Kimdir, Kaç Yaşındaydı?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumların başlıkları ölüm nedeni ve biyografi sorularına odaklanıyor; bu, dikkatin eşitsiz dağıldığını gösterse de belirli bir hatalı sonuca bağlanmıyor.",
+   "alternative_explanation": "Arama motoru odaklı soru başlıkları okur sorgularına yanıt verme pratiğidir; dikkat farkı haksız bir yargı üretmiyor.",
+   "missing_context": [
+    "Kurumların hangi bilgilere eriştiği ve hangilerini dışarıda bıraktığı",
+    "Odaklanmanın yol açtığı somut bir hatalı sonuç"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlü iş adamından acı haber... Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ölüm haberi doğası gereği olumsuzdur; metinde olumsuz bilgiye karşılaştırılabilir olumlu bilgiye göre orantısız ağırlık verildiğini gösteren bir karşılaştırma yok.",
+   "alternative_explanation": "Bir vefat haberinde 'acı haber' gibi taziye dili tür geleneğidir; olayın kendisiyle orantılıdır.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin varlığı ve nasıl ele alındığı",
+    "Olumsuz vurgunun bir değerlendirmeyi değiştirdiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türk iş dünyasının ve tekstil sektörünün duayen isimlerinden",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde iş dünyasındaki konuma dair olumlu bir nitelendirme var; ancak bu izlenimin başka, ilgisiz bir alandaki olumlu yargıya taşındığını gösteren açık bir bağ yok.",
+   "alternative_explanation": "'Duayen' gibi ifadeler vefat haberlerinde kişinin kariyerini özetleyen standart tanıtım dilidir; ayrı bir yargı içermiyor.",
+   "missing_context": [
+    "Olumlu izlenimin başka bir alandaki değerlendirmeye bağlandığı ifade",
+    "İki alanın karar açısından ilgisiz olduğuna dair kanıt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli OSB'de korkutan patlama",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 09:38] Kırklareli'nde mama fabrikasındaki patlamada 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı kendi sesiyle \"korkutan\" değerlendirmesini kullanıyor; AA aynı olguyu bu sözcük olmadan, yalnızca patlama ve yaralı sayısıyla veriyor.",
+   "alternative_explanation": "Sözcük, olay yerindeki gözlemlere dayanan bir betimleme olarak da okunabilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'de mama fabrikasında şiddetli patlama: 7 işçi hastaneye kaldırıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde fabrikada patlama: 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olgu için bir başlık \"hastaneye kaldırıldı\" ve \"şiddetli patlama\", diğeri \"yaralandı\" ve yalın \"patlama\" diyor; çağrışım farkı sınırlı.",
+   "alternative_explanation": "Farklı ifadeler aynı bilginin eşdeğer aktarımları olabilir; çağrışım farkı açık değil.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama meydana geldi: Yaralılar var! Fabrikanın çevresi böyle görüntülendi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde fabrikada patlama: 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı patlamayı veren başlıklardan biri çevredeki görüntüleri, diğeri yaralı işçi sayısını öne çıkarıyor; ancak boyut farkı belirgin bir kazanan/kaybeden ya da maliyet/fayda ayrımına varmıyor.",
+   "alternative_explanation": "Fark, bir kurumun görüntü içeriğine sahip olmasından ya da haberin farklı anlarında yazılmasından kaynaklanabilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlam olayın tekrarlayan ya da yapısal bir sorunun parçası olduğunu göstermiyor; haberler son dakika bildirimi niteliğinde.",
+   "alternative_explanation": "İlk saatlerde verilen bir kaza haberinde daha geniş örüntü henüz bilinmeyebilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri",
+    "Bölgedeki önceki iş kazalarına dair veri"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli OSB'de korkutan patlama",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde fabrikada korkutan patlama: 7 işçi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar \"korkutan\" sözcüğünü kullanıyor ve yaralı sayısını veriyor; bu sözcüğün yedi yaralılı bir patlamaya göre orantısız olup olmadığı metinden belirlenemiyor.",
+   "alternative_explanation": "Yedi işçinin yaralandığı bir patlama için korku ifadesi olayın ölçeğiyle uyumlu sayılabilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri",
+    "Yaralanmaların ağırlığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama: 7 işçi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir olay olarak veriliyor; hiçbir başlık ya da spot olayı bir eğilim, seri ya da kurumsal bağlam içine yerleştirmiyor.",
+   "alternative_explanation": "Son dakika haberlerinde bağlam bilgisi henüz eklenmemiş olabilir.",
+   "missing_context": [
+    "Haberlerin tam metni ve editoryal karar süreci",
+    "Kurumların benzer olaylardaki başlık tercihleri"
+   ]
+  }
+ ]
+}

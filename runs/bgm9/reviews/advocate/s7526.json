@@ -1,0 +1,328 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Soykırımcı Netanyahu için yolun sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Katil Netanyahu dönemi bitiyor!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[yenisafak · 22:33] İsrail'de hükümet kurma yetkisi Eisenkot'a verildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "ahaber ve takvim başlıkları 'Soykırımcı', 'Katil', 'yolun sonu' gibi değerlendirici sözcükleri kurumun kendi sesiyle kullanıyor; aynı görevlendirme yenisafak'ta bu sözcükler olmadan veriliyor.",
+   "alternative_explanation": "Başlıklar sitenin genel üslubunu ya da başka bağlamlarda yaygınlaşmış nitelemeleri yansıtıyor olabilir; olgu bilgisi değişmiyor.",
+   "missing_context": [
+    "Haberin tam metni ve bu nitelemelerin bir kaynağa atfedilip atfedilmediği",
+    "Kurumların aynı aktör için önceki haberlerdeki kullanımları"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Soykırımcı Netanyahu için yolun sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "katil Netanyahu'nun en güçlü rakibi Gadi Eisenkot'a verdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başbakan Netanyahu'nun rakibi Eisenkot'a verildiğini duyurdu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı aktör (Netanyahu) bir kurumda 'Başbakan', diğerlerinde 'Soykırımcı' ve 'katil' sıfatlarıyla anılıyor; bu sıfatlar tanımlamanın ötesinde bir değerlendirme taşıyor.",
+   "alternative_explanation": "Sıfatlar Gazze'deki olaylara ilişkin yaygın bir kamuoyu nitelemesini aktarıyor olabilir; başlık-özet biçimi atfı göstermiyor olabilir.",
+   "missing_context": [
+    "Sıfatların bir kaynağa atfedilip atfedilmediği",
+    "Haberin tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Netanyahu’ya soğuk duş!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Netanyahu'ya ağır darbe!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Netanyahu'ya kötü haber!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 22:40] İsrail'de hükümet kurma yetkisi Eisenkot'a verildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı görevlendirme olgusu için kurumlar 'soğuk duş', 'ağır darbe', 'kötü haber' gibi farklı çağrışımlı ifadeler kullanıyor; haberler ise yalnızca yetkinin verildiğini yazıyor.",
+   "alternative_explanation": "Farklı ifadeler yalnızca tık odaklı başlık üslubu farkı olabilir; çağrışım farkı sınırlı olabilir.",
+   "missing_context": [
+    "Haberlerin tam metinleri"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Soykırımcı Netanyahu için yolun sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail siyasetinde dengeleri değiştirecek kritik bir gelişme yaşandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "katil Netanyahu'nun en güçlü rakibi Gadi Eisenkot'a verdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 22:34] İsrail Cumhurbaşkanı Herzog, hükümeti kurma görevini Gadi Eisenkot'a verdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "ahaber'in başlık ve özetinde değerlendirici etiket ('Soykırımcı', 'katil'), sonuç öngörüsü ('yolun sonu') ve önem vurgusu ('dengeleri değiştirecek') birlikte aynı yönü gösteriyor; t24 aynı olguyu bu bileşim olmadan veriyor.",
+   "alternative_explanation": "Seçimler tek tek kurumun genel üslubuna bağlı olabilir; özet kesik olduğundan bütün metnin yönü bilinmiyor.",
+   "missing_context": [
+    "Haberin kesilmiş özetinin devamı"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İsrail'de Netanyahu dönemi bitiyor. Hükümet kurma görevi Eisenkot'a verildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail'de Netanyahu dönemi sona eriyor",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "Olay: İsrail'de hükümeti kurma görevi Eisenkot'a verildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bazı başlıklar görevlendirme olayından önce beklenen bir sonucu ('Netanyahu dönemi bitiyor') öne çıkarıyor; ancak olay da başlığın içinde yer alıyor.",
+   "alternative_explanation": "Olay başlıkta da bulunduğundan sonuç ifadesi yalnızca bir önsöz olabilir; ana yan cümle olayın kendisi sayılabilir.",
+   "missing_context": [
+    "Başlığın ana yan cümlesinin hangisi sayılacağı",
+    "Koalisyonun kurulup kurulmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Netanyahu'ya ağır darbe!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail Cumhurbaşkanı Herzog hükümeti kurma görevini Eisenkot'a verdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Eisenkot'a hükümeti kurması için 28 gün süre verilecek",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Arap partilerinin desteklediği Eisenkot'u zorlu bir uzlaşma arayışı bekliyor.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı görevlendirme olgusunda bir kurum Netanyahu'nun kaybını, bir diğeri Herzog'un kararını, bir diğeri süreyi, bir diğeri Eisenkot'u bekleyen güçlüğü öne çıkarıyor.",
+   "alternative_explanation": "Farklı vurgular haberlerin farklı saatlerde ve süreç içindeki farklı anlarda yazılmasından kaynaklanabilir.",
+   "missing_context": [
+    "Haberlerin yayın sırası ile gelişmenin aşamaları arasındaki ilişki"
+   ]
+  }
+ ]
+}

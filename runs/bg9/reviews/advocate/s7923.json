@@ -1,0 +1,197 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[10haber · 15:42] Fon soygunu: BDDK daire başkanı Bilal Soysal tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dha · 14:41] Sermaye piyasası soruşturmasında BDDK 3. Daire Başkanı tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[evrensel · 14:40] Fon vurgunu soruşturması: BDDK Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı tutuklama olgusu bir kurumda \"Fon soygunu\", diğerinde \"Sermaye piyasası soruşturması\" olarak sunuluyor; olgu aynı, çerçeve farklı.",
+   "alternative_explanation": "Farklı adlandırmalar kurumların soruşturmaya dair önceki haberlerindeki yerleşik terimleri yansıtıyor olabilir.",
+   "missing_context": [
+    "Okur yargısının bu sunum farkıyla değiştiğini gösteren veri yok.",
+    "Kurumların terim seçimine ilişkin editoryal gerekçe yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "soruşturmada çember daralıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[sozcu · 14:25] SON DAKİKA | BDDK Daire Başkanı Bilal Soysal tutuklandı!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar \"çember daralıyor\" ve \"SON DAKİKA\" gibi çarpıcı unsurları öne çıkarıyor; ancak bunun bir yargıyı haksız biçimde etkilediği gösterilmiyor.",
+   "alternative_explanation": "Çarpıcı vurgu son dakika haberciliğinin olağan biçimi olabilir.",
+   "missing_context": [
+    "Okur ya da editör yargısının bu vurguyla değiştiğine dair karşılaştırmalı veri yok."
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz bir olay (tutuklama) aktarılıyor; olumlu kanıta göre orantısız ağırlık verildiğini gösteren karşılaştırma yok.",
+   "alternative_explanation": "Tutuklama haberinin olumsuz içeriği olgunun kendisinden kaynaklanıyor.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu gelişmelerin nasıl haberleştirildiğine dair veri yok."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturmasında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler soruşturmayı Başsavcılığa dayandırıyor; ancak bu kaynağın konumunun haksız biçimde belirleyici ağırlık aldığı gösterilmiyor.",
+   "alternative_explanation": "Resmî kaynağa atıf yargı haberlerinde standart doğrulama pratiğidir.",
+   "missing_context": [
+    "Savunma ya da şüpheli tarafının açıklamalarının neden yer almadığı bilinmiyor."
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin, hatırlanabilirlik ya da yakın örnekleri bir tahmin veya yargının gerekçesi olarak kullanmıyor.",
+   "alternative_explanation": "Kurumlar olayı standart haber diliyle, rutin yayın tercihleriyle vermiş olabilir.",
+   "missing_context": [
+    "Editoryal karar süreçlerine ve gerekçelere dair belge yok."
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde ödül, içsel motivasyon ya da etkinliğe sonraki katılım düşüşüne dair hiçbir bilgi yok.",
+   "alternative_explanation": "Kurumlar olayı standart haber diliyle, rutin yayın tercihleriyle vermiş olabilir.",
+   "missing_context": [
+    "Editoryal karar süreçlerine ve gerekçelere dair belge yok."
+   ]
+  }
+ ]
+}
