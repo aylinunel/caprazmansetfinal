@@ -1,0 +1,222 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyninde erime görüldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar çarpıcı ayrıntıları öne çıkarıyor; ancak bu ayrıntının bir yargıya açıkça bağlandığı, sıklık kanıtı sayıldığı ya da ilgili karşı kanıtın yok sayıldığı gösterilmiyor. Çarpıcı bulgu başlıkta öne çıkıyor; ancak resmî ölüm nedeni de aynı haberde veriliyor ve bir yargının bu ayrıntıya dayandırıldığı gösterilmiyor.",
+   "alternative_explanation": "Öne çıkarma son dakika haberciliğinin ve başlık yazımının olağan bir parçası olabilir; tek metin dikkat ağırlıklandırmasındaki bir hatayı kanıtlamaz.",
+   "missing_context": [
+    "Göze çarpan ayrıntının etkilediği somut yargı",
+    "Daha az göze çarpan bilgiyle karşılaştırmalı ağırlıklandırma kaydı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Otopsi raporunda kanser bulgusu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz sözcük ya da olaylar yer alıyor; ancak olumsuz kanıta benzer olumlu kanıta göre orantısız ağırlık verildiğini ve bunun bir kararı gerekçesiz etkilediğini gösteren açık kayıt yok. Olumsuz tıbbi bulgu raporun içeriği; karşılaştırılabilir olumlu bilgiyle orantısız ağırlıklandırma gösterilmiyor.",
+   "alternative_explanation": "Olumsuz içerik olayın kendisinden kaynaklanıyor olabilir; olayın ağırlığıyla orantılı haber değeri bir yanlılık sayılmaz.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin varlığı ve nasıl ele alındığı",
+    "Olumsuz vurgunun etkilediği somut bir değerlendirme ya da karar"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ölüm nedeni kalp damar hastalığı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Otopsi raporunda tiroid kanseri detayı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumların raporun farklı ayrıntılarına yer vermesi bir karşılaştırma sunuyor; ancak eşit olmayan dikkatin belirli bir sonuca gerekçesiz biçimde etki ettiği gösterilmiyor. Kurumların başlıkları raporun farklı ayrıntılarına odaklanıyor; ancak bunun belirli bir sonuca gerekçesiz etki ettiği gösterilmiyor.",
+   "alternative_explanation": "Farklı ayrıntıları seçmek başlık uzunluğu, okur ilgisi ve editoryal tercihle açıklanabilir; tüm kurumlar resmî ölüm nedenini aktarıyor.",
+   "missing_context": [
+    "Gözden kaçan ilgili bilginin bir yargıyı bozduğuna dair kanıt",
+    "Dikkat ya da girdi kayıtları"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ölüm nedeni kalp damar hastalığı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı olayı farklı sözcük ve vurgularla sunuyor; ancak metin hiçbir yerde olgusal eşdeğerliği açıkça kurup bir tercihi ya da yargıyı bu sunum farkına bağlamıyor. Ölüm nedeni doğrudan aktarılıyor; eşdeğer seçenekler ve çerçeveye dayanan bir tercih yok.",
+   "alternative_explanation": "Başlık farkları yayın saati, kaynağa erişim, editoryal üslup ve haberin farklı aşamalarını yansıtabilir; bu, bir karar vericinin çerçeveden etkilendiğini göstermez.",
+   "missing_context": [
+    "Sunum farkının bir değerlendirmeyi ya da kararı değiştirdiğine dair açık ifade",
+    "Okur ya da karar verici tepkisine ilişkin karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ölümüyle sevenlerini ve MasterChef izleyicilerini yasa boğan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Duygu yüklü ifadeler bulunuyor; ancak bir duygunun belirli bir risk/fayda tahmini ya da kararla açıkça ilişkilendirildiği ve ilgili kanıtın yerine geçtiği gösterilmiyor. Duygusal ifade bir risk/fayda tahminine bağlanmıyor.",
+   "alternative_explanation": "Duygusal dil olayın niteliğini ya da yayın üslubunu yansıtabilir; duygu tek başına bir tahmin hatasının kanıtı değildir.",
+   "missing_context": [
+    "Duygunun bir risk ya da fayda tahminine dayanak yapıldığını gösteren açık ifade",
+    "Olgular sabitken duyguya göre değişen yargıyı gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MasterChef Türkiye 2021 şampiyonu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir etkinliğe içsel motivasyonla katılım, bu etkinliğe bağlı beklenen bir ödül ve ödül kalktıktan sonra ölçülen bir düşüş içeren hiçbir öğe yok. Şampiyonluk tanıtıcı unvan; motivasyon ve ödül ilişkisi yok.",
+   "alternative_explanation": "Yarışma şampiyonluğu tanıtıcı bir unvan olarak anılıyor; motivasyon ya da ödül ilişkisine dair bilgi verilmiyor.",
+   "missing_context": [
+    "Ödülden önceki içsel katılım düzeyi",
+    "Ödül kaldırıldıktan sonraki davranış ölçümü"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çorum’da 5.5 büyüklüğünde deprem! Ankara dahil çok sayıda il sallandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar depremin hissedildiği illeri öne çıkarıyor; ancak metinde çarpıcı bir ayrıntının belirli bir yargıyı haksız biçimde etkilediğine dair açık bir bağ yok.",
+   "alternative_explanation": "Depremin geniş bir alanda hissedilmesi okurlar için doğrudan ilgili bir bilgidir; vurgulanması haber değeriyle açıklanabilir.",
+   "missing_context": [
+    "Hangi bilginin bir karar veya tahmin için ağırlık kazandığına dair kayıt"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanı Mustafa Çiftçi \"An itibarıyla herhangi bir can kaybı veya olumsuz durum bulunmamaktadır\" ifadelerini kullandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin olumlu bilgiyi (can kaybı olmaması) da aktarıyor; olumsuz bilgiye orantısız ağırlık verildiği belgelenmiyor.",
+   "alternative_explanation": "Deprem haberinde sarsıntının aktarılması ve hasar durumunun bildirilmesi dengeli bir habercilik pratiğidir.",
+   "missing_context": [
+    "Hasarsızlık bilgisinin başlıklarda ne sıklıkla yer aldığına dair sistematik karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarsıntı Ankara ve birçok ilde hissedilirken 6 dakika sonra aynı yerde 3.9'luk bir deprem daha oldu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde yakın tarihli depremler aktarılıyor; ancak bunlar bir olasılık veya risk tahmininin gerekçesi olarak kullanılmıyor.",
+   "alternative_explanation": "Art arda gelen sarsıntıların aktarılması ölçüm verisinin bildirilmesidir, sıklık çıkarımı değildir.",
+   "missing_context": [
+    "Metinde açık bir risk veya olasılık tahmini olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çorum'da 5.6 büyüklüğünde deprem meydana geldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çorum'da 5,5 büyüklüğünde deprem",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İlk bildirilen büyüklük bir referans olabilir; ancak metinde sonraki bir tahminin bu değere açıkça bağlandığı ve haksız biçimde etkilendiği gösterilmiyor.",
+   "alternative_explanation": "Büyüklük farkları farklı kurumların ölçüm ve güncelleme zamanlamasından kaynaklanır.",
+   "missing_context": [
+    "Büyüklük değerlerinin hangi kurumdan ve hangi saatte alındığı"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "\"AFAD'ımız, kolluk kuvvetlerimiz ve ilgili kurumlarımızın ekipleri saha tarama çalışmalarını sürdürüyor\" dedi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde hiç kimseye, bir kitlenin kendi iç durumunu kolayca anlayabileceği inancı atfedilmiyor.",
+   "alternative_explanation": "Metin resmi açıklamaları aktarıyor; iç durumun şeffaflığına dair bir varsayım içermiyor.",
+   "missing_context": []
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İskilip'te eğitime 1 gün ara",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir eyleme bağlı ödül veya ceza tarif edilmiyor; eğitime ara verilmesi bir teşvik değil, güvenlik önlemi.",
+   "alternative_explanation": "Okul tatili deprem sonrası alınan idari bir tedbirdir.",
+   "missing_context": []
+  }
+ ]
+}

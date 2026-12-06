@@ -1,0 +1,324 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Batı'daki yozlaşmış iş dünyasının son örneği",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çapkınlıkları dünyanın en güçlü CEO’sunu bitirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia, Jensen Huang'ın başkan ve CEO olarak istifa ettiğini duyurdu.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "akit ve 10haber kendi seslerinde 'ahlaksızlık depremi', 'yozlaşmış', 'çapkınlıkları ... bitirdi' gibi değerlendirici ifadeler kullanıyor; dha aynı istifayı bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "İstifanın bir ilişki skandalı ardından gelmesi bazı kurumların sert dil seçmesini olgusal görebilir.",
+   "missing_context": [
+    "İddiaların doğrulanma durumu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yasak aşk ve casusluk iddiaları...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Huang'ın evlilik dışı ilişkisini kabul etmesi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Silikon Vadisi'ni sarsan aşk",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı ilişki kurumların kendi sesinde 'yasak aşk', 'evlilik dışı ilişki' ve 'sarsan aşk' olarak adlandırılıyor; ifadeler ahlaki yargı ve dram çağrışımı bakımından ayrışıyor.",
+   "alternative_explanation": "'Yasak aşk' Türkçe magazin dilinde yerleşik bir kalıp olup çağrışım farkı sınırlı olabilir.",
+   "missing_context": [
+    "İlişkinin niteliğine dair kaynak açıklamaları"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Nvidia CEO’su Jensen Huang’ın serveti iki günde 15,8 milyar dolar eridi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Son Dakika: Nvidia CEO’su Jensen Huang istifa etti! Hisseler çakıldı...",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia CEO'su Jensen Huang 'casusuluk' soruşturmasının ardından istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çapkınlıkları dünyanın en güçlü CEO’sunu bitirdi; Jensen Huang, Nvidia’dan istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı istifa olgusunda kurumlar servet kaybını, hisse düşüşünü, casusluk soruşturmasını ya da kişisel ilişkileri başlığa taşıyor.",
+   "alternative_explanation": "Haberlerin bir kısmı farklı günlerde ve hikâyenin farklı aşamalarında yayımlanmış olabilir.",
+   "missing_context": [
+    "Haberlerin yayın tarihleri ve istifanın zamanı"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: Nvidia CEO'su Jensen Huang istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jensen Huang olmadan Nvidia ne olur?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bu olayın etkileri Silikon Vadisi’ndeki şirketlerin çok ötesine uzanabilir.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "cnnturk başlığı istifa olayı yerine Huang'sız Nvidia'nın geleceğine dair bir soruyla açılıyor; özet de olası etkileri ('uzanabilir') öne çıkarıyor.",
+   "alternative_explanation": "Başlık bir analiz ya da yorum yazısına ait olabilir; bu durumda sonuç odaklı biçim türün beklenen biçimidir.",
+   "missing_context": [
+    "Yazının haber mi yorum mu olduğu"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Adı yasak aşk skandallarına karışan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Batı'daki yozlaşmış iş dünyasının son örneği",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[star · 17:43] Nvidia CEO'su Jensen Huang istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "akit'te değerlendirici metafor ('ahlaksızlık depremi'), etiket ('yasak aşk skandalları') ve genelleme ('yozlaşmış iş dünyasının son örneği') aynı olumsuz yönü gösteriyor; star aynı olguyu bu bileşim olmadan veriyor.",
+   "alternative_explanation": "Seçimler kurumun genel üslubunu yansıtıyor olabilir; özet kesik olduğundan bütünün yönü bilinmiyor.",
+   "missing_context": [
+    "Haberin kesilmiş özetinin devamı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "'Çin ajanı'yla ilişkisi ortaya çıkan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çin adına casusluk yaptığı öne sürülen bir iş kadını",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "casus olduğundan şüphelenilen bir Çinliyle",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi (Alice Huang) bir kurumda 'Çin ajanı', diğerlerinde 'casusluk yaptığı öne sürülen bir iş kadını' ya da 'casus olduğundan şüphelenilen' olarak anılıyor; 'Çin ajanı' etiketi iddiayı olgu gibi sunuyor.",
+   "alternative_explanation": "t24'teki tırnak işaretleri etiketin bir kaynağa ait olduğunu gösteriyor olabilir.",
+   "missing_context": [
+    "'Çin ajanı' ifadesinin kime ait olduğu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[evrensel · 08:20] Sarıgül soruşturmasında yeni operasyon: 9 kişi gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 08:41] Sarıgül soruşturmasında sıcak gelişme: Çok sayıda kişi gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı gözaltı olayı bir kurumda kesin sayıyla, diğerinde 'sıcak gelişme' ve 'çok sayıda' ifadeleriyle sunuluyor.",
+   "alternative_explanation": "Farklı sunumlar haberin geliş saatine ve bilgiye erişime bağlı olabilir; bir yargının sunuma göre değiştiği metinde yok.",
+   "missing_context": [
+    "Sunum farkının bir yargıyı değiştirdiğine dair açık ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[milligazete · 09:30] Sarıgül soruşturmasında yeni operasyon dalgası: 11 şüpheli gözaltında, 2 isim firari!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar firari şüphelileri öne çıkarıyor; ancak bu ayrıntının bir yargıyı haksız biçimde etkilediği gösterilmiyor.",
+   "alternative_explanation": "Yurt dışındaki şüpheliler haber değeri taşıyan somut bir bilgidir.",
+   "missing_context": [
+    "Öne çıkan ayrıntının bir değerlendirmeyi değiştirdiğini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni gelişme: 9 kişi daha gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haberturk · 08:35] Sarıgül soruşturmasında 13 gözaltı daha",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Daha' ifadesi önceki gözaltılara atıf yapıyor ve sayılar kurumlar arasında farklılaşıyor; ancak sonraki bir tahminin bu ilk değere bağlandığı metinde yok.",
+   "alternative_explanation": "Sayı farkları farklı resmi açıklama aşamalarından (gözaltı kararı ile yakalanan) kaynaklanabilir.",
+   "missing_context": [
+    "Sayıların hangi resmi kaynağa dayandığı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde hatırlanabilirlik, canlılık ya da yakınlığın bir tahmin veya karar için gerekçe olarak kullanıldığına dair açık bir ifade yok; haber satırları yalnızca olayı aktarıyor.",
+   "alternative_explanation": "Kurumlar olayı haber değeri nedeniyle aktarıyor; bir sıklık ya da risk tahmini yapılmıyor.",
+   "missing_context": [
+    "Kurumların ya da okurların bu olaydan genel bir sıklık veya risk çıkarımı yaptığını gösteren bir ifade",
+    "Karşılaştırmalı sıklık verisi"
+   ]
+  },
+  {
+   "card_id": "fundamental-attribution-error",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde şüphelilerin davranışını kalıcı bir karakter özelliğine bağlayan açık bir nedensel yargı yok.",
+   "alternative_explanation": "Haberler savcılık işlemini aktarıyor; davranış açıklaması yapılmıyor.",
+   "missing_context": [
+    "Davranışı kişilik özelliğine bağlayan ifade",
+    "Göz ardı edilen durumsal etkenler"
+   ]
+  },
+  {
+   "card_id": "just-world-hypothesis",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir kişinin akıbetini ahlaki hak edişe bağlayan açık bir ifade yok; haberler soruşturma işlemlerini aktarıyor.",
+   "alternative_explanation": "Gözaltı haberleri usul bilgisi verir; hak ediş yargısı içermez.",
+   "missing_context": [
+    "Akıbeti kişinin karakterine ya da hak edişine bağlayan açık ifade"
+   ]
+  }
+ ]
+}

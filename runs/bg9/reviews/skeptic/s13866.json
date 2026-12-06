@@ -1,0 +1,219 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Nvidia'nın kurucu ortağı Jensen Huang",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Huang'ın kurucu ortak olduğu belirtiliyor; ancak bu nitelikten yöneticilik yeterliliğine dair olumlu bir yargıya açık bir geçiş yapılmıyor. Metinde bir alandaki olumlu izlenimin başka bir alandaki olumlu yargıya açıkça bağlandığı bir ifade yok.",
+   "alternative_explanation": "Kişi veya kurumlara ilişkin tanımlayıcı bilgiler, olumlu bir genelleme yapılmadan aktarılıyor.",
+   "missing_context": [
+    "Bir alandaki olumlu izlenim ile başka bir alandaki yargı arasında açık bağ",
+    "Alanların karar açısından ilgisiz olduğuna dair kanıt"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump çağrı yapmıştı: Nvidia, Jensen Huang’ı yeniden CEO olarak atadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sol, ABD Başkanı'nın çağrısını başlığa taşıyor; fakat yönetim kurulunun kararı bu çağrıya statü nedeniyle dayandırdığı metinde gösterilmiyor. Bir makam veya unvan anılıyor, ancak metin bu statüye karar verici ağırlık verip ilgili gerekçeleri devre dışı bıraktığını göstermiyor.",
+   "alternative_explanation": "Resmi bir makamın açıklamasını veya kararını aktarmak olağan habercilik pratiğidir; statünün haksız biçimde belirleyici olduğu gösterilmiyor.",
+   "missing_context": [
+    "Makama dayanılarak verilen bir yargı ve buna karşı ileri sürülen kanıt",
+    "Unvan ile konu arasındaki uzmanlık uyumu"
+   ]
+  },
+  {
+   "card_id": "bandwagon-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Elon Musk'ın da desteklediği ve 200 binin üzerinde imza toplanan dilekçeyle gündeme gelen süreç",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "mynet süreci 200 binin üzerinde imzalı bir dilekçeye bağlıyor; ancak bu desteğin kararın belirleyici gerekçesi olduğu ve haksız biçimde kanıt yerine geçtiği gösterilmiyor. Metinde bir inancın veya tercihin popülerliği ya da çoğunluk desteği gerekçesiyle benimsendiği açık bir ifade yok.",
+   "alternative_explanation": "Haberler olayı aktarıyor; çoğunluğa uyma gerekçesi kurulmuyor.",
+   "missing_context": [
+    "Popülerliğin belirleyici gerekçe olarak sunulduğu bir ifade",
+    "Bu gerekçenin haksız olduğunu gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "messenger-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir iddianın kabul ya da reddinin onu dile getirenin kimliğine bağlandığını gösteren bir ifade veya karşılaştırma yok.",
+   "alternative_explanation": "İddialar kaynaklarıyla birlikte aktarılıyor; kaynağın kimliğine göre farklı değerlendirme yapıldığı gösterilmiyor.",
+   "missing_context": [
+    "Aynı iddianın farklı kaynaklardan geldiğinde farklı karşılandığını gösteren kayıt",
+    "İçeriğin kaynak nedeniyle göz ardı edildiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Casusluk skandalı unutuldu: Nvidia CEO'su Jensen Huang yeniden göreve getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia CEO'su Jensen Huang yeniden göreve getirildi — Nvidia yönetim kurulu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "takvim aynı olguyu 'skandal unutuldu' çerçevesiyle verirken yenisafak sade veriyor; ancak bu farka dayanan bir tercih ya da karar yok. Kurumlar aynı olguyu farklı vurgularla sunuyor, fakat metin seçeneklerin eşdeğer olduğunu açıkça kurmuyor ve bir tercihi bu sunum farkına bağlamıyor.",
+   "alternative_explanation": "Farklı başlıklar farklı bilgi düzeyini, yayın saatini veya kurum üslubunu yansıtabilir; bir karar ya da tercih ifade edilmiyor.",
+   "missing_context": [
+    "Okurların veya karar vericilerin farklı sunumlara verdiği tepkiler",
+    "Başlıklar arasındaki farkın bilgi güncellemesinden mi kaynaklandığı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Nvidia CEO'su Jensen Huang yeniden göreve getirildi! Hisselerde sert yükseliş",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hisse yükselişi başlıkta öne çıkarılıyor; bu ayrıntının bir yargıyı haksız biçimde belirlediği gösterilmiyor. Haber satırlarında çarpıcı bir ayrıntı öne çıkıyor, ancak metin bu ayrıntıyı açıkça bir yargıya veya seçime bağlamıyor; haksız etki gösterilmiyor.",
+   "alternative_explanation": "Öne çıkan ayrıntı, olayın haber değeri taşıyan somut bir unsuru olabilir; başlıkta yer alması yalnızca habercilik normunu yansıtabilir.",
+   "missing_context": [
+    "Kurumların başlık seçimine ilişkin editoryal gerekçe",
+    "Aynı kurumun benzer olaylardaki sistematik tercihleri"
+   ]
+  }
+ ]
+}

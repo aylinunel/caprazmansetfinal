@@ -1,0 +1,227 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya 'ev hapsi' şartıyla tahliye edildi: Sadece 19 gün tutuklu kaldı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 13:21] Cezaevinde bayılmıştı! Fatma Betül Sayan Kaya'ya \"ev hapsi\" tahliyesi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 13:28] Fatma Betül Sayan Kaya “ev hapsi” şartıyla tahliye edildi — Fon soruşturması kapsamında tutuklanan Fatma Betül Sayan Kaya ev hapsi şeklindeki adli kontrol şartıyla tahliye edildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı tahliye kararı bir kurumda tutukluluğun kısalığı, diğerinde sağlık olayı, bir diğerinde yalnızca karar olarak sunuluyor; olgu aynı, sunum farklı.",
+   "alternative_explanation": "Sunum farkının herhangi bir okur ya da karar verici yargısını değiştirdiğine dair metinde bilgi yok; kurumlar farklı ayrıntıları haber değeri açısından seçmiş olabilir.",
+   "missing_context": [
+    "Farklı sunumların okur yargısına etkisini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya 'ev hapsi' şartıyla tahliye edildi: Sadece 19 gün tutuklu kaldı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'19 gün' süresi bir referans değer olarak anılıyor, ancak metin sonraki bir tahmini ya da kararı bu değere açıkça bağlamıyor.",
+   "alternative_explanation": "Tutukluluk süresi kararın olgusal bir unsurudur; anılması bir çapa etkisini göstermez.",
+   "missing_context": [
+    "Benzer dosyalarda ortalama tutukluluk süreleri"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 13:21] Cezaevinde bayılmıştı! Fatma Betül Sayan Kaya'ya \"ev hapsi\" tahliyesi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kaya'nın avukatı, sağlık gerekçesiyle müvekkilinin tahliyesine ilişkin itirazda bulunmuştu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit başlığı bayılma olayını öne çıkarıyor, ancak metin bir duyguyu risk ya da karar tahminine açıkça bağlamıyor; tahliye talebinin sağlık gerekçesine dayandığı belirtiliyor.",
+   "alternative_explanation": "Sağlık durumu adli kontrol kararında ilgili ve meşru bir ölçüt olabilir; duygusal ifade tek başına hatalı bir yargı göstermez.",
+   "missing_context": [
+    "Hakimlik kararının gerekçesi",
+    "Sağlık raporlarının içeriği"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaya'nın tahliyesiyle birlikte AKP'nin \"fon soygununun üzerine gidiyoruz\" adlı sahte masalı da tümden sona",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fonda 'hesap sorma' masalı tümden bitti: Fatma Betül Sayan Kaya neden tahliye edildi?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kaya'nın avukatı, sağlık gerekçesiyle müvekkilinin tahliyesine ilişkin itirazda bulunmuştu.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sol, AKP'nin soruşturma söylemini önceden 'sahte masal' olarak niteliyor ve tahliyeyi bu kanıyı doğrulayan bir sonuç olarak sunuyor; başka bir kurumun aktardığı sağlık gerekçesi sol'un başlık ve spotunda görünmüyor.",
+   "alternative_explanation": "Spot kesik olduğu için sol'un sağlık gerekçesini ya da diğer olguları haberin devamında ele alıp almadığı bilinmiyor; ayrıca bu bir yorum yazısı olabilir.",
+   "missing_context": [
+    "sol haberinin tam metni",
+    "Yazının haber mi yorum mu olduğu",
+    "Tahliye kararının resmi gerekçesi"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde olumsuz kanıta olumluya göre orantısız ağırlık verildiğini belgeleyen bir karşılaştırma yok.",
+   "alternative_explanation": "Metin haber başlıkları ve spotlarından oluşuyor; bir karar vericinin akıl yürütmesini değil, kurumların aynı yargı kararını aktarma biçimini gösteriyor.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu ve olumsuz kanıtların listesi"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir etkinliğe içsel güdüyle katılım, beklenen ödül ya da ödül sonrası ilgi düşüşüne dair hiçbir bilgi yok; kart bu olaya uygulanamıyor.",
+   "alternative_explanation": "Metin haber başlıkları ve spotlarından oluşuyor; bir karar vericinin akıl yürütmesini değil, kurumların aynı yargı kararını aktarma biçimini gösteriyor.",
+   "missing_context": [
+    "Kartın gerektirdiği önce-sonra davranış verisi"
+   ]
+  }
+ ]
+}

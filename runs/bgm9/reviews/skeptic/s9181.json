@@ -1,0 +1,293 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 08:10] AKP'deki fon savaşı kelle aldı: Şahap Kavcıoğlu istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türk lirasındaki tarihi değer kaybı, enflasyon patlaması ve kur korumalı mevduat uygulamasıyla tartışmaların odağında bulunan Şahap Kavcıoğlu, bu kez fon vurgunu soruşturmasının gölgesinde BDDK Başkanlığı'ndan ayrıldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[sozcu · 10:55] BDDK Başkanı Şahap Kavcıoğlu istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "sol kendi sesiyle 'kelle aldı', kisadalga 'enflasyon patlaması' ve 'fon vurgunu soruşturmasının gölgesinde' ifadelerini kullanıyor; sozcu aynı istifayı bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "kisadalga'nın ifadeleri geçmiş döneme ilişkin yaygın ekonomik değerlendirmeleri yansıtabilir; 'kelle aldı' halk dilinde görevden ayrılma için kullanılan bir deyim olabilir.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "Haberlerin yorum mu haber mi olduğu"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 08:10] AKP'deki fon savaşı kelle aldı: Şahap Kavcıoğlu istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "sol olayı 'AKP'deki fon savaşı kelle aldı' diye savaş metaforuyla veriyor; metafor taraflar arasında bir çatışma ve bir 'kurban' rolü kuruyor.",
+   "alternative_explanation": "'Kelle almak' Türkçede görevden uzaklaştırma için sık kullanılan, imgesi zayıflamış bir deyim olabilir; ancak 'fon savaşı' ile birlikte kullanımı rol atıyor.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "Parti içi gerilime ilişkin kaynaklı bilgi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 08:10] AKP'deki fon savaşı kelle aldı: Şahap Kavcıoğlu istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 10:57] Bankacılık sektöründe tepe değişimi: BDDK Başkanı Şahap Kavcıoğlu görevinden ayrıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[kisadalga · 11:42] Şahap Kavcıoğlu istifa etti: Merkez Bankası'nda faiz indirimleriyle, BDDK'da fon skandalıyla anıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 10:57] Fon krizi: BDDK Başkanı Şahap Kavcıoğlu ‘affını isteyerek’ görevinden istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı istifayı sol parti içi çatışma, takvim sektördeki yönetim değişimi, kisadalga Kavcıoğlu'nun geçmiş sicili, t24 fon krizi ve 'af isteme' üzerinden başlığa taşıyor.",
+   "alternative_explanation": "Kurumlar aynı olayın farklı gerçek boyutlarını seçmiş; bir kısmı farklı saatlerde ulaşılan bilgilere dayanıyor (ör. sol sabah 08:10'da yayımlanmış).",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 08:10] AKP'deki fon savaşı kelle aldı: Şahap Kavcıoğlu istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "\"BDDK ve şahsımla ilgili son günlerdeki iddialar üzerine, Kurumumuzun daha fazla yıpranmaması için Sayın Cumhurbaşkanımız Erdoğan'dan affımı istedim\" dedi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Edinilen bilgilere göre Kavcıoğlu’ndan görevini bırakması talep edildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "sol istifanın nedenini kendi sesiyle 'AKP'deki fon savaşı' olarak koyuyor; Kavcıoğlu'nun aktarılan açıklaması ise iddiaları ve kurumun yıpranmamasını gerekçe gösteriyor.",
+   "alternative_explanation": "sol'un parti içi gerilime ilişkin başka kaynakları olabilir; takvim'in 'talep edildi' bilgisi istifanın dış baskıyla gerçekleştiği yönündeki okumayı kısmen destekliyor. Bağlantının yalnızca zaman sırasına dayandığı kesin değil.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "sol'un 'fon savaşı' nitelemesinin kaynağı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[t24 · 10:57] Fon krizi: BDDK Başkanı Şahap Kavcıoğlu ‘affını isteyerek’ görevinden istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 10:59] Fon vurgununda hedefteydi: BDDK Başkanı Şahap Kavcıoğlu istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[kisadalga · 11:42] Şahap Kavcıoğlu istifa etti: Merkez Bankası'nda faiz indirimleriyle, BDDK'da fon skandalıyla anıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dwturkce · 12:18] BDDK Başkanı Şahap Kavcıoğlu, fon soruşturması ve iddialar sonrası istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı dosya t24'te 'fon krizi', karar'da 'fon vurgunu', kisadalga'da 'fon skandalı', dwturkce'de 'fon soruşturması' olarak adlandırılıyor; 'vurgun' ve 'skandal' suç ya da ahlaki ihlal ima ederken 'soruşturma' süreci nötr adlandırıyor.",
+   "alternative_explanation": "'Fon vurgunu' kamuoyunda dosyanın yerleşik adı olabilir; farklı adlar kısmen üslup farkını yansıtabilir.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hakkında gündeme gelen iddiaların ardından görevinden istifa etti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 10:59] Fon vurgununda hedefteydi: BDDK Başkanı Şahap Kavcıoğlu istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[kisadalga · 11:42] Şahap Kavcıoğlu istifa etti: Merkez Bankası'nda faiz indirimleriyle, BDDK'da fon skandalıyla anıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor; ancak başlıklar Kavcıoğlu'na fon dosyasında doğrudan kusur atfeden bir dil bilgisi kurmuyor. 'iddiaların ardından', 'hedefteydi', 'anıldı' gibi atıf ve mesafe belirteçleri kullanılıyor.",
+   "alternative_explanation": "Kurumlar istifayı ve iddiaları bildirip sorumluluğu belirlenmemiş olarak bırakıyor.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "Kavcıoğlu hakkında resmi bir soruşturma işlemi olup olmadığı"
+   ]
+  }
+ ]
+}

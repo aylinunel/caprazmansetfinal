@@ -1,0 +1,221 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "2 bozayının vurulduğu Soğuksu Milli Parkı'nın müdürü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı olayı farklı sözcük ve vurgularla sunuyor; ancak metin hiçbir yerde olgusal eşdeğerliği açıkça kurup bir tercihi ya da yargıyı bu sunum farkına bağlamıyor. Aynı olay 'katledildi' ve 'vurulduğu' biçiminde sunuluyor; ancak bu sunum farkına dayanan bir tercih ya da yargı ifade edilmiyor.",
+   "alternative_explanation": "Başlık farkları yayın saati, kaynağa erişim, editoryal üslup ve haberin farklı aşamalarını yansıtabilir; bu, bir karar vericinin çerçeveden etkilendiğini göstermez.",
+   "missing_context": [
+    "Sunum farkının bir değerlendirmeyi ya da kararı değiştirdiğine dair açık ifade",
+    "Okur ya da karar verici tepkisine ilişkin karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yaşanan katliam tepki çekmişti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Duygu yüklü ifadeler bulunuyor; ancak bir duygunun belirli bir risk/fayda tahmini ya da kararla açıkça ilişkilendirildiği ve ilgili kanıtın yerine geçtiği gösterilmiyor. Toplumsal tepki aktarılıyor; duygunun bir risk/fayda tahminine ya da karara dayanak yapıldığı gösterilmiyor.",
+   "alternative_explanation": "Duygusal dil olayın niteliğini ya da yayın üslubunu yansıtabilir; duygu tek başına bir tahmin hatasının kanıtı değildir.",
+   "missing_context": [
+    "Duygunun bir risk ya da fayda tahminine dayanak yapıldığını gösteren açık ifade",
+    "Olgular sabitken duyguya göre değişen yargıyı gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yavru ayıların güvenliğini sağlamak için 25 kişilik uzman ekip",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Tanımlanabilir bireyler ya da canlılar anılıyor; ancak bir karar vericinin kaynak ya da öncelik dağılımını tanımlanabilir bir vakayla benzer ihtiyaçtaki daha belirsiz bir grup arasında karşılaştırdığı bir kayıt yok. Bakanlığın kaynak ayırma kararı var; ancak karşılaştırılabilir ihtiyaçtaki daha belirsiz bir grupla karşılaştırma yapılmıyor.",
+   "alternative_explanation": "Bireyin öne çıkması haberin doğal öznesi olmasından kaynaklanabilir; öncelik farkı ya da karşılaştırılabilir grup gösterilmiyor.",
+   "missing_context": [
+    "Karşılaştırılabilir ihtiyaçtaki grup ve ona ayrılan kaynak",
+    "Önceliğin kişisel hikâye nedeniyle değiştiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne bozayı ile yavrusu öldürülmüştü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar çarpıcı ayrıntıları öne çıkarıyor; ancak bu ayrıntının bir yargıya açıkça bağlandığı, sıklık kanıtı sayıldığı ya da ilgili karşı kanıtın yok sayıldığı gösterilmiyor. Duygusal açıdan çarpıcı ayrıntı öne çıkarılıyor; bir yargıya gerekçesiz etkisi gösterilmiyor.",
+   "alternative_explanation": "Öne çıkarma son dakika haberciliğinin ve başlık yazımının olağan bir parçası olabilir; tek metin dikkat ağırlıklandırmasındaki bir hatayı kanıtlamaz.",
+   "missing_context": [
+    "Göze çarpan ayrıntının etkilediği somut yargı",
+    "Daha az göze çarpan bilgiyle karşılaştırmalı ağırlıklandırma kaydı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "iki bozayının vurulması infial uyandırmıştı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz sözcük ya da olaylar yer alıyor; ancak olumsuz kanıta benzer olumlu kanıta göre orantısız ağırlık verildiğini ve bunun bir kararı gerekçesiz etkilediğini gösteren açık kayıt yok. Olumsuz tepki olayın niteliğiyle orantılı olabilir; karşılaştırmalı ağırlıklandırma yok.",
+   "alternative_explanation": "Olumsuz içerik olayın kendisinden kaynaklanıyor olabilir; olayın ağırlığıyla orantılı haber değeri bir yanlılık sayılmaz.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin varlığı ve nasıl ele alındığı",
+    "Olumsuz vurgunun etkilediği somut bir değerlendirme ya da karar"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tarım ve Orman Bakanlığı'ndan yapılan açıklamada",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin resmî ya da yetkili kaynaklara atıf yapıyor; ancak statünün tek başına belirleyici sayıldığı ya da karşıt bir kanıtın statü gerekçesiyle dışlandığı bir akıl yürütme yok. Bakanlık açıklaması kaynak olarak aktarılıyor; statünün gerekçesiz belirleyici sayıldığı gösterilmiyor.",
+   "alternative_explanation": "Resmî kaynağa atıf haber doğrulama ve kaynak gösterme pratiğidir; konuyla ilgili yetkiye dayanmak kendiliğinden hata değildir.",
+   "missing_context": [
+    "Yetkinin gerekçesiz ya da alan dışı biçimde belirleyici sayıldığına dair ifade",
+    "Göz ardı edilen karşıt kanıt ya da itiraz"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ahaber · 15:04] Çorum'da 5,5 büyüklüğünde deprem! Ankara dahil 8 ilde hissedildi: İskilip'te eğitime 1 gün ara",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İskilip Belediye Başkanı İsmail Çizikçi: \"Can kaybı yok\"",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ntv · 16:12] Çorum'da 5,5 büyüklüğünde deprem: Prof. Dr. Okan Tüysüz'den ilk yorum",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı Çorum depremini bir kurum eğitime ara verilmesiyle, biri can kaybı olmamasıyla, biri uzman yorumuyla başlığa taşıyor.",
+   "alternative_explanation": "Kurumlar haberi farklı saatlerde güncelleyerek o anda elde edilen yeni bilgiyi başlığa almış olabilir; olgular çelişmiyor.",
+   "missing_context": [
+    "Başlıkların güncellenme geçmişi"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara dahil çok sayıda il sallandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "\"An itibarıyla herhangi bir can kaybı veya olumsuz durum bulunmamaktadır\"",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kurumların kendi ifadelerinde 'felaket', 'kâbus' gibi tehdit sözcükleri yok; 'sallandı' olguyu aktarıyor ve metin can kaybı olmadığını bildiriyor.",
+   "alternative_explanation": "'Sallandı' bir depremin hissedilmesini anlatan yaygın ve olguya uygun bir fiildir.",
+   "missing_context": []
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara dahil çok sayıda il sallandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara dahil 8 ilde hissedildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olgu için bir kurum 'sallandı', diğeri 'hissedildi' diyor.",
+   "alternative_explanation": "Fark çağrışımdan çok üslup farkı olabilir; iki fiil de depremin etkisini olguya uygun biçimde aktarıyor.",
+   "missing_context": [
+    "Okur algısında anlam farkı yaratıp yaratmadığına dair kanıt"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: Çorum'da 5,5 büyüklüğünde deprem",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çorum'da peş peşe depremler: En büyüğü 5,5 büyüklüğünde olan sarsıntı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bir kurum olayı 'peş peşe depremler' dizisi içinde sunuyor; ancak bu, aynı olayın artçılarıdır ve daha geniş bir eğilim veya kurumsal süreç bağlamı değildir.",
+   "alternative_explanation": "Art arda gelen sarsıntıların aktarılması aynı olayın ayrıntısıdır, tematik bir çerçeve kurmaz.",
+   "missing_context": [
+    "Bölgenin deprem geçmişine veya fay hattına dair bağlam"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çorum'da 5,5 büyüklüğünde deprem",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurumun ifadesinde yalnızca iki seçenek sunan bir kurgu yok.",
+   "alternative_explanation": "Haberler olgusal deprem bildirimleri.",
+   "missing_context": []
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şiddetli sağanağın sele neden olduğu Hatay'da bu kez deprem meydana geldi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir kurum sağanağın sele neden olduğunu söylüyor; bu, başka bir olaya dair yerleşik ve fiziksel olarak açık bir nedenselliktir, deprem haberine ilişkin bir aşırı nedensellik iddiası değildir.",
+   "alternative_explanation": "Sağanak ile sel arasındaki nedensellik genel kabul gören bir ilişkidir; yalnızca birliktelik üzerine kurulmuş değildir.",
+   "missing_context": [
+    "Hatay'daki selin nedenlerine dair kurumsal açıklama"
+   ]
+  }
+ ]
+}

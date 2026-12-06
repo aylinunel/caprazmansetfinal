@@ -1,0 +1,288 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Nvidia CEO'su Jensen Huang yeniden göreve getirildi! Hisselerde sert yükseliş",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "'Çin casusu' ile ilişkisi ortaya çıktıktan sonra istifa etmişti; Nvidia, Jensen Huang'ı yeniden CEO olarak atadı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Trump çağrı yapmıştı: Nvidia, Jensen Huang’ı yeniden CEO olarak atadı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı yeniden atama olgusunu turkiyegz piyasa etkisiyle, t24 istifaya yol açan ilişki iddiasıyla, sol ise ABD Başkanı'nın çağrısıyla başlığa taşıyor.",
+   "alternative_explanation": "Farklı vurgular kurumların okur kitlesinin ilgisine (ekonomi, siyaset) veya haberin yayın saatinde hangi bilginin mevcut olduğuna bağlı olabilir.",
+   "missing_context": [
+    "Kurumların hangi ajans metnine dayandığı",
+    "Hisse verisinin hangi saatte kamuya açıklandığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Casusluk skandalı unutuldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ile yasak aşk yaşadığı ortaya çıkınca",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "evlilik dışı ilişkisiyle ilgili tartışmaların ardından",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "takvim kendi başlığında 'skandal unutuldu', milliyet girişte 'yasak aşk' ifadelerini kullanıyor; bbcturkce aynı olguyu 'evlilik dışı ilişki' ve 'tartışmalar' diye değerlendirici yük olmadan veriyor.",
+   "alternative_explanation": "'Skandal' sözcüğü olayın kamuoyundaki yaygın adlandırmasını yansıtıyor olabilir; 'yasak aşk' magazin dilinin kalıplaşmış bir ifadesi olarak kullanılmış olabilir.",
+   "missing_context": [
+    "Casusluk iddialarına ilişkin soruşturmanın durumu",
+    "Kurumların benzer haberlerde aynı ifadeleri ne sıklıkla kullandığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "12 gün sonra gelen karar hisseleri uçurdu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "karardan duyduğu memnuniyeti dile getirirken Nvidia hisseleri yüzde 27 yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "milligazete kendi başlığında kararın hisseleri 'uçurduğunu' nedensel olarak söylüyor; metindeki diğer aktarımlar yalnızca kararla yükselişin aynı zamanda gerçekleştiğini bildiriyor.",
+   "alternative_explanation": "CEO dönüşünün hisseyi etkilediği piyasa açısından makul bir okumadır ve analist yorumlarıyla desteklenebilir; ancak bu dayanak metinde verilmiyor.",
+   "missing_context": [
+    "Yükselişi açıklayan analist veya piyasa değerlendirmeleri",
+    "Aynı gün piyasayı etkileyen başka gelişmeler"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çin adına casusluk yaptığı öne sürülen iş insanı Alice Huang",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çinli bir ajanla ilişki yaşadığı iddiaları",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çin istihbaratına çalıştığı iddia edilen bir kadınla",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi milliyet'te 'iş insanı', diken'de 'Çinli bir ajan', sol'da 'bir kadın' olarak anılıyor.",
+   "alternative_explanation": "'Ajan' nitelemesi diken'de 'iddiaları' sözcüğüyle birlikte geliyor; etiket kurumun kendi yargısından çok aktarılan iddianın özeti olabilir.",
+   "missing_context": [
+    "Kişinin hukuki durumu ve hakkındaki resmi bulgular",
+    "Etiketin hangi kaynaktan aktarıldığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ile yasak aşk yaşadığı ortaya çıkınca",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "evlilik dışı ilişkisiyle ilgili tartışmaların ardından",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı ilişki milliyet'te 'yasak aşk', bbcturkce'de 'evlilik dışı ilişki' olarak adlandırılıyor; ilki ahlaki ve magazinsel bir çağrışım taşıyor.",
+   "alternative_explanation": "Fark kısmen üslup ve okur kitlesi farkı olabilir; iki ifade de aynı olgusal içeriği taşıyor.",
+   "missing_context": [
+    "Kurumların genel yayın üslubu",
+    "İlişkinin niteliğine dair doğrulanmış bilgi"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Casusluk skandalı unutuldu: Nvidia CEO'su Jensen Huang yeniden göreve getirildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Öte yandan ABD'de casusluk iddialarıyla gündeme gelen Alice Huang'ın Çinli istihbarat yetkilisiyle iletişim kurduğu öne sürüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia yönetim kurulu, Jensen Huang'ı başkan, CEO ve yönetim kurulu üyesi olarak yeniden göreve getirdi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "takvim başlıkta 'skandal unutuldu' değerlendirmesini, girişte ise casusluk iddiasına dair ek bir ayrıntıyı seçiyor; ikisi de kararı sorgulayan aynı yöne işaret ediyor. yenisafak aynı olguyu bu bileşim olmadan veriyor.",
+   "alternative_explanation": "Girişteki ek ayrıntı yeni bir gelişmenin aktarımı olabilir ve 'öne sürüldü' ile atfedilmiş; başlıktaki ifade tek başına bir yön kurmaya yetmeyebilir.",
+   "missing_context": [
+    "Ek iddianın kaynağı ve zamanlaması",
+    "takvim'in haber gövdesinin tamamı"
+   ]
+  }
+ ]
+}

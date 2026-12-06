@@ -1,0 +1,216 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 17 ölü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 19 ölü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Erken bir sayı ya da bilgi sonraki haberlerde tekrarlanıyor; ancak sonraki bir tahminin bu referansa açıkça bağlandığı ve ona gerekçesiz biçimde yakın tutulduğu gösterilmiyor. İlk raporlardaki 17 rakamı bazı kurumlarda sürüyor, diğerlerinde 19'a güncelleniyor; bunun bir referansa gerekçesiz bağlılık olduğu değil, farklı kaynak ve saatleri yansıttığı da düşünülebilir.",
+   "alternative_explanation": "Sayı farkları farklı kaynakların (resmî açıklama, yerel yetkili, basın) farklı zamanlarda verdiği bilgilerden kaynaklanabilir.",
+   "missing_context": [
+    "Sonraki tahminin önceki değere dayandırıldığına dair açık ifade",
+    "Revizyonu gerektiren ve göz ardı edilen kanıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Düşme anı kamerada",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar çarpıcı ayrıntıları öne çıkarıyor; ancak bu ayrıntının bir yargıya açıkça bağlandığı, sıklık kanıtı sayıldığı ya da ilgili karşı kanıtın yok sayıldığı gösterilmiyor. Görüntü vurgusu öne çıkarma; bir yargıya etkisi gösterilmiyor.",
+   "alternative_explanation": "Öne çıkarma son dakika haberciliğinin ve başlık yazımının olağan bir parçası olabilir; tek metin dikkat ağırlıklandırmasındaki bir hatayı kanıtlamaz.",
+   "missing_context": [
+    "Göze çarpan ayrıntının etkilediği somut yargı",
+    "Daha az göze çarpan bilgiyle karşılaştırmalı ağırlıklandırma kaydı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da korkunç kaza",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz sözcük ya da olaylar yer alıyor; ancak olumsuz kanıta benzer olumlu kanıta göre orantısız ağırlık verildiğini ve bunun bir kararı gerekçesiz etkilediğini gösteren açık kayıt yok. Olumsuz nitelendirme ölümcül bir kazayla orantılı olabilir; karşılaştırılabilir olumlu bilgi söz konusu değil.",
+   "alternative_explanation": "Olumsuz içerik olayın kendisinden kaynaklanıyor olabilir; olayın ağırlığıyla orantılı haber değeri bir yanlılık sayılmaz.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin varlığı ve nasıl ele alındığı",
+    "Olumsuz vurgunun etkilediği somut bir değerlendirme ya da karar"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dönemde peş peşe yaşanan havacılık kazalarına bir yenisi daha eklendi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kolay hatırlanan, yakın ya da canlı örneklerin bir olasılık veya sıklık tahmini için gerekçe olarak kullanıldığı açık bir ifade yok. Önceki kazalar anılıyor; ancak bundan açık bir sıklık ya da risk tahmini çıkarılmıyor.",
+   "alternative_explanation": "Önceki olaylara değinmek bağlam vermek amacıyla yapılmış olabilir; bir sıklık ya da risk çıkarımı yapılmıyor.",
+   "missing_context": [
+    "Hatırlanabilirliğe dayanan açık bir olasılık ya da sıklık tahmini",
+    "Bu tahmini sınırlayan taban oranı ya da karşılaştırma verisi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri uçak düştü! Çok sayıda ölü var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı olayı farklı sözcük ve vurgularla sunuyor; ancak metin hiçbir yerde olgusal eşdeğerliği açıkça kurup bir tercihi ya da yargıyı bu sunum farkına bağlamıyor. Sayı yerine 'çok sayıda' ifadesi kullanılıyor; çerçeveye dayanan bir tercih kurulmuyor.",
+   "alternative_explanation": "Başlık farkları yayın saati, kaynağa erişim, editoryal üslup ve haberin farklı aşamalarını yansıtabilir; bu, bir karar vericinin çerçeveden etkilendiğini göstermez.",
+   "missing_context": [
+    "Sunum farkının bir değerlendirmeyi ya da kararı değiştirdiğine dair açık ifade",
+    "Okur ya da karar verici tepkisine ilişkin karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya Savunma Bakanlığı, kazadan kurtulan olmadığını açıklarken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir alandaki olumlu izlenimin başka bir alandaki yargıya açıkça taşındığını gösteren 'X olduğu için Y' türü bir bağ metinde yok. Resmî kaynak bilgi aktarıyor; olumlu bir izlenimin başka bir alana taşındığı yok.",
+   "alternative_explanation": "Unvan, ün ya da kurum adı tanımlama amacıyla anılmış olabilir; olumlu bir ipucunun eşlik etmesi yayılma etkisini kanıtlamaz.",
+   "missing_context": [
+    "İki ayrı alandaki yargıyı birbirine bağlayan açık ifade",
+    "Olumlu ipucu değiştiğinde yargının değiştiğini gösteren karşılaştırma"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hakan Bahçetepe’ye 6 yıl 3 ay hapis cezası",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bahçetepe'ye ev hapsiyle tahliye kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı olayı farklı sözcük ve vurgularla sunuyor; ancak metin hiçbir yerde olgusal eşdeğerliği açıkça kurup bir tercihi ya da yargıyı bu sunum farkına bağlamıyor. Aynı karar bir kurumda hapis cezası, diğerinde tahliye olarak öne çıkıyor; ancak bu sunum farkına dayanan bir tercih ya da yargı ifade edilmiyor.",
+   "alternative_explanation": "Başlık farkları yayın saati, kaynağa erişim, editoryal üslup ve haberin farklı aşamalarını yansıtabilir; bu, bir karar vericinin çerçeveden etkilendiğini göstermez.",
+   "missing_context": [
+    "Sunum farkının bir değerlendirmeyi ya da kararı değiştirdiğine dair açık ifade",
+    "Okur ya da karar verici tepkisine ilişkin karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hakan Bahçetepe hakkında ev hapsi kararı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar çarpıcı ayrıntıları öne çıkarıyor; ancak bu ayrıntının bir yargıya açıkça bağlandığı, sıklık kanıtı sayıldığı ya da ilgili karşı kanıtın yok sayıldığı gösterilmiyor. Ünlem ve ev hapsi vurgusu öne çıkarma; bunun bir yargıyı gerekçesiz etkilediği gösterilmiyor.",
+   "alternative_explanation": "Öne çıkarma son dakika haberciliğinin ve başlık yazımının olağan bir parçası olabilir; tek metin dikkat ağırlıklandırmasındaki bir hatayı kanıtlamaz.",
+   "missing_context": [
+    "Göze çarpan ayrıntının etkilediği somut yargı",
+    "Daha az göze çarpan bilgiyle karşılaştırmalı ağırlıklandırma kaydı"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP'li siyasetçiye rüşvet suçundan 6 yıl 3 ay hapis cezası verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde grup kimlikleri (parti, ulus, kurum) anılıyor; ancak grup üyeliğinin bir değerlendirmeyi ya da muameleyi gerekçesiz biçimde değiştirdiği açıkça kurulmuyor. Parti aidiyeti tanımlama amacıyla anılıyor; mahkemenin ya da kurumun buna göre farklı muamele ettiği gösterilmiyor.",
+   "alternative_explanation": "Aidiyetin anılması haberin konusu, okur kitlesi ya da olgusal tanımlama gereğiyle açıklanabilir; tutarsız standart uygulandığı gösterilmiyor.",
+   "missing_context": [
+    "Karşılaştırılabilir vakalarda farklı standart uygulandığına dair kanıt",
+    "Grup kimliği nedeniyle dışlanan ilgili kanıt"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "17 aydır tutuklu yargılandığı davada",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yaklaşık 18 aydır tutuklu bulunan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Erken bir sayı ya da bilgi sonraki haberlerde tekrarlanıyor; ancak sonraki bir tahminin bu referansa açıkça bağlandığı ve ona gerekçesiz biçimde yakın tutulduğu gösterilmiyor. Tutukluluk süresi farklı kurumlarda farklı yuvarlanıyor; bir tahminin ilk değere bağlandığı gösterilmiyor.",
+   "alternative_explanation": "Sayı farkları farklı kaynakların (resmî açıklama, yerel yetkili, basın) farklı zamanlarda verdiği bilgilerden kaynaklanabilir.",
+   "missing_context": [
+    "Sonraki tahminin önceki değere dayandırıldığına dair açık ifade",
+    "Revizyonu gerektiren ve göz ardı edilen kanıt"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Belediye Başkanı Hakan Bahçetepe'ye hapis cezası ve ev hapsi ile tahliye!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Duygu yüklü ifadeler bulunuyor; ancak bir duygunun belirli bir risk/fayda tahmini ya da kararla açıkça ilişkilendirildiği ve ilgili kanıtın yerine geçtiği gösterilmiyor. Ünlem duygusal vurgu taşıyabilir; ama bir risk/fayda tahminiyle bağlantı kurulmuyor.",
+   "alternative_explanation": "Duygusal dil olayın niteliğini ya da yayın üslubunu yansıtabilir; duygu tek başına bir tahmin hatasının kanıtı değildir.",
+   "missing_context": [
+    "Duygunun bir risk ya da fayda tahminine dayanak yapıldığını gösteren açık ifade",
+    "Olgular sabitken duyguya göre değişen yargıyı gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Görevden uzaklaştırılan eski Gaziosmanpaşa Belediye Başkanı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir alandaki olumlu izlenimin başka bir alandaki yargıya açıkça taşındığını gösteren 'X olduğu için Y' türü bir bağ metinde yok. Unvan ve görev durumu tanımlayıcı; bir alandaki izlenimin başka bir yargıya taşındığı gösterilmiyor.",
+   "alternative_explanation": "Unvan, ün ya da kurum adı tanımlama amacıyla anılmış olabilir; olumlu bir ipucunun eşlik etmesi yayılma etkisini kanıtlamaz.",
+   "missing_context": [
+    "İki ayrı alandaki yargıyı birbirine bağlayan açık ifade",
+    "Olumlu ipucu değiştiğinde yargının değiştiğini gösteren karşılaştırma"
+   ]
+  }
+ ]
+}

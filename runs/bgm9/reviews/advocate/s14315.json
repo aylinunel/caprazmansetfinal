@@ -1,0 +1,268 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[karar · 11:15] Fon vurgununda yeni gelişme: Bulls Yatırım Başkanı Kemal Akkaya yeniden gözaltında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dha · 11:18] Sermaye piyasası soruşturmasında Kemal Akkaya gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasalarında yürütülen usulsüzlük ve aklama iddialarına yönelik soruşturma",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma kurumların kendi sesinde 'fon vurgunu', 'sermaye piyasası soruşturması' ve 'usulsüzlük ve aklama iddiaları' olarak adlandırılıyor; 'vurgun' suçun sabit olduğu çağrışımı taşıyor.",
+   "alternative_explanation": "'Fon vurgunu' kamuoyunda dosyanın yaygın adı olabilir.",
+   "missing_context": [
+    "Resmi soruşturma adının ne olduğu"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgununda yeni gelişme",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dha · 11:18] Sermaye piyasası soruşturmasında Kemal Akkaya gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Vurgun' değerlendirici bir sözcük; aynı olgu DHA tarafından bu sözcük olmadan aktarılıyor.",
+   "alternative_explanation": "Sözcük, dosyanın kamuoyundaki adı olarak betimleyici biçimde kullanılmış olabilir.",
+   "missing_context": [
+    "Mahkemece tespit edilmiş bir zarar olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[mynet · 11:10] Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya 3. kez gözaltında!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sol · 10:12] Fon soruşturmasında 4 tutuklama daha: Bulls Yatırım Başkanı da yeniden gözaltında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[bbcturkce · 13:54] Bulls Yatırım YK Başkanı Kemal Akkaya serbest bırakıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı süreçte kimi başlık tekrar eden gözaltıyı, kimi tutuklama sayısını, kimi serbest bırakılmayı öne çıkarıyor.",
+   "alternative_explanation": "Farklılık yayın saatine ve kurumun aldığı bilgiye bağlı olabilir.",
+   "missing_context": [
+    "Gün içindeki işlemlerin kesin sırası"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Daha önce iki kez gözaltına alınan Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[memurlar · 11:09] Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya gözaltında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Diğer kurumlar soruşturmanın çok aşamalı olduğunu gösterirken Memurlar başlığı olayı tek kişinin gözaltısı olarak veriyor ve ne başlıkta ne de (olmayan) ledde soruşturmaya atıf yapıyor.",
+   "alternative_explanation": "Kısa başlık formatı bağlam vermeyi sınırlamış olabilir; bağlam haber gövdesinde yer alıyor olabilir.",
+   "missing_context": [
+    "Memurlar haberinin gövde metni"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Başkanı Kemal Akkaya",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi için unvanın kısa ve uzun biçimleri kullanılıyor; farklar yalnızca uzunlukta, bir meşruiyet yargısı taşımıyor.",
+   "alternative_explanation": "Kısaltmalar başlık uzunluğu nedeniyle yapılmış.",
+   "missing_context": []
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sozcu · 11:06] Fon soruşturması kapsamında Bulls Yatırım Yönetim Kurulu Başkanı yeniden gözaltında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasalarında yürütülen usulsüzlük ve aklama iddialarına yönelik soruşturma derinleşerek devam ediyor.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Akkaya daha önce de 23 Eylül ve 7 Kasım'da iki kez gözaltına alınmış ve adli kontrolle serbest bırakılmıştı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim ve BBC Türkçe ledleri gözaltıyı süren bir soruşturma süreci ve önceki tarihlerdeki işlemler içine yerleştiriyor.",
+   "alternative_explanation": "Önceki işlemleri anmak tekrar eden gözaltıyı açıklamak için gerekli bir bağlamdır.",
+   "missing_context": []
+  }
+ ]
+}

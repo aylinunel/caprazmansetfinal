@@ -1,0 +1,277 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 10:49] Oxford, 2026 yılının kelimesi olarak \"slopaganda\"yı seçti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 02:15] Oxford 2026 yılının kelimesini açıkladı! Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 09:41] Oxford 2026'nın kelimesini açıkladı: Yapay zekâ çağının karanlık yüzü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 12:39] Herkes anlamını merak ediyor: Oxford 2026 yılının kelimesini seçti!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı seçim haberi başlıklarda farklı boyutlarla öne çıkıyor: kullanım artış rakamı, teknolojinin 'karanlık yüzü' ve okur merakı.",
+   "alternative_explanation": "Farklı boyutları öne çıkarmak kurumların hedef kitlesine ve haber formatına (açıklayıcı, rakam odaklı) bağlı olabilir.",
+   "missing_context": [
+    "Kurumların aynı ajans metnine erişip erişmediği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sozcu · 06:08] Oxford yılın kelimesini seçti: Yapay zeka propagandasına yeni ad",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yapay zekâ çağının karanlık yüzü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yapay zeka endişesi Oxford sözlüğüne girdi!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kavram bir kurumda nötr biçimde 'propagandaya yeni ad', diğerlerinde kurumun kendi sesiyle 'karanlık yüz' ve 'endişe' olarak adlandırılıyor; sözcükler farklı çağrışım taşıyor.",
+   "alternative_explanation": "Kavramın kendisi olumsuz bir olguyu anlattığından olumsuz çağrışımlı sözcükler içeriği özetlemek için seçilmiş olabilir.",
+   "missing_context": [
+    "Kurumların başlıklarını ajans metninden mi kendilerinin mi yazdığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[tgrt · 08:22] Oxford'dan dikkat çeken seçim! İşte 2026'nın kelimesi: Slopaganda",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İşte o kelimenin çarpıcı anlamı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 10:49] Oxford, 2026 yılının kelimesi olarak \"slopaganda\"yı seçti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "'Dikkat çeken' ve 'çarpıcı' gibi değerlendirici sözcükler kurumların kendi sesinde yer alıyor; aynı olgu AA başlığında bu sözcükler olmadan veriliyor.",
+   "alternative_explanation": "Bu sözcükler magazinsel/açıklayıcı haber türünde yaygın tıklanma kalıplarıdır ve olguyu çarpıtmayabilir.",
+   "missing_context": [
+    "Değerlendirici sözcüklerin okurun algısını değiştirdiğine dair veri"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kullanımı, Oxford'a göre geçen yıla kıyasla yüzde 1.300 arttı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir artış oranı verilmiş, ancak payı ve paydası metinden ya da bağlamdan belirlenemiyor; bağlamda farklı bir karşılaştırma nüfusu da belgelenmiyor.",
+   "alternative_explanation": "Oran Oxford'un kendi açıklamasından aktarılıyor ve iddia bu kapsamla sınırlı.",
+   "missing_context": [
+    "Artış oranının hesaplandığı ham kullanım sayıları",
+    "Karşılaştırılabilir başka bir paydaya dair veri"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yapay zeka endişesi Oxford sözlüğüne girdi! İşte o kelimenin çarpıcı anlamı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kavram, ABD ara seçimleri öncesinde yaygınlaşan içeriklerle gündeme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[evrensel · 14:56] Oxford yılın kelimesini seçti: Slopaganda",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "A Haber başlığında 'endişe' etiketi ve 'çarpıcı' sözcüğü birlikte kullanılıyor, ledde seçim bağlamı ekleniyor; ancak bu tercihlerin aynı değerlendirme yönünü taşıyıp taşımadığı açık değil.",
+   "alternative_explanation": "Seçimler endişe uyandırmaktan çok haberi ilginç kılmaya yönelik olabilir; aynı yönde bir anlatı kurduğu kesin değil.",
+   "missing_context": [
+    "Tercihlerin ortak bir değerlendirme yönüne işaret ettiğini gösteren ek metin"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 10:49] Oxford, 2026 yılının kelimesi olarak \"slopaganda\"yı seçti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sosyal medyada gerçeği sahtesinden ayırmanın giderek zorlaştığı bir dönemde ortaya çıkan kavram",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kavram, ABD ara seçimleri öncesinde yaygınlaşan içeriklerle gündeme",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim ve A Haber ledleri kelime seçimini sosyal medyada artan dezenformasyon ve ABD ara seçimleri gibi daha geniş bir eğilimin içine yerleştiriyor.",
+   "alternative_explanation": "Kavramın tanımı zaten bu eğilime atıf yaptığından bağlam eklemek açıklayıcı bir tercihtir.",
+   "missing_context": [
+    "Seçilen bağlamın Oxford açıklamasında yer alıp almadığı"
+   ]
+  }
+ ]
+}

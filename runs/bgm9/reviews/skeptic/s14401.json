@@ -1,0 +1,305 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fonda 'hesap sorma' masalı tümden bitti: Fatma Betül Sayan Kaya neden tahliye edildi?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kaya'nın tahliyesiyle birlikte AKP'nin \"fon soygununun üzerine gidiyoruz\" adlı sahte masalı da tümden sona",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 13:28] Fatma Betül Sayan Kaya “ev hapsi” şartıyla tahliye edildi — Fon soruşturması kapsamında tutuklanan Fatma Betül Sayan Kaya ev hapsi şeklindeki adli kontrol şartıyla tahliye edildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "sol kendi sesiyle 'masalı tümden bitti' ve 'sahte masalı' ifadelerini kullanıyor; sabah aynı tahliyeyi bu değerlendirici sözcükler olmadan, aynı olgularla veriyor.",
+   "alternative_explanation": "sol haberi bir yorum ya da analiz yazısı olabilir; bu durumda değerlendirici dil türün beklenen biçimidir. Metin türü başlıktan belirlenemiyor.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "sol metninin haber mi yorum mu olduğu"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fonda 'hesap sorma' masalı tümden bitti: Fatma Betül Sayan Kaya neden tahliye edildi?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kaya'nın tahliyesiyle birlikte AKP'nin \"fon soygununun üzerine gidiyoruz\" adlı sahte masalı da tümden sona",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 13:28] Fatma Betül Sayan Kaya “ev hapsi” şartıyla tahliye edildi — Fon soruşturması kapsamında tutuklanan Fatma Betül Sayan Kaya ev hapsi şeklindeki adli kontrol şartıyla tahliye edildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "sol başlık ve spotta 'masal' nitelemesini ve 'neden tahliye edildi?' sorusunu aynı eleştirel yönde kullanıyor; sabah aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Başlık ve spottaki ifadeler büyük ölçüde aynı tek seçimin (değerlendirici sözcük) tekrarı olabilir; kart iki ayrı sunum tercihi istiyor ve ikincisinin ayrı bir tercih olduğu kesin değil.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "Haberin devamında seçilmiş rakam ya da etiket bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya 'ev hapsi' şartıyla tahliye edildi: Sadece 19 gün tutuklu kaldı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[diken · 13:28] 19 gün yeterli görüldü: Fatma Betül Sayan Kaya serbest",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 13:21] Cezaevinde bayılmıştı! Fatma Betül Sayan Kaya'ya \"ev hapsi\" tahliyesi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 13:20] Fatma Betül Sayan Kaya'ya \"ev hapsi\" tahliyesi: Yurt dışına çıkışı yasak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı tahliye kararını cumhuriyet ve diken tutukluluğun kısalığı ('Sadece 19 gün', '19 gün yeterli görüldü'), akit cezaevinde bayılma, takvim yurt dışı çıkış yasağı üzerinden başlığa taşıyor.",
+   "alternative_explanation": "Kurumlar aynı kararın farklı ama gerçek unsurlarını seçmiş; farklılığın bir kısmı farklı saatlerde ulaşılan bilgiden kaynaklanabilir.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[karar · 13:18] Fon vurgununda yeni karar: Fatma Betül Sayan Kaya'ya tahliye",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgunu kapsamında tutuklu bulunan Fatma Betül Sayan Kaya hakkında tahliye kararı verildi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 13:27] Fatma Betül Sayan Kaya, sermaye piyasası soruşturmasında ev hapsiyle tahliye edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 13:28] Fatma Betül Sayan Kaya “ev hapsi” şartıyla tahliye edildi — Fon soruşturması kapsamında tutuklanan Fatma Betül Sayan Kaya ev hapsi şeklindeki adli kontrol şartıyla tahliye edildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma karar ve evrensel'de 'fon vurgunu', sabah'ta 'fon soruşturması', haberler'de 'sermaye piyasası soruşturması' olarak adlandırılıyor; 'vurgun' bir suçun gerçekleştiğini ima eden, diğerleri ise süreci nötr adlandıran sözcükler.",
+   "alternative_explanation": "'Fon vurgunu' kamuoyunda dosyanın yerleşik adı hâline gelmiş olabilir; bu durumda yan anlam farkı azalır.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "'Fon vurgunu' adının yaygınlığı ve kaynağı"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fonda 'hesap sorma' masalı tümden bitti: Fatma Betül Sayan Kaya neden tahliye edildi?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kaya'nın avukatı, sağlık gerekçesiyle müvekkilinin tahliyesine ilişkin itirazda bulunmuştu.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı Terörizmin Finansmanı ve Aklama Suçları Soruşturma Bürosu tarafından sermaye piyasalarında gerçekleştirilen işlemlere ilişkin yürütülen soruşturma sürüyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sol tek bir tahliye kararını AKP'nin soruşturma söyleminin 'tümden bittiği' genel sonucuna dayanak yapıyor; başka kurumlar sağlık gerekçesini ve soruşturmanın sürdüğünü bildiriyor.",
+   "alternative_explanation": "Sınırlayıcı bilgiler aynı kaynağın rakamları değil, başka kurumların aktardığı ayrıntılar; bağlam alanında sınırlayıcı rakam yok ve sol'un bunları haberin devamında verip vermediği bilinmiyor.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi.",
+    "Soruşturmadaki diğer şüphelilerin durumu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaya'nın tahliyesiyle birlikte AKP'nin \"fon soygununun üzerine gidiyoruz\" adlı sahte masalı da tümden sona",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı Terörizmin Finansmanı ve Aklama Suçları Soruşturma Bürosu tarafından sermaye piyasalarında gerçekleştirilen işlemlere ilişkin yürütülen soruşturma sürüyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "sol tahliyeyi AKP'nin soruşturma söylemi sürecine, posta ise Başsavcılık bürosunun yürüttüğü ve süren soruşturmanın kurumsal bağlamına yerleştiriyor.",
+   "alternative_explanation": "Bu bağlamlar olayın gerçek arka planıdır; seçilen bağlamın okumayı biçimlendirmesi kendi başına bir kusur değildir.",
+   "missing_context": [
+    "Yalnızca başlık ve spot görülüyor; haberlerin devamı değerlendirilemedi."
+   ]
+  }
+ ]
+}

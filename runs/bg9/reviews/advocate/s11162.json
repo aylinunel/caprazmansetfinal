@@ -1,0 +1,213 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[star · 17:32] CHP'de istifa depremi Sefer Karaahmetoğlu partiden ayrıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[birgun · 16:58] Beyoğlu Belediye Başkanvekili Sefer Karaahmetoğlu CHP'den istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı istifa bir kurumda 'deprem' çerçevesiyle, diğerinde nötr biçimde sunuluyor.",
+   "alternative_explanation": "Kurumların siyasi önem değerlendirmesi farklı olabilir; okur yargısının çerçeveyle değiştiği metinde yok.",
+   "missing_context": [
+    "Çerçeve farkının bir yargıyı değiştirdiğine dair açık ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üç gündür ulaşılamıyordu! Beyoğlu Belediye Başkanvekili CHP'den istifa etti, AKP'ye geçebilir",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü başlığı 'üç gündür ulaşılamıyordu' ayrıntısını öne çıkarıyor; bunun bir yargıyı haksız biçimde etkilediği gösterilmiyor.",
+   "alternative_explanation": "Ayrıntı istifa öncesi süreci anlatan somut bir bilgi olabilir.",
+   "missing_context": [
+    "Ayrıntının okur değerlendirmesine etkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "\"Parti içi tartışmaların bedelini Beyoğlulu komşularımızın ödemesine asla razı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İstifa kararı ve parti/Beyoğlulu ayrımı metinde var; ancak grup üyeliğinin bir değerlendirmeyi haksız biçimde etkilediği gösterilmiyor.",
+   "alternative_explanation": "Yerel yöneticinin seçmenlerine hizmeti öncelediğini söylemesi olağan bir siyasi gerekçedir.",
+   "missing_context": [
+    "Grup üyeliğine dayalı tutarsız standart uygulandığını gösteren veri"
+   ]
+  },
+  {
+   "card_id": "self-serving-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "\"Bugün geldiğim noktada, mevcut parti yapısı içerisinde bu sorumluluğu gereği gibi yerine getirebileceğime dair",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "parti içi tartışma ve ayrışmaların yerel yönetim çalışmalarını olumsuz etkilemesini",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karaahmetoğlu olumsuz durumu (yerel yönetimdeki aksamayı) dış bir nedene, parti içi ayrışmaya bağlıyor; ancak eşleşen bir olumlu sonucu kendine atfettiği bir ifade yok, tek yönlü beyan yetersiz.",
+   "alternative_explanation": "Parti içi ayrışma gerçekten yerel yönetimi etkilemiş olabilir; açıklama meşru bir gerekçe olabilir.",
+   "missing_context": [
+    "Karaahmetoğlu'nun başarıları kendine atfettiği bir beyan",
+    "AKP'ye geçiş iddiasının doğruluğu"
+   ]
+  },
+  {
+   "card_id": "suggestibility",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[haberler · 17:07] AK Parti’ye geçeceği konuşulan Beyoğlu Belediye Başkanvekili, CHP’den istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir öneri sonrasında inanç ya da kararın değiştiğini gösteren açık nedensel bağ yok.",
+   "alternative_explanation": "İstifa kişinin kendi açıkladığı gerekçelere dayanıyor.",
+   "missing_context": [
+    "İstifadan önceki ve sonraki tutumu gösteren veri"
+   ]
+  },
+  {
+   "card_id": "false-consensus-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde konuşanın kendi görüşünü genel bir gruba yaygınmış gibi atfettiği ve bunun hatalı olduğu gösterilen bir ifade yok.",
+   "alternative_explanation": "Açıklama kişisel bir karar gerekçesidir.",
+   "missing_context": [
+    "Yaygınlık tahmini ve karşılaştırmalı veri"
+   ]
+  }
+ ]
+}

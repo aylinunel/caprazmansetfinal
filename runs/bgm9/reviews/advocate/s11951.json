@@ -1,0 +1,248 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sondakika · 14:54] Gizli tanık 'para karşılığı yayın' dedi: Cem Küçük ve Tahir Sarıkaya hakkında iddianame",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[hurriyet · 17:59] Cem Küçük ve Tahir Sarıkaya hakkında 5 yıl 3 aya kadar hapis istemi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıkaya’ya yöneltilen suçlama değişti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "28 milyonluk transfer: Gizli tanık ne dedi?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı iddianame haberinde başlıklar farklı boyutları öne çıkarıyor: gizli tanık beyanı, ceza talebi, suçlamanın değişmesi ve para transferi.",
+   "alternative_explanation": "Her kurum iddianamenin kendisine en haber değeri taşıyan bölümünü seçmiş olabilir.",
+   "missing_context": [
+    "İddianamenin tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[birgun · 19:07] Cem Küçük ve Tahir Sarıkaya hakkında iddianame: Para karşılığı yayın ve dezenformasyon suçlaması",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 18:23] Cem Küçük ve Tahir Sarıkaya'nın hapsi istendi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Suçlama bir kurumda 'dezenformasyon', diğerlerinde yasanın adıyla 'halkı yanıltıcı bilgiyi alenen yayma' olarak anılıyor; farkın çağrışım mı yoksa kısaltma mı olduğu belirsiz.",
+   "alternative_explanation": "'Dezenformasyon' ilgili yasa maddesinin yaygın kısa adıdır; çağrışım farkı değil kısaltma olabilir.",
+   "missing_context": [
+    "Okurların bu terimleri nasıl algıladığına dair veri"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "28 milyonluk transfer: Gizli tanık ne dedi?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yargılama henüz başlamamış; Takvim başlığı '28 milyonluk transfer' ifadesini iddia işareti olmadan veriyor, ancak başlık dilbilgisi bir aktörü açıkça fail olarak kurmuyor.",
+   "alternative_explanation": "Başlık iddianamede geçen bir bilgiyi soru biçiminde aktarıyor; ledde 'iddia' işareti var.",
+   "missing_context": [
+    "Transferin iddianamede nasıl nitelendirildiği"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İddianamede, İBB soruşturmasına ilişkin yayınlar, gizli tanık beyanları",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı ledler davayı İBB soruşturmasıyla ilişkilendiriyor; ancak haberin tek vakaya indirgenerek yapısal bir sorunu gizlediği gösterilmiyor.",
+   "alternative_explanation": "Bir iddianame haberi doğası gereği tek bir dosyaya odaklanır.",
+   "missing_context": [
+    "Benzer davaların sayısı ya da örüntüsü"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tutuklu gazeteciler Cem Küçük ve Tahir Sarıkaya",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yorumcu Cem Küçük ve Beyaz TV sunucusu Tahir Sarıkaya",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "gazeteci Cem Küçük ve Tahir Sarıkaya hakkında hazırlanan",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiler kurumların kendi sesinde 'gazeteci', 'tutuklu gazeteci' ya da 'yorumcu/sunucu' olarak etiketleniyor; 'gazeteci' ile 'yorumcu' arasında mesleki meşruiyet farkı var.",
+   "alternative_explanation": "Etiketler kişilerin mevcut görevlerini (TV yorumcusu, sunucu) betimlemek için seçilmiş olabilir.",
+   "missing_context": [
+    "Kişilerin resmi mesleki unvanları"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum konuyu yalnızca iki seçenekli bir ikileme indirgemiyor.",
+   "alternative_explanation": "Haberler iddianamenin içeriğini aktarıyor.",
+   "missing_context": []
+  }
+ ]
+}

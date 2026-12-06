@@ -1,0 +1,259 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'de terör estiriyordu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yunanistan'dan Türkiye'ye paket...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Suç örgütü lideri Sercan Sayal Türkiye'ye getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "mynet kendi başlığında \"terör estiriyordu\" ve takvim \"paket\" gibi değer yüklü ifadeler kullanıyor; evrensel ve tele1 aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "\"Paket\" ve \"terör estirmek\" günlük habercilik dilinde yaygın kalıplardır; resmi açıklamadaki suç sayıları bu nitelemelere dayanak sağlayabilir.",
+   "missing_context": [
+    "İfadelerin resmi açıklamadan alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "90 kurşunlama, 164 tehdit, 1 cinayet...",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gürlek: Kırmızı bültenle aranan Sercan Sayal'ın Yunanistan'dan Türkiye'ye teslimi sağlandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Suç örgütü elebaşı Yunanistan'da yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı iade olgusunu tgrt suç sayılarıyla, birgun bakanın açıklaması ve teslim süreciyle, haberturk yakalanma anıyla başlığa taşıyor; başlıklar farklı boyutları öne çıkarıyor.",
+   "alternative_explanation": "Farklar kurumların farklı saatlerde farklı resmi açıklamalara erişmesinden kaynaklanabilir.",
+   "missing_context": [
+    "Kurumların başlık attığı andaki bilgi düzeyi"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suç örgütü elebaşı Yunanistan'da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Suç örgütü lideri Sercan Sayal Türkiye'ye getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Organize örgüt lideri Sercan Sayal",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi bazı kurumların kendi başlığında \"elebaşı\", bazılarında \"lider\" olarak anılıyor; \"elebaşı\" tanımlamanın ötesinde olumsuz bir değerlendirme taşıyor.",
+   "alternative_explanation": "\"Elebaşı\" resmi açıklamada kullanılan terim olabilir ve suç örgütleri için yerleşik bir habercilik sözcüğüdür.",
+   "missing_context": [
+    "Terimin resmi açıklamadan aynen alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yunanistan'dan Türkiye'ye paket...",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yunanistan'dan Türkiye'ye iade edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye'ye teslimi sağlandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı iade işlemi için takvim \"paket\", cumhuriyet \"iade edildi\", birgun \"teslimi sağlandı\" ifadesini kullanıyor; \"paket\" küçümseyici bir yan anlam taşırken diğerleri hukuki-nötr.",
+   "alternative_explanation": "\"Paket\" argo bir habercilik kalıbı olarak yalnızca üslup farkını yansıtabilir.",
+   "missing_context": [
+    "Okur kitlesinin bu sözcüğü nasıl algıladığına dair veri"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "'Yeni nesil suç örgütü' operasyonu: Sercan Sayal ülkeye getirildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "emniyet ve adli birimlerin koordineli operasyonuyla",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "diken olayı daha geniş bir \"yeni nesil suç örgütü\" operasyonu içine yerleştiriyor; ancak bunun bir eğilim veya kurumsal süreç bağlamı mı yoksa yalnızca operasyon adı mı olduğu belirsiz.",
+   "alternative_explanation": "Operasyon adı ajans metninden gelen bir etiket olabilir ve bağlamsal bir çerçeve kurmayabilir.",
+   "missing_context": [
+    "Operasyonun kapsamı ve önceki aşamaları"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve ledlerde iki seçeneği tek seçenek gibi sunan bir ifade yok.",
+   "alternative_explanation": "Haber bir iade olgusunu aktarıyor; seçenek tartışması içermiyor.",
+   "missing_context": []
+  }
+ ]
+}

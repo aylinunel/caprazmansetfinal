@@ -1,0 +1,203 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sondakika · 14:54] Gizli tanık 'para karşılığı yayın' dedi: Cem Küçük ve Tahir Sarıkaya hakkında iddianame",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[hurriyet · 17:59] Cem Küçük ve Tahir Sarıkaya hakkında 5 yıl 3 aya kadar hapis istemi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı iddianame bir kurumda gizli tanık beyanıyla, diğerinde ceza talebiyle sunuluyor.",
+   "alternative_explanation": "Kurumlar iddianamenin farklı bölümlerini haber değeri yüksek bularak öne çıkarmış olabilir.",
+   "missing_context": [
+    "Sunum farkının okur yargısını değiştirdiğine dair veri"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Gizli tanık 'para karşılığı yayın' dedi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başsavcılık ve gizli tanık iddiaların kaynağı olarak gösteriliyor; ancak bu kaynakların statüsünün iddiaları değerlendirmenin yerine geçtiği metinde yok.",
+   "alternative_explanation": "İddianame haberlerinde savcılığa atıf yapmak doğru kaynak gösterme pratiğidir.",
+   "missing_context": [
+    "Savcılık iddialarının kanıt dayanağı",
+    "Savunmanın beyanı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 milyonluk transfer: Gizli tanık ne dedi?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim başlığı '28 milyonluk transfer' gibi çarpıcı bir ayrıntıyı öne çıkarıyor; ancak bunun bir yargıyı etkilediğine dair açık bağ yok.",
+   "alternative_explanation": "Rakam iddianamede yer alan somut bir bilgi olabilir ve haber değeri nedeniyle seçilmiş olabilir.",
+   "missing_context": [
+    "Rakamın iddianamedeki yeri ve bağlamı"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde açıkça belirtilmiş bir ön kanı ve bu kanı lehine asimetrik kanıt değerlendirmesi yok.",
+   "alternative_explanation": "Haberler iddianamenin içeriğini aktarıyor.",
+   "missing_context": [
+    "Savcılığın ya da kurumların ön kanısını ve kanıtları nasıl değerlendirdiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[anka · 19:29] Tutuklu gazeteciler Cem Küçük ve Tahir Sarıkaya hakkında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar iki ismi 'gazeteci' olarak niteliyor; ancak grup üyeliğine dayalı bir yargı farkı metinde kurulmuyor.",
+   "alternative_explanation": "Meslek tanımı kimlik bilgisidir.",
+   "missing_context": [
+    "Grup üyeliğine dayalı farklı değerlendirmeyi gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde hatırlanabilirlik, canlılık ya da yakınlığın bir tahmin veya karar için gerekçe olarak kullanıldığına dair açık bir ifade yok; haber satırları yalnızca olayı aktarıyor.",
+   "alternative_explanation": "Kurumlar olayı haber değeri nedeniyle aktarıyor; bir sıklık ya da risk tahmini yapılmıyor.",
+   "missing_context": [
+    "Kurumların ya da okurların bu olaydan genel bir sıklık veya risk çıkarımı yaptığını gösteren bir ifade",
+    "Karşılaştırmalı sıklık verisi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İskilip'te eğitime 1 gün ara",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İskilip Belediye Başkanı İsmail Çizikçi: \"Can kaybı yok\"",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Prof. Dr. Okan Tüysüz'den ilk yorum",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanı Çiftçi: \"Saha tarama çalışmaları sürüyor\"",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı Çorum depremini ahaber eğitime ara verilmesiyle, sabah can kaybı olmamasıyla, ntv uzman yorumuyla, anka bakanın açıklamasıyla başlığa taşıyor; başlıklar aynı olgunun farklı boyutlarını öne çıkarıyor.",
+   "alternative_explanation": "Farklar kurumların yayın saatinde eriştikleri farklı açıklamalardan kaynaklanabilir.",
+   "missing_context": [
+    "Metindeki satırların bir kısmı Çorum depremine değil Bulgaristan ve Hatay depremlerine ait; kümenin tek bir olayı kapsayıp kapsamadığı"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara dahil çok sayıda il sallandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "\"An itibarıyla herhangi bir can kaybı veya olumsuz durum bulunmamaktadır\"",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "haberler \"sallandı\" diyor, ancak bu bir felaket veya tehdit sözcüğü değil; metin büyüklüğü ve can kaybı olmadığını da veriyor, dolayısıyla orantısız bir korku dili gözlenmiyor.",
+   "alternative_explanation": "Depremin geniş alanda hissedilmesi olgusal bir bilgidir.",
+   "missing_context": []
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara dahil çok sayıda il sallandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çorum'da deprem: Ankara'da da hissedildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çorum'da peş peşe depremler",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu için haberler \"çok sayıda il sallandı\", milligazete ve dwturkce \"Ankara'da da hissedildi\" diyor; \"sallandı\" daha dramatik, \"hissedildi\" daha nötr bir yan anlam taşıyor.",
+   "alternative_explanation": "Fark yalnızca üslup tercihinden kaynaklanabilir; iki ifade de olguyu doğru aktarıyor.",
+   "missing_context": [
+    "Metindeki satırların bir kısmı Çorum depremine değil Bulgaristan ve Hatay depremlerine ait; kümenin tek bir olayı kapsayıp kapsamadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şiddetli sağanağın sele neden olduğu Hatay'da bu kez deprem meydana geldi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çorum'da peş peşe depremler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "takvim Hatay depremini aynı bölgedeki önceki sel olayıyla bir dizi içine yerleştiriyor; t24 Çorum depremini ardışık sarsıntılar dizisi olarak sunuyor.",
+   "alternative_explanation": "Ardışık depremlerin anılması yalnızca artçı sarsıntıya dair olgusal bilgi olabilir.",
+   "missing_context": [
+    "Metindeki satırların bir kısmı Çorum depremine değil Bulgaristan ve Hatay depremlerine ait; kümenin tek bir olayı kapsayıp kapsamadığı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve ledlerde iki seçeneği tek seçenek gibi sunan bir ifade yok.",
+   "alternative_explanation": "Haberler bir doğal olayı aktarıyor.",
+   "missing_context": []
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şiddetli sağanağın sele neden olduğu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "takvim \"sağanağın sele neden olduğu\" diyerek nedensel bir ifade kullanıyor; ancak yağışın seli doğurması bilinen fiziksel bir mekanizmadır, salt birliktelik değil.",
+   "alternative_explanation": "Yağış-sel ilişkisi genel kabul görmüş bir nedenselliktir.",
+   "missing_context": []
+  }
+ ]
+}

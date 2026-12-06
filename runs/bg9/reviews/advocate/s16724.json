@@ -1,0 +1,210 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[haberler · 02:15] Oxford 2026 yılının kelimesini açıkladı! Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 09:41] Oxford 2026'nın kelimesini açıkladı: Yapay zekâ çağının karanlık yüzü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı seçim haberi bir kurumda kullanım artışı rakamıyla, başka bir kurumda 'karanlık yüz' vurgusuyla sunuluyor; sunum farkı gözlenebiliyor.",
+   "alternative_explanation": "Kurumlar farklı okur ilgilerine göre haberin farklı yönlerini öne çıkarmış olabilir; bu bir okur yargısının çerçeveye göre değiştiğini göstermez.",
+   "missing_context": [
+    "Çerçeve farkının bir okur ya da karar verici yargısını değiştirdiğine dair açık ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İşte o kelimenin çarpıcı anlamı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "'Yapay zeka çağında yeni manipülasyon silahının adı'",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar kelimenin çarpıcı ve tehdit içeren yönünü öne çıkarıyor; ancak bu öne çıkarmanın bir yargıya bağlandığı metinde yazmıyor.",
+   "alternative_explanation": "Sözlük kelimesi haberlerinde anlamı vurgulamak olağan bir tıklanma ve açıklama pratiğidir.",
+   "missing_context": [
+    "Öne çıkan ayrıntının bir yargıyı haksız biçimde etkilediğini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünyanın dört bir yanından prestijli akademilerden sözlükler yılın kelimesini seçiyor.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Oxford University Press, 32 milyar kelimelik İngilizce veri havuzunu inceleyerek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber Oxford'un 'prestijli' statüsünü öne çıkarıyor; ancak seçimin dayanağı olarak veri havuzu da belirtildiği için statünün tek belirleyici olduğu gösterilmiyor.",
+   "alternative_explanation": "Oxford'un seçimi alanında yetkin bir kurumun açıklamasıdır; ona dayanmak uygun bir kaynak kullanımıdır.",
+   "missing_context": [
+    "Statünün içerik değerlendirmesinin yerine geçtiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 09:41] Oxford 2026'nın kelimesini açıkladı: Yapay zekâ çağının karanlık yüzü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir başlıkta olumsuz ifade ('karanlık yüzü') var; ancak olumsuz bilgiye karşılaştırılabilir olumlu bilgiden orantısız ağırlık verildiği belgelenmiyor.",
+   "alternative_explanation": "Kelimenin anlamı zaten olumsuz bir olguyu (düşük kaliteli propaganda) tanımlıyor; olumsuz ton konuya uygundur.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin göz ardı edildiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "illusory-truth-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde yanlış olduğu bağımsız olarak gösterilmiş bir önerme ve onun tekrarla kabul gördüğünü gösteren bir maruz kalma geçmişi yok.",
+   "alternative_explanation": "Aynı bilginin birçok kurumda yer alması ajans kaynaklı ortak haber akışını yansıtıyor olabilir.",
+   "missing_context": [
+    "Önermenin yanlışlığını gösteren bağımsız kaynak",
+    "Tekrarın kabulü artırdığını gösteren boylamsal veri"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kullanım sıklığı seçim gerekçesi olarak geçiyor; ancak bu, kolay hatırlanmaya değil ölçülmüş kullanım verisine dayanıyor ve hatalı bir çıkarım göstermiyor.",
+   "alternative_explanation": "Sözlük kelimesi seçiminde kullanım sıklığı meşru ve açık bir ölçüttür.",
+   "missing_context": [
+    "Ölçümün yöntemi ve karşılaştırma tabanı"
+   ]
+  }
+ ]
+}

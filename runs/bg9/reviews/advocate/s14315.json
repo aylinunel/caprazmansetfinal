@@ -1,0 +1,163 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[mynet · 11:10] Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya 3. kez gözaltında!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Üçüncü kez' ayrıntısı bazı başlıklarda öne çıkarılıyor; bunun bir yargıyı haksız biçimde etkilediği metinde gösterilmiyor.",
+   "alternative_explanation": "Tekrarlanan gözaltı haber değeri taşıyan somut bir bilgidir.",
+   "missing_context": [
+    "Öne çıkarılan ayrıntının değerlendirmeye etkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[karar · 11:15] Fon vurgununda yeni gelişme: Bulls Yatırım Başkanı Kemal Akkaya yeniden gözaltında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dha · 11:18] Sermaye piyasası soruşturmasında Kemal Akkaya gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı gözaltı bir kurumda 'fon vurgunu', diğerinde 'sermaye piyasası soruşturması' çerçevesiyle sunuluyor.",
+   "alternative_explanation": "'Fon vurgunu' kamuoyunda yerleşmiş bir dosya adı olabilir.",
+   "missing_context": [
+    "Çerçeve farkının yargıyı değiştirdiğine dair açık ifade"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Daha önce iki kez hakkında işlem yapılan ve adli kontrol tedbirleriyle serbest bırakılan Akkaya",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Önceki gözaltılar referans bilgi olarak veriliyor; ancak sonraki bir tahminin bu bilgiye haksız biçimde bağlandığı yok.",
+   "alternative_explanation": "Önceki işlemleri anmak okura arka plan bilgisi vermektir.",
+   "missing_context": []
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde hatırlanabilirlik, canlılık ya da yakınlığın bir tahmin veya karar için gerekçe olarak kullanıldığına dair açık bir ifade yok; haber satırları yalnızca olayı aktarıyor.",
+   "alternative_explanation": "Kurumlar olayı haber değeri nedeniyle aktarıyor; bir sıklık ya da risk tahmini yapılmıyor.",
+   "missing_context": [
+    "Kurumların ya da okurların bu olaydan genel bir sıklık veya risk çıkarımı yaptığını gösteren bir ifade",
+    "Karşılaştırmalı sıklık verisi"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[bbcturkce · 13:54] Bulls Yatırım YK Başkanı Kemal Akkaya serbest bırakıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Serbest bırakılma haberi yalnızca bir kurumda yer alıyor; ancak bunun saat farkından mı yoksa olumsuz bilgiye orantısız ağırlıktan mı kaynaklandığı belirlenemiyor.",
+   "alternative_explanation": "Diğer kurumların haberleri serbest bırakılmadan önce yayımlanmış olabilir.",
+   "missing_context": [
+    "Diğer kurumların serbest bırakılma bilgisini sonradan verip vermediği"
+   ]
+  }
+ ]
+}

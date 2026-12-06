@@ -1,0 +1,201 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[cumhuriyet · 08:54] Halk TV soruşturmasında yeni gelişme: Yurt dışındaki ödül töreninden dönen Kürşad Oğuz gözaltına alındı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[posta · 01:48] Cafer Mahiroğlu'na yönelik soruşturmada yeni gelişme: Hakan Kürşad Oğuz gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı gözaltı Cumhuriyet'te ödül töreni dönüşüyle, Posta'da Mahiroğlu soruşturmasının yeni bir gelişmesi olarak sunuluyor; olgu aynı, referans noktası farklı.",
+   "alternative_explanation": "Kurumlar olayın farklı ama doğru ayrıntılarını haber değeri açısından seçmiş olabilir.",
+   "missing_context": [
+    "Sunum farkının okur yargısını değiştirdiğine dair veri yok."
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde grup üyeliğine bağlanan bir güvenilirlik ya da suçlama farkı açıkça kurulmuyor.",
+   "alternative_explanation": "Kurumların farklı vurguları siyasal konumdan değil haber değeri yargısından kaynaklanabilir.",
+   "missing_context": [
+    "Kurumların editoryal gerekçelerine dair belge yok."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığınca, şüpheli Mahiroğlu hakkında \"rüşvet\", \"ihaleye fesat karıştırma\"",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler suçlamaları Başsavcılığa dayandırıyor; bu kaynağa verilen ağırlığın haksız olduğunu gösteren bir ifade yok.",
+   "alternative_explanation": "Yargı haberlerinde savcılık kaynağına atıf olağandır.",
+   "missing_context": [
+    "Oğuz ya da avukatlarının açıklaması metinde yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[cumhuriyet · 08:54] Halk TV soruşturmasında yeni gelişme: Yurt dışındaki ödül töreninden dönen Kürşad Oğuz gözaltına alındı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet başlığında ödül töreni ayrıntısı öne çıkıyor; ancak bunun bir yargıyı haksız biçimde etkilediğine dair açık bağ yok.",
+   "alternative_explanation": "Ödül ayrıntısı gözaltının zamanlamasını açıklayan ilgili bir bilgidir.",
+   "missing_context": [
+    "Karşılaştırmalı okur davranışı verisi yok."
+   ]
+  },
+  {
+   "card_id": "naive-realism",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde yazarın yorumunu tek nesnel gerçek olarak sunduğu ve alternatif yorumları önyargı diye reddettiği bir ifade yok.",
+   "alternative_explanation": "Kurumlar olayı standart haber diliyle, rutin yayın tercihleriyle vermiş olabilir.",
+   "missing_context": [
+    "Editoryal karar süreçlerine ve gerekçelere dair belge yok."
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AB'ye bağlı gazetecilik konsorsiyumunun verdiği basın özgürlüğü ödülünü almak üzere gittiği yurt dışı dönüşü gözaltına alınan Oğuz",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet gözaltıyı basın özgürlüğü ödülüyle birlikte veriyor; ancak ödülün başka bir alandaki olumlu yargıya açıkça bağlandığı gösterilmiyor.",
+   "alternative_explanation": "Ödül bilgisi gözaltının gerçekleştiği bağlamı açıklamak için verilmiş olabilir.",
+   "missing_context": [
+    "Ödülün suçlamalarla ilgili bir değerlendirmeye dayanak yapılıp yapılmadığı bilinmiyor."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çorum’da 5.5 büyüklüğünde deprem! Ankara dahil çok sayıda il sallandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 03:05] Çorum'da 5,5 büyüklüğünde deprem",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "haberler başlıkta depremin geniş alanda hissedilmesini öne çıkarırken aa yalnızca büyüklüğü veriyor; karşılaştırmalı bir öne çıkarma farkı var, ancak bunun bir yargı ya da seçimi haksız biçimde yönlendirdiği metinde kurulmuyor.",
+   "alternative_explanation": "Depremin hissedildiği alan okurlar için ilgili ve olguya dayalı bir bilgidir.",
+   "missing_context": [
+    "Öne çıkarılan ayrıntının bir yargıya etkisini gösteren veri",
+    "Metindeki satırların bir kısmı Çorum depremine değil Bulgaristan ve Hatay depremlerine ait; kümenin tek bir olayı kapsayıp kapsamadığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bir doğal afeti aktarıyor; olumsuz bilginin karşılaştırılabilir olumlu bilgiye göre orantısız ağırlıklandırıldığı gösterilmiyor. Bazı kurumlar \"can kaybı yok\" bilgisini de veriyor.",
+   "alternative_explanation": "Deprem haberinin olumsuz içeriği olayın kendisinden kaynaklanır.",
+   "missing_context": [
+    "Olumlu ve olumsuz bilginin karar düzeyinde nasıl tartıldığı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şiddetli sağanağın sele neden olduğu Hatay'da bu kez deprem meydana geldi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "takvim Hatay depremini yakın zamandaki selle yan yana anıyor; ancak bu yakınlık bir olasılık veya sıklık tahminine gerekçe yapılmıyor.",
+   "alternative_explanation": "Yakın tarihli olayların anılması bağlam bilgisidir, tahmin değildir.",
+   "missing_context": [
+    "Metindeki satırların bir kısmı Çorum depremine değil Bulgaristan ve Hatay depremlerine ait; kümenin tek bir olayı kapsayıp kapsamadığı"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çorum'da 5.6 büyüklüğünde deprem meydana geldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çorum'da 5,5 büyüklüğünde deprem",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar büyüklüğü 5,5 ya da 5,6 olarak veriyor; ancak sonraki bir tahminin ilk değere dayandırıldığı ya da ondan haksız etkilendiği gösterilmiyor.",
+   "alternative_explanation": "Farklı büyüklük değerleri farklı ölçüm kurumlarının verilerinden kaynaklanabilir.",
+   "missing_context": [
+    "Hangi kurumun hangi ölçüm kaynağını kullandığı"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin hiçbir kişiye iç durumunun başkalarınca algılanabildiği inancını atfetmiyor.",
+   "alternative_explanation": "Haberler bir doğal olayı aktarıyor; kişisel iç durumlara dair bir inanç içermiyor.",
+   "missing_context": []
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir eyleme bağlı ödül veya ceza tanımlanmıyor.",
+   "alternative_explanation": "Eğitime ara verilmesi bir teşvik değil, güvenlik önlemidir.",
+   "missing_context": []
+  }
+ ]
+}

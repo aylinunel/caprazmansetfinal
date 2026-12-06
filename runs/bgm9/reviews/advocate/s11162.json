@@ -1,0 +1,248 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[birgun · 16:58] Beyoğlu Belediye Başkanvekili Sefer Karaahmetoğlu CHP'den istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Üç gündür ulaşılamıyordu!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 17:07] AK Parti’ye geçeceği konuşulan Beyoğlu Belediye Başkanvekili, CHP’den istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sondakika · 14:07] Karaahmetoğlu CHP'den ayrıldı: Beyoğlu'nda gerekçe iç kavgalar",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı istifada başlıklar farklı boyutları öne çıkarıyor: ulaşılamama, AK Parti'ye geçiş beklentisi ve iç kavga gerekçesi.",
+   "alternative_explanation": "Kurumlar farklı kaynaklardan farklı bilgiler edinmiş olabilir.",
+   "missing_context": [
+    "Karaahmetoğlu'nun tam açıklaması"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[takvim · 17:14] Beyoğlu Belediye Başkan Vekili Sefer Karaahmetoğlu CHP'den istifa etti: \"Hizipleşme var\"",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "zehir zemberek sözlerle CHP'den istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ntv · 17:57] Beyoğlu Belediyesi Başkanvekili Karaahmetoğlu, CHP'den istifa etti — Beyoğlu Belediyesi Başkanvekili Sefer Karaahmetoğlu, Cumhuriyet Halk Partisi (CHP) üyeliğinden istifa etti.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlıkta 'hizipleşme' alıntısını seçiyor, ledde kendi sesiyle 'zehir zemberek' nitelemesini ekliyor; iki tercih de CHP aleyhine aynı yönü gösteriyor. NTV aynı olguyu bu bileşim olmadan veriyor.",
+   "alternative_explanation": "Alıntı açıklamanın özü olabilir; 'zehir zemberek' sert bir açıklamayı betimleyen yaygın bir deyimdir.",
+   "missing_context": [
+    "Açıklamanın tam metni ve tonu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[star · 17:32] CHP'de istifa depremi Sefer Karaahmetoğlu partiden ayrıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "zehir zemberek sözlerle CHP'den istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[trthaber · 17:23] Beyoğlu Belediyesi Başkanvekili CHP'den istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı istifa kurumların kendi sesinde 'istifa depremi', 'zehir zemberek sözlerle istifa' ve yalın 'istifa etti' olarak anlatılıyor; ilk ikisi dramatik çağrışım taşıyor.",
+   "alternative_explanation": "Kurumlar istifanın siyasi önemini vurgulamak için yaygın gazetecilik deyimlerini kullanmış olabilir.",
+   "missing_context": []
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sorumluluğu belirsiz, soruşturma gerektiren bir olay yok; istifa kişinin kendi açıkladığı bir karar.",
+   "alternative_explanation": "Başlıklar kişinin kendi eylemini aktarıyor.",
+   "missing_context": []
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyoğlu Belediye Başkanı İnan Güney'in tutuklanarak görevden uzaklaştırılması sonrasında başkanvekilliği görevini yürüten",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 17:48] Beyoğlu Belediye Başkanvekili Sefer Karaahmetoğlu, CHP'den istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "BBC Türkçe ledi istifayı belediye başkanının tutuklanması sürecine bağlıyor; birçok başlık ise tek bir istifayı bağlamsız veriyor. Ancak istifanın yapısal bir sorunun parçası olduğu metinde açıkça kurulmuyor.",
+   "alternative_explanation": "Bir siyasetçinin istifası doğası gereği bireysel bir olaydır.",
+   "missing_context": [
+    "Benzer istifaların sayısı ve dönemi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum konuyu iki seçenekli bir ikileme indirgemiyor.",
+   "alternative_explanation": "Haberler istifa olayını aktarıyor.",
+   "missing_context": []
+  }
+ ]
+}

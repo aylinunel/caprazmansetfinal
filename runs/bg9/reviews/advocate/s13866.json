@@ -1,0 +1,255 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Nvidia'nın kurucu ortağı Jensen Huang, 12 Kasım'daki istifasından 11 gün sonra şirkete geri döndü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin Huang'ın kurucu ortak olduğunu belirtiyor; ancak bu konumdan doğan olumlu izlenimin soruşturma ya da uygunluk yargısına taşındığını gösteren açık bir bağ yok.",
+   "alternative_explanation": "Yönetim kurulu kararı şirket performansı, piyasa tepkisi ya da hukuki değerlendirme gibi ilgili ölçütlere dayanmış olabilir.",
+   "missing_context": [
+    "Yönetim kurulunun karar gerekçesine dair resmi açıklama",
+    "Soruşturmanın mevcut durumu",
+    "Haberlerin tam metni"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD Başkanı Donald Trump'ın Jensen Huang'ın yeniden göreve getirilmesi yönündeki çağrısının ardından Nvidia Yönetim Kurulu kararını verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin ABD Başkanı'nın çağrısını ve kurulun kararını ardışık olarak veriyor; ancak kurulun bu çağrıya statüsü nedeniyle belirleyici ağırlık verdiğine dair açık bir gerekçe yok, yalnızca zaman sırası var.",
+   "alternative_explanation": "Kurul kararı Trump'ın çağrısından bağımsız olarak şirket ve hissedar çıkarlarına dayanmış olabilir.",
+   "missing_context": [
+    "Yönetim kurulunun karar gerekçesine dair resmi açıklama",
+    "Soruşturmanın mevcut durumu",
+    "Haberlerin tam metni"
+   ]
+  },
+  {
+   "card_id": "bandwagon-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Elon Musk'ın da desteklediği ve 200 binin üzerinde imza toplanan dilekçeyle gündeme gelen süreç",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin kararı geniş imza desteği alan bir dilekçe süreciyle ilişkilendiriyor; ancak popülerliğin kararın belirleyici gerekçesi olduğu ya da haksız biçimde liyakat kanıtı sayıldığı gösterilmiyor.",
+   "alternative_explanation": "Dilekçe yalnızca bağlam olarak anılmış olabilir; karar başka ilgili gerekçelere dayanmış olabilir.",
+   "missing_context": [
+    "Yönetim kurulunun karar gerekçesine dair resmi açıklama",
+    "Soruşturmanın mevcut durumu",
+    "Haberlerin tam metni"
+   ]
+  },
+  {
+   "card_id": "messenger-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump çağrı yapmıştı: Nvidia, Jensen Huang’ı yeniden CEO olarak atadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir öneri (Huang'ın göreve dönmesi) ve bir karar metinde var; ancak kararın öneriyi yapanın kimliğine atfedildiğini gösteren açık bir ifade ya da karşılaştırmalı davranış yok.",
+   "alternative_explanation": "Başlık yalnızca olayların sırasını aktarıyor olabilir; karar öneriyi yapandan bağımsız gerekçelere dayanabilir.",
+   "missing_context": [
+    "Yönetim kurulunun karar gerekçesine dair resmi açıklama",
+    "Soruşturmanın mevcut durumu",
+    "Haberlerin tam metni"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Casusluk skandalı unutuldu: Nvidia CEO'su Jensen Huang yeniden göreve getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia CEO'su Jensen Huang yeniden göreve getirildi! Hisselerde sert yükseliş",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia Yönetim Kurulu, soruşturma sürerken Jensen Huang'ı yeniden CEO'luğa getirdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı karar bir başlıkta skandalın unutulması, diğerinde hisse yükselişi, bir başkasında süren soruşturma çerçevesinde sunuluyor; ancak bu çerçevenin bir yargıyı belirlediğine dair metinde bağ yok.",
+   "alternative_explanation": "Kurumlar haberin farklı ve gerçek yönlerini öne çıkarmış olabilir; okur tepkisi ölçülmemiştir.",
+   "missing_context": [
+    "Yönetim kurulunun karar gerekçesine dair resmi açıklama",
+    "Soruşturmanın mevcut durumu",
+    "Haberlerin tam metni",
+    "Okurların farklı başlıklara verdiği tepki"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "'Çin casusu' ile ilişkisi ortaya çıktıktan sonra istifa etmişti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "ile yasak aşk yaşadığı ortaya çıkınca görevinden ayrılan",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bazı başlık ve spotlar casusluk ve ilişki gibi çarpıcı ayrıntıları öne çıkarıyor; ancak bu ayrıntıların bir yargıyı haksız biçimde belirlediği metinde gösterilmiyor.",
+   "alternative_explanation": "Bu ayrıntılar Huang'ın istifasının bilinen nedeni olduğu için haberin arka planı olarak verilmiş olabilir.",
+   "missing_context": [
+    "Yönetim kurulunun karar gerekçesine dair resmi açıklama",
+    "Soruşturmanın mevcut durumu",
+    "Haberlerin tam metni"
+   ]
+  }
+ ]
+}

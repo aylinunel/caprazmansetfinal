@@ -1,0 +1,233 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 08:10] AKP'deki fon savaşı kelle aldı: Şahap Kavcıoğlu istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 10:57] Bankacılık sektöründe tepe değişimi: BDDK Başkanı Şahap Kavcıoğlu görevinden ayrıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sozcu · 10:55] BDDK Başkanı Şahap Kavcıoğlu istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı istifa bir kurumda parti içi 'fon savaşı'nın sonucu, diğerinde sektörde 'tepe değişimi', bir başkasında yalın bir istifa olarak sunuluyor.",
+   "alternative_explanation": "Sunum farkının bir okur yargısını değiştirdiğine dair veri yok; kurumlar farklı arka plan bilgisine sahip olabilir.",
+   "missing_context": [
+    "Sunum farkının okur yargısına etkisini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir duygunun risk ya da fayda tahminine açıkça bağlandığı bir ifade yok.",
+   "alternative_explanation": "Metin bir karar vericinin akıl yürütmesini değil, kurumların aynı istifa haberini aktarma biçimini gösteriyor; farklılıklar editoryal tercih ve haber saatiyle açıklanabilir.",
+   "missing_context": [
+    "Herhangi bir aktörün duygu temelli karar gerekçesi"
+   ]
+  },
+  {
+   "card_id": "illusory-correlation",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 08:10] AKP'deki fon savaşı kelle aldı: Şahap Kavcıoğlu istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "\"BDDK ve şahsımla ilgili son günlerdeki iddialar üzerine, Kurumumuzun daha fazla yıpranmaması için Sayın Cumhurbaşkanımız Erdoğan'dan affımı istedim\" dedi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Edinilen bilgilere göre Kavcıoğlu’ndan görevini bırakması talep edildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sol, istifayı 'AKP'deki fon savaşı'na bağlayan açık bir ilişki kuruyor; Kavcıoğlu ise gerekçe olarak iddiaları ve kurumun yıpranmamasını gösteriyor, takvim istifanın talep edildiğini aktarıyor.",
+   "alternative_explanation": "Parti içi gerilim gerçek bir etken olabilir; metin ilişkinin yanıltıcı olduğunu gösteren karşılaştırmalı kanıt sunmuyor, bu yüzden değerlendirme askıda kalıyor.",
+   "missing_context": [
+    "İstifanın talep edilme sürecine ilişkin kaynaklı bilgi",
+    "'Fon savaşı' iddiasının dayanağı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türk lirasındaki tarihi değer kaybı, enflasyon patlaması ve kur korumalı mevduat uygulamasıyla tartışmaların odağında bulunan Şahap Kavcıoğlu, bu kez fon vurgunu soruşturmasının gölgesinde BDDK Başkanlığı'ndan ayrıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "kisadalga çarpıcı geçmiş olayları (enflasyon patlaması, değer kaybı) anıyor, ancak metin bu ayrıntıları bir yargıya haksız biçimde bağlamıyor.",
+   "alternative_explanation": "Kavcıoğlu'nun Merkez Bankası dönemi kamuya açık ve ilgili bir biyografik arka plandır.",
+   "missing_context": [
+    "Ayrıntının bir yargıya etkisini gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kavcıoğlu daha bu sabah yaptığı açıklamada, \"BDDK’nın fonla uzaktan yakından ilgisi yok\" demişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sol, Kavcıoğlu'nun sabahki açıklamasını istifayla yan yana koyuyor; ancak açıkça ifade edilmiş bir ön kanı ve kanıtın asimetrik ele alınışı görünmüyor.",
+   "alternative_explanation": "Açıklama ile istifanın aynı gün olması olgusal bir zaman sıralamasıdır.",
+   "missing_context": [
+    "Kurumun önceki yayınlarındaki tutumu"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[kisadalga · 11:42] Şahap Kavcıoğlu istifa etti: Merkez Bankası'nda faiz indirimleriyle, BDDK'da fon skandalıyla anıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "kisadalga geçmiş görevdeki olumsuz izlenimi yeni görevle birlikte anıyor; kart olumlu bir izlenimin başka alana taşınmasını gerektiriyor ve bu metinde yok.",
+   "alternative_explanation": "Bir kamu görevlisinin geçmiş performansını anmak biyografik bağlam sunmaktır, ayrı bir alanda yargı üretmek değildir.",
+   "missing_context": [
+    "Olumlu bir izlenimin başka bir yargıya bağlandığını gösteren ifade"
+   ]
+  }
+ ]
+}
