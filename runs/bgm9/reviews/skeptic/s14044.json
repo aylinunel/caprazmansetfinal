@@ -1,0 +1,229 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, Shakhtar Donetsk ile İngiltere'de karşı karşıya gelecek",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, Shakhtar Donetsk ile İngiltere'de karşılaşacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı maç için 'karşı karşıya gelecek', 'karşılaşacak', 'konuk olacak' kullanılıyor; bunlar eş anlamlı ve çağrışım farkı yok.",
+   "alternative_explanation": "Fark yalnızca anlatım çeşitliliği ve başlık uzunluğundan kaynaklanıyor.",
+   "missing_context": [
+    "Bağlama özgü çağrışım farkı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Shakhtar Donetsk - Fenerbahçe maçına İngiliz hakem",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, Shakhtar Donetsk karşısına iki eksikle çıkacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Arda Turan mı Emre Belözoğlu mu?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Shakhtar Donetsk-Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Kaynaklar maçın hakemini, eksik oyuncularını, teknik direktör rekabetini ve yayın bilgilerini ayrı ayrı öne çıkarıyor.",
+   "alternative_explanation": "Spor haberciliğinde bu çeşitlilik standarttır; her başlık maçın farklı bilgi ihtiyacını karşılar.",
+   "missing_context": [
+    "Başlıkların yayın saatleri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şampiyonlar Ligi'nde tarihi maç!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Shakhtar Donetsk-Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber7 başlığı maçı kendi sesiyle 'tarihi' olarak niteliyor; NTV aynı maçı bu sözcük olmadan anlatıyor.",
+   "alternative_explanation": "Spor haberinde 'tarihi' ifadesi tanıtım amaçlı abartıdır ve beklentiyi anlatır; olumlu/olumsuz yönlendirme etkisi sınırlıdır.",
+   "missing_context": [
+    "Maçın tarihsel önemine dair somut dayanak"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın gerektirdiği gözlemlenebilir koşullar kanıtlanmıyor; yalnızca olağan haber dili ve aktarım var.",
+   "alternative_explanation": "Başlık ve girişlerdeki ifadeler olağan haber biçimi, kaynak aktarımı veya gerçekleri doğrudan bildirme olarak açıklanabilir; yanlılık gerektirmez.",
+   "missing_context": [
+    "Yayın kararlarına ilişkin editoryal bağlam ve karşılaştırma ölçütü",
+    "Metin dışındaki olgusal arka plan"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarı-lacivertlilere galibiyeti getiren golü 56. dak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Anka, golün galibiyeti getirdiğini söylüyor; ancak 1-0 skorda tek gol galibiyetin doğrudan nedenidir, yalnız birlikte oluşum değildir.",
+   "alternative_explanation": "Skorun 1-0 olması nedensel bağı zaten gösteriyor.",
+   "missing_context": [
+    "Maç özetinin tam metni"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "iki Türk teknik direktörün düellosu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Onedio lede'i teknik direktör rekabetini 'düello' olarak anlatıyor.",
+   "alternative_explanation": "'Düello' spor dilinde yerleşik bir deyimdir; düşman veya eylem rolleri atamıyor.",
+   "missing_context": [
+    "Metnin devamında sürdürülen metafor olup olmadığı"
+   ]
+  }
+ ]
+}
