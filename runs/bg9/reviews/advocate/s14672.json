@@ -1,0 +1,224 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yenidoğan Çetesi savcısı Yavuz Engin'in görev yeri değişti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "HSK'nin mazeret kararnamesiyle 957 hakim ve savcının görev yeri değişti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay farklı kurumlarca farklı sözcük ve vurguyla sunuluyor; ancak metin, sunum farkının bir tercihe ya da yargıya yol açtığını açıkça göstermiyor.",
+   "alternative_explanation": "Başlık farkları kurumların farklı haber değeri ölçütlerini, yayın üslubunu ya da yayın saatindeki bilgi düzeyini yansıtabilir.",
+   "missing_context": [
+    "Okurların ya da editörlerin bu başlıklara dayanarak vardığı yargılar",
+    "Başlık tercihlerinin gerekçesine ilişkin herhangi bir açıklama"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yenidoğan Çetesi savcısı Yavuz Engin'in görev yeri değişti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar olayın çarpıcı bir yönünü öne çıkarıyor; ancak bu çarpıcı ayrıntının bir yargıyı haksız biçimde belirlediğine dair açık bir bağ metinde yok.",
+   "alternative_explanation": "Çarpıcı ayrıntının öne çıkarılması haber değeri ya da okur ilgisi gibi olağan editoryal ölçütlerle açıklanabilir.",
+   "missing_context": [
+    "Aynı kurumun benzer olaylardaki başlık tercihleri",
+    "Çarpıcı ayrıntının bir karara etkisini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HSK kararnamesiyle 957 hâkim ve savcının görev yeri değişti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde yetkili kişi ya da kurumlar anılıyor; ancak bir iddianın yalnızca statüye dayanarak kabul edildiği ya da karşı kanıtın statü nedeniyle göz ardı edildiği açıkça görülmüyor.",
+   "alternative_explanation": "Resmi makamların aktarılması haberciliğin olağan kaynak kullanımıdır ve gerekçeli olabilir.",
+   "missing_context": [
+    "Statünün tek gerekçe olarak kullanıldığını gösteren ifade",
+    "Göz ardı edilen karşı kanıt"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yenidoğan Çetesi savcısı Yavuz Engin'in görev yeri değişti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir alandaki olumlu izlenimin ilgisiz bir alandaki yargıya açıkça bağlandığı görülmüyor.",
+   "alternative_explanation": "Olumlu nitelemeler kişinin ilgili alandaki başarılarına dayanıyor olabilir.",
+   "missing_context": [
+    "Bir alandaki izlenimin başka bir alandaki yargıyı belirlediğini gösteren açık bağ"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yenidoğan Çetesi savcısı Yavuz Engin'in görev yeri değişti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde içsel motivasyon, beklenen ödül ve ödül sonrası ilgide ölçülebilir düşüş bilgisi yok.",
+   "alternative_explanation": "Haber bu türden bir motivasyon değişimini konu almıyor.",
+   "missing_context": [
+    "Ödül öncesi ve sonrası davranışa ilişkin veri"
+   ]
+  },
+  {
+   "card_id": "serial-position-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yenidoğan Çetesi savcısı Yavuz Engin'in görev yeri değişti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde sıralı bir dizinin hatırlanması ya da seçilmesi ve bunun konuma bağlanması anlatılmıyor.",
+   "alternative_explanation": "Başlık sırası yayın saatine göredir; bir hatırlama etkisini göstermez.",
+   "missing_context": [
+    "Sıralı dizi ve hatırlama verisi"
+   ]
+  }
+ ]
+}

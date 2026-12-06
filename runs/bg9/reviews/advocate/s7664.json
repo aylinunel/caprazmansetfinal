@@ -12,8 +12,13 @@
     },
     {
      "source": "text",
-     "quote": "[birgun · 19:44] Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe'ye ev hapsiyle tahliye",
+     "quote": "[sozcu · 19:38] GOP Başkanı Hakan Bahçetepe tahliye edildi",
      "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe, haksız mal edinme ve suçtan kaynaklanan malvarlığı değerlerini aklama suçlarından ayrı ayrı beraat etti. Rüşvetten 6 yıl 3 ay hapis cezası aldı.",
+     "kind": "statement"
     }
    ],
    "necessary_conditions": [
@@ -21,8 +26,93 @@
      "condition_index": 0,
      "status": "satisfied",
      "evidence_indices": [
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
       0,
       1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı mahkeme kararı bir kurumda hapis cezası, diğerinde tahliye olarak sunuluyor; sunum farkı gözlenebiliyor ancak bir yargının bu sunuma bağlandığı metinde yok.",
+   "alternative_explanation": "Kararın iki gerçek bileşeni (ceza ve tahliye) var; kurumlar haber değeri farklı gördükleri bileşeni seçmiş olabilir.",
+   "missing_context": [
+    "Okurun ya da karar vericinin bu sunumlara göre farklı yargıya vardığını gösteren kanıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[mynet · 19:52] Hakan Bahçetepe hakkında ev hapsi kararı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 20:17] Hakan Bahçetepe’ye 6 yıl 3 ay hapis cezası",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sozcu · 19:38] GOP Başkanı Hakan Bahçetepe tahliye edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar kararın farklı ve dikkat çekici bileşenlerini (ceza ya da tahliye) başlığa taşıyor; bunun bir yargıyı haksız biçimde yönlendirdiği gösterilmiyor.",
+   "alternative_explanation": "Başlıkta yer kısıtı nedeniyle tek bir bileşenin seçilmesi olağan editoryal pratik olabilir.",
+   "missing_context": [
+    "Okur algısı üzerine karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP'li siyasetçiye rüşvet suçundan 6 yıl 3 ay hapis cezası verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
      ]
     },
     {
@@ -36,32 +126,29 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Aynı mahkeme kararı bir başlıkta hapis cezası, diğerinde tahliye olarak sunuluyor; olgular aynı, referans noktası farklı. Ancak bu farka dayanan bir tercih ya da yargı metinde açıkça kurulmuyor.",
-   "alternative_explanation": "Karar hem ceza hem tahliye içerdiği için kuruluşlar haber değeri taşıyan farklı unsuru seçmiş olabilir.",
+   "mechanism": "Bir kurum kişinin parti üyeliğini (CHP'li siyasetçi) ve mahkeme kararını birlikte veriyor; ancak bir değerlendirmenin bu üyeliğe göre farklılaştığı gösterilmiyor.",
+   "alternative_explanation": "Parti üyeliği biyografik bir bilgi olarak verilmiş olabilir.",
    "missing_context": [
-    "Sunum farkının yol açtığı açık bir değerlendirme"
+    "Benzer davalarda farklı partilerden siyasetçilerin nasıl haberleştirildiği"
    ]
   },
   {
-   "card_id": "salience-bias",
-   "verdict": "uncertain",
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
    "evidence": [
     {
      "source": "text",
-     "quote": "[sabah · 20:17] Hakan Bahçetepe’ye 6 yıl 3 ay hapis cezası",
-     "kind": "behavioral"
-    },
-    {
-     "source": "text",
-     "quote": "haksız mal edinme ve suçtan kaynaklanan malvarlığı değerlerini aklama suçlarından ayrı ayrı beraat etti.",
-     "kind": "behavioral"
+     "quote": "17 aydır tutuklu bulunduğu Silivri'deki Marmara Cezaevi’nden tahliye edildi",
+     "kind": "statement"
     }
    ],
    "necessary_conditions": [
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      0
+     ]
     },
     {
      "condition_index": 1,
@@ -74,15 +161,14 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Bir başlık cezayı öne çıkarırken başka bir metin iki suçtan beraati de aktarıyor; belirgin unsurun bir yargıyı haksız biçimde etkilediği ise açıkça gösterilmiyor.",
-   "alternative_explanation": "Hapis cezası kararın en somut unsuru olduğu için öne çıkarılmış olabilir.",
+   "mechanism": "Tutukluluk süresi gibi önceki bir değer anılıyor; ancak sonraki bir yargının bu değere dayandırıldığı metinde yok.",
+   "alternative_explanation": "Süre bilgisi olgusal arka plan olarak verilmiş.",
    "missing_context": [
-    "Belirgin bilgiye dayanan açık bir sonuç",
-    "Sabah haberinin devamında beraat bilgisinin yer alıp almadığı"
+    "Sonraki bir tahminin önceki değere bağlandığını gösteren ifade"
    ]
   },
   {
-   "card_id": "primacy-effect",
+   "card_id": "affect-heuristic",
    "verdict": "not_supported",
    "evidence": [],
    "necessary_conditions": [
@@ -102,44 +188,10 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Başlıklar zaman damgalı bir sırada yayımlanmış olsa da hiçbir metin erken bilgilerin daha iyi hatırlandığını bildirmiyor ya da göstermiyor; sıralama tek başına yeterli değil.",
-   "alternative_explanation": "Kuruluşların farklı saatlerde farklı ayrıntılar vermesi, olayın gelişimine ve haber akışına bağlı olabilir.",
+   "mechanism": "Metinde bir duygunun risk ya da fayda tahminine bağlandığını gösteren ifade yok.",
+   "alternative_explanation": "Haberler mahkeme kararını olgusal olarak aktarıyor.",
    "missing_context": [
-    "Okurun ya da editörün hangi bilgiyi hatırladığına dair bir bildirim",
-    "Erken ve geç bilgilerin hatırlanmasını karşılaştıran bir gözlem"
-   ]
-  },
-  {
-   "card_id": "in-group-bias",
-   "verdict": "not_supported",
-   "evidence": [
-    {
-     "source": "text",
-     "quote": "CHP'li siyasetçiye rüşvet suçundan 6 yıl 3 ay hapis cezası verdi",
-     "kind": "statement"
-    }
-   ],
-   "necessary_conditions": [
-    {
-     "condition_index": 0,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 1,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 2,
-     "status": "unknown",
-     "evidence_indices": []
-    }
-   ],
-   "mechanism": "Parti aidiyeti anılıyor; ancak grup üyeliğine bağlanan bir güvenilirlik, suçlama ya da muamele farkı metinde açıkça kurulmuyor.",
-   "alternative_explanation": "Parti bilgisi siyasetçiyi tanıtan olgusal bir ayrıntıdır.",
-   "missing_context": [
-    "Benzer davalarda farklı partilerden sanıklara ilişkin karşılaştırmalı haberler"
+    "Duygu ile yargı arasında açık bağ kuran ifade"
    ]
   },
   {
@@ -163,39 +215,10 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Metinlerde bir alandaki olumlu izlenimin başka bir alandaki yargıya taştığını gösteren bir ifade yok.",
-   "alternative_explanation": "Haberler bir mahkeme kararını aktarıyor.",
+   "mechanism": "Metinde bir alandaki olumlu izlenimin başka bir alandaki yargıya taşındığını gösteren ifade yok.",
+   "alternative_explanation": "Haberler mahkeme kararını aktarıyor; olumlu bir izlenim aktarımı yok.",
    "missing_context": [
-    "İki alana ait olumlu yargılar"
-   ]
-  },
-  {
-   "card_id": "overjustification-effect",
-   "verdict": "not_supported",
-   "evidence": [],
-   "necessary_conditions": [
-    {
-     "condition_index": 0,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 1,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 2,
-     "status": "unknown",
-     "evidence_indices": []
-    }
-   ],
-   "mechanism": "Metinler bir olayın haber başlıklarından oluşuyor; bir etkinliğe bağlanan dış ödül, ödülün kaldırılması ya da sonrasında gönüllü katılımın azalması gibi bir gözlem yer almıyor.",
-   "alternative_explanation": "Haber metinleri motivasyon değişimini ölçecek bir akış içermez; kartın konusu bu olayla ilişkili değildir.",
-   "missing_context": [
-    "Kişinin ödül öncesi gönüllü katılım düzeyi",
-    "Beklenen ve etkinliğe bağlı bir ödül",
-    "Ödül kaldırıldıktan sonraki davranış ölçümü"
+    "İki farklı nitelik arasında açık bağ kuran ifade"
    ]
   }
  ]

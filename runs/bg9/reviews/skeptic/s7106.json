@@ -1,0 +1,218 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "'Fon' vurgununda yeni gelişme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Eski bakan Fatma Betül Sayan Kaya fon soruşturması kapsamında tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı gelişmeyi farklı sözcük ve vurgularla veriyor; ancak metin, eşdeğer seçeneklerin sunuluş farkı nedeniyle bir yargının ya da tercihin değiştiğini açıkça göstermiyor.",
+   "alternative_explanation": "Başlık farkları yayın çizgisi, haberin verildiği saat ve gelişmenin farklı aşamalarını izleme biçimiyle açıklanabilir; bu bir yargı hatası kanıtı değildir.",
+   "missing_context": [
+    "Okur ya da karar verici yargısının sunuluşa göre değiştiğini gösteren karşılaştırmalı veri",
+    "Seçeneklerin karar açısından eşdeğer olduğunu açıkça kuran bir ifade"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Foncular için hesap vakti!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde duygu yüklü sözcükler var; fakat belirli bir duygunun bir risk/fayda tahminini ya da kararı kanıtın yerine geçecek biçimde belirlediği açıkça kurulmuyor.",
+   "alternative_explanation": "Duygusal ifade haber dilinin olağan bir parçası olabilir ve olayın gerçek ağırlığını yansıtabilir; bir karar ya da tahmin bozulması gösterilmiyor.",
+   "missing_context": [
+    "Duygunun bir karar ya da tahmin üzerindeki etkisini gösteren açık ifade",
+    "Olgular sabitken duyguya göre değişen bir yargıyı gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "FONCULAR ifadeye çağrıldı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar çarpıcı ayrıntıları öne çıkarıyor; ancak metin bu ayrıntının bir yargıyı haksız biçimde belirlediğini ya da karşı kanıtın göz ardı edildiğini göstermiyor.",
+   "alternative_explanation": "Çarpıcı ayrıntının seçilmesi haber değeri ve okur ilgisi ölçütleriyle açıklanabilir; tek başına bir yargı hatası değildir.",
+   "missing_context": [
+    "Belirgin ve daha az belirgin bilginin nasıl tartıldığını gösteren karşılaştırmalı kayıt",
+    "Çarpıcı ayrıntıya dayanan açık bir yargı ya da tahmin"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski bakan Fatma Betül Sayan Kaya fon soruşturması kapsamında tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde olumsuz bir gelişme aktarılıyor; ancak olumsuz kanıta karşılaştırılabilir olumlu kanıta göre orantısız ağırlık verildiği ve bunun bir değerlendirmeyi haksız biçimde etkilediği gösterilmiyor.",
+   "alternative_explanation": "Olumsuz içerik olayın kendisinden kaynaklanıyor; haberin olumsuz olması orantılı bir aktarım olabilir.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu kanıtın varlığı ve nasıl ele alındığı",
+    "Orantısız ağırlığın bir karara etkisini gösteren kayıt"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "akit: sağ (92)",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "birgun: sol (16)",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumların yerleşimleri bağlamda veriliyor; fakat metin bir yargı ya da kararı grup üyeliğine bağlayan ve tutarsız ölçüt uygulandığını gösteren açık bir ifade içermiyor.",
+   "alternative_explanation": "Başlık farkları grup kayırmacılığından çok editoryal tercih ve yayın çizgisiyle açıklanabilir; yerleşim etiketleri bir karar hatası kanıtı değildir.",
+   "missing_context": [
+    "Karşılaştırılabilir vakalarda farklı ölçüt uygulandığını gösteren kanıt",
+    "Yargının grup üyeliğine bağlandığını gösteren açık ifade"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bir ödülün etkinliğe bağlanması ve sonra kaldırılmasıyla ilgili hiçbir bilgi içermiyor; kartın koşulları bu haber bağlamında gözlenemez.",
+   "alternative_explanation": "Olay içsel motivasyon ve dış ödülle ilgili değil; kart bu olaya uygulanamıyor.",
+   "missing_context": [
+    "Ödül öncesi gönüllü katılım düzeyi",
+    "Ödülün beklenip kaldırıldığına ve sonrasında katılımın düştüğüne dair kayıt"
+   ]
+  }
+ ]
+}

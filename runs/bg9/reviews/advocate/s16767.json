@@ -1,0 +1,225 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD Başkanı Trump",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde yetkili kişi ya da kurumlar anılıyor; ancak bir iddianın yalnızca statüye dayanarak kabul edildiği ya da karşı kanıtın statü nedeniyle göz ardı edildiği açıkça görülmüyor.",
+   "alternative_explanation": "Resmi makamların aktarılması haberciliğin olağan kaynak kullanımıdır ve gerekçeli olabilir.",
+   "missing_context": [
+    "Statünün tek gerekçe olarak kullanıldığını gösteren ifade",
+    "Göz ardı edilen karşı kanıt"
+   ]
+  },
+  {
+   "card_id": "optimism-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump son noktayı koydu, Türkiye'ye F-35'leri vereceğiz!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde olumlu bir beklenti aktarılıyor olabilir; ancak karşıt kanıtın ya da taban oranın göz ardı edildiği açıkça gösterilmiyor.",
+   "alternative_explanation": "Aktarılan beklenti konuşmacıya aittir ve kurumun haber aktarımı bir hata göstermez.",
+   "missing_context": [
+    "Beklentiyle çelişen taban oran ya da geçmiş veri"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump son noktayı koydu, Türkiye'ye F-35'leri vereceğiz!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Trump: Türkiye'ye F-35'leri vereceğiz",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay farklı kurumlarca farklı sözcük ve vurguyla sunuluyor; ancak metin, sunum farkının bir tercihe ya da yargıya yol açtığını açıkça göstermiyor.",
+   "alternative_explanation": "Başlık farkları kurumların farklı haber değeri ölçütlerini, yayın üslubunu ya da yayın saatindeki bilgi düzeyini yansıtabilir.",
+   "missing_context": [
+    "Okurların ya da editörlerin bu başlıklara dayanarak vardığı yargılar",
+    "Başlık tercihlerinin gerekçesine ilişkin herhangi bir açıklama"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump son noktayı koydu, Türkiye'ye F-35'leri vereceğiz!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar olayın çarpıcı bir yönünü öne çıkarıyor; ancak bu çarpıcı ayrıntının bir yargıyı haksız biçimde belirlediğine dair açık bir bağ metinde yok.",
+   "alternative_explanation": "Çarpıcı ayrıntının öne çıkarılması haber değeri ya da okur ilgisi gibi olağan editoryal ölçütlerle açıklanabilir.",
+   "missing_context": [
+    "Aynı kurumun benzer olaylardaki başlık tercihleri",
+    "Çarpıcı ayrıntının bir karara etkisini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump son noktayı koydu, Türkiye'ye F-35'leri vereceğiz!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde açıkça belirtilmiş bir ön kabul ve buna göre kanıtın seçici ele alındığı gösterilmiyor.",
+   "alternative_explanation": "Kurumların farklı ayrıntıları seçmesi farklı kaynaklara ya da yer sınırına bağlı olabilir.",
+   "missing_context": [
+    "Açıkça ifade edilmiş bir ön kabul",
+    "Karşı kanıtın gerekçesiz reddedildiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "illusion-of-control",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trump son noktayı koydu, Türkiye'ye F-35'leri vereceğiz!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir eylemin nedensel bağı olmayan bir sonuca açıkça bağlandığı gösterilmiyor.",
+   "alternative_explanation": "Aktarılan açıklamalar politik niyet beyanı olabilir; nedensellik hatası içermeyebilir.",
+   "missing_context": [
+    "Eylem ile sonuç arasında nedensel bağ bulunmadığını gösteren bağlam"
+   ]
+  }
+ ]
+}

@@ -14,12 +14,104 @@
      "source": "text",
      "quote": "[star · 01:40] Üçlü savunma paktında tarihi adım: Mekke Anlaşması TBMM'den geçti",
      "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mekke Anlaşması, 279 kabul, 119 ret oyu ile TBMM'den geçti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "TBMM Genel Kurulu tarafından 279 oyla kabul edildi",
+     "kind": "statement"
     }
    ],
    "necessary_conditions": [
     {
      "condition_index": 0,
      "status": "satisfied",
+     "evidence_indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı oylama sonucu (279 kabul oyu) bir kurumda 'savaş riskine sokan', diğerinde 'tarihi adım' sunumuyla verilmiş; sunum farkı gözlenebiliyor ancak bir tercihin bu sunuma bağlandığı metinde yer almıyor.",
+   "alternative_explanation": "Başlıklar anlaşmanın farklı, olgusal olarak tartışılabilir boyutlarını (askeri yükümlülük ya da diplomatik önem) öne çıkarıyor olabilir; bu bir değerlendirme hatası göstermez.",
+   "missing_context": [
+    "Okurların ya da editörlerin bu sunumlara göre farklı yargıya vardığını gösteren bir kayıt",
+    "Anlaşmanın risk hükümlerine ilişkin bağımsız değerlendirme"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[evrensel · 00:35] Türkiye'yi savaş riskine sokan Mekke Anlaşması, TBMM'den geçti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ntv · 00:07] Mekke Anlaşması TBMM'de kabul edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir kurum başlığında olumsuz sonucu (savaş riski) öne çıkarırken diğer kurumlar aynı kabulü nötr veriyor; ancak olumlu kanıtlara göre orantısız ağırlık verildiğini ve bunun bir kararı etkilediğini gösteren açık ifade yok.",
+   "alternative_explanation": "Savaş riski vurgusu, karşılıklı savunma maddesinin gerçek bir yükümlülük doğurmasına dayanan orantılı bir uyarı olabilir.",
+   "missing_context": [
+    "Anlaşmanın olası faydalarının aynı kurumda nasıl ele alındığı",
+    "Kurumun benzer anlaşmalardaki tutarlı tutumu"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhur İttifakı'na destek veren CHP'nin de oylarıyla",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 02:45] Mekke Anlaşması’nın ilk maddesi kabul edildi! CHP anlaşmaya destek verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
      "evidence_indices": [
       0,
       1
@@ -36,10 +128,10 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Aynı kabul bir başlıkta 'savaş riski' kaybı ekseninde, diğerinde 'tarihi adım' kazanımı ekseninde sunuluyor; ancak bu sunum farkına dayanan bir tercih ya da yargı metinde açıkça kurulmuyor.",
-   "alternative_explanation": "Kuruluşlar anlaşmanın farklı sonuçlarına ilişkin kendi değerlendirmelerini öne çıkarıyor olabilir; bu, okurun bir seçim yaptığını göstermez.",
+   "mechanism": "Metinde partiler ve oy tercihleri anılıyor; ancak bir yargının grup üyeliğine göre farklılaştığını gösteren açık bir gerekçe yok.",
+   "alternative_explanation": "Partilerin oylarını aktarmak olgusal raporlamadır; grup kimliğine dayalı farklı standart gösterilmiyor.",
    "missing_context": [
-    "Sunum farkının bir karara etkisini gösteren veri"
+    "Aynı davranışın farklı gruplar için farklı yorumlandığı karşılaştırmalı örnek"
    ]
   },
   {
@@ -48,12 +140,17 @@
    "evidence": [
     {
      "source": "text",
-     "quote": "[evrensel · 00:35] Türkiye'yi savaş riskine sokan Mekke Anlaşması, TBMM'den geçti",
+     "quote": "[star · 01:40] Üçlü savunma paktında tarihi adım: Mekke Anlaşması TBMM'den geçti",
      "kind": "behavioral"
     },
     {
      "source": "text",
-     "quote": "[ntv · 00:07] Mekke Anlaşması TBMM'de kabul edildi — Türkiye, Pakistan ve Suudi Arabistan arasında imzalanan Mekke Ortak Savunma Anlaşması'nın onaylanmasının uygun bulunmasına ilişkin kanun teklifi TBMM Genel Kurulu'nda kabul edildi.",
+     "quote": "SON DAKİKA I Mekke Anlaşması teklifi TBMM'de",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[ntv · 00:07] Mekke Anlaşması TBMM'de kabul edildi",
      "kind": "behavioral"
     }
    ],
@@ -61,7 +158,10 @@
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      0,
+      1
+     ]
     },
     {
      "condition_index": 1,
@@ -71,27 +171,24 @@
     {
      "condition_index": 2,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      2
+     ]
     }
    ],
-   "mechanism": "Bir başlık savaş riskini belirgin biçimde öne çıkarıyor, başka bir kuruluş aynı kabulü bu vurgu olmadan veriyor; belirgin ayrıntının bir yargıyı haksız biçimde etkilediği ise açıkça gösterilmiyor.",
-   "alternative_explanation": "Savaş riski, anlaşmanın karşılıklı savunma maddesinden çıkarılan ilgili bir değerlendirme olabilir.",
+   "mechanism": "Bazı başlıklar 'tarihi adım' ya da 'SON DAKİKA' gibi dikkat çekici unsurlar kullanıyor; bunun bir yargıyı haksız biçimde belirlediği metinde açıkça görülmüyor.",
+   "alternative_explanation": "Vurgu, haberin güncelliğini ve önemini bildiren olağan bir sunum biçimi olabilir; biçimlendirme tek başına akıl yürütme hatası değildir.",
    "missing_context": [
-    "Riskin büyüklüğüne ilişkin açık bir değerlendirme ya da kaynak"
+    "Okur ya da karar verici üzerinde bu öne çıkarmanın etkisini gösteren veri"
    ]
   },
   {
-   "card_id": "bandwagon-effect",
-   "verdict": "not_supported",
+   "card_id": "affect-heuristic",
+   "verdict": "uncertain",
    "evidence": [
     {
      "source": "text",
-     "quote": "Mekke Anlaşması, 279 kabul, 119 ret oyu ile TBMM'den geçti.",
-     "kind": "statement"
-    },
-    {
-     "source": "text",
-     "quote": "[sondakika · 23:01] Mekke İttifakı teklifinin ilk maddesi TBMM'de kabul edildi, CHP olumlu oy verecek",
+     "quote": "[evrensel · 00:35] Türkiye'yi savaş riskine sokan Mekke Anlaşması, TBMM'den geçti",
      "kind": "statement"
     }
    ],
@@ -99,7 +196,9 @@
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      0
+     ]
     },
     {
      "condition_index": 1,
@@ -112,10 +211,11 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Oy sayıları ve partilerin tutumu aktarılıyor; ancak çoğunluk desteğinin anlaşmanın doğruluğunun ya da yararının kanıtı olarak sunulduğu bir ifade yok.",
-   "alternative_explanation": "Oylama sonucu bir yasama sürecinin olgusal aktarımıdır.",
+   "mechanism": "Başlık bir risk değerlendirmesi ('savaş riskine sokan') içeriyor; ancak bu değerlendirmenin açıkça bir duyguya bağlandığı ya da kanıtın yerine geçtiği gösterilmiyor.",
+   "alternative_explanation": "Risk ifadesi anlaşmanın ortak savunma hükmüne dayanan olgusal bir yorum olabilir.",
    "missing_context": [
-    "Destek sayısını anlaşmanın değerine gerekçe yapan bir ifade"
+    "Risk yargısının dayandığı gerekçe",
+    "Duygusal tepkiyi kanıta bağlayan açık ifade"
    ]
   },
   {
@@ -139,72 +239,10 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Metinlerde bir otoritenin statüsünün bir iddianın değerlendirilmesinin yerine geçtiğini gösteren bir akıl yürütme yer almıyor.",
-   "alternative_explanation": "Haberler bir meclis oylamasını aktarıyor.",
+   "mechanism": "Metinde bir otoritenin statüsünün bir iddiaya belirleyici ağırlık verdiğini gösteren ifade bulunmuyor.",
+   "alternative_explanation": "Haberler Meclis kararını aktarıyor; kurumsal karar raporlaması otorite yanlılığı göstermez.",
    "missing_context": [
-    "Statüye dayanılarak kabul edilen bir iddia"
-   ]
-  },
-  {
-   "card_id": "halo-effect",
-   "verdict": "not_supported",
-   "evidence": [
-    {
-     "source": "text",
-     "quote": "[star · 01:40] Üçlü savunma paktında tarihi adım: Mekke Anlaşması TBMM'den geçti",
-     "kind": "statement"
-    }
-   ],
-   "necessary_conditions": [
-    {
-     "condition_index": 0,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 1,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 2,
-     "status": "unknown",
-     "evidence_indices": []
-    }
-   ],
-   "mechanism": "Bir başlık kabulü olumlu niteliyor; ancak bir alandaki olumlu izlenimin başka, ilgisiz bir alandaki yargıya taştığını gösteren bir bağlantı yok.",
-   "alternative_explanation": "Olumlu niteleme anlaşmanın kendisine yöneliktir; ikinci bir alanda yargı kurulmuyor.",
-   "missing_context": [
-    "İkinci bir alana ait olumlu yargı"
-   ]
-  },
-  {
-   "card_id": "overjustification-effect",
-   "verdict": "not_supported",
-   "evidence": [],
-   "necessary_conditions": [
-    {
-     "condition_index": 0,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 1,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 2,
-     "status": "unknown",
-     "evidence_indices": []
-    }
-   ],
-   "mechanism": "Metinler bir olayın haber başlıklarından oluşuyor; bir etkinliğe bağlanan dış ödül, ödülün kaldırılması ya da sonrasında gönüllü katılımın azalması gibi bir gözlem yer almıyor.",
-   "alternative_explanation": "Haber metinleri motivasyon değişimini ölçecek bir akış içermez; kartın konusu bu olayla ilişkili değildir.",
-   "missing_context": [
-    "Kişinin ödül öncesi gönüllü katılım düzeyi",
-    "Beklenen ve etkinliğe bağlı bir ödül",
-    "Ödül kaldırıldıktan sonraki davranış ölçümü"
+    "Bir otorite görüşüne statü nedeniyle dayanıldığını gösteren ifade"
    ]
   }
  ]

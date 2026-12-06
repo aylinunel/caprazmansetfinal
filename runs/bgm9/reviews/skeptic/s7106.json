@@ -1,0 +1,262 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya, eşi ve İbrahim Ömer Gönül... FONCULAR ifadeye çağrıldı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Eski bakan Fatma Betül Sayan Kaya fon soruşturması kapsamında tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Görevden alınan AKP'li Fatma Betül Sayan Kaya",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Mynet başlıkta aynı kişileri kendi sesiyle 'FONCULAR' diye adlandırırken AA 'Eski bakan', T24 'Görevden alınan AKP'li' sıfatını kullanıyor; 'Foncular' tanımlamanın ötesinde, soruşturma sürerken suçlayıcı bir değerlendirme taşıyor.",
+   "alternative_explanation": "'Foncular' ifadesi kamuoyunda yaygınlaşmış bir kısaltma olarak yalnızca soruşturmaya konu kişileri işaret etmek için kullanılmış olabilir; 'AKP'li' ise kişinin parti görevini belirten olgusal bir bilgi.",
+   "missing_context": [
+    "'Foncular' ifadesinin başka kaynaklarda yerleşik bir ad olup olmadığı",
+    "Haberlerin tam metinleri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Foncular için hesap vakti!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "'Fon' vurgununda yeni gelişme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gelişme: Fatma Betül Sayan Kaya dahil 3 isim ifadeye çağrıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Mynet 'hesap vakti', Cumhuriyet 'vurgun' gibi değerlendirme yüklü sözcükleri kendi sesiyle kullanıyor; Yeni Şafak aynı gelişmeyi bu sözcükler olmadan aynı olgularla veriyor.",
+   "alternative_explanation": "'Fon vurgunu' bazı kurumlarda soruşturmanın yerleşik adı hâline gelmiş olabilir; bu durumda sözcük her başlıkta yeni bir değerlendirme değil, alışılmış bir etiket işlevi görür.",
+   "missing_context": [
+    "'Fon vurgunu' adının soruşturmanın yaygın adı olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturması: Fatma Betül Sayan Kaya",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması. Fatma Betül Sayan Kaya, İlyas Kaya ve İbrahim Ömer Gönül ifadeye çağrıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Evrensel aynı soruşturmayı 'Fon vurgunu soruşturması', NTV 'Fon soruşturması' diye adlandırıyor; 'vurgun' yasa dışı kazanç çağrışımı taşırken 'fon soruşturması' nötr kalıyor.",
+   "alternative_explanation": "Farklı adlandırma kurumların daha önceki haberlerinde benimsedikleri dosya adını sürdürmesinden kaynaklanabilir.",
+   "missing_context": [
+    "Kurumların aynı dosyaya önceki haberlerde verdikleri ad"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya tutuklandı! 2 isim şartlı serbest bırakıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "AKP'li eski bakan Fatma Betül Sayan Kaya tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Birden çok kurum aynı tutuklamayı veriyor; Haber7 diğer şüphelilerin serbest bırakılmasını, Agos kişinin parti kimliğini öne çıkarıyor. Ancak bu farkın kartın örneklediği türde (maliyet/fayda, kazanan/kaybeden, sayı/kişi) bir boyut ayrımı olduğu açık değil.",
+   "alternative_explanation": "Farklılık, olayın farklı aşamalarında (ifadeye çağrı, sevk, tutuklama) yayımlanan başlıkların doğal sonucu ve ek bilgi eklemesi olabilir.",
+   "missing_context": [
+    "Başlıkların aynı saat diliminde aynı bilgiyle yazılıp yazılmadığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "şüpheli sıfatıyla ifadeye çağrıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor ve kişiler 'şüpheli' sıfatıyla anılıyor; ancak başlıkların büyük kısmı edilgen yapı kullanıyor ('tutuklandı', 'ifadeye çağrıldı') ve suçu adlandırılmış bir aktörün öznesi olduğu etken cümleyle atamıyor.",
+   "alternative_explanation": "Mynet'in 'Foncular' gibi etiketleri sorumluluk atfından çok adlandırma tercihi olarak değerlendirilmeli; başlık dilbilgisi failliği yüklemiyor.",
+   "missing_context": [
+    "Haber gövdelerinde atıf işaretlerinin kullanılıp kullanılmadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ile 7 Ekim'de ifade veren eski Aile ve Sosyal Politikalar Bakanı Fatma Betül Sayan Kaya ile eşi İlyas Kaya ikinci kez ifadeye çağrıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Olay açıkça tanımlanabilir; KısaDalga önceki ifade tarihlerini veriyor. Ancak bu, daha geniş bir eğilim ya da kurumsal süreç değil, aynı soruşturmanın kronolojisi; tematik çerçeve sayılıp sayılmayacağı belirsiz.",
+   "alternative_explanation": "Önceki ifade tarihlerinin verilmesi okurun 'ikinci kez' ifadesini anlaması için gereken temel bağlam bilgisi olabilir.",
+   "missing_context": [
+    "Haberlerin soruşturmayı daha geniş bir dizi ya da politika sürecine yerleştirip yerleştirmediği"
+   ]
+  }
+ ]
+}

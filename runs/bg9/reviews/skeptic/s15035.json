@@ -1,0 +1,228 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması bürokrasinin tepesine uzandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakan Şimşek, eski BDDK Başkanı Şahap Kavcıoğlu hakkında soruşturma izni verdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı gelişmeyi farklı sözcük ve vurgularla veriyor; ancak metin, eşdeğer seçeneklerin sunuluş farkı nedeniyle bir yargının ya da tercihin değiştiğini açıkça göstermiyor.",
+   "alternative_explanation": "Başlık farkları yayın çizgisi, haberin verildiği saat ve gelişmenin farklı aşamalarını izleme biçimiyle açıklanabilir; bu bir yargı hatası kanıtı değildir.",
+   "missing_context": [
+    "Okur ya da karar verici yargısının sunuluşa göre değiştiğini gösteren karşılaştırmalı veri",
+    "Seçeneklerin karar açısından eşdeğer olduğunu açıkça kuran bir ifade"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "vurguncu şirketleri kurtarmak için",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde duygu yüklü sözcükler var; fakat belirli bir duygunun bir risk/fayda tahminini ya da kararı kanıtın yerine geçecek biçimde belirlediği açıkça kurulmuyor.",
+   "alternative_explanation": "Duygusal ifade haber dilinin olağan bir parçası olabilir ve olayın gerçek ağırlığını yansıtabilir; bir karar ya da tahmin bozulması gösterilmiyor.",
+   "missing_context": [
+    "Duygunun bir karar ya da tahmin üzerindeki etkisini gösteren açık ifade",
+    "Olgular sabitken duyguya göre değişen bir yargıyı gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakanlık Teftiş Başkanlığının ön inceleme raporuna istinaden",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde yetkili kişi ve kurumlar kaynak olarak geçiyor; ancak bir iddianın yalnızca statü nedeniyle belirleyici ağırlık aldığı ya da ilgili karşı kanıtın bu yüzden göz ardı edildiği gösterilmiyor. İzin kararının bir teftiş raporuna dayandığı açıkça belirtiliyor; bu, statünün değil ilgili bir incelemenin gerekçe olarak sunulduğunu gösteriyor.",
+   "alternative_explanation": "Resmî kaynağa atıf, haberciliğin olağan doğrulama pratiğidir ve kaynağın konudaki yetkisi ilgili olabilir.",
+   "missing_context": [
+    "Statünün ilgili kanıtın yerine geçtiğini gösteren açık ifade",
+    "Yetkinin konuyla uyumsuz olduğunu gösteren bilgi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA ! Bakan Şimşek, Kavcıoğlu için soruşturma izni verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar çarpıcı ayrıntıları öne çıkarıyor; ancak metin bu ayrıntının bir yargıyı haksız biçimde belirlediğini ya da karşı kanıtın göz ardı edildiğini göstermiyor.",
+   "alternative_explanation": "Çarpıcı ayrıntının seçilmesi haber değeri ve okur ilgisi ölçütleriyle açıklanabilir; tek başına bir yargı hatası değildir.",
+   "missing_context": [
+    "Belirgin ve daha az belirgin bilginin nasıl tartıldığını gösteren karşılaştırmalı kayıt",
+    "Çarpıcı ayrıntıya dayanan açık bir yargı ya da tahmin"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "usulsüz işlemlerine onay verdiği ve rüşvet aldığı belirtilen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde açıkça belirtilmiş bir ön kanı ve bu kanı lehine asimetrik kanıt değerlendirmesi bulunmuyor; başlık farkları tek başına seçici kanıt işlemeyi göstermez.",
+   "alternative_explanation": "Kurumların farklı ayrıntıları seçmesi haber değeri ve yer sınırıyla açıklanabilir.",
+   "missing_context": [
+    "Açıkça ifade edilmiş bir ön kanı",
+    "Karşı kanıtın gerekçesiz reddedildiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakanlık Teftiş Başkanlığının ön inceleme raporuna istinaden",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bir alandaki olumlu izlenimin başka bir alandaki yargıya taşındığını açıkça kurmuyor.",
+   "alternative_explanation": "Kişinin unvan ya da görevinin anılması tanımlayıcı bir bilgi olabilir, değerlendirme aktarımı değildir.",
+   "missing_context": [
+    "İki ayrı alandaki yargılar arasında açık bağlantı",
+    "Alanların karar açısından ilgisiz olduğuna dair kanıt"
+   ]
+  }
+ ]
+}

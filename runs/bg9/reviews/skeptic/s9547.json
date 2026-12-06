@@ -2,39 +2,6 @@
  "role": "skeptic",
  "assessments": [
   {
-   "card_id": "in-group-bias",
-   "verdict": "not_supported",
-   "evidence": [
-    {
-     "source": "text",
-     "quote": "Malatya'da askeri helikopter düştü: 4 askerimiz şehit oldu",
-     "kind": "statement"
-    }
-   ],
-   "necessary_conditions": [
-    {
-     "condition_index": 0,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 1,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 2,
-     "status": "unknown",
-     "evidence_indices": []
-    }
-   ],
-   "mechanism": "\"Askerimiz\" gibi ortak dil kullanılıyor; kart bunun tek başına yeterli olmadığını belirtiyor ve grup üyeliğine bağlı bir yargı farkı yok.",
-   "alternative_explanation": "Ulusal yayın dilinde yaygın kalıp.",
-   "missing_context": [
-    "Grup üyeliğine bağlı farklı muamele"
-   ]
-  },
-  {
    "card_id": "affect-heuristic",
    "verdict": "not_supported",
    "evidence": [
@@ -48,47 +15,8 @@
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 1,
-     "status": "unknown",
-     "evidence_indices": []
-    },
-    {
-     "condition_index": 2,
-     "status": "unknown",
-     "evidence_indices": []
-    }
-   ],
-   "mechanism": "Duygu ifadesi var, fakat bir risk veya fayda tahminine bağlanmıyor.",
-   "alternative_explanation": "Ölüm haberinde duygusal dil olağandır.",
-   "missing_context": [
-    "Duygunun bir tahmini yönlendirdiğini gösteren açık bağ"
-   ]
-  },
-  {
-   "card_id": "framing-effect",
-   "verdict": "uncertain",
-   "evidence": [
-    {
-     "source": "text",
-     "quote": "Malatya'da askeri helikopter düştü: 4 askerimiz şehit oldu",
-     "kind": "behavioral"
-    },
-    {
-     "source": "text",
-     "quote": "Malatya'da askeri helikopter düştü: Dört asker yaşamını yitirdi",
-     "kind": "behavioral"
-    }
-   ],
-   "necessary_conditions": [
-    {
-     "condition_index": 0,
-     "status": "satisfied",
      "evidence_indices": [
-      0,
-      1
+      0
      ]
     },
     {
@@ -102,11 +30,88 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Farklı kurumlar aynı olguyu farklı sözcük ve vurgularla veriyor; ancak metin bu sunum farkının bir tercih veya yargıyı değiştirdiğini göstermiyor.",
-   "alternative_explanation": "\"Şehit\" ve \"yaşamını yitirdi\" kurumların yerleşik dil tercihleri; olgular aynı.",
+   "mechanism": "Metinde duygu yüklü sözcükler var; fakat belirli bir duygunun bir risk/fayda tahminini ya da kararı kanıtın yerine geçecek biçimde belirlediği açıkça kurulmuyor.",
+   "alternative_explanation": "Duygusal ifade haber dilinin olağan bir parçası olabilir ve olayın gerçek ağırlığını yansıtabilir; bir karar ya da tahmin bozulması gösterilmiyor.",
    "missing_context": [
-    "Okurların ya da bir karar vericinin bu çerçevelere farklı tepki verdiğini gösteren karşılaştırmalı veri",
-    "Çerçeveye dayanan açık bir yargı veya öneri"
+    "Duygunun bir karar ya da tahmin üzerindeki etkisini gösteren açık ifade",
+    "Olgular sabitken duyguya göre değişen bir yargıyı gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Malatya'da askeri helikopter düştü: 4 askerimiz şehit oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Malatya'da askeri helikopter düştü: 4 asker yaşamını yitirdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı gelişmeyi farklı sözcük ve vurgularla veriyor; ancak metin, eşdeğer seçeneklerin sunuluş farkı nedeniyle bir yargının ya da tercihin değiştiğini açıkça göstermiyor.",
+   "alternative_explanation": "Başlık farkları yayın çizgisi, haberin verildiği saat ve gelişmenin farklı aşamalarını izleme biçimiyle açıklanabilir; bu bir yargı hatası kanıtı değildir.",
+   "missing_context": [
+    "Okur ya da karar verici yargısının sunuluşa göre değiştiğini gösteren karşılaştırmalı veri",
+    "Seçeneklerin karar açısından eşdeğer olduğunu açıkça kuran bir ifade"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şehitlerden birinin cenazesi Ankara'da defnedilecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bir yardım ya da kaynak tahsisi kararını, karar vericiyi ve tanımlanabilir kişi ile daha az tanımlanabilir grup arasında bir karşılaştırmayı içermiyor.",
+   "alternative_explanation": "Kayıpların kişisel ayrıntılarla verilmesi yas ve haber pratiğidir, bir tahsis kararını etkilediği gösterilmiyor.",
+   "missing_context": [
+    "Bir tahsis ya da yardım kararı ve karar verici",
+    "Tanımlanabilir ve istatistiksel kurbanlara verilen tepkilerin karşılaştırması"
    ]
   },
   {
@@ -115,15 +120,17 @@
    "evidence": [
     {
      "source": "text",
-     "quote": "Çok sayıda şehidimiz var...",
-     "kind": "statement"
+     "quote": "Malatya'da askeri helikopter düştü: 4 askerimiz şehit oldu",
+     "kind": "behavioral"
     }
    ],
    "necessary_conditions": [
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      0
+     ]
     },
     {
      "condition_index": 1,
@@ -131,10 +138,11 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Belirsiz ve büyütülmüş bir ifade var; ancak olumsuz kanıtın orantısız ağırlıklandırıldığı belgelenmiyor.",
-   "alternative_explanation": "İlk dakikalarda kesin sayı bilinmiyor olabilir.",
+   "mechanism": "Metinde olumsuz bir gelişme aktarılıyor; ancak olumsuz kanıta karşılaştırılabilir olumlu kanıta göre orantısız ağırlık verildiği ve bunun bir değerlendirmeyi haksız biçimde etkilediği gösterilmiyor.",
+   "alternative_explanation": "Olumsuz içerik olayın kendisinden kaynaklanıyor; haberin olumsuz olması orantılı bir aktarım olabilir.",
    "missing_context": [
-    "Yayın anında bilinen resmi sayı"
+    "Karşılaştırılabilir olumlu kanıtın varlığı ve nasıl ele alındığı",
+    "Orantısız ağırlığın bir karara etkisini gösteren kayıt"
    ]
   },
   {
@@ -143,7 +151,7 @@
    "evidence": [
     {
      "source": "text",
-     "quote": "Uzman isim CNN Türk'te açıkladı: İşte 4 askerin şehit olduğu kazaya neden olan ihtimaller",
+     "quote": "Bölgede yangın çıktı; 4 asker şehit oldu!",
      "kind": "statement"
     }
    ],
@@ -151,7 +159,9 @@
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      0
+     ]
     },
     {
      "condition_index": 1,
@@ -164,27 +174,30 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Olası nedenler öne çıkarılıyor; ama bir yargının çarpıcı ayrıntıyla haksız belirlendiği gösterilmiyor.",
-   "alternative_explanation": "Kaza nedenine ilişkin kamu merakına yanıt.",
+   "mechanism": "Bazı kurumlar çarpıcı ayrıntıları öne çıkarıyor; ancak metin bu ayrıntının bir yargıyı haksız biçimde belirlediğini ya da karşı kanıtın göz ardı edildiğini göstermiyor.",
+   "alternative_explanation": "Çarpıcı ayrıntının seçilmesi haber değeri ve okur ilgisi ölçütleriyle açıklanabilir; tek başına bir yargı hatası değildir.",
    "missing_context": [
-    "Uzman yorumunun bir sonuca dönüştürüldüğünü gösteren ifade"
+    "Belirgin ve daha az belirgin bilginin nasıl tartıldığını gösteren karşılaştırmalı kayıt",
+    "Çarpıcı ayrıntıya dayanan açık bir yargı ya da tahmin"
    ]
   },
   {
-   "card_id": "halo-effect",
+   "card_id": "in-group-bias",
    "verdict": "not_supported",
    "evidence": [
     {
      "source": "text",
-     "quote": "helikopterde bulunan 4 kahraman silah",
-     "kind": "statement"
+     "quote": "Malatya'da askeri helikopter düştü: 4 askerimiz şehit oldu",
+     "kind": "behavioral"
     }
    ],
    "necessary_conditions": [
     {
      "condition_index": 0,
      "status": "unknown",
-     "evidence_indices": []
+     "evidence_indices": [
+      0
+     ]
     },
     {
      "condition_index": 1,
@@ -197,10 +210,11 @@
      "evidence_indices": []
     }
    ],
-   "mechanism": "Olumlu nitelendirme MSB açıklamasından aktarılıyor; bir alandaki izlenimin başka bir yargıya taşındığı yok.",
-   "alternative_explanation": "Resmi taziye dili.",
+   "mechanism": "Kurumların yerleşimleri bağlamda veriliyor; fakat metin bir yargı ya da kararı grup üyeliğine bağlayan ve tutarsız ölçüt uygulandığını gösteren açık bir ifade içermiyor.",
+   "alternative_explanation": "Başlık farkları grup kayırmacılığından çok editoryal tercih ve yayın çizgisiyle açıklanabilir; yerleşim etiketleri bir karar hatası kanıtı değildir.",
    "missing_context": [
-    "İki ayrı alandaki yargı arasında bağlantı"
+    "Karşılaştırılabilir vakalarda farklı ölçüt uygulandığını gösteren kanıt",
+    "Yargının grup üyeliğine bağlandığını gösteren açık ifade"
    ]
   }
  ]

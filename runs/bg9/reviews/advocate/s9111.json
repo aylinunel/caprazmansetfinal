@@ -1,1 +1,220 @@
-{"role": "advocate", "assessments": [{"card_id": "salience-bias", "verdict": "uncertain", "evidence": [{"source": "text", "quote": "Çapkınlıkları dünyanın en güçlü CEO’sunu bitirdi", "kind": "statement"}], "necessary_conditions": [{"condition_index": 0, "status": "satisfied", "evidence_indices": [0]}, {"condition_index": 1, "status": "unknown", "evidence_indices": []}, {"condition_index": 2, "status": "unknown", "evidence_indices": []}], "mechanism": "10haber çarpıcı bir özel hayat ayrıntısını istifanın nedeni olarak sunuyor; bu ilişkinin gerekçesiz olduğu gösterilmemiş.", "alternative_explanation": "Başlık haber yazımında çarpıcı özet olabilir.", "missing_context": ["Soruşturma sonucunun gerekçesi"]}, {"card_id": "affect-heuristic", "verdict": "not_supported", "evidence": [], "necessary_conditions": [{"condition_index": 0, "status": "unknown", "evidence_indices": []}, {"condition_index": 1, "status": "unknown", "evidence_indices": []}, {"condition_index": 2, "status": "unknown", "evidence_indices": []}], "mechanism": "Başlık ve girişlerde bu kartın gerektirdiği, bir kişinin gözlenebilir gerekçesine dayanan akıl yürütme izi bulunmuyor; metin haber akışını aktarıyor.", "alternative_explanation": "Metin olağan haber aktarımıdır; ifadeler olayın olgularından ve kurumların rutin sunum tercihlerinden kaynaklanabilir.", "missing_context": ["Karar vericinin açıkça belirtilmiş gerekçesi", "Eşdeğer olguların karşılaştırmalı sunumuna dair kayıt"]}, {"card_id": "illusory-truth-effect", "verdict": "not_supported", "evidence": [], "necessary_conditions": [{"condition_index": 0, "status": "unknown", "evidence_indices": []}, {"condition_index": 1, "status": "unknown", "evidence_indices": []}, {"condition_index": 2, "status": "unknown", "evidence_indices": []}], "mechanism": "Başlık ve girişlerde bu kartın gerektirdiği, bir kişinin gözlenebilir gerekçesine dayanan akıl yürütme izi bulunmuyor; metin haber akışını aktarıyor.", "alternative_explanation": "Metin olağan haber aktarımıdır; ifadeler olayın olgularından ve kurumların rutin sunum tercihlerinden kaynaklanabilir.", "missing_context": ["Karar vericinin açıkça belirtilmiş gerekçesi", "Eşdeğer olguların karşılaştırmalı sunumuna dair kayıt"]}, {"card_id": "confirmation-bias", "verdict": "uncertain", "evidence": [{"source": "text", "quote": "Batı'daki yozlaşmış iş dünyasının son örneği haline dönüşen", "kind": "statement"}], "necessary_conditions": [{"condition_index": 0, "status": "satisfied", "evidence_indices": [0]}, {"condition_index": 1, "status": "unknown", "evidence_indices": []}, {"condition_index": 2, "status": "unknown", "evidence_indices": []}], "mechanism": "Akit bir önceden benimsenmiş yargıyı ('yozlaşmış Batı iş dünyası') olaya uygulayarak sunuyor; ancak seçici delil işleyişi gösterilmemiş.", "alternative_explanation": "Ifade yazarın görüşü olarak yorum niteliği taşıyabilir.", "missing_context": ["Akit'in başka olaylardaki tutumu"]}, {"card_id": "negativity-bias", "verdict": "not_supported", "evidence": [], "necessary_conditions": [{"condition_index": 0, "status": "unknown", "evidence_indices": []}, {"condition_index": 1, "status": "unknown", "evidence_indices": []}], "mechanism": "Başlık ve girişlerde bu kartın gerektirdiği, bir kişinin gözlenebilir gerekçesine dayanan akıl yürütme izi bulunmuyor; metin haber akışını aktarıyor.", "alternative_explanation": "Metin olağan haber aktarımıdır; ifadeler olayın olgularından ve kurumların rutin sunum tercihlerinden kaynaklanabilir.", "missing_context": ["Karar vericinin açıkça belirtilmiş gerekçesi", "Eşdeğer olguların karşılaştırmalı sunumuna dair kayıt"]}, {"card_id": "framing-effect", "verdict": "uncertain", "evidence": [{"source": "text", "quote": "Yasak aşk ve casusluk iddiaları...", "kind": "behavioral"}, {"source": "text", "quote": "Nvidia CEO'su Jensen Huang istifa etti", "kind": "behavioral"}], "necessary_conditions": [{"condition_index": 0, "status": "satisfied", "evidence_indices": [0, 1]}, {"condition_index": 1, "status": "unknown", "evidence_indices": []}, {"condition_index": 2, "status": "unknown", "evidence_indices": []}], "mechanism": "Aynı istifa kimi kurumlarda 'yasak aşk', kimilerinde yalın istifa olarak sunuluyor; sunum farkı gözleniyor ancak bir yargı bağlantısı yok.", "alternative_explanation": "Farklar editoryal tercih olabilir.", "missing_context": ["Okur algısı verisi"]}]}
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar olayın çarpıcı bir yönünü öne çıkarıyor; ancak bu çarpıcı ayrıntının bir yargıyı haksız biçimde belirlediğine dair açık bir bağ metinde yok.",
+   "alternative_explanation": "Çarpıcı ayrıntının öne çıkarılması haber değeri ya da okur ilgisi gibi olağan editoryal ölçütlerle açıklanabilir.",
+   "missing_context": [
+    "Aynı kurumun benzer olaylardaki başlık tercihleri",
+    "Çarpıcı ayrıntının bir karara etkisini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar olumsuz yönü öne çıkarıyor; ancak olumsuz kanıta karşılaştırılabilir olumlu kanıta göre orantısız ağırlık verildiğini belgeleyen açık bir veri yok.",
+   "alternative_explanation": "Olumsuz yönün öne çıkması olayın doğasından ya da haber değerinden kaynaklanabilir.",
+   "missing_context": [
+    "Aynı kurumun olumlu ve olumsuz eşdeğer gelişmeleri nasıl verdiğini gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Nvidia CEO'su Jensen Huang istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay farklı kurumlarca farklı sözcük ve vurguyla sunuluyor; ancak metin, sunum farkının bir tercihe ya da yargıya yol açtığını açıkça göstermiyor.",
+   "alternative_explanation": "Başlık farkları kurumların farklı haber değeri ölçütlerini, yayın üslubunu ya da yayın saatindeki bilgi düzeyini yansıtabilir.",
+   "missing_context": [
+    "Okurların ya da editörlerin bu başlıklara dayanarak vardığı yargılar",
+    "Başlık tercihlerinin gerekçesine ilişkin herhangi bir açıklama"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde açıkça belirtilmiş bir ön kabul ve buna göre kanıtın seçici ele alındığı gösterilmiyor.",
+   "alternative_explanation": "Kurumların farklı ayrıntıları seçmesi farklı kaynaklara ya da yer sınırına bağlı olabilir.",
+   "missing_context": [
+    "Açıkça ifade edilmiş bir ön kabul",
+    "Karşı kanıtın gerekçesiz reddedildiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "fundamental-attribution-error",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir davranışın kalıcı bir karakter özelliğine bağlanıp mevcut durumsal etkenin göz ardı edildiği açıkça görülmüyor.",
+   "alternative_explanation": "Nitelemeler haber dilinin üslubu olabilir ya da aktarılan konuşmacıya ait olabilir.",
+   "missing_context": [
+    "Göz ardı edilen durumsal etkeni gösteren açık bilgi"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Teknoloji devinde ahlaksızlık depremi!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklarda duygusal sözcükler var; ancak bir duygunun risk ya da fayda tahminini açıkça belirlediğine dair ifade yok.",
+   "alternative_explanation": "Duygusal sözcükler bir değerlendirme hatası değil, üslup tercihi olabilir.",
+   "missing_context": [
+    "Duygunun bir karar ya da tahmine bağlandığı açık ifade",
+    "Olgular sabitken duyguyla değişen yargıları gösteren karşılaştırma"
+   ]
+  }
+ ]
+}
