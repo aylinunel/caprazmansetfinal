@@ -18,9 +18,15 @@ from .store import Store, article_id, local_day, local_minute
 
 REQUIRED = ("source", "url", "title", "published_at")
 # Auto-updating service pages (prayer times, league tables, weather, TV guides, stock quotes): their sitemaps re-date
-# them on every fetch, so they read as daily headlines. Same list as the collector's proposed sitemap filter.
-NON_NEWS = re.compile(r"/(?:hava-durumu|namaz-vakitleri|nobetci-eczane|puan-durumu|fikstur|burclar|yayin-akisi|canli-yayin"
-                      r"|canli-izle)(?:/|$)|/borsa/hisse/", re.I)
+# them on every fetch, so they read as daily headlines. Same rule as the collector (turkish-news-scraper#18, 1071215):
+# stock quotes always go; a service-section page goes only when its path carries no article id or date (3+ digits).
+SERVICE_SECTION = re.compile(r"/(?:hava-durumu|namaz-vakitleri|nobetci-eczane|puan-durumu|fikstur|burclar|yayin-akisi"
+                             r"|canli-yayin|canli-izle)(?:/|$)", re.I)
+
+
+def service_page(path: str) -> bool:
+    return "/borsa/hisse/" in path.lower() or bool(SERVICE_SECTION.search(path) and not re.search(r"\d{3,}", path))
+
 
 
 def _lines(path: Path):
@@ -56,7 +62,7 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
             if any(not raw.get(k) for k in REQUIRED) or not str(raw["url"]).startswith(("http://", "https://")):
                 stats["incomplete"] += 1
                 continue
-            if NON_NEWS.search("/" + str(raw["url"]).split("://", 1)[1].partition("/")[2].split("?")[0]):
+            if service_page("/" + str(raw["url"]).split("://", 1)[1].partition("/")[2].split("?")[0]):
                 stats["non_news"] += 1
                 continue
             try:

@@ -69,11 +69,13 @@ class StoreTest(unittest.TestCase):
             Path(tmp, "src").mkdir()
             Path(tmp, "src", "articles.jsonl").write_text("\n".join(row % u for u in (
                 "https://ys.com/namaz-vakitleri/istanbul", "https://bht.com/borsa/hisse/thyao", "https://o.com/hava-durumu",
-                "https://ys.com/gundem/hava-durumu-uyarisi-1", "https://ys.com/gundem/haber-2?x=/fikstur")))
+                "https://ys.com/gundem/hava-durumu-uyarisi-1", "https://ys.com/gundem/haber-2?x=/fikstur",
+                "https://cnnturk.com/hava-durumu/istanbulda-kar-uyarisi-2462345", "https://takvim.com/burclar/2026/12/10/koc")))
             stats = ingest(store, Path(tmp, "src"))
-            self.assertEqual(stats["non_news"], 3)
+            self.assertEqual(stats["non_news"], 3)  # dated stories in a service section stay
             self.assertEqual(sorted(r["url"] for r in store.read_day("2026-11-10")),
-                             ["https://ys.com/gundem/haber-2?x=/fikstur", "https://ys.com/gundem/hava-durumu-uyarisi-1"])
+                             ["https://cnnturk.com/hava-durumu/istanbulda-kar-uyarisi-2462345", "https://takvim.com/burclar/2026/12/10/koc",
+                              "https://ys.com/gundem/haber-2?x=/fikstur", "https://ys.com/gundem/hava-durumu-uyarisi-1"])
 
     def test_a_later_copy_fills_a_missing_lede_and_nothing_else(self):
         with tempfile.TemporaryDirectory() as tmp:

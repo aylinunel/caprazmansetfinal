@@ -25,7 +25,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .config import REPO
-from .ingest import NON_NEWS
+from .ingest import service_page
 
 COLLECTOR = "https://github.com/aylinunel/turkish-news-scraper"
 RUNS = (("bg9", "behavioural"), ("bgm9", "media"))
@@ -57,8 +57,8 @@ def fetch_collector(work: Path) -> Path:
 def check_no_loss(live: Path, build: Path) -> None:
     """Stop if any month has fewer articles than the live site: a broken collector snapshot must not reach the repo."""
     for f in sorted(live.glob("a-*.bin")):
-        u = live / ("u" + f.name[1:])  # service pages the reader now drops (ingest.NON_NEWS) are not a loss
-        gone = sum(1 for x in _load(u)["u"] if NON_NEWS.search("/" + x.split("?")[0])) if u.exists() else 0
+        u = live / ("u" + f.name[1:])  # service pages the reader now drops (ingest.service_page) are not a loss
+        gone = sum(1 for x in _load(u)["u"] if service_page("/" + x.split("?")[0])) if u.exists() else 0
         old, new = len(_load(f)["i"]) - gone, len(_load(build / f.name)["i"]) if (build / f.name).exists() else 0
         if new < old:
             raise SystemExit(f"{f.name}: {new} articles, the live site has {old}; nothing was changed")
