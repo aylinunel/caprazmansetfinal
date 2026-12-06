@@ -27,7 +27,10 @@ def _lines(path: Path):
 
 
 def collector_files(root: Path) -> list[Path]:
-    return sorted(p for p in root.rglob("*") if p.is_file() and p.name.endswith((".jsonl", ".jsonl.gz")))
+    # The collector's merged until-*/ files come first: they carry corrected times (CNN Türk's RSS labels Türkiye time
+    # as GMT; the raw exports before its 21 Nov fix are 3 h late), and the first copy read wins.
+    return sorted((p for p in root.rglob("*") if p.is_file() and p.name.endswith((".jsonl", ".jsonl.gz"))),
+                  key=lambda p: (not any(part.startswith("until-") for part in p.relative_to(root).parts), p))
 
 
 def ingest(store: Store, root: Path, since: str | None = None, until: str | None = None) -> dict:

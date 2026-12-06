@@ -52,6 +52,16 @@ class StoreTest(unittest.TestCase):
             ingest(store, Path(tmp, "src"))
             self.assertEqual(store.read_day("2026-11-20")[0]["published_at"], "2026-11-20T19:24:00+00:00")
 
+    def test_the_merged_until_file_is_read_before_the_raw_runs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            store = Store(Path(tmp, "store"))
+            row = '{"source":"cnnturk","url":"https://cnnturk.com/x","title":"Deprem","published_at":"%s"}'
+            for name, t in (("recent", "2026-11-10T19:24:00+00:00"), ("until-2026-12-04", "2026-11-10T16:24:00+00:00")):
+                Path(tmp, "src", name).mkdir(parents=True)
+                Path(tmp, "src", name, "articles.jsonl").write_text(row % t)
+            ingest(store, Path(tmp, "src"))
+            self.assertEqual(store.read_day("2026-11-10")[0]["published_at"], "2026-11-10T16:24:00+00:00")
+
     def test_a_later_copy_fills_a_missing_lede_and_nothing_else(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp, "store"))
