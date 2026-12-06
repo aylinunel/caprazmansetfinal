@@ -1,0 +1,203 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 09:54] İş insanı Cafer Mahiroğlu'na yönelik soruşturmada 7 şüpheli gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[ahaber · 10:00] Milyonlarca liralık rüşvet iddiası! Cafer Mahiroğlu soruşturmasında 7 gözaltı daha",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olgu (7 gözaltı) AA'da \"iş insanı\" çerçevesiyle, A Haber'de \"milyonlarca liralık rüşvet iddiası\" çerçevesiyle sunuluyor; ancak sunum farkının bir yargıya bağlandığı belirtilmiyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Grup üyeliğini ve onun bir yargı farkına bağlandığını gösteren ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ahaber · 10:00] Milyonlarca liralık rüşvet iddiası!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sondakika · 05:59] Cafer Mahiroğlu soruşturmasında ikinci dalga operasyon! 7 kişi gözaltına alındı, 1 kişi aranıyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber çarpıcı rakamlı iddiayı, Sondakika aranan kişi bilgisini başlığa taşıyor; karşılaştırmalı fark var ancak bir yargıyla açıkça bağlantılı değil.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığınca Halk TV'nin sahibi Cafer Mahiroğlu'na yönelik yürütülen soruşturma kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başsavcılık kaynak olarak anılıyor; ancak ona karar verici ağırlık verildiği veya karşıt kanıtın göz ardı edildiği gösterilmiyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir duygunun karar veya risk tahminine bağlandığı bir ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir alandaki olumlu izlenimin başka bir alandaki yargıya bağlandığı bir ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  }
+ ]
+}

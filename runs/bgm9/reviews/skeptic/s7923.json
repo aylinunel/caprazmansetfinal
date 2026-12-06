@@ -1,0 +1,246 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soygunu: BDDK daire başkanı Bilal Soysal tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "çember daralıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gelişme: BDDK Daire Başkanı Bilal Soysal tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "10haber başlığı olayı kendi sesiyle 'Fon soygunu' diye nitelendiriyor; Akit lede'i 'çember daralıyor' diyor. Birgün aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "'Fon soygunu' soruşturmanın halk arasındaki adı olabilir; 'çember daralıyor' yaygın bir deyimdir ve haber dilinde kalıplaşmıştır.",
+   "missing_context": [
+    "Başlığın tırnak veya atıf içerip içermediği",
+    "Soruşturmanın resmî adlandırması"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın gerektirdiği gözlemlenebilir koşullar kanıtlanmıyor; yalnızca olağan haber dili ve aktarım var.",
+   "alternative_explanation": "Başlık ve girişlerdeki ifadeler olağan haber biçimi, kaynak aktarımı veya gerçekleri doğrudan bildirme olarak açıklanabilir; yanlılık gerektirmez.",
+   "missing_context": [
+    "Yayın kararlarına ilişkin editoryal bağlam ve karşılaştırma ölçütü",
+    "Metin dışındaki olgusal arka plan"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soygunu: BDDK daire başkanı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "'Fon' vurgunuyla ilgili soruşturma",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında BDDK 3. Daire Başkanı tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı soruşturma için 'soygunu', 'vurgun' ve 'sermaye piyasası soruşturması' gibi farklı sözcükler kullanılıyor.",
+   "alternative_explanation": "Farklar adlandırma geleneği ve resmî dilden gelebilir; çağrışım farkı tek başına kanıtlanmıyor.",
+   "missing_context": [
+    "Savcılık açıklamasındaki resmî terim"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "tutuklu sayısı 118'e yükseldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında tutuklanan Bilal Soysal kim? BDDK Daire Başkanı'nın eğitimi, yaşı ve memleketi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "DW Türkçe toplam tutuklu sayısını, Milli Gazete kişinin özgeçmişini öne çıkarıyor; çoğu kaynak yalnızca tutuklamayı bildiriyor.",
+   "alternative_explanation": "Farklı yayın saatleri ve haber biçimleri (son dakika, profil yazısı) farklı vurgu gerektirebilir.",
+   "missing_context": [
+    "Aynı saat diliminde karşılaştırılabilir başlıklar"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "çember daralıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "fon vurgununa yönelik",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit tek başlık-lede içinde 'çember daralıyor' ve 'fon vurgunu' ifadelerini birlikte kullanıyor, ikisi de olumsuz yöne işaret ediyor.",
+   "alternative_explanation": "İki ifade de soruşturmayı anlatan kalıplaşmış dil olabilir; ayrı sunum tercihleri olduğu net değil.",
+   "missing_context": [
+    "Kaynağın genel yayın üslubu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Önceki gün de BDDK Uygulama 4. Daire Başkanı Mustafa Alper Taş hakkında tutuklama kararı verilmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "tutuklu sayısı 118'e yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak ve DW Türkçe olayı önceki tutuklamalar ve toplam sayı içinde bir seri olarak konumluyor.",
+   "alternative_explanation": "Bu, kusur değil olağan bağlam eklemesidir; seçilen bağlamın okumayı yönlendirip yönlendirmediği ayrıca belirsiz.",
+   "missing_context": [
+    "Diğer kaynakların neden bu bağlamı vermediği"
+   ]
+  }
+ ]
+}

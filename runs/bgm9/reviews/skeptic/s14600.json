@@ -1,0 +1,296 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İBB Başkanı Ekrem İmamoğlu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Görevinden uzaklaştırılan İstanbul Büyükşehir Belediye Başkanı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi 'tutuklu ... Başkanı', 'İBB Başkanı', 'görevinden uzaklaştırılan ... Başkanı' diye anılıyor.",
+   "alternative_explanation": "Bu unvan ve durum bilgileri kimlik tanıtma amaçlı olgusal ifadelerdir; meşruiyet yargısı taşıdığı kanıtlanmıyor.",
+   "missing_context": [
+    "Başlıkta mı yoksa yalnızca lede'de mi kullanıldığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adım adım sahtecilik süreci",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay, Ekrem İmamoğlu'nun diplomasının iptalini onadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı kendi sesiyle 'sahtecilik' diyor; Hürriyet aynı kararı bu sözcük olmadan veriyor.",
+   "alternative_explanation": "Gerekçeli kararda sahtecilik ifadesi geçiyor olabilir; bu durumda sözcük kararın aktarımıdır.",
+   "missing_context": [
+    "Danıştay kararının metni",
+    "'Sahtecilik' sözcüğünün atıf durumu"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Danıştay'ın kararının ayrıntıları",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "dosya AYM'ye taşınacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kısadalga başlığı hem olayı (Danıştay kararı) hem öngörüyü ('AYM'ye taşınacak') içeriyor; ana yan tümce olayı bildiriyor. T24'teki öngörü soruları imzalı köşe yazısına ait.",
+   "alternative_explanation": "Kart, olayın yerine sonucun geçmesini arıyor; burada olay başlıkta bulunuyor ve imzalı yorum yazısı ayrıksı sayılır.",
+   "missing_context": [
+    "T24 yazısının köşe yazısı olup olmadığı",
+    "Kısadalga'daki AYM öngörüsünün kaynağı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adım adım sahtecilik süreci",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "oy birliğiyle onadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İşte gerekçesi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "dosya AYM'ye taşınacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Takvim süreci ve sahteciliği, Bianet oy birliğini, Haberler gerekçeyi, Kısadalga sonraki hukuki adımı öne çıkarıyor.",
+   "alternative_explanation": "Aynı kararın farklı ayrıntıları gazeteler arasında doğal olarak çeşitlenir.",
+   "missing_context": [
+    "Başlıkların tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ekrem İmamoğlu'nun diploması iptal edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Diploma iptali kesinleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay son noktayı koydu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar 'iptal edildi', 'kesinleşti', 'onadı', 'son noktayı koydu' gibi farklı sözcüklerle anlatılıyor.",
+   "alternative_explanation": "Bunlar hukuki sürecin aşamalarını ifade eden eş anlamlı kalıplardır; çağrışım farkı küçük.",
+   "missing_context": [
+    "Hukuki terimlerin kesin karşılıkları"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Danıştay noktayı koydu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Adım adım sahtecilik süreci",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Danıştay, Ekrem İmamoğlu'nun diplomasının iptalini onadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığında kesinlik vurgusu ve 'sahtecilik' sözcüğü bir arada; Hürriyet aynı olguyu yalın veriyor.",
+   "alternative_explanation": "'Sahtecilik' kararın gerekçesinden gelebilir, o durumda ayrı bir sunum tercihi sayılmaz.",
+   "missing_context": [
+    "Takvim'in gerekçe aktarımı"
+   ]
+  }
+ ]
+}

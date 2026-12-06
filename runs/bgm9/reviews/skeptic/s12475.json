@@ -1,0 +1,285 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurguncusuna yurt dışında kıskıvrak yakalama! Serdar Altınbaş Çekya'da enselendi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Nokta operasyon!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Serdar Altınbaş yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit başlığı kendi sesiyle 'vurguncu', 'kıskıvrak', 'enselendi' diyor; Takvim 'Nokta operasyon!' diyor. Habertürk aynı olguyu sade bildiriyor.",
+   "alternative_explanation": "Kişi hakkında yalnızca yakalama kararı olduğu hâlde bu ifadeler kullanılıyor; yine de manşet üslubu ve gazetenin genel çizgisi bunu açıklayabilir.",
+   "missing_context": [
+    "Başlıkların editoryal çizgisi",
+    "Kişinin yargılama durumu"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Altınbaş Holding patronu Serdar Altınbaş",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Altınbaş Holding Yönetim Kurulu Üyesi Serdar Altınbaş",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurguncusuna yurt dışında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi Sözcü'de 'patronu', T24'te 'Yönetim Kurulu Üyesi', Akit'te 'vurguncu' olarak anılıyor; sonuncusu kimlik bildirmenin ötesinde bir yargı taşıyor.",
+   "alternative_explanation": "'Patron' ve 'yönetim kurulu üyesi' arasındaki fark kısalık ve gündelik dil tercihinden doğabilir; yalnız 'vurguncu' açıkça değerlendirici.",
+   "missing_context": [
+    "Kişinin şirketteki resmî görevi",
+    "Etiketin atıfla mı yoksa kendi sesle mi verildiği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Serdar Altınbaş Çekya'da enselendi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soygunundan aranan Serdar Altınbaş",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Serdar Altınbaş Çekya'da yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı eylem için 'enselendi', 'yakalandı'; aynı soruşturma için 'soygunu', 'vurgunu', 'soruşturması' kullanılıyor; çağrışımlar farklı.",
+   "alternative_explanation": "Bazı farklar günlük konuşma dili ile resmî dil arasındaki register farkı olabilir.",
+   "missing_context": [
+    "Resmî açıklamadaki terim"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türk yargısının pençesinden kurtulamadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Akit yakalamayı avcı ve av benzeri bir rol dağılımıyla ('pençe') anlatıyor.",
+   "alternative_explanation": "'Pençesinden kurtulamamak' yerleşik bir deyim sayılabilir; eylem çağrısı içermiyor.",
+   "missing_context": [
+    "İfadenin deyim olarak sözlük durumu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kara para aklama suçundan aranan Serdar Altınbaş Çekya’da yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İade işlemleri başlatıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çekya'da yakalanan Serdar Altınbaş kimdir?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Bianet suçlamayı, Türkiye Gazetesi iade sürecini, Evrensel kişinin kimliğini öne çıkarıyor.",
+   "alternative_explanation": "Farklı yayın zamanı ve türü (son dakika, profil) farklı vurgu gerektirebilir.",
+   "missing_context": [
+    "Başlık dışındaki gövde metni"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurguncusuna yurt dışında kıskıvrak yakalama!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kaçtığı yurt dışında Türk yargısının pençesinden kurtulamadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Serdar Altınbaş yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit başlık ve lede'inde etiket, değerlendirici sözcük ve metafor aynı olumsuz yönde birleşiyor; Habertürk aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Akit'in genel üslubu bu dili açıklayabilir; tek olaya özgü yönlendirme olmayabilir.",
+   "missing_context": [
+    "Aynı kaynağın başka olaylardaki dili"
+   ]
+  }
+ ]
+}
