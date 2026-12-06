@@ -1,0 +1,228 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya'da CHP'li Kepez Belediyesine yönelik",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "eski Kepez Belediye Başkanı Erdal Ö.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "eski Kepez Belediye Başkanı Erdal Öner",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Belediye bazı kurumlarda parti etiketiyle, bazılarında etiketsiz anılıyor; başkan kısaltılmış ya da tam adla veriliyor. Etiketlerden birinin tanımlamanın ötesinde değer yargısı taşıdığı kanıtlanmıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi'ne yolsuzluk operasyonunda 21 tutuklama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesine rüşvet operasyonu: Eski başkan dahil 21 tutuklama",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ntv aynı operasyona 'yolsuzluk', diğerleri 'rüşvet' diyor; ancak çağrışım farkı yalnızca genel/özel terim farkı da olabilir.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesine rüşvet operasyonu: Eski başkan dahil 21 tutuklama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi'ne rüşvet operasyonu: 21 tutuklama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "\"rüşvet ve ihaleye fesat karıştırma\" soruşturmasında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı tutuklama kararı bir kurumda eski başkan kişisi, diğerinde yalnızca sayı, t24'te ise suçlama türü öne çıkarılarak sunuluyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, ancak başlıklar kusuru belirli bir aktöre yüklemiyor; 'tutuklandı' bir yargı işlemi bildirimidir.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve girişler olayı daha geniş bir eğilim ya da seri içine yerleştirmiyor; yalnızca gelişmeyi aktarıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlamda sorunun yinelenen ya da yapısal olduğunu gösteren önceki vaka veya veri yok.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  }
+ ]
+}
