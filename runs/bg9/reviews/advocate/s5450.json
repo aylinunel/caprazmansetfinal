@@ -1,0 +1,158 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kanser tedavisi görüyordu! İş adamı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ahmet Nazif Zorlu Neden Öldü, Hastalığı Neydi?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bazı kurumlar başlıkta hastalık ve ölüm nedeni ayrıntısını öne çıkarırken diğerleri yalnızca ölüm haberini veriyor; bu karşılaştırmalı bir öne çıkarma farkıdır, ancak metinde bu ayrıntının bir yargıyı haksız biçimde yönlendirdiğine dair açık bir bağ yok.",
+   "alternative_explanation": "Hastalık bilgisi okur merakına yanıt veren, olguya dayalı ve ilgili bir ayrıntı olabilir; arama odaklı başlık kalıpları da bu öne çıkarmayı açıklayabilir.",
+   "missing_context": [
+    "Başlık seçiminin hangi editoryal ölçütle yapıldığı",
+    "Okurların bu ayrıntıyla hangi yargıya vardığına dair veri"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kanser tedavisi görüyordu! İş adamı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ahmet Nazif Zorlu öldü mü, yaşıyor mu, hastalığı ne, sağlık durumu nasıl?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İş insanı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar arasında karşılaştırma, bazılarının hastalık ve sağlık durumuna, diğerlerinin yalnızca ölüm bilgisine odaklandığını gösteriyor; eşit olmayan ilgi gözlenebilir, fakat bunun belirli bir hatalı sonuca bağlandığı gösterilmiyor.",
+   "alternative_explanation": "Odak farkı farklı yayın formatlarından (soru-cevap, son dakika) ve okur ilgisine yönelik seçimden kaynaklanabilir.",
+   "missing_context": [
+    "Hangi bilginin kurumlara aynı anda ulaştığı",
+    "Odak farkının bir yargı veya karara etkisi"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bir ölüm haberini aktarıyor; olumsuz bilginin karşılaştırılabilir olumlu bilgiden daha ağır tartıldığına dair açık bir karşılaştırma yok.",
+   "alternative_explanation": "Ölüm haberinin olumsuz içeriği olayın kendisinden kaynaklanır; bu orantılı bir aktarımdır.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin nasıl ele alındığı"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İş dünyasının acı kaybı: Ahmet Nazif Zorlu vefat etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türk iş dünyasının ve tekstil sektörünün duayen isimlerinden",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar kişiyi iş dünyasında olumlu bir konumla nitelendiriyor; ancak bu olumlu izlenimin farklı bir alandaki ayrı bir yargıya taşındığı metinde açıkça bağlanmıyor.",
+   "alternative_explanation": "Vefat haberlerinde kişinin mesleki konumunu övgüyle anmak yaygın bir taziye kalıbıdır ve ayrı bir değerlendirme içermez.",
+   "missing_context": [
+    "Olumlu nitelemenin başka bir alandaki yargıya etkisini gösteren kanıt"
+   ]
+  }
+ ]
+}

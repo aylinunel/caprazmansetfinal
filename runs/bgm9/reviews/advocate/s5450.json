@@ -1,0 +1,206 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kanser tedavisi görüyordu! İş adamı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İş dünyasının acı kaybı: Ahmet Nazif Zorlu vefat etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Zorlu Holding Yönetim Kurulu Başkanı Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı ölüm haberini türkiyegz başlıkta hastalık boyutuyla, karar iş dünyası için kayıp boyutuyla, diğer kurumlar ise kurumsal unvanla veriyor; başlıklar aynı olgunun farklı boyutlarını öne çıkarıyor.",
+   "alternative_explanation": "Farklılık kurumların okur kitlesine ve haber formatına göre seçtikleri ayrıntılardan kaynaklanabilir; tüm boyutlar olguya dayalıdır.",
+   "missing_context": [
+    "Başlıkların güncellenip güncellenmediği",
+    "Ledlerin tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Zorlu Holding Yönetim Kurulu Başkanı Ahmet Nazif Zorlu vefat etti!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ahmet Nazif Zorlu son nefesini verdi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ahmet Nazif Zorlu yaşamını yitirdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ünlü iş adamından acı haber...",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı ölüm olgusu için \"vefat etti\", \"yaşamını yitirdi\", \"son nefesini verdi\" gibi farklı sözcükler kullanıyor; farkın yan anlamdan çok üslup düzeyinde olup olmadığı belirsiz.",
+   "alternative_explanation": "Bu ifadeler Türkçede büyük ölçüde eşanlamlıdır ve üslup farkını yansıtır; yan anlam farkı sınırlı olabilir.",
+   "missing_context": [
+    "Sözcüklerin bu bağlamdaki yan anlam farkına dair ölçüt"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İş dünyasının acı kaybı: Ahmet Nazif Zorlu vefat etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ünlü iş adamından acı haber...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[diken · 23:27] Ahmet Nazif Zorlu hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "karar ve star kendi seslerinde \"acı kaybı\" ve \"acı haber\" gibi değer yüklü sözcükler kullanıyor; diğer kurumlar aynı olguyu bu sözcükler olmadan, düz biçimde veriyor.",
+   "alternative_explanation": "Vefat haberlerinde \"acı haber\" gibi ifadeler yerleşik taziye kalıplarıdır ve olgunun ötesinde bir değerlendirme taşımayabilir.",
+   "missing_context": [
+    "Kurumların vefat haberlerinde bu kalıbı ne sıklıkla kullandığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tekstil sektöründe başladığı iş hayatında Vestel, Korteks ve Zorlu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay açıkça tanımlı bir ölüm haberi; karar biyografik arka plan veriyor, ancak hiçbir kurum olayı bir eğilim, dizi ya da kurumsal süreç içine yerleştirmiyor.",
+   "alternative_explanation": "Biyografik bilgi bir eğilim bağlamı değil, kişiyi tanıtan arka plandır.",
+   "missing_context": [
+    "Haberin tam metninde yer alabilecek sektörel bağlam"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin ve bağlam tekil bir kişinin ölümünü aktarıyor; konunun tekrarlayan ya da yapısal olduğunu gösteren bir veri yok.",
+   "alternative_explanation": "Bir kişinin vefatı doğası gereği tekil bir olaydır.",
+   "missing_context": []
+  }
+ ]
+}

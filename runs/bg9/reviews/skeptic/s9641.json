@@ -1,0 +1,226 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "90 kurşunlama, 164 tehdit, 1 cinayet... Kırmızı bültenle aranan suç örgütü elebaşı Sercan Sayal Türkiye'ye getirildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "116 suçtan aranıyordu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar suç sayılarını ve çarpıcı eylemleri öne çıkarıyor; ancak metinde bu çarpıcılığın belirli bir yargıyı haksız biçimde belirlediğini gösteren açık bir bağ yok.",
+   "alternative_explanation": "Suç sayıları İçişleri Bakanlığı açıklamasından aktarılan, haberin özünü oluşturan olgulardır; öne çıkarılmaları haber değeriyle açıklanabilir.",
+   "missing_context": [
+    "Sayıların hangi kararı veya yargıyı etkilediğine dair kayıt",
+    "Daha az çarpıcı bilgilerle karşılaştırmalı ağırlıklandırma kanıtı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'de terör estiriyordu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber bir suç şüphelisinin iadesiyle ilgili ve olumsuz bilgiler ağırlıkta; metinde karşılaştırılabilir olumlu bilginin bulunduğu ve göz ardı edildiği gösterilmiyor.",
+   "alternative_explanation": "Suç haberinde olumsuz içerik olayın kendisinden kaynaklanır; orantısız ağırlık değil, konunun doğasıdır.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilginin varlığı",
+    "Olumsuz vurgunun bir kararı haksız biçimde etkilediğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sayal'ın İzmir'de 90 kurşunlama, 3 yaralama, bir kasten öldürme ve 164 tehdit eylemini organize ettiği belirlendi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin geçmiş suç eylemlerini sıralıyor ancak akılda kalıcılığı veya yakın tarihliliği bir olasılık ya da yaygınlık tahmininin gerekçesi olarak kullanmıyor.",
+   "alternative_explanation": "Suç kayıtlarının aktarılması resmi açıklamanın aktarımıdır; bir sıklık çıkarımı yapılmıyor.",
+   "missing_context": [
+    "Metinde bir olasılık veya yaygınlık tahmini yapılıp yapılmadığı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı, kırmızı bültenle uluslararası seviyede aranan ve 116 suçtan aranma kaydı bulunan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakan Gürlek: Kırmızı bültenle aranan Sercan Sayal’ın ülkemize teslimi yapıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar resmi açıklamaları kaynak gösteriyor; ancak metinde otoritenin statüsünün ilgili gerekçelerin yerine geçtiğini veya karşı kanıtı geçersiz kıldığını gösteren bir ifade yok.",
+   "alternative_explanation": "Bir iade işleminin resmi makamlarca duyurulması olağan kaynak kullanımıdır; yetkili makamın bilgisi bu konuda ilgilidir.",
+   "missing_context": [
+    "Resmi açıklamaya karşı bir kanıt veya itiraz olup olmadığı",
+    "Bağımsız doğrulama yapılıp yapılmadığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suç örgütü elebaşı Yunanistan'da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sercan Sayal Türkiye'ye getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar 'yakalandı' ve 'getirildi' gibi farklı sunumlar kullanıyor; ancak metinde sunum farkının bir tercihi veya yargıyı değiştirdiğini açıkça gösteren bir akıl yürütme yok.",
+   "alternative_explanation": "Farklı ifadeler olayın farklı aşamalarını (yakalama, iade) aktarıyor olabilir; bunlar eşdeğer çerçeveler değil, farklı olgulardır.",
+   "missing_context": [
+    "Sunum farkının okur veya karar verici yargısını değiştirdiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "emniyet ve adli birimlerin koordineli operasyonuyla Yunanistan'dan getiriliyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir alandaki olumlu izlenimin başka ilgisiz bir alandaki olumlu yargıya taşındığını gösteren bir bağ yok.",
+   "alternative_explanation": "Operasyonun koordineli olduğunun belirtilmesi olgusal bir aktarımdır; başka bir yargıya genelleştirilmiyor.",
+   "missing_context": [
+    "İki ayrı alanda olumlu yargıyı birbirine bağlayan bir ifade"
+   ]
+  }
+ ]
+}

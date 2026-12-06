@@ -1,0 +1,294 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 22:32] Fon vurguncusuna yurt dışında kıskıvrak yakalama! Serdar Altınbaş Çekya'da enselendi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[cumhuriyet · 22:38] Fon soruşturmasında aranıyordu... Serdar Altınbaş Çekya’da yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit kendi başlığında \"vurguncu\", \"kıskıvrak\" ve \"enselendi\" gibi değer yüklü sözcükler kullanıyor; Cumhuriyet aynı olguyu bunlar olmadan veriyor.",
+   "alternative_explanation": "Akit'in genel üslubu bu sözcükleri rutin olarak kullanıyor olabilir.",
+   "missing_context": [
+    "Altınbaş hakkında bir mahkûmiyet kararı bulunup bulunmadığı metinde yok."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Altınbaş Holding Yönetim Kurulu Üyesi Serdar Altınbaş Çekya'da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Altınbaş Holding patronu Serdar Altınbaş",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurguncusuna yurt dışında kıskıvrak yakalama!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon firarisi Serdar Altınbaş Çekya'da yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi TGRT'de \"Yönetim Kurulu Üyesi\", Sözcü'de \"holding patronu\", Akit'te \"fon vurguncusu\", Akşam'da \"fon firarisi\" olarak anılıyor; son ikisi suç isnadı içeren değerlendirici etiketler.",
+   "alternative_explanation": "\"Firari\" etiketi kişinin yurt dışında aranıyor olmasının kısa bir betimi olarak seçilmiş olabilir.",
+   "missing_context": [
+    "Kişi hakkında yargı kararı olup olmadığı metinde belirtilmiyor."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Serdar Altınbaş Çekya'da enselendi!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[birgun · 22:30] İçişleri Bakanlığı: Serdar Altınbaş Çekya'da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[10haber · 08:25] Fon soygunundan aranan Serdar Altınbaş",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[memurlar · 22:34] Fon soruşturmasında aranan Serdar Altınbaş yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı eylem \"enselendi\" / \"yakalandı\", aynı soruşturma \"fon soygunu\" / \"fon soruşturması\" diye anılıyor; \"enselendi\" ve \"soygun\" suç çağrışımı taşıyor.",
+   "alternative_explanation": "Farklı sözcükler kurumların üslup ve kitle tercihlerinden kaynaklanabilir.",
+   "missing_context": [
+    "Soruşturmanın resmî adı ve suçlamaların kesinleşip kesinleşmediği bilinmiyor."
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kaçtığı yurt dışında Türk yargısının pençesinden kurtulamadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Akit yargıyı \"pençe\" eğretilemesiyle bir avcı, şüpheliyi kaçamayan bir av olarak konumlandırıyor; bu rol atayan bir benzetme.",
+   "alternative_explanation": "\"Pençesinden kurtulamamak\" Türkçede yaygın bir deyim olarak kullanılmış olabilir.",
+   "missing_context": [
+    "Yakalamanın ayrıntılı koşulları metinde yok."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[takvim · 22:19] Nokta operasyon! Kara para aklama ve SPK muhalefetinden aranan Serdar Altınbaş Çekya'da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[evrensel · 22:41] Fon vurgunu soruşturması: Çekya'da yakalanan Serdar Altınbaş kimdir?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 22:26] Uluslararası aranan Serdar Altınbaş Çekya'da yakalandı! İade işlemleri başlatıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı yakalama Takvim'de operasyonun başarısıyla, Evrensel'de kişinin kimliğiyle, Türkiye Gazetesi'nde iade süreciyle öne çıkarılıyor.",
+   "alternative_explanation": "Kurumlar ellerindeki bilgiye ve okur ilgisine göre farklı ayrıntıyı seçmiş olabilir.",
+   "missing_context": [
+    "Kurumların haber metninin devamında hangi boyutları işlediği bilinmiyor."
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurguncusuna yurt dışında kıskıvrak yakalama!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kaçtığı yurt dışında Türk yargısının pençesinden kurtulamadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[cumhuriyet · 22:38] Fon soruşturmasında aranıyordu... Serdar Altınbaş Çekya’da yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit başlıkta \"fon vurguncusu\" etiketini, ledde \"yargının pençesinden kurtulamadı\" eğretilemesini birleştirerek şüpheliyi suçlu, yakalamayı zafer olarak sunuyor; Cumhuriyet aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Üslup, kurumun genel dil tercihinin bir sonucu olabilir.",
+   "missing_context": [
+    "Suçlamaların yargısal durumu metinde yok."
+   ]
+  }
+ ]
+}

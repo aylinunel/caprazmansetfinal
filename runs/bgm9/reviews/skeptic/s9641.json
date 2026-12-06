@@ -1,0 +1,266 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[mynet · 12:41] Son dakika | İzmir'de terör estiriyordu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yunanistan'dan Türkiye'ye paket...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[evrensel · 15:22] Suç örgütü lideri Sercan Sayal Türkiye'ye getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Bazı kurumlar 'terör estiriyordu' ve 'paket' gibi kendi değerlendirici sözcüklerini kullanırken, başka kurumlar aynı iadeyi bu sözcükler olmadan aktarıyor.",
+   "alternative_explanation": "Bu ifadeler resmi açıklamadaki suç kayıtlarının yoğunluğunu özetleme çabası olabilir; olgular değişmiyor, yalnızca ton sertleşiyor.",
+   "missing_context": [
+    "İfadelerin bir kaynak açıklamasından alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[tgrt · 12:39] 90 kurşunlama, 164 tehdit, 1 cinayet...",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 20:22] Bakan Gürlek: Kırmızı bültenle aranan Sercan Sayal’ın ülkemize teslimi yapıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[star · 17:52] Suç örgütü elebaşı Sercan Sayal tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı iade olayını bir kurum suç sayılarıyla, biri bakanın duyurusuyla, biri tutuklama aşamasıyla başlığa taşıyor; başlıklar farklı boyutları öne çıkarıyor.",
+   "alternative_explanation": "Farklar kısmen haberin yayımlandığı saatteki gelişme aşamasından (iade, adliyeye sevk, tutuklama) kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Başlıkların yayım saatindeki bilgi durumu",
+    "Kurumların aynı ajans metnini kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yeni nesil organize suç örgütü elebaşı Sercan Sayal",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Organize örgüt lideri Sercan Sayal",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenli Sercan Sayal",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar aynı kişiyi 'elebaşı', 'lider' ve 'kırmızı bültenli' gibi farklı nitelemelerle anıyor.",
+   "alternative_explanation": "'Elebaşı' ifadesi İçişleri Bakanlığı açıklamasından aktarılan resmi bir nitelemedir; kaynağa ait sözcük kurumun tekniği sayılmaz ve 'lider' ile arasındaki fark meşruiyet yargısından çok üslup farkı olabilir.",
+   "missing_context": [
+    "Nitelemelerin resmi açıklamadan birebir alınıp alınmadığı",
+    "Kurumların benzer haberlerde hangi unvanı kullandığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yunanistan'dan Türkiye'ye paket...",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sercan Sayal, Yunanistan'dan Türkiye'ye iade edildi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sercan Sayal ülkeye getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı iade işlemi için bir kurum 'paket' derken diğerleri 'iade edildi' ve 'getirildi' diyor; 'paket' küçümseyici bir çağrışım taşıyor.",
+   "alternative_explanation": "'Paket' gündelik dilde hızlı ve kesin bir teslimi anlatan yaygın bir mecaz olabilir; olgu aynıdır.",
+   "missing_context": [
+    "Kurumun bu ifadeyi benzer iade haberlerinde de kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: Kırmızı bültenle aranan suç örgütü elebaşı Sercan Sayal Türkiye'ye getirildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "'Yeni nesil suç örgütü' operasyonu: Sercan Sayal ülkeye getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Olay tanımlanabilir bir iade haberi; bir kurum 'operasyon' bağlamına değiniyor ancak başlık ve girişler olayı zamana yayılan bir eğilime veya politika sürecine açıkça yerleştirmiyor.",
+   "alternative_explanation": "'Yeni nesil suç örgütü' ifadesi resmi kategorinin adıdır; bir eğilim analizi sunmuyor.",
+   "missing_context": [
+    "Benzer iadelere veya örgütlü suç istatistiklerine dair bağlam"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenle aranan Sercan Sayal Yunanistan'dan Türkiye'ye getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurumun kendi ifadesinde iki seçenekli bir 'ya... ya...' kurgusu yok.",
+   "alternative_explanation": "Haber olgusal bir iade bildirimidir; seçenek sunmuyor.",
+   "missing_context": []
+  }
+ ]
+}

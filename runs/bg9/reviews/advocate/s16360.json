@@ -1,0 +1,261 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kamuoyunda “Terörsüz Türkiye” olarak bilinen süreç",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[ahaber · 18:14] Terörsüz Türkiye sürecinde yeni adım!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[birgun · 11:31] DEM Parti, ‘İzleme Komisyonu’ üyelerini açıkladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı süreç bazı kurumlarca 'Terörsüz Türkiye süreci' adıyla, bazılarınca yalnızca 'süreç' olarak sunuluyor; cumhuriyet adlandırmayı 'kamuoyunda bilinen' diye mesafeli aktarıyor. Ancak metin, bu sunum farkına bağlı bir tercih ya da değerlendirme değişikliğini açıkça kurmuyor.",
+   "alternative_explanation": "Adlandırma farkı kurumların yerleşik terminolojisinden veya resmi metinlerdeki adın kullanımından kaynaklanabilir; okur kararı üzerinde etkisi gösterilmiyor.",
+   "missing_context": [
+    "Okurların farklı adlandırmalara göre süreci farklı değerlendirdiğini gösteren veri",
+    "Kurumların süreç adlandırma politikası"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 17:23] İzleme Komisyonu üyeleri belli oldu! YENİ Parti ve İyi Parti üye vermedi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[star · 17:13] AK Parti'nin İzleme Komisyonu üyeleri belli oldu! 9 milletvekili görevlendirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 19:13] Terörsüz Türkiye sürecinde kritik gelişme",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar farklı ayrıntıları öne çıkarıyor: turkiyegz ve diken üye vermeyen partileri, star 9 milletvekili sayısını, sabah 'kritik gelişme' vurgusunu başlığa taşıyor. Bu öne çıkarmanın bir yargıyı haksız biçimde belirlediği metinde gösterilmiyor.",
+   "alternative_explanation": "Başlık seçimi haber değeri, yer sınırı veya kurumun güncel duyuruyu izlemesi gibi editoryal nedenlerle açıklanabilir.",
+   "missing_context": [
+    "Okur değerlendirmesine etkisini gösteren karşılaştırmalı veri",
+    "Tam haber metinleri"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "TBMM Adalet Komisyonu Başkanı Cüneyt Yüksel",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "haber7 unvanlı bir kişiyi (Adalet Komisyonu Başkanı) anıyor; ancak bu unvan bir iddiayı kanıtlamak için belirleyici gerekçe olarak kullanılmıyor, yalnızca kimlik bilgisi.",
+   "alternative_explanation": "Unvan, okurun kişiyi tanıması için verilen olağan haber bilgisidir.",
+   "missing_context": [
+    "Bir iddianın yalnızca makama dayandırıldığını gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "DEM Parti’nin izleme komisyonu üyeleri belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 16:49] AK Parti'nin İzleme Komisyonu için belirlediği üyeler TBMM Başkanlığı'na bildirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "context",
+     "quote": "Olay: AK Parti izleme Komisyonu üyeleri belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol yerleşimli ve yerleşimsiz bazı kurumlar (yeniyasam, birgun, cumhuriyet, bianet) DEM Parti'nin üyelerini, sağ yerleşimli kurumlar ağırlıkla AK Parti'nin üyelerini başlığa taşıyor. Bu, yerleşime göre farklı aktörün öne çıkarıldığı bir örüntüye işaret edebilir; fakat metin grup üyeliğine dayalı haksız bir değerlendirme farkı göstermiyor.",
+   "alternative_explanation": "Haberlerin farklı saatlerde farklı duyurulara (DEM Parti sabah, AK Parti öğleden sonra) dayanması aktör farkını açıklayabilir.",
+   "missing_context": [
+    "Aynı kurumların diğer partilerin duyurularını verip vermediği",
+    "Duyuruların zamanlaması ve kaynakları"
+   ]
+  },
+  {
+   "card_id": "primacy-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[yeniyasam · 23:15] DEM Parti’nin izleme komisyonu üyeleri belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler zaman sırasıyla diziliyor; ilk haber DEM Parti üyeleri hakkında. Ancak ilk bilginin daha iyi hatırlandığına dair bir anlatım ya da gösterim yok.",
+   "alternative_explanation": "Sıra yalnızca yayın saatini yansıtıyor; hatırlama ile ilgili bir veri bulunmuyor.",
+   "missing_context": [
+    "Okurların hatırlama verisi"
+   ]
+  },
+  {
+   "card_id": "social-norms",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti ve İYİ Parti üye vermedi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı partilerin üye vermediği aktarılıyor; ancak bir grubun ortak davranış beklentisinin bir seçime gerekçe yapıldığı metinde yok.",
+   "alternative_explanation": "Partilerin üye vermemesi kendi siyasi kararlarıdır; norm atfı yapılmıyor.",
+   "missing_context": [
+    "Partilerin üye vermeme gerekçeleri"
+   ]
+  }
+ ]
+}

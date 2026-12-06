@@ -1,0 +1,207 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'de mama fabrikasında şiddetli patlama",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ahaber ve turkiyegz 'şiddetli patlama' ifadesini öne çıkarıyor; ancak bu canlı ayrıntı bir sıklık tahmini ya da karar için gerekçe yapılmıyor. Haber satırlarında çarpıcı bir ayrıntı öne çıkıyor, ancak metin bu ayrıntıyı açıkça bir yargıya veya seçime bağlamıyor; haksız etki gösterilmiyor.",
+   "alternative_explanation": "Öne çıkan ayrıntı, olayın haber değeri taşıyan somut bir unsuru olabilir; başlıkta yer alması yalnızca habercilik normunu yansıtabilir.",
+   "missing_context": [
+    "Kurumların başlık seçimine ilişkin editoryal gerekçe",
+    "Aynı kurumun benzer olaylardaki sistematik tercihleri"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'de fabrikada patlama! 7 işçi yaralandı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Patlama ve yedi yaralı olumsuz bir olgudur ve olumsuz dille aktarılıyor; karşılaştırılabilir olumlu kanıt yok. Olumsuz bir olay olumsuz sözcüklerle aktarılıyor; karşılaştırılabilir olumlu kanıtın orantısız biçimde küçümsendiğini gösteren bir kayıt yok.",
+   "alternative_explanation": "Olayın kendisi olumsuz olduğu için olumsuz ifade orantılı bir aktarımdır.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilgilerin mevcut olup olmadığı",
+    "Kurumların olumlu ve olumsuz haberleri tekrar eden biçimde nasıl ağırlıklandırdığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde fabrikada korkutan patlama: 7 işçi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama: 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "tgrt 'korkutan patlama' derken evrensel aynı olguyu sıfatsız veriyor; fakat sunum farkına bağlı bir tercih ya da yargı yok. Kurumlar aynı olguyu farklı vurgularla sunuyor, fakat metin seçeneklerin eşdeğer olduğunu açıkça kurmuyor ve bir tercihi bu sunum farkına bağlamıyor.",
+   "alternative_explanation": "Farklı başlıklar farklı bilgi düzeyini, yayın saatini veya kurum üslubunu yansıtabilir; bir karar ya da tercih ifade edilmiyor.",
+   "missing_context": [
+    "Okurların veya karar vericilerin farklı sunumlara verdiği tepkiler",
+    "Başlıklar arasındaki farkın bilgi güncellemesinden mi kaynaklandığı"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Olayda 7 kişi yaralanırken fabrika ve çevredeki araçlarda hasar oluştu.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'de fabrikada patlama! Yaralılar var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "trthaber çevredeki hasara da değinirken sozcu yalnızca yaralılara odaklanıyor; bu karşılaştırmalı fark var, ama farkın bir hatalı sonuca bağlandığı gösterilmiyor. Kurumlar arasında başlıklarda neyin öne çıkarıldığı farklı, ancak bu eşitsiz dikkatin belirli bir hatalı sonuca yol açtığına dair kanıt yok.",
+   "alternative_explanation": "Başlık uzunluğu, yayın saati ve eldeki bilginin sınırlılığı farklı odaklanmayı açıklayabilir.",
+   "missing_context": [
+    "Kurumların yayın anında hangi bilgilere eriştiği",
+    "Eşitsiz odağın bir sonuca veya karara bağlandığını gösteren kayıt"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin tekil bir patlamayı aktarıyor; benzer kazaların sıklığına dair bir çıkarım yapılmıyor. Metinde hatırlanabilirlik, canlılık veya yakın zamanlılığın bir tahmin ya da genellemeye gerekçe yapıldığı açık bir ifade yok.",
+   "alternative_explanation": "Haber dili yalnızca olayı aktarıyor; olasılık veya sıklık tahmini yapılmıyor.",
+   "missing_context": [
+    "Olayın sıklığına ilişkin bir tahmin veya genelleme",
+    "Bu tahmini destekleyen ya da çürüten temel oran verisi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberde olumlu bir izlenim veya değerlendirme yer almıyor. Metinde bir alandaki olumlu izlenimin başka bir alandaki olumlu yargıya açıkça bağlandığı bir ifade yok.",
+   "alternative_explanation": "Kişi veya kurumlara ilişkin tanımlayıcı bilgiler, olumlu bir genelleme yapılmadan aktarılıyor.",
+   "missing_context": [
+    "Bir alandaki olumlu izlenim ile başka bir alandaki yargı arasında açık bağ",
+    "Alanların karar açısından ilgisiz olduğuna dair kanıt"
+   ]
+  }
+ ]
+}

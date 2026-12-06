@@ -1,0 +1,238 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SPK Başkanlığına Muhsin Atcı atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "fon vurgununun ardından boşta kalan SPK Başkanlığı koltuğuna Muhsin Atcı atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstifa eden SPK Başkanı Mahmut Sütcü'nün ardından bu göreve",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "sol ve evrensel girişlerinde atamayı önceki başkanın ayrılışı ve bir fon olayı sürecinin içine yerleştiriyor; diğer pek çok kurum yalnızca atamayı aktarıyor.",
+   "alternative_explanation": "Önceki başkanın istifası atamanın doğrudan nedeni olduğu için bu bağlam bilgi amaçlı ve olgusal olabilir.",
+   "missing_context": [
+    "İstifanın gerekçesi ve fon olayıyla bağlantısına dair resmi bilgi",
+    "Diğer kurumların haber gövdesinde aynı bağlamı verip vermediği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "fon vurgununun ardından boşta kalan SPK Başkanlığı koltuğuna",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Resmi Gazete'de yayımlanan atama kararlarına göre, Sermaye Piyasası Kurulu (SPK) Başkanlığına, Vergi Denetim Kurulu Başkanı Muhsin Atcı atandı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "sol kendi sesiyle 'fon vurgunu' ifadesini kullanıyor; hurriyet aynı atamayı değerlendirici sözcük olmadan veriyor.",
+   "alternative_explanation": "'Vurgun' sözcüğü kamuoyunda bilinen somut bir dolandırıcılık olayının yerleşik adı olabilir; bu durumda olgusal bir gönderme sayılabilir.",
+   "missing_context": [
+    "Sözü edilen fon olayına dair resmi soruşturma veya mahkeme bulguları",
+    "Olayın kamuoyunda yaygın adı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan SPK Başkanlığına Muhsin Atcı'yı atadı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "SPK Başkanlığına Vergi Denetim Kurulu Başkanı Muhsin Atcı atandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yeni SPK Başkanı Muhsin Atcı kim, nereli? Eğitimi, eşi, çocukları, kariyeri ve önceki görevleri",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "evrensel başlıkta atayanı, sondakika atananın önceki görevini, milligazete ise kişisel geçmişi öne çıkarıyor.",
+   "alternative_explanation": "Bu farklar değer yüklü boyutlardan (kazanan/kaybeden, maliyet/fayda) çok bilgi türü ve haber formatı (biyografi haberi) farkı olabilir.",
+   "missing_context": [
+    "Kurumların atama haberlerinde genel başlık kalıpları",
+    "Farkın okur algısına etkisine dair veri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SPK Başkanılığı'na Muhsin Atcı getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye Piyasası Kurulu (SPK) Başkanı Muhsin Atcı oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar 'atandı', 'getirildi', 'oldu' fiillerini kullanıyor; bunlar aynı eylemi anlatan, çağrışım farkı taşımayan eş anlamlılar.",
+   "alternative_explanation": "Fiil farkı yalnızca üslup veya başlık uzunluğu tercihidir.",
+   "missing_context": [
+    "Herhangi bir kurumun çağrışım yüklü bir fiil kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum konuyu iki seçenekli bir ikileme indirmiyor; haberler bir atamayı aktarıyor.",
+   "alternative_explanation": "Atama haberi doğası gereği bir seçenek tartışması içermiyor.",
+   "missing_context": [
+    "Atamaya alternatif adaylar veya seçeneklerle ilgili bir tartışma"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Geçtiğimiz günlerde görevinden ayrılan Mahmut Sütcü'nün yerine",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlam bir önceki başkanın ayrıldığını gösteriyor, ancak bunun tekrar eden yapısal bir sorun olduğu ortaya konmuyor; haberler zaten tek bir atamayı aktarıyor.",
+   "alternative_explanation": "Bir kurum başkanının atanması tekil, kurumsal bir olaydır; bir kişiyle yapısal bir sorunun anlatılması söz konusu değil.",
+   "missing_context": [
+    "SPK'da yönetim değişikliklerinin sıklığına dair veri"
+   ]
+  }
+ ]
+}

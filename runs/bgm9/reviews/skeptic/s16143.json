@@ -1,0 +1,242 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli OSB'de korkutan patlama",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde fabrikada korkutan patlama",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama: 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "takvim ve tgrt kendi başlıklarında olgunun ötesinde duygusal bir değerlendirme taşıyan 'korkutan' sıfatını kullanıyor; evrensel aynı olguyu bu sözcük olmadan veriyor.",
+   "alternative_explanation": "'Korkutan' sözcüğü bölgedeki insanların gerçek tepkisini özetliyor olabilir; çevredeki hasar ve yangın bu nitelemeyi kısmen karşılayabilir.",
+   "missing_context": [
+    "Olay yerindeki tanıkların veya yetkililerin tepkileri",
+    "Kurumların bu sıfatı benzer olaylarda ne sıklıkla kullandığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Olayda 7 kişi yaralanırken fabrika ve çevredeki araçlarda hasar oluştu.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasındaki patlamada 7 işçi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "trthaber yaralıları '7 kişi', aa ise '7 işçi' olarak adlandırıyor; aynı olgu için farklı sözcük kullanılıyor.",
+   "alternative_explanation": "'Kişi' ile 'işçi' arasındaki fark çağrışımdan çok ayrıntı düzeyiyle ilgili olabilir; iki sözcük de tanımlayıcıdır.",
+   "missing_context": [
+    "Sözcük farkının iş güvenliği çerçevesini bilinçli olarak öne çıkarıp çıkarmadığı",
+    "Kurumların iş kazası haberlerinde genel sözcük tercihi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'de mama fabrikasında şiddetli patlama: 7 işçi hastaneye kaldırıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama meydana geldi: Yaralılar var! Fabrikanın çevresi böyle görüntülendi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ahaber başlıkta yaralıların hastaneye kaldırılmasını, sabah ise fabrika çevresinin görüntülerini öne çıkarıyor; aynı olgu farklı ayrıntılarla sunuluyor.",
+   "alternative_explanation": "Farklılık büyük ölçüde yayın saatine ve eldeki bilginin güncelliğine (ilk haberlerde yaralı sayısının bilinmemesi) bağlı olabilir; maliyet/fayda gibi değer yüklü boyut farkı değil.",
+   "missing_context": [
+    "Başlıkların hangi bilgi güncellemesine dayandığı",
+    "Görsel malzemenin varlığının başlık seçimine etkisi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "henüz belirlenemeyen nedenle meydana gelen patlamada yedi işçi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlam veya diğer kurumlar olayın tekrar eden ya da yapısal bir sorunun parçası olduğunu göstermiyor; patlamanın nedeni henüz belirlenmemiş.",
+   "alternative_explanation": "Bu, yeni gerçekleşmiş bir olayın ilk haberidir; geniş örüntü henüz bilinmiyor veya ilgili değil.",
+   "missing_context": [
+    "Bölgedeki ya da sektördeki önceki iş kazalarına ilişkin veriler",
+    "Patlamanın nedenine dair resmi bulgular"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde fabrikada korkutan patlama: 7 işçi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Patlamada 7 işçi yaralandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Korkutan' tehdit çağrışımlı bir sözcük, ancak metin ölçeği (7 yaralı, söndürülen yangın) veriyor ve bu sözcük felaket dili düzeyine çıkmıyor.",
+   "alternative_explanation": "Yedi işçinin yaralandığı bir patlama için 'korkutan' nitelemesi olayın ölçeğiyle orantısız görünmüyor.",
+   "missing_context": [
+    "Yaralıların durumunun ağırlığı",
+    "Çevreye yönelik süren bir risk olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nde mama fabrikasında patlama: Yedi işçi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberin konusu belirli bir patlama; hiçbir kurum başlığında veya girişinde olayı iş kazaları eğilimi ya da kurumsal bir süreç içine yerleştirmiyor.",
+   "alternative_explanation": "Olay sabah saatlerinde yeni gerçekleştiği için kurumlar yalnızca temel olguları aktarıyor.",
+   "missing_context": [
+    "Sektördeki iş güvenliği istatistikleri",
+    "OSB'deki denetim süreçlerine dair bilgi"
+   ]
+  }
+ ]
+}

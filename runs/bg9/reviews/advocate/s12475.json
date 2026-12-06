@@ -1,0 +1,201 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 22:32] Fon vurguncusuna yurt dışında kıskıvrak yakalama! Serdar Altınbaş Çekya'da enselendi!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[cumhuriyet · 22:38] Fon soruşturmasında aranıyordu... Serdar Altınbaş Çekya’da yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı yakalama olgusu Akit'te \"vurguncu\" ve \"enselendi\" sözcükleriyle, Cumhuriyet'te nötr bir dille veriliyor; olgu aynı, sunum farklı.",
+   "alternative_explanation": "Kurumların yerleşik üslup farkları sunum farkını açıklayabilir.",
+   "missing_context": [
+    "Sunum farkının okur yargısını değiştirdiğine dair veri yok."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı, aranan Serdar Altınbaş'ın Çekya'da yakalandığını bildirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakanlık duyurdu! Fon soruşturmasında önemli gelişme",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberlerin büyük kısmı bilgiyi İçişleri Bakanlığı açıklamasına dayandırıyor ve Hürriyet başlıkta \"Bakanlık duyurdu!\" vurgusu yapıyor; ancak bu otoritenin karşıt bir kanıtı bastırdığı gösterilmiyor.",
+   "alternative_explanation": "Yakalama bilgisinin tek resmî kaynağı Bakanlık olduğundan atıf doğrulama gereğidir.",
+   "missing_context": [
+    "Altınbaş tarafının ya da Çek makamlarının açıklaması metinde yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 22:32] Fon vurguncusuna yurt dışında kıskıvrak yakalama! Serdar Altınbaş Çekya'da enselendi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 22:19] Nokta operasyon!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar \"kıskıvrak\", \"Nokta operasyon!\" gibi çarpıcı ifadeleri öne çıkarıyor; bunların bir yargıyı haksız biçimde etkilediğine dair açık bağ yok.",
+   "alternative_explanation": "Çarpıcı başlık dili tıklanma odaklı olağan yayın pratiği olabilir.",
+   "missing_context": [
+    "Karşılaştırmalı okur ya da editör davranışı verisi yok."
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz bir olay aktarılıyor; olumlu kanıta göre orantısız ağırlık verildiğini gösteren karşılaştırma yok.",
+   "alternative_explanation": "Yakalama haberi doğası gereği suçlama içeriği taşıyor.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu kanıtın nasıl işlendiğine dair veri yok."
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde açıkça belirtilen bir duygunun bir risk ya da karar tahminine bağlandığı gözlenmiyor.",
+   "alternative_explanation": "Kurumlar olayı standart haber diliyle, rutin yayın tercihleriyle vermiş olabilir.",
+   "missing_context": [
+    "Editoryal karar süreçlerine ve gerekçelere dair belge yok."
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir alandaki olumlu izlenimin başka bir alandaki yargıya bağlandığı gözlenmiyor.",
+   "alternative_explanation": "Kurumlar olayı standart haber diliyle, rutin yayın tercihleriyle vermiş olabilir.",
+   "missing_context": [
+    "Editoryal karar süreçlerine ve gerekçelere dair belge yok."
+   ]
+  }
+ ]
+}

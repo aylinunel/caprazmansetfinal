@@ -1,0 +1,283 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 10:48] Eski bakan Fatma Betül Sayan Kaya",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fatma Betül Sayan Kaya, eşi ve İbrahim Ömer Gönül... FONCULAR ifadeye çağrıldı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 11:05] Fon vurgunu: Görevden alınan AKP'li Fatma Betül Sayan Kaya",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiler aa'da 'Eski bakan' olarak, mynet'te kendi sesiyle 'FONCULAR' olarak, t24'te 'Görevden alınan AKP'li' olarak anılıyor; 'FONCULAR' etiketi tanımlamanın ötesinde bir değerlendirme taşıyor.",
+   "alternative_explanation": "Henüz şüpheli olan kişiler için kullanılan etiketler kurumların genel üslup farkını yansıtabilir; 'eski bakan' ile 'AKP'li' görece tanımlayıcı unvanlardır.",
+   "missing_context": [
+    "Soruşturmanın hukuki aşaması ve iddianame olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Foncular için hesap vakti!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[cumhuriyet · 17:34] 'Fon' vurgununda yeni gelişme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[haberturk · 17:35] Fatma Betül Sayan Kaya, İlyas Kaya ve İbrahim Ömer Gönül ifadeye çağrıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "mynet 'hesap vakti', cumhuriyet 'vurgun' gibi değerlendirici sözcükleri kendi sesiyle kullanıyor; haberturk aynı olguyu bu sözcükler olmadan aynı bilgilerle veriyor.",
+   "alternative_explanation": "'Fon vurgunu' bazı kurumlarda soruşturmanın yerleşik adı olarak kullanılıyor olabilir.",
+   "missing_context": [
+    "'Vurgun' ifadesinin savcılık belgelerinde geçip geçmediği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[evrensel · 17:39] Fon vurgunu soruşturması",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ntv · 18:51] Fon soruşturması.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dwturkce · 08:31] Fon krizi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma evrensel'de 'Fon vurgunu soruşturması', ntv'de 'Fon soruşturması', dwturkce'de 'Fon krizi' olarak adlandırılıyor; 'vurgun' bir suç yargısı çağrıştırırken 'soruşturma' nötr bir süreç adıdır.",
+   "alternative_explanation": "Farklı adlandırmalar kurumların soruşturmaya verdiği yerleşik isimden kaynaklanabilir.",
+   "missing_context": [
+    "Soruşturmanın resmî adı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 10:48] Eski bakan Fatma Betül Sayan Kaya fon soruşturması kapsamında tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[haber7 · 02:14] Fatma Betül Sayan Kaya tutuklandı! 2 isim şartlı serbest bırakıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[agos · 09:50] AKP'li eski bakan Fatma Betül Sayan Kaya tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Tutuklama olgusunu veren başlıklar farklı boyutları öne çıkarıyor: aa soruşturma çerçevesini, haber7 diğer iki ismin serbest bırakılmasını, agos kişinin parti bağlantısını.",
+   "alternative_explanation": "Farklı vurgular kurumların farklı saatlerde ulaştığı bilgi miktarından kaynaklanabilir.",
+   "missing_context": [
+    "Haberlerin yayımlandığı sırada mevcut olan bilgiler"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "şüpheli sıfatıyla ifadeye çağrıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "FONCULAR ifadeye çağrıldı! — Foncular için hesap vakti!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor ve kişiler 'şüpheli' sıfatı taşıyor; mynet başlığı adı geçen kişileri 'FONCULAR' olarak niteleyip 'hesap vakti' diyerek, iddia ya da savcılığa göre gibi bir atıf işareti olmadan sorumluluk yüklüyor.",
+   "alternative_explanation": "'Foncular' kamuoyunda soruşturmanın yaygın kısaltması olarak kullanılıyor olabilir.",
+   "missing_context": [
+    "Soruşturmanın sonucu ve iddianame durumu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "\"Fon soruşturması\" kapsamında 30 Eylül'de ifade veren eski SPK Başkanı İbrahim Ömer Gönül ile 7 Ekim'de ifade veren",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2016-2018 yılları arasında Aile ve Sosyal Politikalar Bakanı olan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "kisadalga ifadeye çağrılmayı önceki ifade tarihleriyle bir süreç içine yerleştiriyor; agos kişinin bakanlık dönemini anarak olayı kurumsal bir bağlama oturtuyor.",
+   "alternative_explanation": "Önceki ifadelerin anılması okura süreç hakkında bilgi vermeye yönelik standart arka plan olabilir.",
+   "missing_context": [
+    "Soruşturmanın genel kapsamı ve diğer şüpheliler"
+   ]
+  }
+ ]
+}

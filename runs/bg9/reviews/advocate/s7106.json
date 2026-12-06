@@ -1,0 +1,210 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aa · 10:48] Eski bakan Fatma Betül Sayan Kaya fon soruşturması kapsamında tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[dwturkce · 08:31] Fon krizi: Fatma Betül Sayan Kaya tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Görevden alınan AKP'li Fatma Betül Sayan Kaya hakkında tutuklama talebi!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı tutuklama olgusu 'fon soruşturması', 'Fon krizi' ve 'Fon vurgunu' gibi farklı çerçevelerle sunuluyor; ancak metin bir okurun ya da karar vericinin tercihini bu sunum farkına açıkça bağlamıyor.",
+   "alternative_explanation": "Farklı adlandırmalar kurumların yerleşik üslubunu ya da olayın farklı yönlerini öne çıkarma tercihini yansıtabilir; bir karar hatası gösterilmiyor.",
+   "missing_context": [
+    "Sunum farkına bağlı değişen bir okur yargısını gösteren veri",
+    "Kurumların benzer soruşturmalardaki adlandırma alışkanlıkları"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin kurumların başlık ve özetlerinden oluşuyor; hiçbir satırda belirtilen bir duygu açıkça bir risk ya da fayda tahminine veya bir karara gerekçe olarak bağlanmıyor.",
+   "alternative_explanation": "Duygu yüklü sözcükler haber üslubunun parçası olabilir; aktarılan karar ve tahminler olgulara dayanıyor olabilir.",
+   "missing_context": [
+    "Bir karar vericinin duygusunu tahmin ya da karar gerekçesi yaptığını gösteren açık ifade",
+    "Olgular sabitken duyguyla değişen tahmini gösteren karşılaştırmalı kayıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "FONCULAR ifadeye çağrıldı! — Foncular için hesap vakti!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "mynet başlığı büyük harf ve ünlemle çarpıcı bir etiketi öne çıkarıyor ve bunu 'hesap vakti' yargısına bağlıyor; ancak bu çarpıcılığın ilgili karşı kanıtı göz ardı ettirdiği açıkça gösterilmiyor.",
+   "alternative_explanation": "Büyük harf ve ünlem kullanımı tıklama odaklı başlık biçimi olabilir; biçim tek başına akıl yürütme hatası değildir.",
+   "missing_context": [
+    "Soruşturmanın hukuki aşamasına dair bilgilerin aynı haberde nasıl ağırlıklandırıldığı",
+    "Okur tepkisine dair karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz sözcükler bulunsa da metin, olumsuz kanıta eşdeğer olumlu kanıttan daha fazla ağırlık verildiğini açıkça belgelemiyor ve bunun bir karara etkisini göstermiyor.",
+   "alternative_explanation": "Olumsuz bir gelişmeyi haberleştirmek, olayın kendisinin olumsuz olmasından kaynaklanabilir; orantılı bir habercilik tercihi olabilir.",
+   "missing_context": [
+    "Aynı kurumun eşdeğer olumlu gelişmeleri nasıl verdiğine dair karşılaştırma",
+    "Olumsuz bilginin bir karara orantısız etkisini gösteren kayıt"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Görevden alınan AKP'li Fatma Betül Sayan Kaya",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı'nın titizlikle yürüttüğü ve tüm Türkiye'nin yakından takip ettiği",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar kişiyi parti üyeliğiyle ('AKP'li') tanımlarken bir kurum soruşturmayı övücü ifadelerle aktarıyor; ancak metin bir değerlendirme farkının grup üyeliğine bağlandığını ve bunun haksız olduğunu açıkça göstermiyor.",
+   "alternative_explanation": "Parti bağlantısının anılması kişinin kamusal geçmişini tanıtan haber değeri taşıyan bilgi olabilir.",
+   "missing_context": [
+    "Aynı kurumların farklı partilerden kişilere ilişkin benzer soruşturmaları nasıl verdiği",
+    "Grup üyeliğinin değerlendirmeyi değiştirdiğini gösteren açık gerekçe"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir etkinliğe ödül öncesi gönüllü katılım, beklenen bir dış ödül ya da ödül kaldırıldıktan sonra katılımda ölçülen düşüş yer almıyor.",
+   "alternative_explanation": "Haber bir dış ödül ile içsel motivasyon ilişkisini konu edinmiyor; kartın koşulları bu olay türüne uymuyor.",
+   "missing_context": [
+    "Ödül öncesi gönüllü katılım düzeyi",
+    "Beklenen ödülün etkinliğe bağlandığını gösteren kayıt",
+    "Ödül kaldırıldıktan sonraki katılım ölçümü"
+   ]
+  }
+ ]
+}

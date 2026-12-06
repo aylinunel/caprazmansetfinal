@@ -1,0 +1,271 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ekrem İmamoğlu'na hapis, Cemil Tugay'a beraat",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[onedio · 17:40] Ekrem İmamoğlu Hakkında Siyasi Yasak Kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[evrensel · 17:51] CHP'nin kurultay davasında karar: Ekrem İmamoğlu dahil 9 kişiye 2 yıl 1'er ay hapis cezası",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kararı veren kurumlar başlıkta farklı boyutları öne çıkarıyor: karar beraati, onedio siyasi yasağı, evrensel hapis cezasının sayısını ve süresini.",
+   "alternative_explanation": "Başlık uzunluğu sınırlı olduğundan kurumlar kararın farklı unsurlarını seçmek zorunda kalıyor olabilir; bu, belirli bir yöne işaret etmeyebilir.",
+   "missing_context": [
+    "Haberlerin tam metinlerinde diğer unsurlara yer verilip verilmediği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[aksam · 07:21] CHP'ye çökme davasında İmamoğlu'na siyasi yasak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şaibeli kurultay davasında karar çıktı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[trthaber · 18:35] CHP'nin kurultay davasında karar çıktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı dava aksam'da 'çökme davası', star'da 'şaibeli kurultay davası', trthaber'de yalnızca 'kurultay davası' olarak adlandırılıyor; sözcükler çağrışım bakımından farklı.",
+   "alternative_explanation": "'Şaibeli' nitelemesi karardan sonra mahkûmiyete dayanan bir özet olarak görülebilir; yine de bu kurumların kendi sesindedir ve diğerleri aynı olguyu nötr sözcükle veriyor.",
+   "missing_context": [
+    "Bu adlandırmaların bir kaynağa atfedilip atfedilmediği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ahaber · 10:33] CHP'nin şaibeli kurultay davasında karar günü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CHP'ye çökme davasında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[ntv · 09:47] CHP kurultay davasında karar bekleniyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "ahaber karar açıklanmadan önce kendi sesinde 'şaibeli', aksam 'çökme' gibi değerlendirici sözcükler kullanıyor; ntv aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Mahkûmiyet kararı sonrasında 'şaibeli' ifadesi kararla örtüşen bir özet sayılabilir; ancak ahaber'in kullanımı karardan önce.",
+   "missing_context": [
+    "'Çökme' ifadesinin bir iddianame ya da siyasetçi söyleminden alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "aralarında tutuklu İBB Başkanı Ekrem İmamoğlu’nun da bulunduğu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Büyükşehir Belediyesi'nin (İBB) görevden uzaklaştırılarak tutuklanan eski başkanı Ekrem İmamoğlu'na",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Büyükşehir Belediye Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu’nun",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İmamoğlu bir kurumda 'tutuklu İBB Başkanı', diğerlerinde 'görevden uzaklaştırılan' ya da 'eski başkan' olarak anılıyor; ancak bu unvanların tanımlamanın ötesinde bir meşruiyet yargısı taşıyıp taşımadığı açık değil.",
+   "alternative_explanation": "Her iki ifade de olgusal olarak savunulabilir: İmamoğlu seçilmiş başkandır ve görevden uzaklaştırılmıştır. Fark değerlendirme değil, hangi olgunun seçildiğiyle ilgili olabilir.",
+   "missing_context": [
+    "İmamoğlu'nun hukuki statüsünün (görevden uzaklaştırma ve başkanlık) haberin tarihindeki durumu"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP kurultay davasında karar açıklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mahkeme, İmamoğlu hakkında 2 yıl 1'er ay hapisle cezalandırılmasına karar verdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sorumluluk metinde adı geçen bir mahkeme kararıyla belirlenmiş; başlıklar cezayı mahkemeye bağlıyor ve kurumun kendi dilbilgisiyle bir faile suç yüklemiyor.",
+   "alternative_explanation": "Karar ilk derece mahkemesinindir ve kesinleşmemiş olabilir; ancak başlıklar kararı mahkemeye atfettiği için kart koşulları yine de karşılanmıyor.",
+   "missing_context": [
+    "Kararın kesinleşip kesinleşmediği"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Özgür Özel'in genel başkan seçildiği 4-5 Kasım 2023'te yapılan CHP'nin 38. Olağan Kurultayı'nda",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir mahkeme kararı olarak tanımlanabiliyor; agos kurultayın tarihini veriyor, ancak hiçbir kurum olayı bir eğilim, dizi ya da kurumsal süreç içinde konumlandırmıyor.",
+   "alternative_explanation": "Tarih ve kurultay bilgisi olayı tanımlamak için verilen arka plandır, bir eğilim çerçevesi değildir.",
+   "missing_context": [
+    "İmamoğlu hakkındaki diğer davalar ya da benzer davalar dizisi hakkında bilgi"
+   ]
+  }
+ ]
+}

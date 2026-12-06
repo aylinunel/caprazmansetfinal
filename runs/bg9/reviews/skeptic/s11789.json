@@ -1,0 +1,213 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[t24 · 13:09] CHP kurultay davasında Ekrem İmamoğlu, Rıza Akpolat ve Özgür Çelik dahil 9 kişiye hapis cezası ve siyasi yasak, Cemil Tugay'a beraat",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 17:57] CHP kurultay davasında karar açıklandı! Ekrem İmamoğlu'na siyasi yasak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı karar bazı kurumlarda beraatlerle birlikte, bazılarında yalnızca İmamoğlu'na verilen siyasi yasak üzerinden sunuluyor; fakat bir tercihin ya da yargının bu sunum farkına açıkça bağlandığı bir akıl yürütme yok.",
+   "alternative_explanation": "İmamoğlu'nun öne çıkması kamuoyunda en çok tanınan sanık olmasından kaynaklanan olağan bir haber değeri tercihi olabilir.",
+   "missing_context": [
+    "Okur ya da karar verici tepkisinin sunuma göre değiştiğini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ekrem İmamoğlu'na siyasi yasak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Siyasi yasak başlıklarda öne çıkıyor; ancak bu belirginliğin bir yargıyı haksız biçimde belirlediği ya da ilgili karşı kanıtın göz ardı edildiği açıkça gösterilmiyor.",
+   "alternative_explanation": "Siyasi yasak, kararın en sonuçlu ve habere değer unsuru olduğu için öne çıkarılmış olabilir.",
+   "missing_context": [
+    "Belirgin ayrıntının bir yargıda orantısız ağırlık aldığını gösteren kanıt"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mahkeme, İmamoğlu hakkında 2 yıl 1'er ay hapisle cezalandırılmasına karar verdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mahkeme yetkili bir otorite olarak anılıyor; ancak metin, mahkemenin statüsünün bir iddiayı ilgili gerekçelerin yerine geçerek belirlediğini ya da karşı kanıtı bastırdığını göstermiyor.",
+   "alternative_explanation": "Bir mahkeme kararını aktarmak haberciliğin olağan işidir; otoriteye atıf yapmak otorite yanlılığı değildir.",
+   "missing_context": [
+    "Statünün tek gerekçe olarak kullanıldığını gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP'nin şaibeli kurultay davasında karar günü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin siyasi aktörleri anıyor ama grup üyeliğine dayalı farklı bir değerlendirme standardını açıkça kurmuyor.",
+   "alternative_explanation": "Kurumların farklı sıfatlar kullanması editoryal üsluptan kaynaklanabilir; bu kart bir karar vericinin grup kayırmacılığını gerektirir.",
+   "missing_context": [
+    "Karşılaştırılabilir vakalara farklı standart uygulandığını gösteren kanıt"
+   ]
+  },
+  {
+   "card_id": "outcome-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kararın bugün çıkması bekleniyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde sonucu bilinen bir kararın kalitesinin sonuca bakılarak yeniden değerlendirildiği bir ifade yok; haberler yalnızca mahkeme kararını aktarıyor.",
+   "alternative_explanation": "Haberler bir sonucu raporluyor; geçmiş bir kararın niteliğine dair geriye dönük bir yargı içermiyor.",
+   "missing_context": [
+    "Sonuca bakılarak bir kararın niteliğine ilişkin değişen bir değerlendirme"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ahaber · 10:33] CHP'nin şaibeli kurultay davasında karar günü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ahaber karar öncesinde 'şaibeli' sıfatını kullanıyor; ancak metin açıkça bir ön inanç belirtip kanıtı asimetrik işlediğini göstermiyor.",
+   "alternative_explanation": "Sıfat, iddianamedeki suçlamayı özetleyen bir üslup tercihi olabilir.",
+   "missing_context": [
+    "Açıkça belirtilmiş bir ön inanç ve karşı kanıtın gerekçesiz reddi"
+   ]
+  }
+ ]
+}

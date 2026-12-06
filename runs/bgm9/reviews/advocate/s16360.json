@@ -1,0 +1,292 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[haberturk · 17:00] AK Parti, İzleme Komisyonu üyelerini belirledi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[haberler · 16:49] AK Parti'nin İzleme Komisyonu için belirlediği üyeler TBMM Başkanlığı'na bildirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "kamuoyunda “Terörsüz Türkiye” olarak bilinen süreç",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye hedefi kapsamında kurulacak İzleme Komisyonu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı süreci cumhuriyet kendi sesiyle 'kamuoyunda “Terörsüz Türkiye” olarak bilinen süreç' diye mesafeli anarken haber7 'Terörsüz Türkiye hedefi' ifadesini doğrudan kullanıyor; birgun, karar, sol gibi kurumlar yalnızca 'süreç' diyor. Bu sözcükler sürecin adlandırılmasında farklı çağrışım taşıyor.",
+   "alternative_explanation": "'Terörsüz Türkiye' resmi adlandırma olarak kullanılmış olabilir; 'süreç' ise kısalık için tercih edilmiş olabilir.",
+   "missing_context": [
+    "Kurumların bu süreç için yerleşik adlandırma tercihleri",
+    "Resmi belgelerdeki ad"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kadın Meclisi Sözcüsü Halide Türkoğlu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Diyarbakır Milletvekilleri Halide Türkoğlu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Halide Türkoğlu bazı kurumlarda 'Kadın Meclisi Sözcüsü', evrensel'de 'Diyarbakır Milletvekili' olarak anılıyor; unvan farkı var ama ikisi de meşruiyet yargısı taşımayan tanımlayıcı unvanlar.",
+   "alternative_explanation": "Unvan farkı bilgi kaynağındaki farklılıktan veya hatadan kaynaklanabilir.",
+   "missing_context": [
+    "Türkoğlu'nun güncel resmi unvanı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[turkiyegz · 17:23] İzleme Komisyonu üyeleri belli oldu! YENİ Parti ve İyi Parti üye vermedi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[star · 17:13] AK Parti'nin İzleme Komisyonu üyeleri belli oldu! 9 milletvekili görevlendirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[bianet · 13:07] DEM Parti, İzleme Komisyonu üyelerini açıkladı: Halide Türkoğlu ve Cengiz Çandar",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sabah · 19:13] Terörsüz Türkiye sürecinde kritik gelişme",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu (İzleme Komisyonu üyelerinin belirlenmesi) için turkiyegz ve diken üye vermeyen partileri, star AK Parti'nin 9 milletvekilini, bianet DEM Parti'nin isimlerini, sabah sürecin 'kritik gelişme' niteliğini başlığa taşıyor.",
+   "alternative_explanation": "Kurumlar farklı saatlerde farklı duyuruları (DEM Parti duyurusu, AK Parti listesi, sürenin dolması) haberleştirmiş olabilir.",
+   "missing_context": [
+    "Her kurumun haberinin tam metni",
+    "Duyuruların saatleri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sabah · 19:13] Terörsüz Türkiye sürecinde kritik gelişme",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ahaber · 18:14] Terörsüz Türkiye sürecinde yeni adım!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 12:36] DEM Parti'nin İzleme Komisyonu üyeleri belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "sabah 'kritik gelişme', ahaber 'yeni adım!' ifadelerini kendi sesiyle kullanıyor; diğer kurumlar aynı olguyu 'belli oldu' diye nötr veriyor. Ancak 'kritik' ve 'yeni adım' güçlü değerlendirme sözcükleri sayılmayabilir.",
+   "alternative_explanation": "'Kritik gelişme' ve 'yeni adım' sık kullanılan haber kalıplarıdır, olayı olgu ötesinde değerlendirmeyebilir.",
+   "missing_context": [
+    "Kurumların bu kalıpları ne sıklıkla kullandığı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sabah · 19:13] Terörsüz Türkiye sürecinde kritik gelişme",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "AK Parti, Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair Kanun kapsamında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[t24 · 12:36] DEM Parti'nin İzleme Komisyonu üyeleri belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "sabah başlıkta 'Terörsüz Türkiye sürecinde kritik gelişme' vurgusu ile ledede kanunun uzun resmi adını birlikte kullanıyor; ikisi süreci olumlu bir yöne taşıyor olabilir, ancak iki ayrı sunum tercihinin aynı yönü gösterdiği net değil.",
+   "alternative_explanation": "Resmi kanun adının aktarılması bilgi amaçlı olabilir.",
+   "missing_context": [
+    "sabah'ın tam haber metni"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde yeni aşama AK Parti’nin, İzleme Komisyonu üyeleri netleşti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde yeni bir aşamaya geçiliyor.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "akit ve cnnturk, üyelerin belirlenmesini 'Terörsüz Türkiye sürecinde yeni aşama' olarak sunarak olayı daha geniş bir siyasi sürecin bir basamağı olarak yerleştiriyor.",
+   "alternative_explanation": "Komisyon zaten bu süreç kapsamında kurulduğu için bağlamın verilmesi doğal bir bilgilendirmedir.",
+   "missing_context": [
+    "Sürecin önceki aşamaları hakkında bilgi"
+   ]
+  }
+ ]
+}

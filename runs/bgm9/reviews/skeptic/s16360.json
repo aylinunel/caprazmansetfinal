@@ -1,0 +1,257 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "DEM Parti, ‘İzleme Komisyonu’ üyelerini açıkladı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "DEM Parti’nin izleme komisyonu üyeleri belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "kamuoyunda “Terörsüz Türkiye” olarak bilinen süreç",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye hedefi kapsamında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar süreci yalnızca \"süreç\" ya da \"kamuoyunda ... olarak bilinen\" diye mesafeli anarken, diğerleri \"Terörsüz Türkiye hedefi\" ifadesini kendi sesleriyle kullanıyor.",
+   "alternative_explanation": "\"Terörsüz Türkiye\" resmi olarak dolaşımdaki ad olabilir; \"süreç\" ise kısaltma. Çağrışım farkının okura ulaşıp ulaşmadığı yalnızca başlık-spottan kesinleşmiyor.",
+   "missing_context": [
+    "Sürecin resmi adı ve kurumların stil kılavuzları",
+    "Okurların iki ifadeye yüklediği anlam farkı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Halide Türkoğlu ve Cengiz Çandar",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kadın Meclisi Sözcüsü Halide Türkoğlu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Diyarbakır Milletvekilleri Halide Türkoğlu ve Cengiz Çandar",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi bir kurumda \"Kadın Meclisi Sözcüsü\", diğerinde \"Diyarbakır Milletvekili\" olarak tanımlanıyor; ancak iki unvan da tanımlayıcı.",
+   "alternative_explanation": "Fark meşruiyet yargısı değil, bilgi farkı veya hata olabilir; iki unvan da nötr tanımlayıcılar.",
+   "missing_context": [
+    "Halide Türkoğlu’nun gerçek unvanı",
+    "Etiketin değerlendirme içerip içermediğini gösteren ek ifade"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzleme Komisyonu üyeleri belli oldu! YENİ Parti ve İyi Parti üye vermedi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "AK Parti'nin İzleme Komisyonu üyeleri belli oldu! 9 milletvekili görevlendirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar komisyonun farklı yönlerini (üye vermeyen partiler, AK Parti listesi, DEM listesi) başlıklıyor.",
+   "alternative_explanation": "Farklı vurgu, farklı partilerin farklı saatlerde bildirdiği farklı olgulardan kaynaklanıyor; kartın istisnasına (farklı olgu/an) giriyor.",
+   "missing_context": [
+    "Tüm partilerin bildirimlerinin aynı anda yapılıp yapılmadığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde kritik gelişme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde yeni adım!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "AK Parti'nin İzleme Komisyonu üyeleri belli oldu — AK Parti, Terörsüz",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "\"Kritik gelişme\" ve ünlemli \"yeni adım!\" ifadeleri, aynı olguyu sade aktaran başlıklara göre değerlendirici bir yoğunluk katıyor.",
+   "alternative_explanation": "\"Kritik\" ve \"yeni adım\" süreç haberlerinde rutin, hafif yoğunlaştırıcılar; olumlu/olumsuz yargıdan çok aciliyet bildiriyor olabilir.",
+   "missing_context": [
+    "Bu ifadelerin kurumların genel başlık üslubunda ne sıklıkla kullanıldığı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde yeni adım! AK Parti'nin İzleme Komisyonu üyeleri belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Tek kurum içinde aynı yöne işaret eden en az iki ayrı sunum tercihi açıkça tanımlanamıyor; ünlem tek başına bir tercih.",
+   "alternative_explanation": "Başlıklar büyük ölçüde aynı olguyu aktarıyor; tek bir yoğunlaştırıcı genel eğilim oluşturmaz.",
+   "missing_context": [
+    "Haber metninin tamamı",
+    "Seçilmiş figür veya etiketle birlikte kullanım"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AK Parti izleme Komisyonu üyeleri belli oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde yeni aşama",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit gibi kurumlar üye bildirimini \"Terörsüz Türkiye sürecinde yeni aşama\" diyerek daha geniş bir siyasi sürecin parçası olarak konumluyor.",
+   "alternative_explanation": "Bu bağlam, komisyonun yasal dayanağı nedeniyle neredeyse tüm kurumlarda bulunuyor; bir kusur değil, bağlamsal tercih.",
+   "missing_context": [
+    "Sürecin hangi çerçevede tanımlandığına dair alternatif bağlamlar"
+   ]
+  }
+ ]
+}
