@@ -1,0 +1,227 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesi'ne rüşvet operasyonu! 10 şüpheli gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesi’ne kentsel dönüşüm operasyonu: 10 gözaltı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aksam aynı operasyonu \"rüşvet operasyonu\" diye adlandırırken t24 \"kentsel dönüşüm operasyonu\" diyor; ilk sözcük suçlama çağrışımı taşıyor, ikincisi konuyu adlandırıyor.",
+   "alternative_explanation": "Aksam soruşturmadaki rüşvet suçlamasını özetliyor olabilir; fark kısaltma tercihi olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesi'ne kentsel dönüşüm operasyonu: Usulsüzlük yaparak maddi menfaat sağladılar",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesi yetkililerinin, kentsel dönüşüm kapsamında riskli binalara ilişkin hazırlanan ölçüm raporlarında usulsüzlük yaparak maddi menfaat sağladıkları iddiasıyla başlatılan soruşturmada",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürerken yenisafak başlığı, \"iddia\" gibi bir işaret olmadan eylemi geçmiş zamanlı kesin fiille (\"sağladılar\") yetkililere atfediyor; diğer kaynaklar aynı ifadeyi \"iddiasıyla\" ile veriyor.",
+   "alternative_explanation": "Başlık, savcılık açıklamasının kısaltması olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesine kentsel dönüşüm operasyonu: 10 gözaltı... Riskli binalarda metrekare oyunu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesi’ne kentsel dönüşüm operasyonu: 10 gözaltı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı operasyonda takvim yöntemi (\"metrekare oyunu\"), t24 ise yalnızca gözaltı sayısını öne çıkarıyor.",
+   "alternative_explanation": "Başlık uzunluğu farkı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Riskli binalarda akılalmaz oyun ortaya çıktı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kartal Belediyesi’ne yönelik soruşturmada 10 şüpheli gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Ahaber kendi sesiyle \"akılalmaz oyun\" diyor; dha aynı olguyu değerlendirici sözcük olmadan veriyor.",
+   "alternative_explanation": "İfade okuyucu çekmek için seçilmiş bir üslup olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Usulsüzlük yaparak maddi menfaat sağladılar",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yenisafak başlığı eylemi ve sonucunu \"yaparak\" ile bağlıyor; ancak bu açık bir nedensellik fiili değil ve kanıt türü metinden anlaşılmıyor.",
+   "alternative_explanation": "İfade iddia edilen eylemin aktarımı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve lede içinde daha geniş bir örüntüye gönderme gözlenmiyor, ancak bağlam verisi de bulunmuyor.",
+   "alternative_explanation": "Haber tek bir operasyonu bildiriyor olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  }
+ ]
+}

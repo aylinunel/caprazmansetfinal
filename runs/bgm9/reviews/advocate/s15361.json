@@ -1,0 +1,236 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş taraftarlarına yönelik Batum'da uygulanan polis şiddeti üzerine",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Türk taraftarlara yönelik polis müdahalesinin ardından",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gürcistan polisi, siyah-beyazlı taraftarlara müdahale etmişti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı polis müdahalesi Cumhuriyet'te 'polis şiddeti', Karar'da 'polis müdahalesi', A Haber'de 'müdahale etmişti' olarak adlandırılıyor; sözcüklerin çağrışımı (şiddet ile müdahale) farklı.",
+   "alternative_explanation": "Farklar kaynak olarak kullanılan bakanlık/ajans metinlerinin farklı sözcük seçiminden de gelebilir.",
+   "missing_context": [
+    "Her sözcüğün bakanlık açıklamasından mı yoksa kurumun kendi sesinden mi geldiği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş'ın Batum'da oynadığı UEFA Avrupa Ligi maçında yaşanan vahim olaylara ilişkin Dışişleri Bakanlığına çağrıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş'ın Batum'da oynadığı UEFA Avrupa Ligi maçında yaşanan olaylar nedeniyle Gürcistan'ın Ankara Büyükelçisi Kalandia, Dışişleri Bakanlığı'na çağrıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber7 aynı olayı kendi sesiyle 'vahim olaylar' diye nitelerken Sözcü aynı olguları değerlendirici sözcük olmadan 'olaylar' diye aktarıyor.",
+   "alternative_explanation": "'Vahim' bakanlık açıklamasında geçen bir ifade olabilir; kurum yalnızca aktarmış olabilir.",
+   "missing_context": [
+    "'Vahim olaylar' ifadesinin alıntı/atıf durumu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Filistin bayrağı ve pankartı açtıkları için Gürcistan polisinin saldırısına uğrayan",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Maç öncesi ve sırasında Filistin'e destek pankartı açan Beşiktaşlı taraftarlara",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş'ın Batum'da oynadığı UEFA Avrupa Ligi maçında yaşanan olaylar nedeniyle Gürcistan'ın Ankara Büyükelçisi Kalandia, Dışişleri Bakanlığı'na çağrıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sol ve BirGün ledi olayın nedeni olarak Filistin bayrağı/pankartı boyutunu öne çıkarırken Sözcü gibi kurumlar yalnızca diplomatik çağrıyı ve 'olaylar'ı aktarıyor.",
+   "alternative_explanation": "Farklı kurumların farklı ayrıntı düzeyi kullanması vurgu tercihi olmayabilir.",
+   "missing_context": [
+    "Pankart bilgisinin bakanlık açıklamasında yer alıp almadığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye, olayın soruşturulmasını ve sorumlular hakkında hukuki işlem yapılmasını istedi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Batum'daki polis şiddeti: Gürcistan büyükelçisi Dışişleri'ne çağrıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma ve hukuki işlem talebi sorumluluğun henüz belirlenmediğini gösteriyor; Akşam başlığı 'polis şiddeti' ifadesiyle faili baştan adlandırıyor olabilir.",
+   "alternative_explanation": "'Polis şiddeti' bakanlık söylemi olabilir; başlık dilbilgisi fail atamayı kesin göstermiyor.",
+   "missing_context": [
+    "Atıf işaretinin (iddia, bakanlığa göre) bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın koşullarını karşılayan gözlemlenebilir bir unsur yok; haber büyükelçinin çağrılmasını olgusal olarak aktarıyor.",
+   "alternative_explanation": "Haber, bakanlık açıklamasının olağan aktarımıdır.",
+   "missing_context": [
+    "Başlık ve ledlerin bakanlık açıklamasından alıntı olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı aktör için kurumlar arasında yasallığa dair değerlendirme taşıyan farklı unvan/sıfat kullanımı belirgin değil.",
+   "alternative_explanation": "Farklar yalnızca tanımlayıcı ayrıntı düzeyi olabilir.",
+   "missing_context": [
+    "Aktör etiketlerinin değerlendirme taşıyıp taşımadığı"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tekirdağ Büyükşehir Başkanı Yüceer, delege krizi nedeniyle Yeni Parti'den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yeni Parti’de \"iç hesaplaşma\" patladı! Tekirdağ Büyükşehir Belediye Başkanı Candan Yüceer istifa etti: Hizmet değil, koltuk derdine düştüler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı istifada haberler \"delege krizi\" boyutunu, takvim ise partideki \"iç hesaplaşma\" ve \"koltuk derdi\" boyutunu öne çıkarıyor.",
+   "alternative_explanation": "Başlık farkı kaynak seçimi ya da alıntı tercihi olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti'de istifa depremi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Candan Yüceer Yeni Parti'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Ahaber aynı olguyu \"istifa depremi\" ile, mynet ise yalın \"istifa etti\" ile veriyor; \"deprem\" sözcüğü ek bir çağrışım taşıyor.",
+   "alternative_explanation": "\"Deprem\" haber dilinde yaygın bir mecaz olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek seçenek olarak sunan ifade yok.",
+   "alternative_explanation": "Haber, soruşturma duyurusunun olağan aktarımı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tekirdağ Büyükşehir Başkanı Yüceer, delege krizi nedeniyle Yeni Parti'den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kararına il kongresinde kurultay delegesi yazılmamasını gerekçe gösterdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sondakika \"nedeniyle\" ile nedensel ifade kuruyor; ancak sol, bu gerekçenin Yüceer'in kendi açıklaması olduğunu belirtiyor, yani kanıt yalnızca eşzamanlılık değil.",
+   "alternative_explanation": "Başlık kişinin açıkladığı gerekçeyi özetliyor olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve lede içinde daha geniş bir örüntü ya da yapısal bir bağlam açık değil.",
+   "alternative_explanation": "Haber, soruşturma duyurusunun olağan aktarımı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  }
+ ]
+}

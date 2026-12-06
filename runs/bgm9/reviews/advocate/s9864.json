@@ -1,0 +1,215 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Halk TV'nin firari patronu Cafer Mahiroğlu soruşturmasında yeni gelişme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İş insanı Cafer Mahiroğlu'na yönelik soruşturmada gözaltına alınan 5 şüpheli tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Ahaber aynı aktörü kendi sesiyle \"firari patronu\", aa ise \"iş insanı\" olarak adlandırıyor; \"firari\" kimlik bildirmenin ötesinde olumsuz bir değerlendirme taşıyor.",
+   "alternative_explanation": "\"Firari\" ifadesi aktörün yurt dışında olduğu bilgisine dayanıyor olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "belediye ihaleleri ve milyonluk rüşvet pazarlığı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cafer Mahiroğlu soruşturmasında yeni gelişme: 5 şüpheli tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim kendi sesiyle \"milyonluk rüşvet pazarlığı\" diyor; ensonhaber aynı gelişmeyi bu ifade olmadan veriyor.",
+   "alternative_explanation": "İfade soruşturma iddialarının özeti olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ikinci dalga operasyonunda yakalanan 8 şüphelinin",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "gözaltına alınan 8 şüpheliden 5’i tutuklanırken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olgu için milligazete \"yakalanan\", dha \"gözaltına alınan\" diyor; sözcükler farklı, çağrışım farkı kanıtlı değil.",
+   "alternative_explanation": "Fark üslup farkı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cafer Mahiroğlu soruşturmasında beş tutuklama: Eski İzmir Büyükşehir yöneticisi de aralarında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cafer Mahiroğlu soruşturmasında ikinci dalgada 8 şüpheliden 5'i tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı tutuklama haberinde yenisafak tutuklananlar arasındaki eski belediye yöneticisini, sondakika ise 8 şüpheliden 5'inin tutuklandığı sayıyı öne çıkarıyor.",
+   "alternative_explanation": "Başlık farkı uzunluk ya da kaynak tercihi olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek seçenek olarak sunan ifade yok.",
+   "alternative_explanation": "Haber, soruşturma duyurusunun olağan aktarımı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda açık bir nedensellik ifadesi gözlenmiyor.",
+   "alternative_explanation": "Haber, soruşturma duyurusunun olağan aktarımı olabilir.",
+   "missing_context": [
+    "Başka haber kuruluşlarının aynı olaya ilişkin tam metinleri ve yayın kararlarına dair kayıtlar."
+   ]
+  }
+ ]
+}
