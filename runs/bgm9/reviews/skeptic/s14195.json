@@ -1,0 +1,231 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vergi, harç ve cezaları etkileyecek: 2026 yılı yeniden değerleme oranı yüzde 27,83 oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yeniden değerlenme oranı belli oldu: Vergi, harç ve cezalara ne kadar zam gelecek?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar başlığı etkiyi öne alıyor, ancak olay (oranın belirlenmesi) aynı başlıkta yer alıyor; T24'te olay başlığın ilk parçası.",
+   "alternative_explanation": "Olay başlıkta var olduğundan sonuç, olayın yerine geçmiyor; zam sorusu okuyucuya pratik anlam veriyor.",
+   "missing_context": [
+    "Başlıkların hangi cümlenin ana yüklem olduğu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonlarca vatandaşı ilgilendiren yeniden değerleme oranı belli oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İşte vergi ve harçlara gelecek zam oranı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yeniden değerleme oranı Resmi Gazete'de: Yüzde 27,83",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim ve Vatan vatandaşa yansımayı ve zamları, Ensonhaber ise yayımlanma sürecini ve rakamı öne çıkarıyor.",
+   "alternative_explanation": "Aynı olgunun farklı yanları (rakam, yayın yeri, etki) haber başlığı çeşitliliği olarak açıklanabilir; farklı boyut çerçevelemesi sınırlı.",
+   "missing_context": [
+    "Aynı gün başlıkların tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vergi, harç ve cezalara ne kadar zam gelecek?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Vergi, harç ve cezalara yapılacak artış oranını belirleyen",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yeniden değerleme oranı belirlendi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı düzenleme T24'te 'zam', Türkiye Gazetesi'nde 'artış', diğerlerinde yalnızca 'yeniden değerleme oranı' olarak adlandırılıyor.",
+   "alternative_explanation": "'Zam' gündelik dilde yaygın bir kısaltmadır; fark çağrışımdan çok kısalıktan da gelebilir.",
+   "missing_context": [
+    "Tebliğdeki resmî terim"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın gerektirdiği gözlemlenebilir koşullar kanıtlanmıyor; yalnızca olağan haber dili ve aktarım var.",
+   "alternative_explanation": "Başlık ve girişlerdeki ifadeler olağan haber biçimi, kaynak aktarımı veya gerçekleri doğrudan bildirme olarak açıklanabilir; yanlılık gerektirmez.",
+   "missing_context": [
+    "Yayın kararlarına ilişkin editoryal bağlam ve karşılaştırma ölçütü",
+    "Metin dışındaki olgusal arka plan"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "1 Ocak 2027'den itibaren vergi, harç ve cezalara uygulanacak zamların ölçütü olan yeniden değerleme oranı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Sözcü lede'i oranı 2027'den itibaren uygulanacak vergi-harç düzeninin kurumsal sürecine yerleştiriyor.",
+   "alternative_explanation": "Oranın ne işe yaradığını anlatan standart bağlam bilgisidir.",
+   "missing_context": [
+    "Başka bağlamların (enflasyon, önceki yıl oranı) verilip verilmediği"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın gerektirdiği gözlemlenebilir koşullar kanıtlanmıyor; yalnızca olağan haber dili ve aktarım var.",
+   "alternative_explanation": "Başlık ve girişlerdeki ifadeler olağan haber biçimi, kaynak aktarımı veya gerçekleri doğrudan bildirme olarak açıklanabilir; yanlılık gerektirmez.",
+   "missing_context": [
+    "Yayın kararlarına ilişkin editoryal bağlam ve karşılaştırma ölçütü",
+    "Metin dışındaki olgusal arka plan"
+   ]
+  }
+ ]
+}

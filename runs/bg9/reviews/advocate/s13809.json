@@ -1,0 +1,117 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kolay hatırlanma ya da canlılığın bir tahmin gerekçesi yapıldığına dair ifade yok.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Çarpıcı bir ayrıntının bir yargıya açıkça bağlandığı ifade yok.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz kanıta orantısız ağırlık verildiğini gösteren ifade yok.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sabah · 02:57] Bodrum'da 4.2 büyüklüğünde deprem!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[aa · 03:04] Ege Denizi'nde 4,2 büyüklüğünde deprem",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı deprem Sabah'ta \"Bodrum'da\", AA'da \"Ege Denizi'nde\" olarak adlandırılıyor; olgu aynı, sunum farklı, ancak bir yargıya bağlı değil.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  }
+ ]
+}

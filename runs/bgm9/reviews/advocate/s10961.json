@@ -1,0 +1,210 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Endonezya şiddetli bir depremle sarsıldı. Maluku eyaleti açıklarında meydana gelen 6,8 büyüklüğündeki depremin ardından tsunami tehlikesinin bulunmadığı açıklandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "TGRT \"şiddetli bir depremle sarsıldı\" diyor; ancak büyüklük (6,8) ve tsunami tehlikesinin olmadığı aynı metinde veriliyor, dil ölçekle orantısız görünmüyor.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Hasar ve can kaybı bilgisi."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[takvim · 19:08] Van Gölü'nde 4,3 büyüklüğünde deprem! AFAD duyurdu: Gevaş açıklarında peş peşe sarsıntılar",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[onedio · 19:32] AFAD Açıkladı: Van Gölü'nde 4,3 Büyüklüğünde Deprem Oldu, Sarsıntı Çevre İllerden de Hissedildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[sozcu · 19:07] Van Gölü'nde 4,3 büyüklüğünde deprem!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı Van depremi Takvim'de art arda sarsıntılar, Onedio'da çevre illerde hissedilmesi, Sözcü'de yalnızca büyüklük üzerinden sunuluyor.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sondakika · 01:37] Endonezya'da Maluku açıklarında 6,8 büyüklüğünde deprem oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[karar · 08:32] Erzurum'da 3,6 büyüklüğünde deprem — AFAD verilerine göre, Erzurum’un Pasinler ilçesinde saat 06.01’de 3,6 büyüklüğünde deprem kaydedildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Deprem \"oldu\", \"meydana geldi\", \"kaydedildi\" gibi farklı fiillerle anlatılıyor; çağrışım farkı belirgin değil, daha çok üslup farkı.",
+   "alternative_explanation": "Başlık farkları ajans kaynağı (AFAD, USGS, BMKG), yayın rutini veya yer sınırından kaynaklanabilir; deprem haberlerinde rutin biçim yaygındır.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İki seçeneği tek seçenek olarak sunan ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[takvim · 19:08] Van Gölü'nde 4,3 büyüklüğünde deprem! AFAD duyurdu: Gevaş açıklarında peş peşe sarsıntılar",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı Van depremini art arda sarsıntılar dizisinin bir parçası olarak sunuyor (seri bağlam).",
+   "alternative_explanation": "\"Peş peşe\" ifadesi artçı sarsıntı bilgisi olabilir.",
+   "missing_context": [
+    "Sarsıntı sayısı ve zamanları."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda açık bir nedensel ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  }
+ ]
+}

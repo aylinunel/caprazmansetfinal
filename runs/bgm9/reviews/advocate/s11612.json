@@ -1,0 +1,234 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AK Partili Hayati Yazıcı'nın oğlu Mustafa Yazıcı, şüpheli sıfatıyla",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Adil Varlık Yönetim Kurulu Başkan Vekili Mustafa Yazıcı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[birgun · 16:57] AKP'li Hayati Yazıcı'nın oğlu Mustafa Yazıcı'nın şirketine kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı aktör bir yerde \"şüpheli sıfatıyla\", bir yerde \"Adil Varlık Yönetim Kurulu Başkan Vekili\", bir yerde \"AKP'li ...'nın oğlu\" olarak anılıyor; \"şüpheli\" ile görev unvanı ve akrabalık/parti etiketi farklı değerlendirme çağrışımı taşıyor.",
+   "alternative_explanation": "\"Şüpheli sıfatıyla\" ifadesi hukuki statüyü bildiren teknik bir terim olabilir.",
+   "missing_context": [
+    "Savcılıktaki gerçek sıfatı."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[karar · 14:57] Fon soruşturması AK Parti'nin üst yönetimine uzandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 14:59] Fon soruşturmasında Mustafa Yazıcı'ya adli kontrol kararı... 6 saat ifade verdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[akit · 15:04] AK Parti Grup toplantısına bu yüzden mi katılmadı?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu Karar'da soruşturmanın partinin üst yönetimine ulaşması, Takvim'de ifade süresi ve adli kontrol, Akit'te grup toplantısına katılmama üzerinden sunuluyor.",
+   "alternative_explanation": "Başlıklar farklı gelişme anlarında yazılmış olabilir.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[milligazete · 08:59] Fon soruşturmasında yeni gelişme! Hayati Yazıcı'nın oğlu Mustafa Yazıcı serbest bırakıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 14:59] Fon soruşturmasında Mustafa Yazıcı'ya adli kontrol kararı... 6 saat ifade verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı gelişme \"serbest bırakıldı\" ve \"adli kontrol kararı\" ile anlatılıyor; sözcükler farklı, çağrışım farkı belirsiz.",
+   "alternative_explanation": "Her iki ifade de aynı hukuki sonucu farklı yönden tarif ediyor olabilir.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 15:04] AK Parti Grup toplantısına bu yüzden mi katılmadı?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sorumluluk belirsiz (soruşturma sürüyor); Akit başlığı bir neden ima ediyor ancak bir aktöre doğrudan suç atfeden etken özne yapısı yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İki seçeneği tek seçenek olarak sunan ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[akit · 15:04] AK Parti Grup toplantısına bu yüzden mi katılmadı?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Bu yüzden mi\" ifadesi nedensel çağrışım taşıyor ancak soru biçiminde olduğundan açık nedensel bir ifade sayılmayabilir; bağlantının kanıtı da sunulmuyor.",
+   "alternative_explanation": "Başlık sorusu okurun merakını çekmek için kullanılmış olabilir.",
+   "missing_context": [
+    "Toplantıya katılmama nedeninin açıklaması."
+   ]
+  }
+ ]
+}
