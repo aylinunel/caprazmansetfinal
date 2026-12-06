@@ -1,0 +1,206 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, deplasmanda Shakhtar Donetsk'i 1-0 mağlup etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, UEFA Şampiyonlar Ligi'nin 5. haftasında Ukrayna temsilcisi Shakhtar Donetsk'i deplasmanda 1-0 yendi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı sonuç 'mağlup etti' ve 'yendi' ile veriliyor; sözcükler arası çağrışım farkı belirgin değil.",
+   "alternative_explanation": "Fark yalnızca üslup/kayıt düzeyinde.",
+   "missing_context": [
+    "Çağrışım farkını gösteren bir gösterge."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, Shakhtar Donetsk karşısına iki eksikle çıkacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçe, Shakhtar Donetsk ile İngiltere'de karşı karşıya gelecek",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçe kafilesi, Shakhtar Donetsk maçı için Londra’da!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı maç için sozcu eksik oyuncuları, aa mekânı, t24 ise kafilenin Londra'ya gelişini öne çıkarıyor.",
+   "alternative_explanation": "Başlıklar maçın farklı hazırlık anlarında yazılmış olabilir.",
+   "missing_context": [
+    "Başlıkların yayın zamanı."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şampiyonlar Ligi'nde tarihi maç!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Shakhtar Donetsk-Fenerbahçe maçı ne zaman, saat kaçta, hangi kanalda?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber7 başlığında 'tarihi' değerlendirici sözcüğü kurumun kendi cümlesinde geçiyor; ntv aynı maçı bu sözcük olmadan veriyor.",
+   "alternative_explanation": "Spor haberinde yaygın vurgu kalıbı olabilir.",
+   "missing_context": [
+    "'Tarihi'nin dayanağı."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın koşullarını karşılayan açık bir gözlem yok.",
+   "alternative_explanation": "Haber metninin olağan olay aktarımı; kartın tarif ettiği örüntü için ek kanıt gerekir.",
+   "missing_context": [
+    "Karar süreci veya açık gerekçe metinde yer almıyor."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bu kartın koşullarını karşılayan açık bir gözlem yok.",
+   "alternative_explanation": "Haber metninin olağan olay aktarımı; kartın tarif ettiği örüntü için ek kanıt gerekir.",
+   "missing_context": [
+    "Karar süreci veya açık gerekçe metinde yer almıyor."
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "iki Türk teknik direktörün düellosu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Onedio maçı 'düello' diye anlatıyor; teknik direktörlere rakip rolü veriyor.",
+   "alternative_explanation": "Spor haberinde yerleşik bir kalıp; rol veya eylem çağrıştırmayabilir.",
+   "missing_context": [
+    "İfadenin yerleşik deyim olup olmadığı."
+   ]
+  }
+ ]
+}

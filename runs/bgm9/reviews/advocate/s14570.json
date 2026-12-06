@@ -1,0 +1,235 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 22:13] 41 ilin valisi değişti: Fon vurgununda adı geçen Muğla Valisi merkeze çekildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[ahaber · 00:03] Valiler Kararnamesi Resmi Gazete'de! 41 ilin valisi değişti | AFAD Başkanlığı'na Önder Bozkurt",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "[takvim · 00:08] Valiler Kararnamesi Resmi Gazete'de yayımlandı: 14 vali merkeze çekildi, 15 yeni vali atandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı karar Sol başlığında bir validen/fon soruşturmasından, A Haber'de AFAD atamasından, Takvim'de yeni atanan sayısından söz ederek farklı boyutları öne çıkarıyor.",
+   "alternative_explanation": "Başlık seçimleri alan sınırından kaynaklanabilir.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[ahaber · 00:03] Valiler Kararnamesi Resmi Gazete'de! 41 ilin valisi değişti | AFAD Başkanlığı'na Önder Bozkurt — Valiler Kararnamesi Başkan Erdoğan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[ensonhaber · 00:00] Valiler Kararnamesi Resmi Gazete'de yayımlandı — Cumhurbaşkanı Recep Tayyip Erdoğan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı aktör A Haber'de \"Başkan Erdoğan\", Ensonhaber'de \"Cumhurbaşkanı Recep Tayyip Erdoğan\" diye anılıyor; unvanlar farklı ama farkın kimlik belirtmenin ötesinde bir değerlendirme taşıdığı gösterilmiyor.",
+   "alternative_explanation": "Kısa unvan kullanımı kurum üslubu olabilir.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[trthaber · 00:03] 41 ilin valisi değişti, 14 vali merkeze çekildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[mynet · 00:08] Valiler Kararnamesi Resmi Gazete'de yayımlandı! 41 ilin valisi değişti — Resmi Gazete'de yayımlanan Valiler Kararnamesi ile 14 ilin valisi merkeze alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[yeniasya · 11:27] 41 ilin valisi değişti, 14 vali bakanlık emrine alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı işlem için \"merkeze çekildi\", \"merkeze alındı\", \"bakanlık emrine alındı\" ifadeleri kullanılıyor; çağrışım farkı belirsiz.",
+   "alternative_explanation": "Fark üslup ya da resmî terimin kısaltılmasından olabilir.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sol · 22:13] 41 ilin valisi değişti: Fon vurgununda",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[trthaber · 00:03] 41 ilin valisi değişti, 14 vali merkeze çekildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sol başlığı \"fon vurgunu\" ifadesini kendi sesiyle kullanıyor (değerlendirici sözcük); TRT aynı kararı bu ifade olmadan veriyor.",
+   "alternative_explanation": "\"Fon vurgunu\" haberin konusu olan soruşturmanın yaygın adı olabilir.",
+   "missing_context": [
+    "Soruşturmanın resmî adı ve diğer kurumların kullanımı."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'li Şamil Tayyar, fon vurgununa karışan isimler nedeniyle kararnamenin …",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Nedeniyle\" nedensel bir ifadedir, ancak AKP'li vekile atfedilmiş; kurumun kendi teknikleri sayılmaz ve bağlantı için sunulan kanıtın yalnızca birlikte görülme olduğu gösterilemiyor.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İki seçeneği tek seçenek olarak sunan bir ifade yok.",
+   "alternative_explanation": "Başlık ve ilk paragraf farkları yayın rutini, ajans metni, yer sınırı veya editoryal biçimden kaynaklanabilir; metin bir niyet ya da sapma sürecini göstermez.",
+   "missing_context": [
+    "Karar ya da yargıyı gösteren ek kayıt veya karşılaştırmalı davranış verisi yok."
+   ]
+  }
+ ]
+}

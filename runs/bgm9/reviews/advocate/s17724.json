@@ -1,0 +1,246 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer 518 gün sonra özgür",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "zimmete yardım ve resmî belgede sahtecilik suçlamaları kapsamında 14 yıla kadar hapis cezası",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bianet başlığı tutukluluk süresini ve serbest kalmayı, ensonhaber lede'i ise suçlamaları ve olası cezayı öne çıkarıyor.",
+   "alternative_explanation": "Lede ile başlık farklı bilgi katmanları taşıyor olabilir.",
+   "missing_context": [
+    "Ensonhaber'in başlık ve lede bütünü."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer 518 gün sonra özgür",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Tunç Soyer tahliye edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı gelişme bianet'te 'özgür', diken'de hukuki terim 'tahliye edildi' ile veriliyor; çağrışım farklı.",
+   "alternative_explanation": "Üslup ve hukuki terim tercihi farkı olabilir.",
+   "missing_context": [
+    "Kurum üslup kuralları."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "eski Belediye Başkanı Tunç Soyer",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi 'eski İzmir Büyükşehir Belediye Başkanı' ve 'eski Belediye Başkanı' unvanlarıyla anılıyor.",
+   "alternative_explanation": "Unvan farkı kısaltma kaynaklı; değer yükü taşımıyor.",
+   "missing_context": [
+    "Değerlendirici bir sıfatın varlığı."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski İzmir Büyükşehir Belediye Başkanı Tunç Soyer 518 gün sonra özgür",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kooperatif davası. Tunç Soyer dahil 14 sanığa tahliye kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Özgür' sözcüğü bianet'in kendi cümlesinde geçiyor; yine de belirgin değerlendirici bir sözcük sayılıp sayılmayacağı belirsiz.",
+   "alternative_explanation": "Tahliyenin sade bir anlatımı olabilir.",
+   "missing_context": [
+    "Sözcüğün değerlendirici niteliği."
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tunç Soyer'e 17 ay sonra tahliye! Gaziemir Kooperatifi davasında tüm tutuklu sanıklar serbest",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kooperatif davası. Tunç Soyer dahil 14 sanığa tahliye kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haberler başlığında süre ('17 ay sonra') ve 'tüm tutuklu sanıklar serbest' vurgusu birlikte kullanılıyor; ntv aynı olguyu bu birleşimsiz veriyor.",
+   "alternative_explanation": "Her iki öğe de doğru olgusal bilgi; ortak yönlü değerlendirme gösterilmiyor.",
+   "missing_context": [
+    "Başlığın ortak yönü."
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "4 Temmuz 2025’ten bu yana tutuklu bulunan Soyer’in 1 yıl 5 ay sonra",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Karar lede'i tahliyeyi tutukluluk süreci içinde (tarihli zaman çizgisi) konumlandırıyor.",
+   "alternative_explanation": "Tutukluluk süresi doğrudan haber verisi.",
+   "missing_context": [
+    "Daha geniş dava serisi bağlamı."
+   ]
+  }
+ ]
+}
