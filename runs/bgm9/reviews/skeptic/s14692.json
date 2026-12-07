@@ -1,0 +1,240 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "bordo-mavililer dört sakat oyuncusundan yararlanamayacak. Taraftarlar da UEFA’nın verdiği ceza nedeniyle tribünde yer alamayacak.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Trabzonspor, CSKA Sofya karşısında eksiklere rağmen 3 puan peşinde",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CSKA Sofya - Trabzonspor maçı ne zaman, saat kaçta, hangi kanalda? Şifresiz mi?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CSKA Sofya-Trabzonspor maçının VAR hakemi açıklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı maç için BirGün sakat oyuncuları ve taraftar cezasını, T24 eksiklere rağmen hedefi, Cumhuriyet yayın kanalını, Karar VAR hakemini öne çıkarıyor; yani aynı olgunun farklı boyutları başlığa taşınıyor.",
+   "alternative_explanation": "Bu farklar çoğunlukla farklı hizmet/servis haberi türlerinden (yayın bilgisi, kadro, hakem) doğuyor; aynı olgunun karşıt boyutları değil, farklı olguların ayrı başlıkları.",
+   "missing_context": [
+    "Başlıkların aynı olgu üzerine mi farklı olgular üzerine mi yazıldığı",
+    "Ledelerin tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trabzonspor, UEFA Konferans Ligi 4. haftasında yarın CSKA Sofya'ya konuk olacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Trabzonspor, UEFA Konferans Ligi'nde yarın deplasmanda CSKA Sofya ile karşılaşacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Trabzonspor, Konferans Ligi’nde CSKA Sofya deplasmanına çıkacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı maç için “konuk olacak”, “karşılaşacak” ve “deplasmanına çıkacak” fiilleri kullanılıyor; sözcükler farklı ama aynı eylemi aynı nötr anlamla veriyor.",
+   "alternative_explanation": "Fark üslup ve başlık uzunluğu kaynaklı; “konuk olmak” ile “karşılaşmak” arasında yan anlam farkı yok.",
+   "missing_context": [
+    "Sözcüklerin farklı çağrışımlar taşıdığına dair kanıt"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "deplasmanda kozlarını paylaşmaya hazırlanan Trabzonspor'da",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fırtına Bulgaristan'da! CSKA Sofya-Trabzonspor muhtemel 11'ler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta “kozlarını paylaşmaya hazırlanan” (deyim), Haber7 “Fırtına” (takım lakabı) diyor; bunlar yerleşik deyim ve lakap, rol atayan ya da eylem öneren bir metafor değil.",
+   "alternative_explanation": "“Kozlarını paylaşmak” Türkçe’de kalıplaşmış bir spor deyimi; “Fırtına” Trabzonspor’un yaygın lakabıdır.",
+   "missing_context": [
+    "Düşman/savunma gibi rol atayan metaforların varlığı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trabzonspor, CSKA Sofya deplasmanında galibiyet arıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da lede iki seçeneği tek seçenek olarak sunmuyor; yalnızca maç bilgisi veriliyor.",
+   "alternative_explanation": "Maç öncesi haberler olasılıkları (galibiyet hedefi) anlatıyor; ya galibiyet ya mağlubiyet gibi bir ikili kurmuyor.",
+   "missing_context": []
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş'ın Hapoel Beer Sheva ile Batum'da oynadığı maçın olaylar nedeniyle uzaması, Trabzonspor'un CSKA Sofya karşılaşmasının yayın planını da değiştirdi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "bordo-mavililer dört sakat oyuncusundan yararlanamayacak. Taraftarlar da UEFA’nın verdiği ceza nedeniyle tribünde yer alamayacak.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Onedio ledesi Beşiktaş maçının uzamasını Trabzonspor maçının yayın planını “değiştirdi” diye nedensel bir bağla bağlıyor ve kaynak göstermiyor; BirGün ise taraftarsız oynanmasını UEFA cezasına bağlıyor (adı geçen kurum atfı var).",
+   "alternative_explanation": "Aynı yayın kanalı iki maçı da verdiğinden nedensel bağ makul bir mekanizma olabilir ve kulübün sosyal medya duyurusuna dayanıyor olabilir; metin yalnızca zaman sırasını gösteriyor gibi görünse de mekanizmayı dışlamıyor.",
+   "missing_context": [
+    "Yayın planı değişikliğinin kulüp/yayıncı açıklaması",
+    "İki maçın aynı kanalda olduğunun belgelenmesi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trabzonspor Avrupa'da CSKA Sofya karşısında son anda kazandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tek bir maça odaklanıyor; ancak bağlamda ya da diğer kurumlarda sorunun yinelenen/yapısal olduğuna dair bir işaret yok, olay tek bir spor karşılaşması.",
+   "alternative_explanation": "Maç haberi doğası gereği tekil bir olayı anlatır; yapısal bir sorun iddiası yok.",
+   "missing_context": [
+    "Yinelenen bir sorunun varlığı"
+   ]
+  }
+ ]
+}
