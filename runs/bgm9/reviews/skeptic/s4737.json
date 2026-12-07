@@ -1,0 +1,280 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Feridun Sinirlioğlu'nun BM Genel Sekreterliği adaylığı için başvuru yapıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "adaylığı için resmi başvurusunu yaptı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı eylem 'aday gösterdi', 'başvuru yapıldı', 'resmi başvurusunu yaptı' gibi eş anlamlı ifadelerle anlatılıyor; fark resmiyet ve etken/edilgen kip düzeyinde.",
+   "alternative_explanation": "Seçimler Türkçe haber dilinin olağan varyasyonudur; çağrışım farkı gösterilmemiştir.",
+   "missing_context": [
+    "Çağrışımsal farkı gösteren ölçüt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Azerbaycan: Memnuniyete karşılıyoruz",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Feridun Sinirlioğlu BM Genel Sekreterliği adaylığı için vizyon belgesini açıkladı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "BM: Türkiye neden Feridun Sinirlioğlu kartını şimdi oynadı?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakan Fidan duyurdu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Star Azerbaycan tepkisini, Akşam vizyon belgesini, BBC Türkçe zamanlama sorusunu, Türkiye Gazetesi duyuran bakanı öne çıkarırken AA yalnızca adaylığı bildiriyor.",
+   "alternative_explanation": "Haberin birkaç saatte gelişen yan unsurları farklı kurumlarca farklı başlıklara dönüşmüş olabilir.",
+   "missing_context": [
+    "Kurumların aynı haberin diğer sürümleri",
+    "Yayın zamanı farkları"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'den BM hamlesi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haberler ve Takvim başlığa 'hamle' sözcüğünü ve ünlemi ekliyor; AA aynı olguyu bu sözcük olmadan veriyor.",
+   "alternative_explanation": "'Hamle' diplomasi söyleminde sık kullanılan yerleşik bir sözcüktür; güçlü bir değer yargısı taşımıyor olabilir.",
+   "missing_context": [
+    "Sözcüğün değerlendirici yükü hakkında ölçüt",
+    "Kurumların benzer başlıklardaki alışkanlıkları"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son haftalarda iki ülke arasında gerilim dikkat çekerken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde 'çünkü/sonucunda' gibi açık bir nedensellik ifadesi yok; Kısadalga'nın gerilim cümlesi eşzamanlılığı bildiriyor.",
+   "alternative_explanation": "Adaylık ve diplomatik gerilimin birlikte anılması nedensel iddia değil bağlam aktarımıdır.",
+   "missing_context": [
+    "Açık nedensel iddia içeren başlık",
+    "Gerilim ile adaylık arasındaki bağın kaynağı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Birleşmiş Milletler Genel Sekreteri Antonio Guterres'in görev süresi 31 Aralık 2026'da sona erecek.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Bağlamda BBC Türkçe seçim sürecini ve Kısadalga gerilimi anıyor; birçok kısa başlık tek adaylığa odaklanıyor ama diğer kurumlar geniş bağlamı veriyor.",
+   "alternative_explanation": "Kısa ajans başlıkları doğası gereği tek olaya odaklanır; geniş bağlam başka kurumlarda mevcut.",
+   "missing_context": [
+    "Her kurumun lede'inin tam metni",
+    "Adaylığın tekrarlayan bir örüntü olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'den BM hamlesi! Feridun Sinirlioğlu aday gösterildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "eski Dışişleri Bakanı ve halen Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) Genel Sekreteri görevini yürüten Büyükelçi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığında 'hamle' etiketi, lede'inde ise kişinin güçlü kariyer unvanları seçiliyor; AA bu kombinasyon olmadan aynı olguyu veriyor.",
+   "alternative_explanation": "Unvanlar olgusal ve doğrulanabilir bilgidir; iki tercihin aynı değerlendirici yönde olduğu kanıtlanmamıştır.",
+   "missing_context": [
+    "İki tercihin aynı yönde olduğunu gösteren ölçüt",
+    "Kurumun benzer haberlerdeki olağan başlık tarzı"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA aynı olguyu yalnızca atama olarak duyururken Cumhuriyet başlığı önce yönetici gözaltısını, sonra vekaleten atamayı koyuyor; yani aynı olay iki farklı boyutla başlanıyor.",
+   "alternative_explanation": "Fark, aynı olgunun farklı boyutundan çok Cumhuriyet’in ek bir olguyu (gözaltını) da aktarmasından kaynaklanıyor olabilir; bu durumda iki kurum farklı olgu bildirmiş olur.",
+   "missing_context": [
+    "AA’nın gözaltı bilgisini bilerek mi dışarıda bıraktığı sorusu metinden yanıtlanamaz",
+    "Başlıkların yayın sırası ve gelişen haber akışı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tekil bir görev değişikliğini bildiriyor; “fon soruşturması” bir bağlam veriyor ama seri, trend ya da politika sürecini içeren geniş bir çerçeve kurmuyor.",
+   "alternative_explanation": "Soruşturma anması olayı açıklayan zorunlu bilgidir, tematik çerçeve değildir.",
+   "missing_context": [
+    "Önceki benzer atamalar ya da yıllara yayılan veri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Enes Ergun'un yerine Atila Türeli atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Atila Türeli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı eylem için Milli Gazete “atandı”, Star “oldu”, çoğunluk “vekaleten getirildi/görevlendirildi” yazıyor; fiil seçimleri farklı.",
+   "alternative_explanation": "Farklar çoğunlukla üslup ve uzunluk tercihinden olabilir; “atandı” ile “getirildi” arasında anlamsal bir yan anlam farkı kanıtlanmış değil (ikisi de ödünç resmi dil).",
+   "missing_context": [
+    "Farklı fiillerin okuyucuda farklı çağrışım yarattığına dair kanıt",
+    "Her kurumun başlık yazım kılavuzu"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "“suç örgütü üyeliği” ve “rüşvet” suçlamalarıyla gözaltına alınmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar başlığı ve ledesi suçlama tırnaklarını ve “kritik bir değişiklik” ifadesini birlikte kullanıyor ama bu iki seçimin aynı değerlendirme yönünü işaret ettiği açık değil; suçlamalar tırnak içinde aktarılıyor.",
+   "alternative_explanation": "Tırnaklı suçlamalar soruşturma bilgisinin aktarımıdır; “kritik” sözcüğü kurumun önemini anlatan sıradan bir sıfat olabilir.",
+   "missing_context": [
+    "Diğer kurumların aynı olguları bu kombinasyonsuz verdiği karşılaştırması, ancak ledesi olmayan kurumlar yüzünden yetersiz",
+    "Habere ait kaynak (savcılık açıklaması)"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da lede iki seçenek sunmuyor; yalnızca bir atama duyuruluyor.",
+   "alternative_explanation": "Haber salt olgusal bir kurumsal değişikliktir, seçenek sunma niyeti yoktur.",
+   "missing_context": []
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Atila Türeli kimdir? Borsa İstanbul Genel Müdürlüğü görevine vekaleten getirilen Atila Türeli kaç yaşında, nereli?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk ve Onedio “kimdir, kaç yaşında” biçiminde tek kişiye odaklanıyor; ancak olayın yinelenen/yapısal bir sorun olduğuna dair bağlamda ya da diğer kurumlarda bir işaret yok.",
+   "alternative_explanation": "Yeni bir atamanın ilk haberinde kişi profili okuyucu merakına yanıt veren olağan bir formattır; geniş örüntü henüz ilgili olmayabilir.",
+   "missing_context": [
+    "Borsa İstanbul’da benzer görev değişikliklerinin geçmişi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Futbol tarihine adını altın harflerle yazdıran Cristiano Ronaldo",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bir devrin sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo Portekiz Milli Takımı'nı bıraktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Haberturk \"altın harflerle yazdıran\", Mynet \"Bir devrin sonu!\" diyor; Sözcük aynı olguyu bu değerlendirici ifadeler olmadan veriyor.",
+   "alternative_explanation": "\"Bir devrin sonu\" kalıplaşmış bir haber ifadesi; ancak olayın ötesinde bir değer yargısı da taşıyor.",
+   "missing_context": [
+    "İfadelerin kurumun kendi sesi olup olmadığı (alıntı olmadığı görülüyor)",
+    "Aynı kurumun diğer spor haberlerinde benzer dil kullanımı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo veda etti: O olay sonu getirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ronaldo'nun son dönemde Portekiz Teknik Direktörü Jorge Jesus'la yaşadığı kriz, ayrılıkta önemli rol oynadığı ifade ediliyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete \"O olay sonu getirdi\" ile nedensellik kuruyor ve nedeni vermiyor; Mynet ise krizin \"önemli rol oynadığı ifade ediliyor\" diyor ama kaynağı belirtmiyor.",
+   "alternative_explanation": "Mynet ifadesi kısmen hedge'li ve bir kaynağa atfedilmiş olabilir; Milli Gazete'nin \"o olay\" ifadesi lede olmadan değerlendirilemez.",
+   "missing_context": [
+    "\"İfade ediliyor\" cümlesinin kaynağı",
+    "Milli Gazete'nin \"o olay\"ın ne olduğunu hangi metinde verdiği"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo Portekiz Milli Takımı'na veda etti: 23 yıllık kariyer sona erdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo milli takımı bıraktı! \"Bu kararı almak kolay olmadı\"",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bir devrin sonu! Cristiano Ronaldo milli takımı bıraktığını açıkladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet kariyer süresini, Star oyuncunun kendi sözünü, Mynet \"devrin sonu\" simgesini ve ledesinde teknik direktör krizini öne çıkarıyor.",
+   "alternative_explanation": "Başlıklar aynı olayın farklı yönlerini (süre, alıntı, sembolik anlam) seçmiş olabilir; bu tür bir çeşitlilik spor haberlerinde yaygındır.",
+   "missing_context": [
+    "Başlık farkının algı üzerindeki etkisi",
+    "Star alıntısının tam bağlamı"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bir devrin sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kariyerinde yeni bir sayfa açan dünya yıldızı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "\"Devrin sonu\", \"yeni bir sayfa\", \"The End\" gibi ifadeler ölçüde sabit deyimlerdir; savaş/hastalık gibi bir rol veya eylem mantığı atamıyorlar.",
+   "alternative_explanation": "Kalıplaşmış deyimler kariyer bitişini anlatmanın olağan dili; yeni bir mantık kurmuyor.",
+   "missing_context": [
+    "Metinde düşman, çare veya savunma gibi rol atayan bir metafor bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo Portekiz Milli Takımı'na veda etti: 23 yıllık kariyer sona erdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo Portekiz Milli Takımı'nı bıraktı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo, 23 yıllık Portekiz Milli Takımı kariyerini sonlandırdı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "\"Veda etti\", \"bıraktı\", \"sonlandırdı\", \"noktaladı\" aynı eylem için farklı sözcükler; \"veda\" duygusal ve törensel, \"bıraktı\" yalın bir çağrışım taşıyor.",
+   "alternative_explanation": "Farklar anlam yerine üslup düzeyinde olabilir; Ronaldo kendisi \"veda\" teması kullanmış olabilir.",
+   "missing_context": [
+    "Ronaldo'nun kendi sözcük tercihi",
+    "Sözcük seçimlerinin okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ronaldo, Portekiz formasıyla çıktığı 234 maç ve attığı 146 golle, bir milli takım formasını en çok giyen ve milli takımda en çok gol atan erkek oyuncu rekorlarını elinde tutuyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "23 yıllık milli takım kariyerine",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "TRT Haber ve Karar, bildirimi 234 maç, 146 gol, 23 yıllık kariyer gibi uzun süreli serilerin içine yerleştiriyor; olay (veda) haberin merkezinde kalıyor.",
+   "alternative_explanation": "Rekor bağlamı olayın önemini göstermek için seçilmiş doğru bir bağlam olabilir; başka bağlam (örn. teknik direktör ilişkisi) seçilmemiş.",
+   "missing_context": [
+    "Seçilmeyen alternatif bağlamlar",
+    "Rekorların doğruluğu"
+   ]
+  }
+ ]
+}

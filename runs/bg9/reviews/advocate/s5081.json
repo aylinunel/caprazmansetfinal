@@ -1,0 +1,190 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet başlığı gözaltını öne çıkarıp 'vekaleten' sözcüğünü tırnak içine alırken AA aynı atamayı yalın bildiriyor; sunum farkı var ama bir tercih ya da yargıya bağlandığı metinde görünmüyor.",
+   "alternative_explanation": "Cumhuriyet'in gözaltı bilgisini başa alması haber değeri sıralamasından kaynaklanabilir; AA ise resmî duyuru dilini aktarmış olabilir. İki başlık aynı karar bilgisini taşıyor ve okuyucunun kararına dair bir veri yok.",
+   "missing_context": [
+    "Başlıkların eşdeğer olduğunu ve okuyucu yargısının değiştiğini gösteren veri",
+    "Cumhuriyet'in tırnak kullanımının gerekçesi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Atila Türeli kimdir? Borsa İstanbul Genel Müdürlüğü görevine vekaleten getirilen Atila Türeli kaç yaşında, nereli?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk başlığı olayı bir kişinin yaşı ve memleketi gibi çarpıcı kişisel ayrıntılara taşıyor; öne çıkan ayrıntı var ama bir yargı ya da karara bağlanmıyor.",
+   "alternative_explanation": "'Kimdir' başlıkları arama trafiğine yanıt veren standart bir haber biçimidir; kişisel ayrıntı ilgisi atamanın kendisinden doğmuş olabilir.",
+   "missing_context": [
+    "Bu ayrıntının bir sonuca ya da değerlendirmeye bağlandığına dair metin",
+    "Habertürk'ün aynı gün başka bir başlık yayımlayıp yayımlamadığı"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA ve çok sayıda ajans-tipi başlık yalnızca atamayı verirken Cumhuriyet, Karar ve NTV gözaltı soruşturmasını da öne çıkarıyor; kurumlar arasında dikkat dağılımı farkı gözlenebiliyor.",
+   "alternative_explanation": "Kurumsal duyuruyu aktaran kısa başlıklar ile bağlam ekleyen başlıklar arasındaki fark, editoryal biçim farkı olabilir; yanlış bir sonuca bağlandığı gösterilmiyor.",
+   "missing_context": [
+    "Bu farkın belirli bir sonuç ya da eylemle bağlantısı",
+    "Kurumların iç yayın kayıtları"
+   ]
+  },
+  {
+   "card_id": "leveling-and-sharpening",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Enes Ergun'un yerine Atila Türeli atandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA'nın ilk haberi bir taban sağlıyor; Milli Gazete 'atandı', Star 'oldu' diyerek 'vekaleten' vurgusunu yumuşatıyor, ancak bu farkın önemli ve gerekçesiz olduğu gösterilmiyor.",
+   "alternative_explanation": "Başlık kısaltması yer sınırından kaynaklanabilir; çoğu lede 'vekaleten' nitelemesini zaten koruyor.",
+   "missing_context": [
+    "Farkın okuyucu algısını değiştirdiğine dair kanıt",
+    "Orijinal duyuru metni"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "“suç örgütü üyeliği” ve “rüşvet” suçlamalarıyla gözaltına alınmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar'ın lede'i suçlamaları ('suç örgütü üyeliği', 'rüşvet') ayrıntılandırıyor; bu olumsuz bilgi için ağırlık gözlenebilir ama olumlu bir karşılaştırma kanıtı ya da orantısızlık gösterilmiyor.",
+   "alternative_explanation": "Suçlamalar atamanın nedenini açıkladığı için ilgili bağlamdır; orantılı bir bilgi aktarımıdır.",
+   "missing_context": [
+    "Olumlu karşılaştırma verisi",
+    "Ağırlığın yargıyı etkilediğine dair kanıt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD Savunma Bakanı Hegseth hakkındaki azil girişimini Cumhuriyetçiler engelledi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "ABD Temsilciler Meclisi, Hegseth azil girişimini 211 oyla engelledi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Görevine devam edecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "DW Türkçe engelleyen tarafı (Cumhuriyetçiler), Sondakika oy sayısını, T24 Hegseth'in görevde kalacağını öne çıkarıyor; aynı oylama sonucunun farklı boyutları.",
+   "alternative_explanation": "Bu fark farklı kurumların aynı oylamayı farklı yönlerden özetlemesi olabilir ve tek tek olgusal olarak doğru olabilir; ayrıca bazı ledeler birden fazla boyutu veriyor.",
+   "missing_context": [
+    "Başlık farklarının okur algısına etkisi",
+    "Her kurumun lede'indeki tamamlayıcı bilgi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD Temsilciler Meclisi, Savunma Bakanı Hegseth'e yönelik azil girişimini engelledi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Hegseth’e yönelik azil girişimi Temsilciler Meclisinde durduruldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "önergeyi Adalet Komisyonu’na sevk etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar aynı oylama sonucunu \"engelledi\", \"durduruldu\", \"önünü kesti\" ve \"komisyona sevk etti/havale edildi\" ile anlatıyor; \"engelledi\" kesin ret çağrışımı, \"sevk\" ise sürecin sürdüğü çağrışımını taşıyor.",
+   "alternative_explanation": "Farklar prosedür terminolojisini yansıtıyor olabilir: oylama önergenin ilerlemesini engellemiş ve komisyona göndermiş olabilir; iki ifade de teknik olarak doğru.",
+   "missing_context": [
+    "Prosedürün hukuki niteliği (reddedildi mi, ertelendi mi)",
+    "DW Türkçe'nin \"Ocak ayından sonra yeniden gündeme gelebilir\" ifadesinin dayanağı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Savaş Bakanı Pete Hegseth'in görevden alınmasını amaçlayan azil girişiminin önünü kesti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Savunma Bakanı Pete Hegseth'in görevden alınmasına yönelik azil girişimini engelledi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "CNN Türk Hegseth'e \"Savaş Bakanı\" derken diğer kurumlar \"Savunma Bakanı\" diyor; etiketler farklı, ancak \"Savaş Bakanı\"nın meşruiyet yargısı taşıyıp taşımadığı belirsiz.",
+   "alternative_explanation": "Savaş Bakanlığı adı ABD'de resmi ikincil bir isim olarak kullanılıyor olabilir; bu durumda etiket tanımlayıcı bir unvan olur.",
+   "missing_context": [
+    "\"Savaş Bakanı\" adlandırmasının resmi bir statüsü olup olmadığı",
+    "CNN Türk'ün başka haberlerde aynı unvanı kullanma biçimi"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhuriyetçi Kongre Üyesi Thomas Massie, Savunma Bakanı Pete Hegseth'i Kongre onayı olmadan savaş başlatmak ve sivil kayıplara yol açmak dahil 8 ayrı suçlamayla azil istemiyle Temsilciler Meclisi'ne sundu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel, suçlamaları Massie'nin önergesi olarak aktarıyor; sorumluluk atfı habercinin kendi sesinde değil, önerge sahibine ait.",
+   "alternative_explanation": "Azil önergesinin içeriği haberin konusudur; suçlamaların aktarılması gazetecinin hüküm vermesi değildir.",
+   "missing_context": [
+    "Başlıklarda doğrudan suçlama bulunmuyor",
+    "Önerge maddelerinin ayrıntıları"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD'de Savunma Bakanı Hegseth'e azil kapısı aralanıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hakeem Jeffries, Savunma Bakanı Pete Hegseth'in azledilmesi girişimini destekleyeceğini söyledi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Diken başlığı olası bir sonucu (\"azil kapısı aralanıyor\") öne çıkarıyor, olay (Jeffries'in desteği) ise ledede; ancak başlık sürmekte olan bir durumu da özetleyebilir.",
+   "alternative_explanation": "\"Kapı aralanıyor\" bir deyim olarak mevcut siyasi hareketi anlatıyor olabilir; gelecek bir sonucu kesin olarak öne sürmüyor.",
+   "missing_context": [
+    "Başlık ve lede'nin tam hali (kesik)",
+    "Jeffries açıklamasının tarihi ve bağlamı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD'de İran savaşının ardından Hegseth'e azil girişimi! Trump'dan Savunma Bakanı'na destek",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ABD Savunma Bakanı Hegseth'in azli için 8 madde Temsilciler Meclisi'ne sunuldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Ahaber başlığında seçilmiş bağlam (İran savaşı), ünlem ve Trump desteği birlikte yer alıyor; Aksam/TRT aynı olguyu bu birleşim olmadan veriyor. Yönün tutarlı olduğu ise net değil.",
+   "alternative_explanation": "Başlık, olayın hem siyasi bağlamını hem de Beyaz Saray tepkisini özetliyor olabilir; yönlendirme yerine bilgi yoğunlaştırma da olabilir.",
+   "missing_context": [
+    "Ahaber lede'i",
+    "Seçimlerin aynı değerlendirme yönünü işaret edip etmediği"
+   ]
+  }
+ ]
+}

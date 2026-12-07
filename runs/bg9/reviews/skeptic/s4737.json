@@ -1,0 +1,125 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'den BM hamlesi! Feridun Sinirlioğlu aday gösterildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim ve Haberler 'hamle' çerçevesi eklerken AA ve TRT aynı olguyu yalın veriyor; ancak bir tercihin veya yargının bu farka bağlandığına dair ifade yok.",
+   "alternative_explanation": "'BM hamlesi' diplomasi haberlerinde yerleşik bir kalıptır; farklı çerçeveleme yerine başlık stili sayılabilir.",
+   "missing_context": [
+    "Okur veya karar vericinin bu çerçeveden etkilendiğine dair kanıt",
+    "Eşdeğerlik kanıtı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Feridun Sinirlioğlu'nun BM Genel Sekreterliği adaylığı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star başlığı ünlemle vurgu yapıyor; ancak çarpıcı unsur bir yargıya veya seçime bağlanmıyor.",
+   "alternative_explanation": "Ünlem ve vurgu haber başlığı üslubunun olağan bir parçasıdır.",
+   "missing_context": [
+    "Vurgulu unsurun bir karara bağlandığını gösteren metin",
+    "Daha az belirgin ayrıntılarla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye’nin BM Genel Sekreterliği adayı Feridun Sinirlioğlu oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Azerbaycan: Memnuniyete karşılıyoruz",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde 'Türkiye'nin adayı' ve Azerbaycan'ın desteği gibi grup referansları var; ancak bu aidiyet bir güvenilirlik, suçlama veya fayda farkına bağlanmıyor.",
+   "alternative_explanation": "Bir devletin kendi adayını haberleştirmesi doğal bir ulusal haber çerçevesidir; karşılaştırılabilir vakada farklı standart gösterilmemiştir.",
+   "missing_context": [
+    "Başka ülke adaylarının haberlerinde standart karşılaştırması",
+    "Gruba dayalı değerlendirme farkı"
+   ]
+  }
+ ]
+}

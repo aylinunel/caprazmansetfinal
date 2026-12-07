@@ -1,0 +1,285 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Soruşturma kapsamında 9 şüpheli daha tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül etkin pişmanlık ifadesi verdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Tutuklu Ömer Sarıgül ek ifadesinin ardından cezaevine gönderildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ağabeyi tahliye edilmişti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Hürriyet tutuklama sayısını, Sabah etkin pişmanlık niteliğini, Sözcü ifade sonrası cezaevine dönüşü, Karar ağabeyin tahliyesini öne çıkarıyor.",
+   "alternative_explanation": "Kurumlar aynı gün içinde gelişen çok sayıda bilgiyi farklı önceliklerle özetlemiş olabilir; vurgu farkı doğal başlık seçimidir.",
+   "missing_context": [
+    "Kurumların aynı haberin diğer sürümleri",
+    "Gelişmelerin zaman sırası"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül, ek ifade vermek için adliyeye geldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül ek ifade vermek üzere yeniden adliyede",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül ek ifade için adliyeye getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Posta 'adliyeye geldi' diyerek öznenin kendi iradesini, Karar ve Cumhuriyet 'adliyeye getirildi' diyerek tutuklu kişinin götürüldüğünü ima ediyor; tutuklu olduğu için ikincisi daha olgusal olabilir.",
+   "alternative_explanation": "Ömer Sarıgül tutuklu olduğundan cezaevinden getirilmesi olgusal bir ayrıntıdır; fark çağrışımdan çok olgusal doğruluk farkı olabilir.",
+   "missing_context": [
+    "Kişinin adliyeye nasıl götürüldüğü",
+    "Kurumların kullandığı fiil seçimlerinin tutarlılığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tutuklu Ömer Sarıgül ek ifadesinin ardından cezaevine gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül’ün oğlu Ömer Sarıgül",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiye 'tutuklu Ömer Sarıgül', 'Mustafa Sarıgül'ün oğlu' ve yalın isimle atıf yapılıyor; bunlar hukuki statü ve akrabalık tanımlayıcısıdır, değer yargısı içermiyor.",
+   "alternative_explanation": "Tutuklu olması ve ailesi haberin olgusal parçasıdır; farklı tanımlayıcılar bilgi düzeyi farkını yansıtır.",
+   "missing_context": [
+    "Bu tanımlayıcıların değerlendirici bir yük taşıdığına dair ölçüt"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ek ifade talebinin ardından savcılıkça adliyeye çağrıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül etkin pişmanlık için adliyeye getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim ve Milli Gazete olayları zaman sırası ve amaç ilişkisiyle anlatıyor; 'yüzünden/sonucunda' gibi açık nedensellik iddiası yok.",
+   "alternative_explanation": "'Talebin ardından çağrıldı' prosedürel zaman sırasıdır, nedensel iddia değildir.",
+   "missing_context": [
+    "Başka bir nedensel iddia içeren başlık"
+   ]
+  },
+  {
+   "card_id": "ad-hominem",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül ek ifade verdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ağabeyi tahliye edilmişti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar başlığı kişinin ağabeyinin geçmişteki tahliyesini anıyor; ancak ek ifade eylemi hakkında içerik zaten bildirilmiyor ve karakter üzerinden bir iddianın değerlendirmesi yapılmıyor.",
+   "alternative_explanation": "Ağabeyin tahliyesi soruşturmanın olgusal gelişmesidir; kişiye yönelik karakter tanımı değildir.",
+   "missing_context": [
+    "İfadenin içeriği",
+    "Başlığın karakter yargısı taşıdığına dair ölçüt"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül'ün ağabeyi Emir Sarıgül de daha önce etkin pişmanlık hükümlerinden yararlanarak ek ifade vermesinin",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül bugün ek ifade verecek! Gözler Çağlayan Adliyesi'nde",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bağlam soruşturmanın birden çok kişiyi kapsadığını (ağabey, 9 yeni tutuklu) gösteriyor; buna rağmen A Haber gibi kurumlar tek kişiyi başlığa taşıyor.",
+   "alternative_explanation": "Haber akışı ek ifade olayına odaklıdır; soruşturma kapsamı zaten başlıktaki 'Sarıgül soruşturması'ndan anlaşılıyor.",
+   "missing_context": [
+    "Her kurumun lede'inde geniş bağlam olup olmadığı",
+    "Soruşturmadaki toplam şüpheli sayısı"
+   ]
+  }
+ ]
+}

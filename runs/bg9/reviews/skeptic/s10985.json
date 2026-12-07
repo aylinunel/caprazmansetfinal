@@ -1,0 +1,199 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül etkin pişmanlık ifadesi verdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül ek ifade verdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah ifadeyi 'etkin pişmanlık ifadesi' diye, diğer kurumlar 'ek ifade' diye adlandırıyor; bu iki ifade tam eşdeğer olgu değil, ikincisi daha genel.",
+   "alternative_explanation": "Sabah, ifadenin hukuki niteliği (etkin pişmanlık başvurusu) hakkında ek bilgi vermiş olabilir; bu bir çerçeve değil ayrıntı farkıdır.",
+   "missing_context": [
+    "Başlık farkının okur yargısına etkisine dair veri",
+    "İfadenin hukuki niteliğine dair resmî açıklama"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül bugün ek ifade verecek! Gözler Çağlayan Adliyesi'nde",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber başlığı ünlem ve 'gözler ... adliyesinde' ifadesiyle dramatik bir vurgu yapıyor; fakat bu vurgunun bir yargıya bağlandığına dair metin yok.",
+   "alternative_explanation": "'Gözler adliyede' kalıbı bekleyiş haberleri için yerleşik bir gazetecilik deyimidir.",
+   "missing_context": [
+    "Vurgunun bir karara bağlandığını gösteren metin",
+    "Daha sönük ayrıntıyla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül, ek ifade verdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Soruşturma kapsamında 9 şüpheli daha tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet, CNN Türk, Sol ve NTV 9 tutuklamayı başlığa taşırken Ensonhaber, T24 ve Habertürk yalnızca ek ifadeye odaklanıyor; kurumlar arasında eşit olmayan ilgi gözleniyor.",
+   "alternative_explanation": "Başlık kısıtı ve yayın saatindeki bilgi farkı seçici vurguyu açıklayabilir; bu fark belirli bir yargıyı bozduğu gösterilmemiştir.",
+   "missing_context": [
+    "Eşitsiz dikkatin bir sonuca bağlandığına dair kanıt",
+    "Haber akışındaki zamanlama"
+   ]
+  },
+  {
+   "card_id": "fundamental-attribution-error",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül ek ifade vermek üzere yeniden adliyede",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler bir kişinin ifade vermesini ve tutuklu olduğunu bildiriyor; davranışı sabit bir karakter özelliğine bağlayan bir yorum yok.",
+   "alternative_explanation": "Haber, soruşturma sürecindeki prosedürel adımı bildiriyor; kişilik yargısı içermiyor.",
+   "missing_context": [
+    "Kişi davranışını karakter özelliğine bağlayan ifade",
+    "Durumsal faktörlerin görmezden gelindiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Etkin pişmanlık hükümlerinden yararlanmak için başvuruda bulunan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Etkin pişmanlık hükümlerinden yararlanma, ifade verme için hukuki bir teşviktir; ancak ortada içsel olarak keyif alınan bir faaliyet ve ödül sonrası azalan gönüllülük yoktur.",
+   "alternative_explanation": "İfade verme hukuki bir süreçtir; içsel motivasyon ve ödülün aşındırıcı etkisi bağlamıyla ilgisizdir.",
+   "missing_context": [
+    "Ödül öncesi gönüllü katılım kanıtı",
+    "Ödül sonrası katılımda ölçülmüş düşüş"
+   ]
+  }
+ ]
+}

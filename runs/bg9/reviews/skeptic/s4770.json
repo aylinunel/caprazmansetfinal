@@ -1,0 +1,210 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'nde ihale vurgunu: 39 şüpheli tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine yönelik soruşturmada 39 şüpheli tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aksam “ihale vurgunu” derken AA düz bir “39 şüpheli tutuklandı” yazıyor; sözcük farkı var, ancak metinde bu sunum farkının bir tercihe ya da yargıya bağlandığına dair hiçbir ifade yok.",
+   "alternative_explanation": "Başlık farkı kurumların üslup ve satır sınırı alışkanlıklarından doğuyor olabilir; çerçeve etkisi için gereken okuyucu yargısı ya da tercih verisi eksik.",
+   "missing_context": [
+    "Okuyucu tepkisi ya da tercihi",
+    "İki sunumun karar açısından eşdeğer olduğunu belirten bir ifade"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi’nde büyük şok: 40 kişi tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit başlığı “büyük şok” diyerek olumsuz bir duygu tonu katıyor; fakat olumsuz sözcük tek başına orantısız ağırlık kanıtı değil ve karşılaştırılabilir olumlu bir bilgi bulunmuyor (olay zaten tutuklama haberi).",
+   "alternative_explanation": "Tutuklama haberi doğası gereği olumsuz bir olgudur; ağırlığın bu olguya orantılı olması beklenir.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu gelişme (ör. serbest bırakılanlar) nasıl ele alındı",
+    "Ağırlığın hangi değerlendirmeyi etkilediği"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "39 kişi tutuklandı, başkanın babasına ev hapsi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "39 kişiye tutuklama kararı, Ovalıoğlu'nu üzdü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü başkanın babasına ev hapsini, Sondakika Ovalıoğlu’nun üzüntüsünü öne çıkarıyor; çarpıcı ayrıntılar var ama bunların bir yargı ya da seçimi yönlendirdiği açık değil.",
+   "alternative_explanation": "Başkanla ilişkili kişilerin akıbeti haber değeri taşıyan bir ayrıntıdır; editoryal seçim her haberde yapılır.",
+   "missing_context": [
+    "Çarpıcı ayrıntının hangi karara/yargıya bağlandığı",
+    "Daha az çarpıcı bilgilerin (serbest bırakılanlar) nasıl işlendiği"
+   ]
+  },
+  {
+   "card_id": "leveling-and-sharpening",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "soruşturma kapsamında dün akşam savcılık ifadelerinin ardından sulh ceza hakimliğine sevk edilen 57 kişiden 39 kişi hakkında tutuklama kararı verildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne rüşvet soruşturması: 40 şüpheli tutuklandı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi’nde büyük şok: 40 kişi tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "40'ı hakkında tutuklama talep edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA/Anka gibi kaynaklarda 57 kişiden 39 tutuklama kararı yazarken, Mynet ve Akit başlıkları “40 tutuklandı” diyor; Evrensel’e göre 40 rakamı tutuklama talebi. Yani başlıklarda talep ile karar rakamı birbirine karışmış görünüyor (keskinleştirme).",
+   "alternative_explanation": "Gün içinde haber akışı değiştiği için (talep önce, karar sonra) Mynet/Akit önceki rakamla yazmış olabilir; ayrıca bir yargıya ya da karara etkisi gösterilmiyor, bu yüzden yalnızca bir özet/aktarım farkı olarak kalıyor.",
+   "missing_context": [
+    "Rakamdaki farkın bir sonuca etkisi",
+    "Mynet/Akit’in başlığı güncelleyip güncellemediği",
+    "Resmi savcılık açıklaması"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "40'ı hakkında tutuklama talep edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi’nde büyük şok: 40 kişi tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Tutuklama talebindeki 40 rakamı sonraki başlıklarda 40 olarak tekrarlanıyor; fakat metin bu rakama dayalı bir tahmin ya da yargının gerekçelendirildiğini söylemiyor.",
+   "alternative_explanation": "Rakam hatası, güncelleme gecikmesi ya da kaynak farkından kaynaklanabilir; bir sabitlenme (çıpa) süreci metinde gözlenmiyor.",
+   "missing_context": [
+    "Rakamın nasıl ve neden kullanıldığına dair gerekçe",
+    "Yeni bilgi sonrası revizyon yapılıp yapılmadığı"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet başlığı atamayı gözaltı bağlamıyla, AA başlığı yalnızca görev değişikliğiyle sunuyor; ancak bu fark iki gerçeğin eşdeğer olduğunu göstermiyor, çünkü gözaltı bilgisi ek bir olgudur.",
+   "alternative_explanation": "Farklı başlıklar çerçeve etkisinden değil, kurumların haberde hangi bilgiyi (gözaltı mı, atama mı) vermeyi seçtiğinden doğuyor olabilir. Metinde bir okuyucu tercihi ya da karar da yok.",
+   "missing_context": [
+    "Başlık farkının bir okuyucu yargısını ya da tercihini değiştirdiğine dair veri",
+    "Bu iki sunumun karar açısından eşdeğer olduğunu gösteren açıklama"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "“suç örgütü üyeliği” ve “rüşvet” suçlamalarıyla gözaltına alınmasının ardından",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Atila Türeli kimdir? Borsa İstanbul Genel Müdürlüğü görevine vekaleten getirilen Atila Türeli kaç yaşında, nereli?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar “suç örgütü üyeliği” ve “rüşvet” suçlamalarını öne çıkarıyor, Habertürk ise kişi profiline odaklanıyor; ancak bu öne çıkarmanın bir yargı ya da seçime bağlandığı hiçbir yerde belirtilmiyor.",
+   "alternative_explanation": "Suçlamaların anılması haberin doğrudan arka planıdır (atamanın gerekçesi gözaltıdır); profil başlığı ise arama trafiğine yönelik klasik \"kimdir\" formatıdır. Bunlar yanlılık değil editoryal rutin olabilir.",
+   "missing_context": [
+    "Öne çıkan ayrıntının hangi yargıya yol açtığını gösteren açık bir ifade",
+    "Kontrol edilebilecek karşılaştırmalı davranış verisi"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olayı vermeyen etkin kurumlar: cnnturk, hurriyet",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlamda cnnturk ve hurriyet’in olayı vermediği, birçok kurumun ise gözaltı bilgisini hiç anmadığı görülüyor; bu eşitsiz bir ilgi izlenimi verse de belirli bir sonuca ya da hataya bağlanmıyor.",
+   "alternative_explanation": "Bir kurumun haberi vermemesi kapasite, saat ya da önem takdiri farkından kaynaklanabilir; kısa anons haberlerinin lede içermemesi bilinen bir kalıptır. Tek metin eksikliği dikkat yanlılığı kanıtı değildir.",
+   "missing_context": [
+    "cnnturk ve hurriyet’in olayı neden vermediği",
+    "Dikkat dağılımı kayıtları ya da editoryal karar bilgisi",
+    "Eksikliğin bir sonuca etkisi"
+   ]
+  },
+  {
+   "card_id": "leveling-and-sharpening",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Atila Türeli oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "[star · 18:02] Borsa İstanbul Genel Müdürü Atila Türeli oldu — Borsa İstanbul AŞ Genel Müdür Yardımcısı Atila Türeli, vekaleten Borsa İstanbul AŞ Genel Müdürü olarak görevlendirildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star başlığı “vekaleten” ifadesini düşürüp “Genel Müdürü ... oldu” diyor, oysa lede aynı haberde “vekaleten görevlendirildi” bilgisini veriyor; AA/diğer başlıklarla karşılaştırınca başlıkta bir sadeleştirme (leveling) görülüyor.",
+   "alternative_explanation": "Başlık uzunluk sınırı nedeniyle kısaltılmış olabilir ve lede eksiği hemen düzeltiyor; bu nedenle kayıp önemli ve gerekçesiz sayılamaz, ayrıca bir karara etkisi gösterilmemiş.",
+   "missing_context": [
+    "Başlık kısaltmasının okuyucu algısına etkisi",
+    "Star’ın başlığını nasıl oluşturduğuna dair editoryal not",
+    "Orijinal resmi (KAP/Yönetim Kurulu) duyuru metni"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "“suç örgütü üyeliği” ve “rüşvet” suçlamalarıyla gözaltına alınmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar suçlama ifadelerini öne alıyor; ancak aynı olay için karşılaştırılabilir bir olumlu bilginin daha az ağırlık aldığı gösterilmiyor, olumsuz kelime tek başına yeterli değil.",
+   "alternative_explanation": "Gözaltı ve suçlamalar atamanın doğrudan nedeni olduğu için olayın gerçek içeriğidir; orantısız ağırlık değil, doğrulanabilir bağlamdır.",
+   "missing_context": [
+    "Olumlu karşılaştırma bilgisinin varlığı",
+    "Ağırlıklandırmanın bir değerlendirmeyi nasıl etkilediği"
+   ]
+  }
+ ]
+}

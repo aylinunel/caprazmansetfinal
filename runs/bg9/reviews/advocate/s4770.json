@@ -1,0 +1,205 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine yönelik soruşturmada 39 şüpheli tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi’nde büyük şok: 40 kişi tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA nötr biçimde '39 şüpheli tutuklandı' derken Akit aynı olayı 'büyük şok' sözüyle ve 40 sayısıyla veriyor; sunum farkı mevcut fakat bir tercihe ya da yargıya bağlandığı gösterilmiyor.",
+   "alternative_explanation": "Akit'in 40 rakamı tutuklama talebi sayısının karışmasından, 'şok' ise kurumun alışılmış başlık üslubundan kaynaklanabilir.",
+   "missing_context": [
+    "Başlıkların olgusal eşdeğerliği",
+    "Okuyucu yargısındaki değişimi gösteren veri"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'nde ihale vurgunu: 39 şüpheli tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "18 kişi ise adli kontrol uygulanarak serbest bırakıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam 'ihale vurgunu' derken Kısadalga ve Birgün 18 kişinin adli kontrolle serbest bırakıldığını da veriyor; olumsuz ağırlık gözlenebilir ama orantısızlığı ve yargıya etkisi gösterilmiyor.",
+   "alternative_explanation": "Tutuklama kararı haberin özüdür; serbest bırakılanların yer alması ya da almaması yer ve odak tercihidir.",
+   "missing_context": [
+    "Olumlu/olumsuz bilgilerin orantısı için kurum içi karşılaştırma",
+    "Okuyucu değerlendirmesine etkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi soruşturmasında karar çıktı! 39 kişi tutuklandı, başkanın babasına ev hapsi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi soruşturmasında 39 kişiye tutuklama kararı, Ovalıoğlu'nu üzdü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü 'başkanın babasına ev hapsi' ayrıntısını, Sondakika ise belediye başkanının duygusal tepkisini ('Ovalıoğlu'nu üzdü') başlığa taşıyor; çarpıcı ayrıntı seçimi görünüyor ancak yargıya bağlanmıyor.",
+   "alternative_explanation": "Başkanın yakınının durumu kamusal ilgi taşıyan bir bilgi olabilir; kişisel tepki ise ilgili kurumun alışılmış üslubunu yansıtabilir.",
+   "missing_context": [
+    "Bu ayrıntıların bir değerlendirmeyi yönlendirdiğine dair kanıt",
+    "Diğer sanıkların durumunun başlıkta yer alıp almadığı"
+   ]
+  },
+  {
+   "card_id": "leveling-and-sharpening",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi operasyonu: 40 kişi hakkında tutuklama talebi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne rüşvet soruşturması: 40 şüpheli tutuklandı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "39'u tutuklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel ve Haberler 40 kişi için tutuklama talebini, Kısadalga/Star ise 39 tutuklamayı bildiriyor; Mynet ve Akit '40 tutuklandı' diyerek talep sayısını karara taşıyor. Karşılaştırılabilir bir taban var ve sayı kayması gözleniyor.",
+   "alternative_explanation": "Aralarındaki fark, gün içinde talepten karara geçilmesinin zaman farkı ya da hata olabilir; niyet çıkarılamaz.",
+   "missing_context": [
+    "Rakam kaymasının yargı ya da karar üzerindeki etkisi",
+    "Mynet ve Akit'in sonradan düzeltme yapıp yapmadığı"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi soruşturmasında Başsavcılık 40 kişi için tutuklama talep etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "39'u tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başsavcılığın 40 talebi bir referans değer sağlıyor, ancak hiçbir metin sonraki 39 rakamını gerekçesiz biçimde bu referansa bağlamıyor.",
+   "alternative_explanation": "40 talep ve 39 karar iki ayrı sürecin olgusal çıktısıdır.",
+   "missing_context": [
+    "Yargıç kararına ilişkin gerekçe"
+   ]
+  }
+ ]
+}
