@@ -1,0 +1,217 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vize sektörünün dev şirketi VFS'ye soruşturma",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rekabet Kurumu, VFS hakkında soruşturma başlattı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü 'vize sektörünün dev şirketi' ifadesiyle şirketi büyüklük üzerinden anarken TGRT yalnızca soruşturma olgusunu veriyor; sunumlar eşdeğer değil (biri ek bir niteleme taşıyor) ve metinde bu farkın bir yargıyla ilişkilendirildiği görülmüyor.",
+   "alternative_explanation": "Başlıklardaki fark, Sözcü'nün şirketi okura tanıtma isteğinden doğmuş olabilir; çerçeve etkisi için okur yargısı gerekir.",
+   "missing_context": [
+    "VFS'nin gerçek pazar payı",
+    "Sözcü'nün gövde metni"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yurt dışına çıkmak isteyen milyonlarca vatandaşı ilgilendiren önemli bir gelişme yaşandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim 'milyonlarca vatandaşı ilgilendiren' ayrıntısını öne çıkarıyor ve kararın önemini bu ayrıntıya bağlıyor; ancak bu önem değerlendirmesinin bir kanıtın yerini aldığı veya karşıt bilgiyi dışladığı gösterilmiyor.",
+   "alternative_explanation": "'Milyonlarca vatandaş' ifadesi, vize başvuru pazarının büyüklüğüne dair olgusal bir bağlam olabilir; yanlılık göstergesi değil.",
+   "missing_context": [
+    "'Milyonlarca' rakamının kaynağı",
+    "Aynı rakamın diğer kurumlarda yer alıp almadığı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rekabet Kurulu, VF Vize Danışmanlık Hizmetleri Ticaret Ltd. Şti. VFS hakkında hakim durumunu kötüye kullandığı gerekçesiyle soruşturma açılmasına ve geçici tedbir uygulanmasına hükmetti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TRT Haber Rekabet Kurulu'nun kararını aktarıyor; kurum yetkili makam olarak tanımlanıyor, fakat hiçbir ifade bu makamın statüsünü karşıt kanıtın ya da itirazın üzerine koymuyor. VFS'nin yanıtı Birgün'de ayrıca yer alıyor.",
+   "alternative_explanation": "Yetkili bir kurulun kararını bildirmek haberciliğin gereğidir; makama teslimiyet değil kaynak gösterimidir.",
+   "missing_context": [
+    "VFS'nin savunması",
+    "Kararın gerekçesinin tam metni"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vize pazarında rekabet krizi! Rekabet Kurulu'ndan VFS'ye soruşturma",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star'ın 'rekabet krizi!' ifadesi duygusal yüklü bir sözcük içeriyor ancak hiçbir metinde bir duygunun risk ya da yarar tahminine bağlandığı bir ifade yok.",
+   "alternative_explanation": "Başlık, haber dilinde sık kullanılan çarpıcı bir kalıp; yazarın duygusuna dayalı bir karar belgelemiyor.",
+   "missing_context": [
+    "Duygunun bir kararla bağlandığı bir cümle"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bu adımla yurt dışına seyahat etmek isteyen vatandaşlar için vize başvuru hizmetlerinde daha uygun hizmet seçeneklerinin önünün açılabileceği ifade edildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Onedio lede'i soruşturmanın vatandaşlar için daha uygun seçenekler doğurabileceğini söylüyor; bu bir beklenti ifadesi, bir alandaki olumlu izlenimin başka alana aktarılması değil.",
+   "alternative_explanation": "Ifade, rekabet kurulunun amacına ilişkin olağan bir beklentidir; izlenim aktarımı yok.",
+   "missing_context": [
+    "Beklentinin kaynağı",
+    "Bir alandaki izlenim ile başka alandaki yargı arasındaki bağ"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberde bir etkinliğe içsel ilgi, ödül ya da ödül sonrası düşüş anlatılmıyor; konu bir idari soruşturmadır.",
+   "alternative_explanation": "Kart bu habere uygulanabilir değil.",
+   "missing_context": [
+    "Bir ödül ve motivasyon değişimi anlatısı"
+   ]
+  }
+ ]
+}

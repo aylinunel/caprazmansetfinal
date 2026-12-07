@@ -1,0 +1,178 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturması kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol ve Evrensel gözaltının dayanağı olarak Başsavcılığın soruşturmasını belirtiyor; kaynak belirtilmiş ama bu otoritenin bir iddiayı gerekçesiz kesinleştirdiği görülmüyor.",
+   "alternative_explanation": "Soruşturma kaynağının anılması haber doğruluğu için standart bir pratiktir.",
+   "missing_context": [
+    "Gözaltı gerekçesi",
+    "Karşı görüş ya da itiraz"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "iş insanı Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar \"iş insanı\" tanımını kullanıyor; bu bir olumlu değerlendirme değil, meslek tanımıdır ve başka bir alana yönelik olumlu yargıya bağlanmıyor.",
+   "alternative_explanation": "Mesleki tanımlama kimlik bilgisidir.",
+   "missing_context": [
+    "Olumlu değerlendirme ve onun başka alana taşınması"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında sıcak gelişme!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit \"sıcak gelişme\" gibi çarpıcı bir ifade kullanıyor; ancak bu vurgunun bir yargıya bağlandığı görülmüyor.",
+   "alternative_explanation": "\"Sıcak gelişme\" son dakika haberlerinin olağan başlık dilidir.",
+   "missing_context": [
+    "Vurgunun yargıya etkisi"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması derinleşiyor!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam başlığı soruşturmanın \"derinleştiği\" yönünde olumsuz bir ton taşıyor; ancak olumsuz bilginin olumlu bilgiye göre orantısız tartıldığı gösterilmiyor.",
+   "alternative_explanation": "Gözaltı haberi doğası gereği olumsuzdur; \"derinleşiyor\" soruşturmanın ilerlemesine ilişkin betimleme olabilir.",
+   "missing_context": [
+    "Dengeleyici ya da karşıt bilgi",
+    "Bu tonun bir değerlendirmeye etkisi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi’nin ortağı Umut Güner gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi'nin patronu Umut Güner",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü \"ortağı\", Yeni Şafak \"patronu\", çoğu kurum \"sahibi\" diyor; bu farklı mülkiyet iddiaları olup eşdeğer olguların farklı çerçevesi olarak kanıtlanmıyor (Karar'a göre pay oranı %10,22).",
+   "alternative_explanation": "Farklı sözcükler, Güner'in şirket yapısındaki konumuna ilişkin farklı bilgi düzeyinden kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Güner'in gerçek ortaklık yapısı",
+    "Sunum farkının bir yargıya etkisi"
+   ]
+  }
+ ]
+}

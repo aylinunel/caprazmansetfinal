@@ -1,0 +1,201 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray'da feci kaza!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah ve TGRT başlıkta \"feci kaza\" diyerek olumsuz bir nitelik veriyor; ancak olumsuz bilginin olumlu bilgiye göre orantısız ağırlıklandırıldığı ya da bir karara yol açtığı gösterilmiyor.",
+   "alternative_explanation": "Yaralanmalı otobüs kazası doğası gereği olumsuzdur; sözcük seçimi başlık üslubundan kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Olumlu ya da dengeleyici bilgi",
+    "Ağırlıklandırmanın bir değerlendirmeye etkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir yolunda otobüs faciası! 1'i ağır 22 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star, ölüm bildirilmeyen bir kazaya \"facia\" diyerek çarpıcı bir ifade öne çıkarıyor; ifade vurgulu ama bir yargıya bağlandığı belli değil.",
+   "alternative_explanation": "\"Facia\" sözcüğü gazetenin başlık dilinde sıradan bir sıfat olabilir.",
+   "missing_context": [
+    "Vurgunun bir sonuca bağlandığını gösteren ifade",
+    "Ölü sayısı bilgisi"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İlk belirlemelere göre 19 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "1'i ağır 22 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim ilk belirlemeye göre 19, diğerleri 22 yaralı veriyor; ilk değerin referans olabileceği görülüyor, fakat sonraki bir yargının ona bağlandığı veya haklı gerekçe olmadan ona yakın tutulduğu belirtilmiyor.",
+   "alternative_explanation": "Yaralı sayısı olayın ilk saatlerinde güncellenen bir bilgidir; farklı rakamlar farklı resmi bildirimleri yansıtıyor.",
+   "missing_context": [
+    "Rakamın revize edilip edilmediği",
+    "Resmi açıklama zamanı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde kolay hatırlanan örneklerin olasılık ya da risk yargısına dayanak yapıldığına dair bir ifade yok.",
+   "alternative_explanation": "Başlıklar tek bir kazanın haberini veriyor.",
+   "missing_context": [
+    "Sıklık ya da risk tahmini içeren cümle"
+   ]
+  },
+  {
+   "card_id": "fundamental-attribution-error",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu yola devrildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT ve Ahaber kazanın nedenini sürücünün direksiyon hakimiyetini kaybetmesine bağlıyor; bu, sürücünün kalıcı bir özelliğine değil, anlık bir olaya işaret eden bir betimleme.",
+   "alternative_explanation": "Direksiyon hakimiyetinin kaybı, yetkililerin ilk tespitine dayanan olay anlatımı olabilir.",
+   "missing_context": [
+    "Yol, hava, araç durumu gibi durumsal etkenler",
+    "Resmi kaza raporu"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Abdulkadir Y. (52) idaresindeki 33 ANR 034 plakalı yolcu otobüsü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "10haber sürücünün adını ve yaşını veriyor; bu tanımlanabilir bir kişidir ama yardım ya da kaynak tahsisi kararı içermiyor.",
+   "alternative_explanation": "İsim ve yaş bilgisi olay yerindeki resmi tutanağın aktarımıdır.",
+   "missing_context": [
+    "Bir yardım ya da kaynak dağıtımı kararı",
+    "Tanımlanabilir kişi ile gruba verilen tepki karşılaştırması"
+   ]
+  }
+ ]
+}

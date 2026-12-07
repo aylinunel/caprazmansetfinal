@@ -1,0 +1,240 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HSK'nın atama kararnamesi Resmi Gazete'de: 101 hakim ve savcı adayının görev yeri belli oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hakim ve savcı atama kararları Resmi Gazete'de! 4 Aralık 2026 İşte hâkim ve savcıların yeni görev yerleri",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "HSK atama kararları Resmi Gazete'de",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim adayların görev yerinin belli olmasını ve sayıyı, Habertürk yeni görev yerlerini, TGRT ise yalnızca kararın yayımlandığını öne çıkarıyor. Bu çoğunlukla ayrıntı düzeyi farkı; farklı boyutların karşıtlığı (maliyet-yarar gibi) görülmüyor.",
+   "alternative_explanation": "Başlıkların farkı, aynı resmî duyurunun uzun ve kısa özetlerinden ibaret olabilir.",
+   "missing_context": [
+    "Başlıkların yerleşimi ve vurgusu",
+    "Resmî Gazete ilanı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HSK'nın atama kararnamesi Resmi Gazete'de: 101 hakim ve savcı adayının görev yeri belli oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "101 hakim ve savcı adayının ataması yapıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Atamalar, 1 Aralık'ta yapılan ad çekme sonucunda belirlendi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Atama kararnamesi', 'atama kararı', 'ataması yapıldı', 'ad çekme'/'kura çekimi' gibi ifadeler aynı idari işlemi anıyor; farklar hukuki-resmî üslup düzeyinde, çağrışım farkı değil.",
+   "alternative_explanation": "Resmî terim ve günlük dil karışımı, kurumların yazım alışkanlıklarından kaynaklanıyor.",
+   "missing_context": [
+    "Terimlerin resmî karşılıkları"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HSK tarafından 1 Aralık 2026 tarihinde yapılan ad çekme sonucunda 91 adli yargı hakim ve Cumhuriyet savcısı adayı ile 10 idari yargı hakim adayının görev yerleri belirlendi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "1 Aralık'ta gerçekleştirilen kura çekiminin ardından 101 hakim ve Cumhuriyet savcısı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Ad çekme sonucunda' ve 'kura çekiminin ardından' ifadeleri nedensel bağ içeriyor, ancak bu bağ yalnızca eş zamanlılık değil, atamanın nasıl yapıldığını açıklayan resmî süreçtir (ad çekme, Resmi Gazete'de yayımlama).",
+   "alternative_explanation": "İfadeler HSK'nın resmî yöntemini aktarıyor; kanıtsız nedensellik değil, süreç bilgisi.",
+   "missing_context": [
+    "2802 sayılı Kanun'un ilgili maddesi (Posta ve Vatan lede'lerinde anılıyor)"
+   ]
+  },
+  {
+   "card_id": "ad-hominem",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HSK, Atama kararı Resmi Gazete'de Yayımlandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler HSK kararını ve adayları bildiriyor; hiçbir kurum bir kişi ya da grubun karakterini, kimliğini ya da geçmişini nitelemiyor.",
+   "alternative_explanation": "Haber, kişilere yönelik değil kurumsal bir işlemi aktarıyor.",
+   "missing_context": [
+    "Gövde metinlerinde kişilere yönelik nitelemeler"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Resmi Gazete'nin 4 Aralık 2026 tarihli sayısında ad çekme sonucuyla gerçekleşen hakim ve savcı adaylarının görev yerlerine atama kararları yayımlandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde tek bir kişi ya da vaka öne çıkarılmıyor; haberin konusu 101 adayın toplu ataması ve bunlar sayısal olarak veriliyor.",
+   "alternative_explanation": "Duyuru toplu bir idari işlemi bildiriyor; bireysel öykü ya da yapısal sorun anlatısı yok.",
+   "missing_context": [
+    "Atama sürecine ilişkin yapısal sorun iddiaları"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Resmi Gazete'de yayımlandı: Hakim ve savcı atama kararları — Resmi Gazete'nin 4 Aralık 2026 tarihli sayısında hakim ve savcı adaylarının görev yerlerine atama kararları yayımlandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Konu soruşturma ya da yargılama değil, tamamlanmış bir atama işlemi; sorumluluk belirsiz değil, işlem HSK'ya ait ve başlıklar bunu ilan ediyor.",
+   "alternative_explanation": "Atama kararı hakkında bir suçlama ya da sorumluluk belirsizliği yok; resmî işlem aktarılıyor.",
+   "missing_context": [
+    "Atamalara yönelik bir itiraz ya da soruşturma"
+   ]
+  }
+ ]
+}

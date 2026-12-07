@@ -1,0 +1,261 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ağabeyi tahliye edilmişti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "9 kişiye tutuklama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Etkin pişmanlık başvurusu yapmıştı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "3,5 saat sürdü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Karar ağabeyin tahliyesini, Takvim 9 tutuklamayı, Evrensel etkin pişmanlık başvurusunu, Ensonhaber ifadenin süresini öne çıkarıyor; aynı olgunun farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Ek unsurlar kaynakların haber akışındaki farklı bilgilerinden gelmiş olabilir.",
+   "missing_context": [
+    "Başlık seçimlerinin gerekçesi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kara para soruşturmasında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "suçtan kaynaklanan mal varlığı değerlerini aklama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "cezaevine gönderildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Kara para\" ile hukuki terim \"suçtan kaynaklanan mal varlığı değerlerini aklama\"; \"cezaevine gönderildi\" ile \"sevk edildi\" ve \"geri götürüldü\" aynı olgu için kullanılıyor.",
+   "alternative_explanation": "Fark çoğunlukla gündelik dil ile hukuki dil arasındaki kayıt farkıdır.",
+   "missing_context": [
+    "Çağrışım farkının okuyucuda ayrıştığına dair veri"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tutuklu Ömer Sarıgül",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül’ün oğlu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi bir kurumda \"tutuklu Ömer Sarıgül\", diğerinde \"Mustafa Sarıgül'ün oğlu\" veya yalnızca adıyla anılıyor; ancak etiketlerin meşruiyet yargısı taşıdığı açık değil.",
+   "alternative_explanation": "\"Tutuklu\" hukuki bir durumdur, \"oğlu\" kimlik bağlamıdır; ikisi de tanımlayıcıdır.",
+   "missing_context": [
+    "Etiketlerin değerlendirici yönü"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ek ifade talebinin ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Ardından\" ve \"sonrası\" zaman sırası bildiriyor; açık bir \"yüzünden/sonucunda\" nedensellik iddiası yok.",
+   "alternative_explanation": "Sıralı süreç adımları idari akışın tarifidir.",
+   "missing_context": [
+    "Nedensellik iddiası içeren bir ifade"
+   ]
+  },
+  {
+   "card_id": "ad-hominem",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ağabeyi tahliye edilmişti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül’ün oğlu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar ağabeyin geçmişini, birkaç kurum ise baba adını başlık ya da lede'e koyuyor; ancak ortada kişinin bir iddiası değerlendiriliyor değil, ifade olgusu bildiriliyor ve içerik lede'de yer alıyor.",
+   "alternative_explanation": "Aile bağı ve kardeşin durumu soruşturmanın bağlamıdır; bir iddiaya yanıt olarak karakter saldırısı değildir.",
+   "missing_context": [
+    "Bir iddiaya karşılık verildiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "soruşturma kapsamında son olarak gözaltına alınan 15 kişiden 9'u tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Sol gibi kurumlar tek bir kişinin ifadesini soruşturmanın genel gidişine (15 gözaltı, 9 tutuklama) bağlıyor; tek vaka hikâyesi tamamlanmıyor.",
+   "alternative_explanation": "Başlıkların çoğu tek bir günün gelişmesini bildiriyor; bu haber formatının doğasıdır.",
+   "missing_context": [
+    "Soruşturmanın yapısal bağlamı"
+   ]
+  }
+ ]
+}

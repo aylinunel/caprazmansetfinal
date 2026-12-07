@@ -1,0 +1,181 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Oğuzhan Çakır'ın \"düdük\" karnesi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisi ne zaman ve saat kaçta?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MHK açıkladı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı hakem atamasını Takvim hakemin geçmiş karnesiyle, Akit maç saatiyle, Akşam ise açıklamayı yapan kurumla (MHK) öne çıkarıyor; diğerleri hakem adının belli olmasını veriyor.",
+   "alternative_explanation": "Başlıklar, kurumların okur arama niyetine (saat, hakem) göre yazılmış olabilir.",
+   "missing_context": [
+    "Başlıkların yayın saati ve haberin aşaması"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çakır, bugüne kadar Beşiktaş'ın 7, Galatasaray'ın ise 6 karşılaşmasında düdük çaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim hakemin iki takımla geçmiş maç sayısını ve Galatasaray'ın sonuçlarını veriyor; ancak bundan genel bir sonuç çıkarılmıyor ve bağlamda sınırlayıcı bir rakam bulunmuyor.",
+   "alternative_explanation": "Veriler bilgilendirme amaçlı sunulmuş olabilir; Beşiktaş sonuçları ledinin kesilen kısmında yer almış olabilir.",
+   "missing_context": [
+    "Takvim ledinin tamamı",
+    "Beşiktaş'ın sonuçları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin hakemi açıklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin hakemi belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar \"açıklandı\", \"belli oldu\", \"yönetecek\" gibi farklı fiiller kullanıyor; fakat bunlar çağrışım değil üslup farkıdır.",
+   "alternative_explanation": "Eşanlamlı fiiller, kurumların başlık yazım kalıplarından kaynaklanır.",
+   "missing_context": [
+    "Çağrışım farkı gösteren sözcükler"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek yol gibi sunan bir yapı yok.",
+   "alternative_explanation": "Metinler hakem ataması bildirimidir.",
+   "missing_context": [
+    "İkili seçenek içeren ifade"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlamda yinelenen ya da yapısal bir sorun yok; haber tek bir maçın hakem atamasıdır.",
+   "alternative_explanation": "Spor haberi doğası gereği olay odaklıdır.",
+   "missing_context": [
+    "Yapısal bir sorunu gösteren bağlam"
+   ]
+  }
+ ]
+}

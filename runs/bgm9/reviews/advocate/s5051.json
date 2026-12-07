@@ -1,0 +1,268 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi'nin patronu Umut Güner",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "iş insanı Umut Güner gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi’nin ortağı Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak \"patronu\", Karar \"iş insanı\", Sözcü \"ortağı\", çoğu kurum \"sahibi\" diyor; aynı kişi için farklı unvanlar kullanılıyor, ama hangisinin meşruiyete ilişkin bir yargı taşıdığı metinden net değil.",
+   "alternative_explanation": "Unvan farkları, Güner'in Dünya Holding'deki pay yapısının farklı özetlenmesinden kaynaklanabilir.",
+   "missing_context": [
+    "Unvanların meşruiyet çağrışımı",
+    "Karar ledinin devamı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi'nin patronu Umut Güner",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya gazetesinin ortaklarından Umut Güner gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Umut Güner gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak \"patronu\", Birgün \"ortaklarından\", diğerleri \"sahibi\" ve \"gözaltında / gözaltına alındı\" diyor; aynı kişi ve işlem için farklı çağrışımlı sözcükler seçilmiş.",
+   "alternative_explanation": "\"Patron\" ve \"ortak\" arasındaki fark gerçek pay yapısı bilgisine dayanıyor olabilir.",
+   "missing_context": [
+    "Şirket pay yapısı",
+    "Yeni Şafak ledinin devamı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi’nin sahibi gözaltında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gelişme: Umut Güner gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Umut Güner neden gözaltına alındı?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sabah başlığı gazetenin sahibini öne çıkarıyor ve soruşturmayı anmıyor, TGRT soruşturmayı öne çıkarıp gazeteden söz etmiyor, Diriliş ise gözaltının nedenini sorguluyor.",
+   "alternative_explanation": "Başlık farkları, kurumların yayın zamanı ve başlık uzunluğu tercihlerinden doğmuş olabilir.",
+   "missing_context": [
+    "Başlıkların yayın sırası"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturması kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor ve sorumluluk belirsiz; başlıklar gözaltını bildiriyor ancak dilbilgisi olarak Güner'e suç ya da sorumluluk yüklemiyor, soruşturma çerçevesini belirtiyor.",
+   "alternative_explanation": "\"Gözaltına alındı\" tedbir işleminin bildirimidir, suçlama değildir.",
+   "missing_context": [
+    "Suçlama içeren başlıklar"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Holding ile fonları için tasfiye kararı verilen Bulls Yatırım Holding arasında ortaklık bulunuyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel ortaklık bilgisini veriyor; ancak gözaltının nedeni olarak sunmuyor, nedensel bir bağlaç kullanılmıyor.",
+   "alternative_explanation": "Ortaklık bilgisi arka plan olarak verilmiş olabilir.",
+   "missing_context": [
+    "Nedensel bağlaç içeren cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması: Dünya Gazetesi'nin sahibi Umut Güner gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "SPK'nin 15 fonunu tasfiye kararı aldığı Bulls Yatırım Holding",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Bağlam fon soruşturmasının daha geniş bir süreç olduğunu gösteriyor; ancak başlıklar \"fon soruşturması\" ifadesiyle ve Sol ledinde SPK tasfiyesiyle geniş örüntüye atıf yaptığından üçüncü koşul karşılanmıyor.",
+   "alternative_explanation": "Gözaltı haberi doğrudan bir kişiyi konu alıyor, ama yapısal bağlamı da ima ediyor.",
+   "missing_context": [
+    "Önceki benzer gözaltı vakaları"
+   ]
+  }
+ ]
+}

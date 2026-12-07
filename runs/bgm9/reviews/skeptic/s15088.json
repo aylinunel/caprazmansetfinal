@@ -1,0 +1,192 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin saati belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin hakemi belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Dirilis maç saatini, çoğu kurum hakemi başlığa çıkarıyor; ancak bunlar aynı olgunun farklı boyutları değil, iki ayrı olgu.",
+   "alternative_explanation": "Fark, kurumların farklı haberi (saat vs hakem atama) yayımlamasından kaynaklanıyor; bu, emphasis framing'in dışlama örneğine girer.",
+   "missing_context": [
+    "Dirilis'in saat haberinin lede metni",
+    "Diğer kurumların saat bilgisini de verip vermediği"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çakır, bugüne kadar Beşiktaş'ın 7, Galatasaray'ın ise 6 karşılaşmasında düdük çaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim hakemin geçmiş karşılaşma sayısını veriyor; sonuç genel bir yargıya (hakem lehte/aleyhte) vardırılmıyor, dolayısıyla seçilmiş gösterge bir sonucu desteklemiyor.",
+   "alternative_explanation": "Karne özeti, bilgilendirme amaçlı bir istatistik sunumudur; olumlu ya da olumsuz bir sonuç çıkarılmıyor.",
+   "missing_context": [
+    "Beşiktaş'ın sonuçları (lede kesik)",
+    "Metinde bir genel sonuç iddiası var mı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisini Oğuzhan Çakır yönetecek",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin hakemi açıklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Yönetecek\", \"belli oldu\", \"açıklandı\", \"düdük çalacak\" farklı ama eşanlamlı kalıplar; yan anlam farkı yok, yalnızca üslup farkı var.",
+   "alternative_explanation": "Fark, haber dilinin değişken kalıplarından ve başlık uzunluğu tercihlerinden gelir.",
+   "missing_context": [
+    "Sözcüklerin farklı çağrışım taşıdığına dair kanıt yok"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisi ne zaman ve saat kaçta?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit başlığı bir bilgi sorusu; iki seçenekli ya/ya da kurgusu yok.",
+   "alternative_explanation": "Spor haberlerinde tarih/saat soruları bilgilendirme amaçlıdır.",
+   "missing_context": [
+    "Başka seçenek sunulup sunulmadığı bu metinlerden anlaşılmıyor"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Trendyol Süper Lig’in 13. haftasında oynanacak Beşiktaş - Galatasaray derbisinin hakemi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber bir hakem ataması; tekrarlayan ya da yapısal bir sorun söz konusu değil, dolayısıyla tek vakaya indirgeme iddiası uygulanmıyor.",
+   "alternative_explanation": "Maç öncesi duyuru tek bir etkinlik hakkında olması doğaldır.",
+   "missing_context": [
+    "Metinde yapısal bir sorun (örn. hakem tartışmaları) tanımlanmıyor"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski Bakan Denizolgun'un ölümüyle ilgili Adli Tıp raporu çıktı: Ölüm nedeni beyin kanaması",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Arif Ahmet Denizolgun'un fethi kabir raporu ortaya çıktı: İşte ölüm nedeni",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Süleymancılar soruşturması... Arif Ahmet Denizolgun'un Adli Tıp raporu çıktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sondakika ölüm nedenini, Yenişafak fethi kabir (mezar açma) sürecini, Cumhuriyet ise cemaat soruşturması bağlamını öne çıkarıyor; aynı rapor haberinde farklı boyutlar var.",
+   "alternative_explanation": "Başlıklar aynı raporun farklı unsurlarını (nedeni, yöntemi, bağlamı) özetlemiş olabilir; çoğu ledeler aynı bilgileri içeriyor.",
+   "missing_context": [
+    "Başlık farklarının bir değerlendirme yönü taşıyıp taşımadığı",
+    "Raporun tam metni"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski ulaştırma bakanlarından ve Süleymancılar Cemaati'nin eski lideri Arif Ahmet Denizolgun",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Eski Ulaştırma Bakanı Arif Ahmet Denizolgun",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet Denizolgun'u hem \"eski bakan\" hem \"Süleymancılar Cemaati'nin eski lideri\" olarak tanıtıyor; diğerleri yalnızca \"eski bakan\" diyor. İkinci etiketin meşruiyet yargısı taşıyıp taşımadığı belirsiz.",
+   "alternative_explanation": "Cemaat liderliği, soruşturmanın bağlamını (Süleymancılar soruşturması) açıklayan kimlik bilgisi olabilir; olumsuz bir yargı kesin değil.",
+   "missing_context": [
+    "\"Süleymancılar\" adlandırmasının cemaatin kendi kullanımı mı olduğu",
+    "Cumhuriyet'in diğer haberlerde bu etiketi kullanma biçimi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski Ulaştırma Bakanı Arif Ahmet Denizolgun’un şüpheli ölümüne ilişkin yürütülen soruşturmada",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Arif Ahmet Denizolgun'un ölümüne ilişkin Adli Tıp raporu çıktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "TGRT, Sabah, Akit, Habertürk \"şüpheli ölüm\" derken AA, Hürriyet, NTV yalnızca \"ölüm\" diyor; \"şüpheli\" ek çağrışım taşıyor ama savcılık dilinde de kullanılan bir terim.",
+   "alternative_explanation": "\"Şüpheli ölüm\" soruşturmanın resmi açılış nitelemesi olabilir; farklı kurumlar farklı kaynaklara (savcılık açıklaması, AA metni) dayanmış olabilir.",
+   "missing_context": [
+    "\"Şüpheli\" sözcüğünün Başsavcılık açıklamasında geçip geçmediği",
+    "Hangi kurumun kendi sesiyle kullandığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Süleymancılar soruşturması... Arif Ahmet Denizolgun'un Adli Tıp raporu çıktı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "7 Eylül 2016'da evinde ölü bulunan Denizolgun'a 8 Eylül 2016'da",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet haberi \"Süleymancılar soruşturması\" serisine, Posta ise 2016'dan başlayan zaman çizelgesine yerleştiriyor; olay (Adli Tıp raporu) başlıkta duruyor ve bağlam ekleniyor.",
+   "alternative_explanation": "Bağlam eklemek doğru ve bilgilendirici olabilir; hangi çerçevenin seçildiği okumayı etkiler ama bu başlı başına kusur değildir.",
+   "missing_context": [
+    "Seçilmeyen alternatif bağlamlar (örn. ölüm tarihi sonrası süreç)",
+    "Cemaat soruşturmasıyla ölümün gerçek bağlantısı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şüphe bulutları dağıldı, Adli Tıp son sözü söyledi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Eski Ulaştırma Bakanı Arif Ahmet Denizolgun'un ölüm nedeni belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star kendi sesiyle \"şüphe bulutları dağıldı\", \"son sözü söyledi\", \"kesinleşti\" diyor; bu, raporun bildirdiğinden fazlasını (tartışmanın bittiği yargısını) taşıyor. Aynı olgu Akit gibi kurumlarda bu ifadeler olmadan veriliyor.",
+   "alternative_explanation": "İfade rapor sonrası kuşkuların bittiği yönündeki yaygın haber diline benzer; ancak sonraki ek rapor talepleri \"kesinleşti\" iddiasını zayıflatıyor.",
+   "missing_context": [
+    "Başsavcılığın ek rapor talebinin Star yayınından önce bilinip bilinmediği",
+    "Star'ın ledesindeki atıf"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başsavcılık, 'Süleymancılar'ın eski lideri Arif Ahmet Denizolgun'un ölümüne ilişkin ek rapor talep edecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda \"ya şu ya bu\" tarzı iki seçenek kurgusu yok; rapor, açıklama ve ek rapor talebi bildiriliyor.",
+   "alternative_explanation": "Soruşturma haberlerinde sonuç aşamaları verilir; seçenek indirgemesi söz konusu değil.",
+   "missing_context": [
+    "Metinde karşıt seçenek veya \"tek yol\" ifadesi yok"
+   ]
+  }
+ ]
+}

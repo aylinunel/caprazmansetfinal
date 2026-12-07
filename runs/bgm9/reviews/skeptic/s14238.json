@@ -1,0 +1,251 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA! Aksaray'da feci kaza! Yolcu otobüsü devrildi: 22 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir yolunda otobüs faciası! 1'i ağır 22 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi, 22 kişi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sabah \"feci kaza\", Star \"otobüs faciası\" diyor; AA aynı olguyu (devrilme, 22 yaralı) bu değerlendirici sözcükler olmadan veriyor. Ölüm bildirilmediği halde \"facia\" kullanımı olgunun ötesine geçiyor.",
+   "alternative_explanation": "\"Feci kaza\" Türkçe haberde kalıplaşmış bir ifadedir ve sert bir yaralanma sayısını vurgulamak için de kullanılmış olabilir.",
+   "missing_context": [
+    "Yaralıların durumu (1 ağır) \"facia\" için yeterli olup olmadığı",
+    "Star ve Sabah'ın benzer olaylarda aynı sözcükleri kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir yolunda otobüs faciası! 1'i ağır 22 kişi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir karayolunda yolcu otobüsü devrildi; 19 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star aynı olay için \"facia\" derken T24 \"devrildi; 19 yaralı\" gibi yalın fiil kullanıyor; \"facia\" felaket çağrışımı taşır, \"devrildi\" yalnızca eylemi bildirir.",
+   "alternative_explanation": "Sayılar 15/19/22 arasında değiştiği için olayın farklı anlarını anlatıyor olabilirler; ancak \"facia\"/\"kaza\" sözcük seçimi sayıya bağlı değil.",
+   "missing_context": [
+    "Star'ın sözcüğünün yaralı sayısına göre ölçülü olup olmadığı",
+    "Olayın sonraki gelişmeleri (ölüm var mı)"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi: Çok sayıda yaralı var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi: 1'i ağır 22 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haberler/Akşam belirsiz \"çok sayıda yaralı\" demeyi, BirGün ise rakam ve ağırlık derecesini (\"1'i ağır 22\") öne çıkarıyor; sayı mı tarif mi farkı var.",
+   "alternative_explanation": "Farklar olay sırasında sayı kesinleşmeden önce/sonra yayımlanmış olmaktan kaynaklanıyor olabilir; farklı an, aynı hikâye.",
+   "missing_context": [
+    "Kuruma göre yayın saati ile rakamın o saatteki durumu",
+    "Resmi kaynağın açıkladığı kesin sayı"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir yolunda otobüs faciası! 1'i ağır 22 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "SON DAKİKA! Aksaray'da feci kaza!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "\"Facia\" ve \"feci kaza\" felaket sözcükleridir; aynı başlıkta ölçek de veriliyor (22 yaralı, 1'i ağır) ve ölüm bildirilmiyor, yani ölçüyle orantı tartışmalı.",
+   "alternative_explanation": "Başlıklar tehdit pekiştirmekten çok, ağır yaralı olduğu için kazanın ciddiyetini vurgulayan olağan haber dili olabilir.",
+   "missing_context": [
+    "Ölçek ile sözcük arasındaki orantı yargısı",
+    "Yaralıların sonraki durumu"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu yola devrildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Lede'lerde kaza nedeni sürücüye bağlanıyor, ancak başlıklar edilgen (\"devrildi\") ve sürücü adlandırılmıyor; başlık dilbilgisi suçlama yapmıyor.",
+   "alternative_explanation": "Nedensel ifade jandarma tutanağından özetlenmiş olabilir; olayın seyrini anlatır, kusur atfetmez.",
+   "missing_context": [
+    "Kazanın resmi nedeni için soruşturma bilgisi",
+    "İfadenin kaynağının jandarma mı muhabir mi olduğu"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi: Çok sayıda yaralı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçenek sunan ya/ya da kurgusu yok; metinler yalnızca olayı bildiriyor.",
+   "alternative_explanation": "Kaza haberinde seçenek kurgusuna yer olmaması beklenen bir durumdur.",
+   "missing_context": [
+    "Metinde bir politika ya da karar seçeneği bulunmuyor"
+   ]
+  }
+ ]
+}

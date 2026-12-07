@@ -1,0 +1,248 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin kız kardeşi Serpil Bahçeli'ye son görev! Başkan Erdoğan'dan başsağlığı mesajı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin ablası Serpil Bahçeli kim, kiminle evli, mesleği ne?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin kız kardeşi yaşamını yitirdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim cenazeyi ve Erdoğan'ın mesajını, Milligazete merhumenin kişisel bilgilerini, BirGün ise yalnızca ölümü öne çıkarıyor; aynı olguya ait farklı boyutlar var.",
+   "alternative_explanation": "Bu farklar haberin geliştikçe farklı aşamalarını (ölüm, cenaze, taziye, biyografi) yansıtıyor olabilir; farklı olgu ve an söz konusudur.",
+   "missing_context": [
+    "Başlıkların yayın saatine göre hangi aşamayı yansıttığı",
+    "Biyografik başlığın arama trafiği amacıyla mı yazıldığı bilinmiyor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin kız kardeşi yaşamını yitirdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin acı günü: Ablası hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bahçeli'nin kız kardeşi Serpil Bahçeli vefat etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Yaşamını yitirdi\", \"hayatını kaybetti\", \"vefat etti\" ve \"kız kardeş\"/\"abla\" farklı sözcükler; anlam aynı, yalnızca üslup ve yaş sırası bilgisi değişiyor.",
+   "alternative_explanation": "Farklar ölüm bildirimi kalıplarının register farkıdır (haber dili / resmi dil); yan anlam farkı bulunmuyor.",
+   "missing_context": [
+    "Sözcük çağrışımlarının okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MHP Genel Başkanı Devlet Bahçeli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MHP lideri Devlet Bahçeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar Bahçeli'yi \"Genel Başkan\" veya \"lider\" diye anıyor; bu iki unvan eşdeğer kimlik bilgisidir, meşruiyete dair bir hüküm taşımıyor.",
+   "alternative_explanation": "Unvan farkları üslup ve uzunluk farkıdır (resmi unvan / gündelik kullanım).",
+   "missing_context": [
+    "Daha değerlendirici bir etiket (örn. \"lider\" için yüceltici sıfat) kullanıldığına dair bir örnek yok"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Uzun yıllar Ankara'da kardeşi Devlet Bahçeli ile aynı evde yaşayan ve bankacılık sektöründen emekli olan Serpil Bahçeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Karar lede'i kişisel yaşam ayrıntılarını ekliyor, ancak olayı bir trend, seri veya kurumsal bağlama oturtmuyor.",
+   "alternative_explanation": "Kişisel arka plan, taziye haberinde biyografik bilgi olarak verilmiştir; kapsayıcı çerçeve niteliği taşımaz.",
+   "missing_context": [
+    "Metinde olayı geniş bağlama taşıyan ifade bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vefat haberinin ardından Bahçeli'nin memleketi Osmaniye'de taziye çadırı kuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Yenişafak \"ardından\" ile iki olayı zamansal sırayla anlatıyor; nedensellik kuran açık bir bağlaç (yüzünden, sonucunda) yok.",
+   "alternative_explanation": "Taziye çadırı kurulması vefatın doğal ve kültürel sonucudur; haber yalnızca sıralamayı aktarıyor.",
+   "missing_context": [
+    "Başlıklarda sebep-sonuç iddiası bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kamuoyundan uzak bir yaşam süren",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir kişinin ölümünü anlatıyor ama bu bir tekrarlayan ya da yapısal sorun değil, bireysel bir olay; bağlam koşulu karşılanmıyor.",
+   "alternative_explanation": "Ölüm haberi doğası gereği tek kişiyi merkez alır; yapısal bir sorunu tek vakaya indirgeme söz konusu değil.",
+   "missing_context": [
+    "Metinde tekrarlayan bir olgu ya da kurumsal süreç gösterilmiyor"
+   ]
+  }
+ ]
+}

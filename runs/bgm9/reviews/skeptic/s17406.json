@@ -1,0 +1,280 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sırbistan’da enselendi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Firar Sırbistan'da son buldu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Suç örgütü elebaşı Alaettin Onur Çavuşoğlu, Sırbistan'dan Türkiye'ye iade edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit 'enselendi', Akşam 'Firar ... son buldu' diyor; AA ve Ensonhaber aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "'Enselendi' yakalamanın argo/gündelik karşılığıdır; Türkçe suç haberciliğinde yerleşik bir kalıp olup güçlü bir değerlendirme taşımayabilir.",
+   "missing_context": [
+    "Sözcüğün değerlendirici yükü hakkında ölçüt",
+    "Kurumların suç haberlerindeki olağan üslubu"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suç örgütü lideri Alaettin Onur Çavuşoğlu Türkiye'ye iade edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenle aranan çete lideri Sırbistan’da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Avcılarlı Şeytan Onur",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenle aranan suç örgütü elebaşı Alaettin Onur Çavuşoğlu Sırbistan'dan Türkiye'ye getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiye TGRT 'suç örgütü lideri', 10haber 'çete lideri', AA 'suç örgütü elebaşı', Milli Gazete lakapla ('Şeytan Onur') atıf yapıyor.",
+   "alternative_explanation": "'Elebaşı' ifadesi İçişleri Bakanlığı açıklamasında da geçiyor (Anka/Habertürk aktarımı); bakanlık sözü olarak aktarılan ifade kurumun kendi etiketi sayılmaz. Lakap ise kişinin kullanılan adı olabilir.",
+   "missing_context": [
+    "Hangi etiketlerin bakanlık açıklamasından alıntı olduğu",
+    "Kişi hakkındaki yargı kararları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Alaettin Onur Çavuşoğlu Türkiye'ye iade edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çavuşoğlu Sırbistan'da teslim alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sırbistan’da enselendi!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı eylem için 'iade edildi', 'getirildi', 'teslim alındı', 'yakalandı' ve 'enselendi' kullanılıyor.",
+   "alternative_explanation": "Hukuki terim ('iade') ile gündelik terim ('getirildi') arasındaki fark resmiyet farkıdır; yalnızca 'enselendi' çağrışım taşıyor olabilir.",
+   "missing_context": [
+    "Her fiilin yayın anındaki sürece uygunluğu",
+    "Çağrışımsal farkı gösteren ölçüt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 ayrı yakalama kararı var.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı duyurdu!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Alaettin Onur Çavuşoğlu kimdir, neden aranıyordu?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "teslim işlemleri başladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "NTV yakalama sayısını, Mynet duyuran kurumu, Milli Gazete kişinin geçmişini, Haberler teslim sürecini öne çıkarıyor; aynı olgu farklı boyutlarla başlıklaştırılıyor.",
+   "alternative_explanation": "Haberler başlığı süreç aşamasında yazılmış olabilir; yine de boyut farkı birden fazla kurumda görülüyor.",
+   "missing_context": [
+    "Başlıkların yayın aşaması",
+    "Kurumların kendi başlık politikaları"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenle aranıyordu: Suç örgütü lideri Türkiye’ye getiriliyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede iki seçeneğin tek seçenek olarak sunulduğu bir yapı içermiyor; metinler bir yakalama ve iade olgusunu bildiriyor.",
+   "alternative_explanation": "Haber olgusal bir iade bildirimi; seçenek tartışması içermiyor.",
+   "missing_context": [
+    "Alternatif bir hukuki yolun önerilip önerilmediği"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sırbistan'da yakalanmasının ardından Türkiye'ye iade talebi kabul edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde 'ardından' ile yakalama ve iade kararı sırası verilir; ancak 'yüzünden' veya 'sonucunda' gibi açık bir nedensellik iddiası ve bunun için zayıf kanıt yok.",
+   "alternative_explanation": "Sıralı idari adımlar (yakalama, talep, kabul) zaman sırasını bildiren olgusal anlatımdır.",
+   "missing_context": [
+    "Başka nedensel iddia içeren bir başlık",
+    "Süreç kronolojisinin resmî belgesi"
+   ]
+  }
+ ]
+}

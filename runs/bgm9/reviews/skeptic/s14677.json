@@ -1,0 +1,226 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturması kapsamında Altınbaş Holding'in ardından",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında adı geçen Altınbaş Holding",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Sümer Varlık Yönetim'e kayyım atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "BirGün ve Diken soruşturmayı kendi sesleriyle 'Fon vurgunu' diye adlandırırken Ensonhaber ve TGRT 'Fon soruşturması' diyor; ayrıca 'kayyum/kayyım' yazım ikiliği var.",
+   "alternative_explanation": "'Fon vurgunu' soruşturmanın basında yaygın bir adı olabilir; kayyum/kayyım ise yazım varyantıdır, çağrışım farkı taşımaz.",
+   "missing_context": [
+    "Terimin soruşturmanın resmî veya yerleşik adı olup olmadığı",
+    "Diğer kurumların aynı etiketi kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni yönetim kurulu belli oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "KAP'a resmen bildirildi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Altınbaş ailesinin kontrolündeki Sümer Varlık'a kayyım atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Haber7 yeni yönetimi, Akit KAP bildirimini, Evrensel aile kontrolünü öne çıkarırken AA ve NTV yalnızca atamayı bildiriyor.",
+   "alternative_explanation": "Olay kümesi Sümer ve Birikim Varlık Yönetim'i aynı başlık altında topluyor; vurgu farkı kısmen farklı şirketlere ait haberlerden gelebilir.",
+   "missing_context": [
+    "Sümer ve Birikim haberlerinin ayrı ayrı karşılaştırılması",
+    "Başlıkların yayın aşaması"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sümer Varlık Yönetim'e TMSF kayyum olarak atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede iki seçeneği tek seçenek gibi sunan bir 'ya ... ya ...' yapısı içermiyor; metinler bir atama olgusunu bildiriyor.",
+   "alternative_explanation": "Haber tek bir kurumsal karar bildirimi; alternatif seçenek tartışması içermiyor.",
+   "missing_context": [
+    "Başka bir yönetim seçeneğinin önerilip önerilmediği"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturması kapsamında Altınbaş Holding'in ardından, aileye ait ASV Holding bünyesindeki Sümer Varlık Yönetim AŞ'ye de kayyum atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sümer Varlık Yönetim AŞ'ye Tasarruf Mevduatı Sigorta Fonu (TMSF) kayyum olarak atandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "BirGün önceki kayyum atamalarına ve soruşturmaya atıf yaparken NTV'nin lede'i yalnızca tek atamayı veriyor; bu yüzden çerçeve kurum bazında değişiyor.",
+   "alternative_explanation": "Kısa ajans benzeri haberlerde tek olaya odaklanmak ürün biçiminin gereğidir; yapısal çerçevenin yokluğu kasıt göstermez.",
+   "missing_context": [
+    "Aynı kurumların diğer haberlerinde bağlam verilip verilmediği"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında adı geçen Altınbaş Holding",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturması kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, ancak başlıklar sorumluluğu aktif özneyle kimseye yüklemiyor; 'soruşturması kapsamında' ve 'adı geçen' ifadeleri atıf işaretidir.",
+   "alternative_explanation": "Başlıkların öznesi TMSF'dir; atama olgusu bildiriliyor, suç isnadı yapılmıyor.",
+   "missing_context": [
+    "Suçlamanın kamu savcılığı açıklamasındaki hâli",
+    "Ayrı olarak işlenen suç iddiaları"
+   ]
+  }
+ ]
+}

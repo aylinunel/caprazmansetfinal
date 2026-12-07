@@ -1,0 +1,186 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar aynı kadro açıklamasını farklı vurgularla veriyor, fakat metin eşdeğer sunumları ve bunun bir yargıya bağlandığını belirtmiyor.",
+   "alternative_explanation": "Vurgu farkı spor haberciliğinde olağan editoryal tercihtir; karar ya da tercih etkisi gösterilmemiştir.",
+   "missing_context": [
+    "Okuyucu tepkisi",
+    "Eşdeğerlik iddiasını açıkça belirten bir ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın'dan flaş karar!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 kritik eksik dikkat çekti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk \"flaş karar\", TGRT \"2 kritik eksik\" gibi çarpıcı ifadelerle öne çıkarma yapıyor; fakat bu çarpıcılığın bir yargıyı bozduğuna dair açık bir ifade yok.",
+   "alternative_explanation": "Spor haberlerinde ilgi çekici başlık yazımı yaygındır ve kadro seçimi gerçekten ilgi çekicidir.",
+   "missing_context": [
+    "Çarpıcı sunumun okuyucu yargısına etkisi",
+    "Sönük sunumlarla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fenerbahçeli yıldızlar kadro dışı kaldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kerem Aktürkoğlu yok",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın ilk milli takım kadrosunu açıkladı: İşte aday liste",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete ve Diken aynı açıklamada kadro dışı kalan oyunculara odaklanırken Dirilis yalnızca aday listeyi öne çıkarıyor; kurumlar arasında eşit olmayan dikkat gözleniyor, ancak bunun bir sonuca bağlandığı yok.",
+   "alternative_explanation": "Kadro dışı kalan tanınmış oyuncular habercilikte doğal olarak daha fazla ilgi görür.",
+   "missing_context": [
+    "Dikkat farkının hangi yargıya yol açtığı",
+    "Okuyucu dikkat verisi"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fenerbahçeli yıldızlar kadro dışı kaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık oyuncuları kulüpleriyle anıyor, ancak teknik direktörün ya da kurumun bir grubu kayırdığına dair bir bağlantı ve adaletsiz standart gösterilmiyor.",
+   "alternative_explanation": "Kulüp bilgisi seçim analizinde standart bir bağlamdır; kadro seçimi performansa dayanıyor olabilir.",
+   "missing_context": [
+    "Seçimlerin kulüp dağılımı verisi",
+    "Karşılaştırılabilir oyuncuların farklı muamelesi"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber milli takım kadrosunu bildiriyor; içsel güdüyle yapılan bir etkinliğe dış ödül eklendiğine dair bir ifade yok.",
+   "alternative_explanation": "Kadro açıklaması motivasyon değişimiyle ilgili değildir.",
+   "missing_context": [
+    "Ödül öncesi/sonrası davranış verisi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adalet Bakanı Sayın Akın Gürlek, kamuoyunda \"Bayğaralar\" olarak bilinen silahlı suç örgütüne yönelik Adana merkezli 13 ilde eş zamanlı operasyon düzenlendiğini açıkladı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Akın Gürlek duyurdu: Bayğaralar suç örgütüne operasyonda 101 gözaltı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT ve Ensonhaber operasyonu Adalet Bakanı'nın duyurusu olarak veriyor; bakanın konumu operasyon bilgisini açıklamak için ilgili bir kaynak. Ancak hiçbir metin bakanın statüsünü karşı bir kanıtın ya da itirazın yerine koymuyor; 'Sayın' hitabı üslup farkı.",
+   "alternative_explanation": "Operasyonu yetkili bakanın duyurması, haberde kaynak göstermenin doğal biçimidir; otoriteye boyun eğme değil.",
+   "missing_context": [
+    "Şüphelilerin savunması",
+    "Bakanın açıklamasının dışındaki bağımsız doğrulama"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bayğaralar suç örgütüne operasyon! 13 ilde düğmeye basıldı: Çok sayıda gözaltı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star'ın 'düğmeye basıldı' ve 'dev operasyon' gibi çarpıcı ifadeleri öne çıkan detaylar, ancak bu detayların bir yargıya, tahmine ya da karşıt kanıtın göz ardı edilmesine bağlandığı metinde görülmüyor.",
+   "alternative_explanation": "Büyük çaplı operasyon haberlerinde çarpıcı başlık kalıpları yaygındır; bu, haberin ölçeğini yansıtıyor olabilir (13 il, 101 gözaltı).",
+   "missing_context": [
+    "Başlığın okur yargısına etkisi",
+    "Operasyon ölçeğinin bağımsız doğrulaması"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adana merkezli \"Bayğaralar\" suç örgütüne yönelik operasyonda 101 şüpheli yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "'Bayğaralar' operasyonu: 101 gözaltı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA 'yakalandı', Diken 'gözaltı' diyor; bu iki ifade hukuken eşdeğer değil (yakalama ve gözaltı farklı aşamalar). Eşdeğerlik kurulamıyor ve ifade farkı bir tercih ya da yargıya bağlanmıyor.",
+   "alternative_explanation": "Fark, kurumların resmî açıklamadaki farklı cümleleri (bakan hem 'yakalanarak gözaltına alındı' dedi) kullanmasından kaynaklanabilir.",
+   "missing_context": [
+    "Bakanın tam sözü",
+    "Okurun tutumu"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bayğaralar çetesine operasyon: 101 şüpheli gözaltında — Adana'da gerçekleştirdikleri cinayet, kasten yaralama ve haraç gibi eylemlerle bilinen Bayğaralar isimli suç örgütüne",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "NTV şüphelilerin 'cinayet, kasten yaralama ve haraç' ile bilinen bir örgüt olduğunu söylüyor; bu olumsuz içerik haberin konusunun kendisi. Karşılaştırılabilir olumlu bir kanıtın ihmal edildiği gösterilmiyor.",
+   "alternative_explanation": "Suç örgütü operasyonu haberinde olumsuz bilgi doğal olarak ağırlıklıdır; bu orantısızlık değil konunun gereği.",
+   "missing_context": [
+    "Örgütün suç geçmişine dair kaynak",
+    "Şüphelilerin lehine bir bilgi"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suç örgütlerinin elebaşları ve yöneticileri şunu akıllarından çıkarmasın, bu devletin gücünü sınamaya kalkışan, milletimizin huzuruna kasteden herkes er ya da geç",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit'in aktardığı Bakan sözleri ('milletimizin huzuruna kasteden') duygusal bir dil içeriyor, ancak bu bir hissin risk tahminine bağlandığı bir ifade değil, uyarı niteliğinde bir açıklama ve tırnak içinde bakana ait.",
+   "alternative_explanation": "İfade bir bakanın caydırıcı mesajıdır; kurumun duygusal yargısı değil.",
+   "missing_context": [
+    "Bakanın sözünün tam bağlamı"
+   ]
+  }
+ ]
+}

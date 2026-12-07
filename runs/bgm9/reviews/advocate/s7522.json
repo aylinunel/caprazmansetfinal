@@ -1,0 +1,249 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın'dan flaş karar!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sürprizler var!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "A Milli Takım kadrosunda değişim rüzgarı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın, A Milli Takım'ın aday kadrosunu açıkladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "Habertürk \"flaş karar\", Mynet \"sürprizler var\", Star \"değişim rüzgarı\" gibi değerlendirici ifadeler kullanıyor; Ahaber ve Haberler aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Bu ifadeler spor haberinde ilgi çekme üslubudur; olay gerçekten ilk kadro açıklaması olduğundan \"sürpriz\" bir ölçüde olgusal olabilir.",
+   "missing_context": [
+    "Kadro ile beklentiler arasındaki fark verisi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kerem Aktürkoğlu yok",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yapay zeka destekli oyuncu takip sisteminin detayları paylaşılırken",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "En çok hangi takımdan oyuncu çağırdı?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ay-yıldızlı ekip, 12 Kasım’da İzmir’de Belçika’yı ağırlayacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Diken tek bir eksik ismi, Mynet yapay zeka destekli takibi, Haber7 kulüp dağılımını, Karar maç takvimini öne çıkarıyor; aynı kadro haberinin farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Farklı boyutlar basın toplantısındaki farklı içeriklerden alınmış olabilir.",
+   "missing_context": [
+    "Basın toplantısının tam içeriği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın o isimleri çağırmadı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçeli yıldızlar kadro dışı kaldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "2 kritik eksik dikkat çekti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kadro tercihleri için \"çağırmadı\" (fail belirli), \"kadro dışı kaldı\" (edilgen) ve \"eksik\" (noksan çağrışımı) kullanılıyor; sözcükler farklı çağrışım taşıyor.",
+   "alternative_explanation": "Bu farklar yalnızca üslup/başlık uzunluğu farkı olabilir.",
+   "missing_context": [
+    "Okuyucuda çağrışım farkının ölçümü"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık meseleyi iki seçeneğe indirgemiyor; kadro duyurusu bildiriliyor.",
+   "alternative_explanation": "Haber seçenek tartışması değil, bir duyurudur.",
+   "missing_context": [
+    "Alternatif kadro önerileri"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Montella ile yolların ayrılmasından sonra",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Onedio'daki \"sonra\" zaman sırası bildiriyor; açık bir nedensellik ifadesi yok.",
+   "alternative_explanation": "Teknik direktör değişimi kronolojik bağlam olarak verilmiştir.",
+   "missing_context": [
+    "Değişim ile kadro seçimi arasında nedensel iddia"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın ilk aday kadrosunu açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir kadro açıklamasını anlatıyor; bağlamda yinelenen ya da yapısal bir sorun olduğunu gösteren veri yok.",
+   "alternative_explanation": "Açıklama tek bir olaydır; tekil sunum olağandır.",
+   "missing_context": [
+    "Kadro seçimlerinde yinelenen bir örüntü verisi"
+   ]
+  }
+ ]
+}

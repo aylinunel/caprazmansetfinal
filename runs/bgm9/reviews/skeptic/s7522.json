@@ -1,0 +1,261 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın'dan flaş karar!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "A Milli Takım kadrosunda değişim rüzgarı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 kritik eksik dikkat çekti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın, A Milli Futbol Takımı'nın aday kadrosunu açıkladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "Habertürk 'flaş karar', Star 'değişim rüzgarı', TGRT 'kritik eksik' diyor; AA aynı olguyu değerlendirici sözcük olmadan veriyor.",
+   "alternative_explanation": "Spor haberciliğinde bu sözcükler gündelik heyecan söylemidir ve gerçek bir değer yargısı iletmeyebilir.",
+   "missing_context": [
+    "Sözcüklerin spor dili içindeki olağanlığı",
+    "Kurumların benzer başlıklardaki alışkanlıkları"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Berke Özer geri döndü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kerem Aktürkoğlu yok",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "En çok hangi takımdan oyuncu çağırdı?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçeli yıldızlar kadro dışı kaldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Takvim geri dönen kaleciyi, Diken dışarıda kalan oyuncuyu, Haber7 kulüp dağılımını, Milli Gazete dışlanan kulüp oyuncularını öne çıkarıyor; aynı kadro olgusunun farklı boyutları başlıklaşıyor.",
+   "alternative_explanation": "Aynı liste çok sayıda isim içerdiği için farklı editörler farklı haber değeri taşıyan isimleri seçmiş olabilir.",
+   "missing_context": [
+    "Aday listenin tam içeriği",
+    "Kurumların kendi vurgu politikaları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın o isimleri çağırmadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fenerbahçeli yıldızlar kadro dışı kaldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kerem Aktürkoğlu yok",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kadro dışı bırakma olgusu Star'da etken ('çağırmadı'), Milli Gazete'de edilgen ('kadro dışı kaldı'), Diken'de yokluk ('yok') ile anlatılıyor.",
+   "alternative_explanation": "Fiil kipi farkı başlık uzunluğu ve üslup tercihi olabilir; belirgin çağrışım farkı kanıtlanmamıştır.",
+   "missing_context": [
+    "Çağrışım farkını gösteren ölçüt",
+    "Eylemin resmî açıklamadaki ifadesi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın, A Milli Takım'ın aday kadrosunu açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek seçenek gibi sunan bir yapı yok; metinler bir kadro açıklamasını bildiriyor.",
+   "alternative_explanation": "Haber olgusal bir duyuru; seçenek karşıtlığı içermiyor.",
+   "missing_context": [
+    "Alternatif kadro tartışmasının varlığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Montella ile yolların ayrılmasından sonra",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Onedio teknik direktör değişikliğini zaman sırasıyla ('sonra') anlatıyor; 'yüzünden/sonucunda' gibi açık nedensellik ifadesi yok.",
+   "alternative_explanation": "Zaman sırası bildirmek nedensel iddia değildir; teknik direktör geçişi olgusal bilgidir.",
+   "missing_context": [
+    "Teknik direktör değişikliğinin kadro seçimiyle ilişkisine dair açık bir iddia"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın ilk aday kadrosunu açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler tek bir kadro açıklamasını anlatıyor; bağlamda sorunun yinelenen veya yapısal olduğunu gösteren veri yok.",
+   "alternative_explanation": "Kadro açıklaması doğası gereği tek bir olaydır; yapısal bir mesele değildir.",
+   "missing_context": [
+    "Önceki kadro dışı bırakmalar",
+    "Milli takım seçim sürecinin kurumsal bağlamı"
+   ]
+  }
+ ]
+}

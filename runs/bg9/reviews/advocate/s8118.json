@@ -1,0 +1,119 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Pilot yara almadan kurtuldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Pilot hastaneye kaldırıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika pilotun yara almadığını, Haber7 ve Sözcü ise pilotun hastaneye kaldırıldığını başa alıyor; aynı olgunun olumlu ve olumsuz çerçevelenmesi mümkün, ancak metin eşdeğerliği ve bir yargıya bağlandığını belirtmiyor.",
+   "alternative_explanation": "Başlık farkı, olay boyunca farklı bilgilerin (tedbir amaçlı sevk) farklı saatlerde öne çıkmasından olabilir.",
+   "missing_context": [
+    "Okuyucu yargısına etki",
+    "Sunumların eşdeğer olduğunu söyleyen ifade"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İniş sırasında kaza kırıma uğradı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir uçak kazasıdır; yaralı olmadığı bilgisi de yer alıyor, yani olumlu bilgiye orantısız az ağırlık verildiği gösterilmiyor.",
+   "alternative_explanation": "Kaza haberinin kaza vurgusuyla başlaması olağandır; olumlu sonuç ledelerde yer alıyor.",
+   "missing_context": [
+    "Olumlu bilgiye ayrılan yer karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA! Çatalca - Hezarfen Havalimanı'nda eğitim uçağı pistten çıktı! İlk görüntüler geldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Pilottan hayati manevra",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah \"ilk görüntüler geldi\", Takvim \"hayati manevra\" gibi vurgulu ifadelerle olayın görsel/dramatik yönünü öne çıkarıyor; bunun bir yargıyı bozduğu ise gösterilmiyor.",
+   "alternative_explanation": "Görüntü ve pilotun manevrası haber değeri taşıyan gerçek öğelerdir.",
+   "missing_context": [
+    "Vurgunun okuyucu yargısına etkisi",
+    "Sönük sunumlarla karşılaştırma"
+   ]
+  }
+ ]
+}

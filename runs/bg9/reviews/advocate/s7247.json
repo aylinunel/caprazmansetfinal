@@ -1,0 +1,210 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adli Tıp son sözü söyledi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başsavcılık, 'Süleymancılar'ın eski lideri Arif Ahmet Denizolgun'un ölümüne ilişkin ek rapor talep edecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star, Adli Tıp'a \"son söz\" niteliği vererek kurumun raporuna kesin ağırlık yüklüyor; T24 ise aynı dönemde Başsavcılığın ek rapor isteyeceğini bildiriyor. Star'ın bu itirazı ele almadığı görülüyor ama bunun açıkça geçersiz kılma olduğu belli değil.",
+   "alternative_explanation": "Adli Tıp raporu bu konuda ilgili ve yetkin bir kaynaktır; \"son söz\" ifadesi gazetenin heyecanlı başlık üslubu da olabilir.",
+   "missing_context": [
+    "Star'ın başlık kararının ek rapor talebinden önce mi sonra mı yazıldığı",
+    "Raporun tam metni"
+   ]
+  },
+  {
+   "card_id": "belief-perseverance",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir kişinin önceki görüşünü karşıt kanıt tanıdıktan sonra sürdürdüğünü gösteren ifade yok.",
+   "alternative_explanation": "Haberler soruşturma sürecinin gelişimini aktarıyor.",
+   "missing_context": [
+    "Önceki bir görüş ve ona karşı kanıt"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda önceden belirtilmiş bir inanç ve buna uyan kanıtın seçici işlenmesi yok.",
+   "alternative_explanation": "Rapor sonucu doğrudan aktarılıyor.",
+   "missing_context": [
+    "Açıkça ifade edilmiş bir önceki hipotez"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şüphe bulutları dağıldı, Adli Tıp son sözü söyledi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "mezarı açılmıştı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star ve Takvim, çarpıcı imgelere (şüphe bulutları, mezarın açılması) yaslanıyor; ancak bu canlı ayrıntıların bir yargı üretmek için kullanıldığı metinden belli değil.",
+   "alternative_explanation": "Mezarın açılması soruşturmanın gerçek bir aşamasıdır ve haber değeri taşır.",
+   "missing_context": [
+    "Çarpıcı ayrıntının yargıya etkisi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ölüm sebebi kesinleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ek rapor talep edecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star \"kesinleşti\" derken T24 ek rapor talebini bildiriyor; bunlar eşdeğer olgunun farklı çerçevesi değil, olayın farklı aşamaları.",
+   "alternative_explanation": "Farklı başlıklar soruşturmanın farklı günlerdeki durumunu yansıtıyor.",
+   "missing_context": [
+    "Aynı olgunun eşdeğer iki anlatımı",
+    "Çerçevenin bir yargıya etkisi"
+   ]
+  },
+  {
+   "card_id": "hindsight-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde sonucun bilinmesinden sonra geçmiş bir tahmin ya da öngörülebilirlik iddiası yok.",
+   "alternative_explanation": "Başlıklar rapor sonucunu aktarıyor.",
+   "missing_context": [
+    "Önceki bir tahmin",
+    "Sonuca dayalı öngörülebilirlik çıkarımı"
+   ]
+  }
+ ]
+}

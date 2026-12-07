@@ -1,0 +1,154 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Alaettin Çavuşoğlu Türkiye'ye getiriliyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Alaettin Onur Çavuşoğlu Türkiye'ye iade edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar 'getiriliyor', 'getirildi' ve 'iade edildi' arasında değişiyor; bu fark olgunun farklı bir aşamasını (süreç/sonuç) yansıtıyor, aynı olgunun farklı çerçevesi değil.",
+   "alternative_explanation": "Başlıkların farklı saatlerde ve süreç aşamalarında yazılması fark için yeterli açıklamadır; tercih veya yargıyı etkilediği gösterilmemiştir.",
+   "missing_context": [
+    "Tercih veya yargının sunum farkına bağlandığına dair kayıt",
+    "Her başlığın yazıldığı andaki iade aşaması"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı, Çavuşoğlu'nun Türkiye'ye iade edildiğini bildirdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İçişleri Bakanlığı bilginin kaynağı olarak anılıyor; yetkili kaynağa atıf var ancak bakanlık statüsünün iddiaları değerlendirmenin yerine geçtiği veya karşıt bir görüşün bastırıldığı görülmüyor.",
+   "alternative_explanation": "Resmî bir iade operasyonunda ilgili bakanlığın açıklamasını aktarmak olağan haber pratiğidir ve yetkinlik açısından uyumludur.",
+   "missing_context": [
+    "Bakanlık açıklamasına karşı bir itiraz veya karşıt görüş",
+    "Açıklamanın bağımsız doğrulaması"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Firar Sırbistan'da son buldu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Avcılarlı Şeytan Onur",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam başlığı dramatik bir anlatı ('firar son buldu'), Milli Gazete lakap kullanıyor; bunlar çarpıcı ayrıntılar fakat bir yargı veya seçimle ilişkilendirilmiyor.",
+   "alternative_explanation": "Çarpıcı üslup, tıklanma ve anlatı geleneğiyle açıklanabilir; yargıyı bozduğuna dair bir bulgu yoktur.",
+   "missing_context": [
+    "Çarpıcı ayrıntının bir karara bağlandığını gösteren metin",
+    "Karşılaştırmalı seçim davranışı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hakkında 11 ayrı yakalama kaydı bulunan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberde sanığa dair olumsuz bilgiler ağırlıklı, fakat bu bilgiler olayın doğası (aranan örgüt lideri) gereği; olumlu karşı kanıta verilen ağırlıkla karşılaştırma yok.",
+   "alternative_explanation": "Suç örgütü liderinin iadesi bir suç haberidir; olumsuz içerik konunun kendisinden gelir ve orantısız ağırlık gösterilmemiştir.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu kanıt",
+    "Değerlendirmenin bu ağırlığa göre değiştiğine dair kayıt"
+   ]
+  }
+ ]
+}

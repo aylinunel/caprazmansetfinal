@@ -1,0 +1,265 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'den BM hamlesi!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye neden Feridun Sinirlioğlu kartını şimdi oynadı?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı adaylık için AA/TRT \"aday gösterdi\", Haberler \"hamle\", BBC Türkçe \"kartını oynadı\", Milli Gazete \"başvuru yapıldı\" diyor; \"hamle\" ve \"kart oynamak\" stratejik hesap çağrışımı taşıyor.",
+   "alternative_explanation": "Sözcük farkları kısmen başlık yazım alışkanlığına ve sınırlı uzunluğa bağlı olabilir.",
+   "missing_context": [
+    "Çağrışım farkının okuyucuda ayrıştığına dair veri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Azerbaycan: Memnuniyete karşılıyoruz",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "vizyon belgesini açıkladı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erdoğan, eski Dışişleri Bakanı Sinirlioğlu'nu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye neden Feridun Sinirlioğlu kartını şimdi oynadı?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Star Azerbaycan'ın tepkisini, Akşam vizyon belgesini, Evrensel kararın sahibi olarak Erdoğan'ı, BBC zamanlama sorusunu öne çıkarıyor; aynı adaylığın farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Farklı boyutlar farklı saatlerde ortaya çıkan gelişmeleri yansıtıyor olabilir.",
+   "missing_context": [
+    "Başlıkların yayın sırası ve güncelleme geçmişi"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'den BM hamlesi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için resmen aday gösterdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haberler ve Takvim \"BM hamlesi!\" ifadesiyle olayı stratejik bir atak gibi niteliyor; Anka aynı olguyu bu ifade olmadan veriyor.",
+   "alternative_explanation": "\"Hamle\" gündelik dilde \"adım\" anlamında da kullanılır; kuvvetli değer yargısı taşımayabilir.",
+   "missing_context": [
+    "Sözcüğün okuyucudaki çağrışımı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye neden Feridun Sinirlioğlu kartını şimdi oynadı?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "BBC başlığı nedeni soru olarak soruyor; açık bir nedensellik iddiası yok, bir iddia olarak sunulmuyor.",
+   "alternative_explanation": "Soru biçimi analiz haberinin giriş tarzıdır; nedensel hüküm vermez.",
+   "missing_context": [
+    "Nedensellik iddiası içeren bir cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Feridun Sinirlioğlu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler tek bir aday kişi etrafında dönüyor, ancak bağlamda yinelenen ya da yapısal bir sorun gösterilmiyor.",
+   "alternative_explanation": "Konu bir adaylık duyurusudur; tek kişi doğal olarak haberin konusudur.",
+   "missing_context": [
+    "Önceki adaylıklara dair yinelenme verisi"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'den BM hamlesi! Feridun Sinirlioğlu aday gösterildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "eski Dışişleri Bakanı ve halen Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) Genel Sekreteri",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye, Feridun Sinirlioğlu'nu BM Genel Sekreterliği için aday gösterdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim ünlemli \"hamle\" başlığıyla adayın seçilmiş olumlu özgeçmiş unvanlarını yan yana getiriyor; ancak unvanlar olgusal olduğundan yönlendirme iddiası kesin değil.",
+   "alternative_explanation": "Unvanlar kimlik tanımlamasının parçasıdır; başlık duyurunun doğal bir örneği olabilir.",
+   "missing_context": [
+    "Özgeçmişin seçici olup olmadığı"
+   ]
+  }
+ ]
+}

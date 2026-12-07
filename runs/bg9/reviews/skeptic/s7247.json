@@ -1,0 +1,240 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şüphe bulutları dağıldı, Adli Tıp son sözü söyledi: Arif Ahmet Denizolgun'un ölüm sebebi kesinleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başsavcılık, 'Süleymancılar'ın eski lideri Arif Ahmet Denizolgun'un ölümüne ilişkin ek rapor talep edecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star, Adli Tıp raporuna \"son söz\" ve \"kesinleşti\" diyerek karar niteliği veriyor; ancak sonradan T24, Aydınlık ve BirGün Başsavcılığın ek rapor istediğini bildiriyor. Yine de rapor ilgili uzmanlık alanından geliyor ve metinde karşıt kanıtın göz ardı edildiği yazmıyor.",
+   "alternative_explanation": "Adli Tıp Kurumu bu ölüm nedeni için yetkili uzman kurumdur; raporun içeriğini (mezar örnekleri, otopsi) aktarmak gerekçeli bir dayanaktır, statüye körü körüne bağlılık olmayabilir.",
+   "missing_context": [
+    "Star'ın yazıldığı sırada ek rapor talebinin bilinip bilinmediği",
+    "Raporun karşıt bulguları ve ek rapor talebinin gerekçesi"
+   ]
+  },
+  {
+   "card_id": "belief-perseverance",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şüphe bulutları dağıldı, Adli Tıp son sözü söyledi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir kişinin veya kurumun önceki konumu ile sonradan tanınan karşıt kanıt ve konumun sürdürülmesi gösterilmiyor; yalnızca yeni rapor aktarılıyor.",
+   "alternative_explanation": "\"Şüphe bulutları dağıldı\" ifadesi yeni bir bulgunun önceki kuşkuyu giderdiğini anlatıyor; inanç sürdürmeyi değil, güncellemeyi gösterir.",
+   "missing_context": [
+    "Kimin hangi önceki inancı koruduğu",
+    "Başsavcılığın ek rapor talebinin hangi karşıt kanıta dayandığı"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mezarı açılarak alınan kemik ve toprak örneklerinde yapılan incelemelerde zehirlenmeye işaret eden bulguya rastlanmadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yenişafak, Turkiyegz, CNN Türk ve Habertürk zehirlenme bulgusunun olmadığını da aktarıyor; yani lehte olmayan ihtimal de ele alınıyor ve seçici kanıt kullanımı görünmüyor.",
+   "alternative_explanation": "Haberler olası zehirlenme hipotezini dışlayan raporun bulgularını eksiksiz özetliyor; bu, hipotez testi ile uyumludur.",
+   "missing_context": [
+    "Haberin önceden hangi hipotezi savunduğu",
+    "Kanıt standartları açıklanmıyor"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şüphe bulutları dağıldı, Adli Tıp son sözü söyledi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Eski Bakan Arif Ahmet Denizolgun'un mezarı açılmıştı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star'ın \"şüphe bulutları\" ve Takvim'in \"mezarı açılmıştı!\" ifadeleri çarpıcı ayrıntı öne çıkarıyor, ancak bu vurgunun bir yargıya bağlandığı açık değil.",
+   "alternative_explanation": "Mezar açma, soruşturmanın gerçek bir aşamasıdır; çarpıcı ama olgusal bir bilgidir ve haber değeri vardır.",
+   "missing_context": [
+    "Vurgunun okurun ölüm nedeni yargısını etkileyip etkilemediği",
+    "Mezar açma kararının gerekçesi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Arif Ahmet Denizolgun'un ölümüne ilişkin Adli Tıp raporu çıktı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ölüm nedeni beyin kanaması",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar rapor çıktı / ölüm nedeni / kesinleşti / ek rapor istendi gibi aşamaları aktarıyor; bunlar aynı olgunun eşdeğer iki ifadesi değil, gelişen sürecin ayrı noktaları.",
+   "alternative_explanation": "Başlık farkları 5-7 Kasım arasında gelişen hikâyeyi (rapor, açıklama, ek rapor talebi) yansıtıyor.",
+   "missing_context": [
+    "Farklı başlıkların okur kararına etkisi",
+    "Aynı anın başlıklarını karşılaştıran veri"
+   ]
+  },
+  {
+   "card_id": "hindsight-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Arif Ahmet Denizolgun'un ölüm nedeni belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Ölüm nedeni belli oldu\" bilinen bir sonucu bildiriyor, fakat önceki bir tahmin veya \"bu zaten belliydi\" tarzı bir geriye dönük iddia yok.",
+   "alternative_explanation": "Sonucun açıklanması bir bilgi güncellemesidir; öngörülebilirlik iddiası içermez.",
+   "missing_context": [
+    "Önceki tahmin veya kuşku ifadeleri",
+    "Sonucun önceden öngörülebilir olup olmadığı"
+   ]
+  }
+ ]
+}

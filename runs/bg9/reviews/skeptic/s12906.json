@@ -1,0 +1,230 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Güngören'de temel kazısında toprak kayınca bir işçi toprak altında kaldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Güngören'de toprak altında kalan işçi kurtarıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika ve Posta başlıkları işçinin ölümünü içermezken AA, Sabah ve Cumhuriyet ölümü başlığa taşıyor; bu fark aynı olgunun farklı çerçevelenmesi değil, haberin hangi aşamada yazıldığına dair farklı bilgi düzeyini yansıtıyor.",
+   "alternative_explanation": "Başlık farkı, kısa ajans başlıklarının güncelleme gecikmesinden ve ilk haber akışında ölüm bilgisinin henüz gelmemiş olmasından kaynaklanabilir.",
+   "missing_context": [
+    "Her başlığın yazıldığı andaki kesin bilgi durumu",
+    "Okurun bu başlıklara göre bir tercih veya yargı değiştirdiğine dair kanıt",
+    "Eşdeğer olgu iddiasını destekleyen açık bir karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir iş kazasında ölümdür; olumsuz içerik olayın kendisinden geliyor ve karşılaştırılabilir olumlu bir kanıta verilen ağırlıkla kıyaslanamıyor.",
+   "alternative_explanation": "Ölümlü iş kazası doğası gereği olumsuz bir haberdir; haber değeri ölçütü tek başına olumsuzluk yanlılığı kanıtı değildir.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu kanıt (ör. kurtarma çabası) ve ona verilen ağırlık",
+    "Değerlendirmenin veya kararın bu ağırlıktan etkilendiğine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Güngören’de toprak kayması! Göçük altında kalan işçiden acı haber",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber başlığı ünlem ve 'acı haber' ifadesiyle çarpıcı bir üslup kullanıyor; ancak bu üslubun bir yargıya veya seçime bağlandığı bir ifade yok.",
+   "alternative_explanation": "Ünlemli, duygusal başlık Türkçe haber sitelerinde tıklanma amaçlı yaygın bir üslup ve taziye kalıbıdır; bir karar sürecini etkilediği gösterilmemiştir.",
+   "missing_context": [
+    "Çarpıcı ayrıntının bir karara bağlandığını gösteren metin",
+    "Daha az çarpıcı ayrıntılarla karşılaştırmalı davranış verisi"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "52 yaşındaki işçi Mustafa Sekmen",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hastanede hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Birçok kurum işçiyi adıyla ve yaşıyla anıyor (Sekmen/Seymen, 50/52 farkıyla); ancak ortada bir yardım veya kaynak tahsisi kararı ve bunu veren bir karar verici yok.",
+   "alternative_explanation": "Mağdurun adının verilmesi haber geleneğidir; kimliği belli kişi ile belirsiz grup arasında bir kıyas yapılmamıştır.",
+   "missing_context": [
+    "Bir yardım/kaynak dağıtım kararı",
+    "Kimliği belli kişi ile istatistiksel grup arasında karşılaştırma",
+    "Ad ve yaş tutarsızlıklarının (Sekmen/Seymen, 50/52) doğrulanması"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Güngören'de temel kazısı sırasında göçük; enkaz altında kalan işçi çıkarıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Güngören'de göçük altında kalan işçi hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olayı veren kurumlar arasında Mynet'in ölüm bilgisini başlığa koymaması, TRT Haber'in koyması gibi eşit olmayan vurgu gözleniyor; ancak bu fark belirli bir sonuca veya eyleme bağlanmıyor.",
+   "alternative_explanation": "Başlıkların farklı saatlerde yazılması ve kısa başlık sınırı seçici vurguyu açıklar; dikkat yanlılığı değil editoryal özet tercihi olabilir.",
+   "missing_context": [
+    "Eşitsiz dikkatin hangi yargıyı bozduğuna dair kanıt",
+    "Kurumların iç dikkat/girdi kayıtları",
+    "Başlıkların güncelleme zamanları"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ekiplerin yoğun çalışmasıyla kurtarılarak ağır yaralı halde hastaneye kaldırılan Sekmen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurtarma ekiplerinin çalışması olumlu anılıyor, fakat bu izlenimin ayrı bir alandaki (ör. şirket veya kurum) olumlu yargıya taşındığına dair hiçbir ifade yok.",
+   "alternative_explanation": "Ekip çalışmasının anılması olayın olgusal anlatımının parçasıdır; ikinci bir alanda yargı üretilmemiştir.",
+   "missing_context": [
+    "İki ayrı alanda olumlu değerlendirme",
+    "İlk izlenimin ikinci yargıyı belirlediğini gösteren bağ"
+   ]
+  }
+ ]
+}

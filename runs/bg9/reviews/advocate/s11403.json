@@ -1,0 +1,195 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "bandwagon-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "belediyelerin sayısı her geçen gün artıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak geçişlerin sayısının arttığını vurguluyor, yani başkalarının benimsemesi anlatılıyor; ancak bunun bir belediye başkanının kararının gerekçesi ya da doğruluk kanıtı olarak sunulduğu açık değil.",
+   "alternative_explanation": "Artış bilgisi olgusal bir gelişmedir; haber, geçişlerin nedenlerini değerlendirmeden yalnızca eğilimi bildirir.",
+   "missing_context": [
+    "Başkanların kararlarının gerekçeleri",
+    "Popülerliğin ikna aracı olarak kullanıldığına dair açık ifade"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2 büyükşehir ve 7 ilçe belediye başkanı AKP'ye katıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "9 belediye başkanı AK Parti'ye katıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar aynı geçişi \"katıldı\", \"geçiyor\", \"9 belediye\" ya da \"2 büyükşehir ve 7 ilçe\" biçiminde sayılarla sunuyor; fakat bunların eşdeğerliği ve bir yargıya bağlandığı belirtilmiyor.",
+   "alternative_explanation": "Sayım biçimi (toplam ya da kademe) farkı bilgi düzeyi farkıdır, çerçeveleme iddiası değil.",
+   "missing_context": [
+    "Okuyucu yargısındaki fark"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yerel seçimlerde muhalefet partilerinin listelerinden seçilen ya da seçilmiş başkanların tutuklanmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet grup kimliğini (muhalefet listeleri) belirtiyor, ancak bir değerlendirmenin bu üyelikle çarpıtıldığı ve tutarsız standart uygulandığı gösterilmiyor.",
+   "alternative_explanation": "Parti geçmişi haberin konusunu tanımlayan bilgidir.",
+   "missing_context": [
+    "Benzer durumlarda farklı muamele örnekleri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Muhalefette yaprak dökümü!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "SON DAKİKA… 9 belediye başkanı daha AK Parti’ye katılıyor!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit ve Sabah ünlem, \"yaprak dökümü\" ve \"son dakika\" etiketiyle olayı çarpıcı biçimde öne çıkarıyor; ancak bunun yargıyı çarpıttığı açıkça gösterilmiyor.",
+   "alternative_explanation": "Siyasi gelişmelerde dikkat çekici başlık yazımı yaygındır; olay gerçekten gündemin üst sırasındadır.",
+   "missing_context": [
+    "Çarpıcılığın okuyucu yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan: Aramıza hoş geldiniz",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar Erdoğan'ı belirleyici figür olarak öne çıkarıyor, ancak bu statünün bir iddianın değerlendirilmesini yerine koyduğuna dair ifade yok.",
+   "alternative_explanation": "Rozeti takan kişinin Cumhurbaşkanı olması olayın doğrudan olgusudur.",
+   "missing_context": [
+    "Statüye dayalı muhakeme ifadesi"
+   ]
+  }
+ ]
+}

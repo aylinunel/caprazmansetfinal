@@ -1,0 +1,202 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray, UEFA Şampiyonlar Ligi'nin 5. haftasında bu akşam İngiltere'nin Aston Villa takımını konuk edecek.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Galatasaray, Aston Villa’yı konuk ediyor! İşte muhtemel 11'ler",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Galatasaray'a 1-0 mağlup olan Aston Villa'da tenik direktör Unai Emery konuştu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Konuk edecek' ve 'konuk ediyor' ya da 'ağırlıyor' aynı eylemin farklı biçimleridir; 'mağlup olan' ve 'itiraf' arasındaki fark ise kurumun kendi sesinden çok Emery'nin sözünü aktarmasıyla ilgili. Çağrışım farkı değil kayıt farkı görülüyor.",
+   "alternative_explanation": "Spor dilinde bu fiiller birbirinin yerine kullanılır; kelime farkı çağrışım değil üslup.",
+   "missing_context": [
+    "Başlıkların tam metni",
+    "Emery'nin sözlerinin aktarım biçimi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray-Aston Villa maçı ne zaman, saat kaçta ve hangi kanalda? Şampiyonlar Ligi'nde kritik maç",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Galatasaray’da Aston Villa maçı sonrası zemin planı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Galatasaray-Aston Villa maçı sonrası Emery'den itiraf! 'Durduramadık'",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Galatasaray-Aston Villa maçından kareler Galeri",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar maç öncesi yayın bilgisini, maç sonrası zemin planını, Emery'nin açıklamasını ve fotoğraf galerisini öne çıkarıyor; bunlar aynı olgunun farklı boyutları değil, maçın farklı anlarına ve farklı olgulara (yayın bilgisi, sonuç, zemin) ait.",
+   "alternative_explanation": "Farklı vurgular, haberin zaman çizelgesine (maç öncesi, sırası, sonrası) göre değişen haber ihtiyaçlarından doğuyor; bağlam dışı bir çerçevelemeden söz edilemez.",
+   "missing_context": [
+    "Başlıkların yayın zamanı",
+    "Maç sonrası başlıkların ayrı bir olay olarak ele alınıp alınmayacağı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray - Aston Villa maçı ne zaman? GS Aston Villa maçı şifresiz mi yayınlanacak? İşte canlı yayın bilgileri ve muhtemel 11'ler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak'ın 'şifresiz mi yayınlanacak?' sorusu bir ya/ya da sunumu değil, yayın bilgisine yönelik bir okuyucu sorusu.",
+   "alternative_explanation": "Başlık bir hizmet bilgisi (ne zaman, hangi kanalda) sunuyor, seçenek dayatmıyor.",
+   "missing_context": [
+    "Yayın seçeneklerinin sayısı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray-Aston Villa maçından kareler Galeri",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "T24'ün galerisi tek bir maçı gösteriyor, ancak bağlam yinelenen ya da yapısal bir sorunun (ör. zemin sorunu) bu maçla ilişkili tek vaka olarak anlatıldığını göstermiyor; DHA zemin sorununu ise ayrı bir habere dönüştürmüş.",
+   "alternative_explanation": "Maç haberi doğası gereği tek olaydır; yapısal bir sorun varsayımı yok.",
+   "missing_context": [
+    "Zemin sorununun önceki örnekleri"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray, Aston Villa maçı hazırlıklarını tamamladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Konu bir spor müsabakası; sorumluluğun belirsiz olduğu bir soruşturma ya da yargılama yok ve 'hazırlıklarını tamamladı' ifadesi bir suçlama değil.",
+   "alternative_explanation": "Başlıktaki özne takımın kendisidir ve bu sıradan bir hazırlık bildirimidir.",
+   "missing_context": [
+    "Bir sorumluluk tartışması"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda yasaklı bölgeye giren bir petrol tankeri daha mayına çarptı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sol başlığında tankerin \"yasaklı bölgeye girmesi\" öne çıkarken Cumhuriyet yalnızca mayına çarpmayı veriyor; aynı olayda gemiye yüklenen ihlal ile olayın kendisi arasında vurgu farkı var.",
+   "alternative_explanation": "Sol'un ifadesi İran ordusunun açıklamasının özeti olabilir; ayrıca gün içinde tanker sayısı 1'den 3'e çıktığından başlıklar farklı anları anlatıyor.",
+   "missing_context": [
+    "Başlıktaki \"yasaklı bölge\" ifadesinin kurum tarafından mı İran tarafından mı çerçevelendiği",
+    "Olayın zaman sırası"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Petrol tankeri alev alev yandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ahaber \"alev alev yandı\" derken Cumhuriyet \"mayına çarptı\" diyor; Mynet \"patladı\", Haberturk \"alev aldı\" kullanıyor. Farklı fiiller var ama olgu ayrımının mı yoksa şiddet çağrışımının mı olduğu belirsiz.",
+   "alternative_explanation": "Bu fiiller İran açıklamasındaki \"çarparak alev aldı/patladı\" ifadelerinin farklı bölümlerini aktarıyor olabilir.",
+   "missing_context": [
+    "Fiiller arasındaki çağrışım farkının okur etkisi",
+    "Orijinal İran açıklamasının tam metni"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği! Petrol tankeri alev alev yandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda peş peşe patlamalar! 2 petrol tankeri deniz mayınına çarptı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Ahaber başlığı \"panik\" ve \"alev alev\" ile tehdit dili kullanıyor ve ölçek/kaynak belirtmiyor; Akit ise iki tanker diye ölçek veriyor.",
+   "alternative_explanation": "Olay gerçekten bir yangın ve patlamadır; \"panik\" okur duygusunu değil olayın niteliğini özetlemek isteyen sıkıştırılmış başlık dili olabilir.",
+   "missing_context": [
+    "Can kaybı veya zarar boyutu",
+    "Ahaber'in lede metni (başlıkta bulunmuyor)"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği! Petrol tankeri alev alev yandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Körfez'de gerilim tırmanıyor: Hürmüz Boğazı'nda tanker mayına çarptı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Ahaber ve Takvim kendi sesleriyle \"panik\", \"alev alev\", \"gerilim tırmanıyor\" gibi değerlendirici ifadeler kullanıyor; Cumhuriyet aynı olguyu bu sözler olmadan veriyor.",
+   "alternative_explanation": "\"Gerilim tırmanıyor\" bölgesel durum analizi olarak da yorumlanabilir; yine de başlıklarda atfedilmiş bir kaynak yok.",
+   "missing_context": [
+    "Gerilimin tırmandığı iddiasının dayanağı",
+    "Ahaber ve Takvim'in kendi atıf biçimi"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Körfez'de gerilim tırmanıyor: Hürmüz Boğazı'nda tanker mayına çarptı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığında olay (tanker mayına çarptı) hem de değerlendirme birlikte veriliyor; olay başlıkta kayboluyor değil. \"Gerilim tırmanıyor\" gelecek projeksiyonu değil mevcut durum tespiti.",
+   "alternative_explanation": "Başlık olayı ve durumu birlikte vermiş; sonuç çerçevelemesi için olayın başlıktan çıkarılıp yerine olası etkinin konması gerekir.",
+   "missing_context": [
+    "Başlıklarda gelecek zaman/koşullu bir projeksiyon bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şubat ayından bu yana ABD",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "boğazın İran'ın hedefleri ve talepleri gerçekleşene kadar açılmayacağı ifade edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim lede'i olayı \"Şubat ayından bu yana ABD…\" ile uzun süreli bir bağlama bağlıyor, Yenişafak ise boğazın kapalı kalacağı yönündeki Iran açıklamasını ekliyor; ancak bağlam tamamlanmamış.",
+   "alternative_explanation": "Bağlam eklemek haberin eksiksizliği için olağan olabilir; seçilen bağlamın okumayı yönlendirip yönlendirmediği bu metinlerle ölçülemiyor.",
+   "missing_context": [
+    "Takvim lede'inin devamı (kesilmiş)",
+    "Hangi bağlamın dışarıda kaldığı"
+   ]
+  }
+ ]
+}

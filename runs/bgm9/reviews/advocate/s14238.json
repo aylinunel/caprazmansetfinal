@@ -1,0 +1,240 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray'da feci kaza!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi, 22 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sabah ve TGRT \"feci kaza\", Star \"otobüs faciası\" sözcüklerini kendi sesiyle kullanıyor; AA aynı olguyu değerlendirici sözcük olmadan veriyor.",
+   "alternative_explanation": "\"Feci\" gibi sıfatlar, Türkçe haber dilinde sıradan bir pekiştirme olarak da kullanılır.",
+   "missing_context": [
+    "Sözcüklerin kaza ciddiyetiyle uyumu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir yolunda otobüs faciası!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray'da feci kaza!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Star \"facia\", Sabah ve TGRT \"feci kaza\", çoğu kurum yalnızca \"devrildi\" diyor; aynı olay için çağrışımı farklı sözcükler seçilmiş.",
+   "alternative_explanation": "Fark, kurumların başlık yazım üslubundan kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Her kurumun genel başlık dili"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aksaray'da yolcu otobüsü devrildi: Çok sayıda yaralı var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "1'i ağır 22 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aksaray-Nevşehir kara yolunda yolcu otobüsü devrildi: İlk belirlemelere göre 19 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı başlıklar belirsiz \"çok sayıda yaralı\", bazıları kesin sayı ve ağır yaralı sayısı, bazıları ise yolun adını öne çıkarıyor; ancak 19 ve 22 gibi sayı farkları farklı bildirimlerden gelmiş olabilir.",
+   "alternative_explanation": "Başlık farkları, yaralı sayısının zamanla güncellenmesinden ya da kaynakların farklı bilgi vermesinden doğuyor olabilir.",
+   "missing_context": [
+    "Resmi yaralı sayısının zaman çizelgesi"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "otobüs faciası!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "1'i ağır 22 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star başlığında \"facia\" kelimesi var ve aynı başlıkta ölçek (22 yaralı, 1'i ağır) veriliyor; kelimenin bu ölçekle orantılı olup olmadığı metinden açık değil.",
+   "alternative_explanation": "Başlık, haberin ciddiyetini vurgulamak için yaygın bir başlık dilini kullanıyor olabilir.",
+   "missing_context": [
+    "Ölü sayısı",
+    "Olayın ölçek bakımından olağan karşılığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "sürücüsünün direksiyon hakimiyetini kaybetmesi sonucu yola devrildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar olayı \"devrildi\" diye aktarıyor, kimseye sorumluluk yüklemiyor; sürücüye ilişkin ifade yalnızca ledelerde yer alıyor ve bir nedeni bildiriyor, suçlama değil.",
+   "alternative_explanation": "Ledelerdeki ifade ilk tespit olarak aktarılan olay bilgisi olabilir.",
+   "missing_context": [
+    "İncelemenin sürüp sürmediği",
+    "Resmi sorumluluk tespiti"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek yol gibi sunan bir yapı yok.",
+   "alternative_explanation": "Metinler kaza bildirimidir, seçenek sunmaz.",
+   "missing_context": [
+    "İkili seçenek içeren bir ifade"
+   ]
+  }
+ ]
+}

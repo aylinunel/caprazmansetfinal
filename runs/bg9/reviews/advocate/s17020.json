@@ -1,0 +1,227 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak gerçekleşmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TRT Haber önceki ayın rakamlarını verdiği için bir referans noktası mevcut; fakat metin sonraki bir yargıyı bu rakama açıkça bağlamıyor ve haksız bir etki göstermiyor.",
+   "alternative_explanation": "Önceki ay verisi, yaklaşan duyuruya bağlam sağlayan standart bir bilgidir.",
+   "missing_context": [
+    "Önceki rakamın bir tahmini ya da yargıyı yönlendirdiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Açıklanan veriler ekonomik göstergelere dair farklı bir tablo ortaya koydu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet ENAG verisini \"farklı bir tablo\" diye sunuyor ve TÜİK ile ENAG rakamları farklı; ancak bunlar aynı olgunun eşdeğer sunumları değil, farklı hesaplamalardır ve bir yargıya bağlanmıyor.",
+   "alternative_explanation": "ENAG ve TÜİK ayrı yöntemlerle hesaplanmış iki ayrı veri setidir; fark çerçeve değil ölçüm farkıdır.",
+   "missing_context": [
+    "İki yöntemin karşılaştırılabilirliği",
+    "Okuyucu yargısı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız akademisyen ve ekonomistlerden oluşan ENAG",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "TÜİK açıkladı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar ENAG'ı akademisyen ve ekonomistlerden oluşan bir grup olarak, TGRT ise TÜİK'i açıklayıcı otorite olarak öne çıkarıyor; ancak bu statünün bir iddianın değerlendirmesinin yerine geçtiği açık değil.",
+   "alternative_explanation": "Verinin kaynağını ve kurumsal kimliğini belirtmek okuyucuya bilgi sunmanın standart yoludur.",
+   "missing_context": [
+    "Statüye dayalı muhakeme ifadesi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Enflasyon rakamları için kritik gün!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "merakla beklenen kasım ayı enflasyon verilerini açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah \"kritik gün\", TGRT \"merakla beklenen\" ve \"kritik göstergeler\" ifadeleriyle veriyi öne çıkarıyor; bunun bir yargıyı çarpıttığı gösterilmiyor.",
+   "alternative_explanation": "Enflasyon verisi memur ve emekli zammını etkilediğinden gerçekten yüksek ilgi görür.",
+   "missing_context": [
+    "Çarpıcı sunumun okuyucu yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız araştırma grubu ENAG, kasım ayına ilişkin enflasyon verilerini yayımladı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir kurumun önceden belirtilmiş bir inancı ya da yalnızca destekleyici kanıt arayışı yok; ENAG ve TÜİK ayrı ayrı aktarılıyor.",
+   "alternative_explanation": "ENAG haberleri veriyi tarafsız aktarmış olabilir; seçici işlem gösterilmemiştir.",
+   "missing_context": [
+    "Kurumun önceki beklentisi",
+    "Karşıt kanıt ele alınışı"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız akademisyen ve ekonomistlerden oluşan ENAG",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar ENAG'ı olumlu bir nitelemeyle (\"bağımsız akademisyen ve ekonomistler\") tanıtıyor; ancak bu izlenimin ilgisiz bir yargıya taşındığına dair ifade yok.",
+   "alternative_explanation": "Kurum tanımı kaynak şeffaflığı gereğidir.",
+   "missing_context": [
+    "İkinci bir yargının varlığı"
+   ]
+  }
+ ]
+}

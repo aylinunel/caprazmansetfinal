@@ -1,0 +1,131 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MHP lideri Devlet Bahçeli'nin kız kardeşi Prof. Dr. Serpil Bahçeli hayatını kaybetti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "bankacılık sektöründen emekli olan Serpil Bahçeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü \"Prof. Dr.\" unvanını, Karar ise bankacılık emekliliğini aktarıyor; bunlar kimlik bilgisidir, bir alandaki olumlu izlenimin başka bir alana yansıtıldığı bir yargı yok.",
+   "alternative_explanation": "Taziye haberlerinde kişinin mesleği ve unvanı tanıtıcı bilgi olarak verilir; değerlendirme içermez.",
+   "missing_context": [
+    "Metinde olumlu bir değerlendirmenin başka bir niteliğe taşındığına dair ifade yok",
+    "Unvanların kaynağı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin acı günü: Kız kardeşi hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Acı günü\" duygusal bir çerçeve sunuyor; ancak bu ifade bir yargıya veya karara bağlanmıyor, yalnızca ölüm haberini nitelendiriyor.",
+   "alternative_explanation": "Başsağlığı haberlerinde \"acı gün\" kalıbı kültürel bir taziye ifadesidir; çarpıcı ayrıntıya dayalı bir akıl yürütme değildir.",
+   "missing_context": [
+    "Duygusal vurgunun herhangi bir sonuca bağlandığına dair kanıt",
+    "Bu vurgunun diğer kurumlarda neden bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan'dan başsağlığı mesajı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Vefat haberi sonrası siyasilerden peş peşe taziye mesajıları geldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim, Ahaber ve Star taziye mesajlarını (Erdoğan, siyasiler) haberleştiriyor; ancak bu mesajlar bir iddia veya karar için gerekçe olarak sunulmuyor, otoritenin sözü bir tartışmayı bastırmıyor.",
+   "alternative_explanation": "Devlet adamlarının taziyesi bu tür haberlerde olağan protokol içeriğidir; otoriteye boyun eğme değil, olayın toplumsal yankısının aktarımıdır.",
+   "missing_context": [
+    "Taziye mesajının herhangi bir iddiayı ya da kararı etkilediğine dair kanıt yok",
+    "Bahçeli'nin siyasi konumuyla haberin ilişkisi"
+   ]
+  }
+ ]
+}

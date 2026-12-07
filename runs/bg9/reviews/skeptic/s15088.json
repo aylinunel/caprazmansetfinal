@@ -1,0 +1,232 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Süper Lig'in kırılma maçlarından biri olacak olan Beşiktaş-Galatasaray derbisini",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisi öncesinde iki kaleci de 14 gol yedi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim maçı \"kırılma maçı\", Tele1 \"dev derbi\", Sondakika ise kalecilerin yediği 14 golü öne çıkarıyor; bunlar vurgu ama bir yargıya veya karar kriterine bağlanmıyor.",
+   "alternative_explanation": "Derbi önü haberlerinde büyüklük vurgusu ve istatistik, spor yayıncılığının olağan türüdür; bir hata ya da çarpıtma işareti taşımaz.",
+   "missing_context": [
+    "Vurgunun herhangi bir tahmin veya hakem değerlendirmesine bağlandığına dair ifade",
+    "Sondakika başlığının hangi maçlara ait olduğu"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çakır, bugüne kadar Beşiktaş'ın 7, Galatasaray'ın ise 6 karşılaşmasında düdük çaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler iki takımın taraftarını değil iki takımı ve hakemi anıyor; bir kişinin grup aidiyetine bağlı farklı muamele veya yorum gösterilmiyor.",
+   "alternative_explanation": "Hakemin iki takımın maçlarındaki sayısını vermek, tarafsız bilgi sunumudur; grup kayırmacılığı çıkarımı için kanıt yok.",
+   "missing_context": [
+    "Hangi gruba ait bir karar vericinin kayırma yaptığı",
+    "Eşit koşullu karşılaştırılabilir iki durum"
+   ]
+  },
+  {
+   "card_id": "illusory-correlation",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray Oğuzhan Çakır'ın görev yaptığı 6 karşılaşmada 2 galibiyet ve 4 beraberlik",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim hakem-sonuç karnesini listeliyor ama hakem ile maç sonucu arasında nedensel/ilişkisel bir iddia kurmuyor; yalnızca sayıları aktarıyor.",
+   "alternative_explanation": "Hakem istatistiği spor haberciliğinde standart bilgidir; okurun bunu ilişki gibi okuması haberin değil okurun yorumudur.",
+   "missing_context": [
+    "Metinde hakem ve sonuç arasında bağ kurulduğuna dair ifade",
+    "Daha büyük örneklemde istatistiğin dağılımı"
+   ]
+  },
+  {
+   "card_id": "gamblers-fallacy",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Galatasaray Oğuzhan Çakır'ın görev yaptığı 6 karşılaşmada 2 galibiyet ve 4 beraberlik",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Geçmiş sonuçlar listeleniyor, ancak bunlardan gelecek maç için değişen olasılık veya \"sıra geldi\" mantığı kurulmuyor.",
+   "alternative_explanation": "Karne bilgisi tahmin değil, tarihsel kayıttır.",
+   "missing_context": [
+    "Tahmin veya olasılık ifadesi",
+    "Geçmiş sonuçların bağımsız olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin saati belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Beşiktaş-Galatasaray derbisinin hakemi belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Dirilis \"saati\", diğerleri \"hakemi\" belli oldu diyor; bunlar eşdeğer iki sunum değil, iki ayrı bilgi (saat ve hakem).",
+   "alternative_explanation": "Başlık farkları farklı olgulara (maç saati / hakem ataması) ve farklı zamanlara ait olabilir.",
+   "missing_context": [
+    "Dirilis başlığının sonradan düzeltilip düzeltilmediği",
+    "Başlık farkının okur kararına etkisi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dev derbiyi hakem Oğuzhan Çakır yönetecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler olumlu bir izlenimi başka bir alana taşımıyor; \"dev derbi\" büyüklük vurgusu, hakeme ya da takıma dair olumlu yargı değil.",
+   "alternative_explanation": "Spor haberinde \"dev\" gibi sıfatlar maçın ilgi düzeyini anlatan kalıp ifadelerdir.",
+   "missing_context": [
+    "Hakem ya da takımlar hakkında olumlu değerlendirme ifadesi bulunmuyor"
+   ]
+  }
+ ]
+}

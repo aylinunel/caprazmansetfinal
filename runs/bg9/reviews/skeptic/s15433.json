@@ -1,0 +1,232 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda üçüncü petrol tankeri de ''mayına çarptı''",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haberlerin neredeyse tamamı olayı \"İran Devrim Muhafızları duyurdu\" diye atfediyor; Star başlıkta \"mayına çarptı\"yı tırnağa alarak mesafe koyuyor. Metin otoritenin sözüne karar ağırlığı vermiyor, yalnızca kaynağını bildiriyor.",
+   "alternative_explanation": "Savaş/gerilim bölgesinde ilk elden kaynak genellikle taraflardır; kaynağı belirtmek doğrulanamayan iddiayı yayımlamanın standart yoludur.",
+   "missing_context": [
+    "Olayı bağımsız doğrulayan (sigorta, denizcilik, ABD/Umman) kaynak aktarılmamış",
+    "İran açıklamasına yönelik karşı iddia haberlerde yok"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Boğazın güneyinde \"izinsiz güzergahta\" ilerleyen tankerlerin",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet \"güneyinde\", diğerleri \"doğusunda\" diyor; bu bir konum farkı olarak görünüyor ama bir hatırlama kaynağı karışıklığı belirtilmiyor.",
+   "alternative_explanation": "Farklı tanker olayları (ilk gün iki, sonra üçüncüsü Ganem Adası güneyi) farklı konumlarda gerçekleşmiş olabilir; çelişki değil ayrı olay olabilir.",
+   "missing_context": [
+    "Her olayın tam koordinatı",
+    "Metinde bir hafıza ya da kaynak karıştırma iddiası yok"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Böylece aynı gün içinde mayına çarpan tanker sayısı üçe yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Tanker sayısı 1'den 2 ve 3'e yükseliyor; ilk rakam sonraki sayımın referansı olarak anılmıyor, her biri yeni duyuruyu yansıtıyor.",
+   "alternative_explanation": "Sayı farkları kurumların haberi farklı anlarda vermesinden kaynaklanıyor; kümülatif sayım doğal bir güncellemedir.",
+   "missing_context": [
+    "Sayıların hangisinin anchor olarak kullanıldığına dair bir gerekçe yok",
+    "Resmi doğrulanmış tanker sayısı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda peş peşe patlamalar!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber doğası gereği olumsuz (patlama, yangın) bir olay; karşılaştırılabilir olumlu veriye kıyasla orantısız ağırlık verildiği görülmüyor.",
+   "alternative_explanation": "Tanker patlaması haber değeri taşıyan ciddi bir olaydır; vurgu olgunun ciddiyetiyle orantılı olabilir.",
+   "missing_context": [
+    "Dengeleyici olumlu bir gelişme yok (örn. kayıp yok bilgisi)",
+    "Zarar boyutuna dair resmi bilgi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği! Petrol tankeri alev alev yandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda üçüncü petrol tankeri de ''mayına çarptı''",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ahaber çarpıcı (\"panik\", \"alev alev\") sözcükler kullanıyor; ancak bu çarpıcılığın bir yargıya dayanak yapıldığı gösterilmiyor.",
+   "alternative_explanation": "Çarpıcı başlık, haber sitesi ticari görünürlük pratiğidir; okurun değerlendirmesini nasıl etkilediği bilinmiyor.",
+   "missing_context": [
+    "Çarpıcı ifadenin yargıya bağlanıp bağlanmadığı",
+    "Kurumun diğer olaylardaki başlık standardı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Böylece aynı gün içinde mayına çarpan tanker sayısı üçe yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler olay sayısını bildiriyor; yakın örnek hatırlamanın bir tahmin ya da risk yargısına gerekçe yapıldığı belirtilmiyor.",
+   "alternative_explanation": "Art arda gelen olaylar güncel bir sayımdır; hatırlama kolaylığı ile ilgili değildir.",
+   "missing_context": [
+    "Metinde bir olasılık/risk yargısı yok",
+    "Karşılaştırma için tarihsel sıklık verisi"
+   ]
+  }
+ ]
+}

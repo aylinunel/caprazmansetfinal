@@ -1,0 +1,256 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Futbol tarihine adını altın harflerle yazdıran",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bir devrin sonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo Portekiz Milli Takımı'nı bıraktı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Habertürk \"altın harflerle yazdıran\", Mynet \"bir devrin sonu!\" gibi değerlendirici ifadeleri kendi sesiyle kullanıyor; Sözcü aynı olguyu bu ifadeler olmadan veriyor.",
+   "alternative_explanation": "Bir efsane oyuncunun veda haberinde övgü dili yaygın bir spor yazım geleneğidir.",
+   "missing_context": [
+    "Başlık yazarının imzalı yorum olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "O olay sonu getirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ayrılıkta önemli rol oynadığı ifade ediliyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete \"o olay sonu getirdi\", Mynet ise teknik direktörle krizin ayrılıkta önemli rol oynadığını yazıyor; nedensel ifade var, ancak bağlantı için gösterilen kanıtın yalnızca zaman sırası mı yoksa başka bir şey mi olduğu metinde görünmüyor.",
+   "alternative_explanation": "Mynet ifadesi \"ifade ediliyor\" ile belirsiz bir kaynağa atfedilmiş; gerçek bir haber kaynağına dayanıyor olabilir.",
+   "missing_context": [
+    "Olayın ne olduğu",
+    "Mynet'in dayandığı kaynak"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "23 Yılda 234 Maç, 146 Gol",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bu kararı almak kolay olmadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jorge Jesus'la yaşadığı kriz",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı veda haberini Onedio rakamlarla, Star Ronaldo'nun duygusal sözüyle, Mynet ise teknik direktörle krizle öne çıkarıyor.",
+   "alternative_explanation": "Başlık farkları, kurumların haberin farklı aşamalarını ve kaynaklarını kullanmasından doğabilir.",
+   "missing_context": [
+    "Kurumların kaynak metinleri"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bir devrin sonu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Mynet ve Diken \"bir devrin sonu\", TGRT \"yeni bir sayfa\" diyor; bunlar yerleşik deyimlerdir ve bir düşman, çare ya da eylem planı gibi roller atamıyor.",
+   "alternative_explanation": "Veda haberlerinde \"devir\" ve \"sayfa\" deyimleri olağan kalıplardır.",
+   "missing_context": [
+    "Rol atayan bir metafor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cristiano Ronaldo Portekiz Milli Takımı'nı bıraktı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Portekiz Milli Takımı'na veda etti!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "23 yıllık Portekiz Milli Takımı kariyerini sonlandırdı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sözcü \"bıraktı\", Sabah \"veda etti\", Son Dakika \"sonlandırdı\" diyor; aynı karar için farklı çağrışımlı fiiller kullanılıyor.",
+   "alternative_explanation": "Fiil farkları, kurumların başlık kalıplarından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Ronaldo'nun orijinal açıklamasındaki sözcükler"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "23 yıllık Portekiz Milli Takımı kariyerini sonlandırdı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "234 maç ve attığı 146 golle",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Son Dakika ve TRT Haber ayrılığı 23 yıllık kariyer ve rekor serisi içine yerleştiriyor.",
+   "alternative_explanation": "Kariyer özeti, veda haberlerinin standart arka planıdır.",
+   "missing_context": [
+    "Hangi bağlamın dışarıda bırakıldığı"
+   ]
+  }
+ ]
+}

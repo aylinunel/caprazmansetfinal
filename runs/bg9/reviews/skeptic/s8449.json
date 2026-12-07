@@ -1,0 +1,155 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küresel iklim mücadelesine yön verecek COP31'in üçüncü gününde, küresel diplomasinin kalbi Antalya'da atıyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta 'küresel diplomasinin kalbi Antalya'da atıyor' gibi çarpıcı bir imge kullanıyor; ancak bu imge bir yargıya ya da seçime bağlanmıyor ve karşı kanıtın görmezden gelindiği gösterilmiyor.",
+   "alternative_explanation": "Zirve açılış haberlerinde büyük ve törensel dil olağandır; bu, vurgu çarpıcılığı yanlılığının kanıtı değildir.",
+   "missing_context": [
+    "Çarpıcı ifadenin bir değerlendirmeye bağlanması",
+    "Zirve sonuçlarına dair bağımsız bilgi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Emine Erdoğan, COP31 Liderler Zirvesi'ne katılan liderler ve eşleriyle yakından ilgilendi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Emine Erdoğan, COP31 Liderler Zirvesi'ne katılan liderler ve eşlerini tek tek karşıladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA ve devamı 'yakından ilgilendi', TGRT ise 'tek tek karşıladı' diyor; ikisi aynı olayın farklı kelime düzeyi anlatımları ve eşdeğer sayılabilir. Ancak bir tercihin ya da kararın bu farka bağlandığı metinde yok.",
+   "alternative_explanation": "Fark, resmî açıklamayı özetleme biçimindeki üslup değişikliğinden gelir; okur kararını etkilediği gösterilmemiş.",
+   "missing_context": [
+    "Okur algısı",
+    "Resmî açıklamanın aslı"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "iklim adaletini esas alan, doğanın korunmasını önceleyen ve küresel iş birliğine yeni bir ivme kazandıran sonuçlar",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah'ın lede'indeki zirve sonuçlarına dair olumlu ifade (iklim adaleti, küresel iş birliği) Emine Erdoğan'ın paylaşımına ait görünüyor; bir alandaki olumlu izlenimin başka bir alandaki yargıya aktarıldığına dair bir ifade yok.",
+   "alternative_explanation": "İfade bir paylaşımın içeriğini özetliyor; izlenim aktarımı değil.",
+   "missing_context": [
+    "Paylaşımın tam metni",
+    "Sabah'ın zirve hakkındaki kendi değerlendirmesi"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, açılışta yapacağı konuşmada Türkiye'nin iklim vizyonunu anlatacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk Cumhurbaşkanı Erdoğan'ın konuşmasını duyuruyor; makamın konumu haber değeri taşıyor ama bir iddia ya da karar bu statüye dayandırılarak itiraz geçersiz kılınmıyor.",
+   "alternative_explanation": "Ev sahibi liderin açılış konuşması doğal olarak haber konusudur; otoriteye teslimiyet değil program bildirimi.",
+   "missing_context": [
+    "Konuşmanın içeriğinin eleştirel değerlendirmesi",
+    "Karşıt görüşler"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ENAG kasım ayı enflasyonunu açıkladı! Yıllık enflasyon yüzde 44,57 oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "TÜİK açıkladı! 2026 Kasım ayı enflasyon rakamları belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "SSK ve Bağ-Kur emeklileri ile memur ve memur emeklilerinin maaşlarına yansıyacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Aralık Ayı Kira Artış Oranı Ne Oldu?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete ENAG'ın yıllık rakamını, TGRT TÜİK açıklamasını, Ensonhaber emekli ve memur zammına etkiyi, CNN Türk kira artışını öne çıkarıyor; aynı enflasyon açıklamasının farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Başlık farkları farklı hedef kitlelere göre yazılmış olabilir.",
+   "missing_context": [
+    "Başlıkların hedef kitle seçimi"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ENAG kasım ayı enflasyonunu açıkladı! Yıllık enflasyon yüzde 44,57 oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete başlığında yalnızca ENAG'ın yıllık oranı yer alıyor; ancak sınırlayıcı TÜİK rakamı (yüzde 30,08) başka bir kaynağa ait olup bağlam alanında aynı kaynaktan sınırlayıcı rakam gösterilmiyor.",
+   "alternative_explanation": "ENAG haberi ENAG'ın kendi hesabını aktarıyor; başka kurumun rakamını eklememesi seçicilik değil kapsam tercihidir.",
+   "missing_context": [
+    "Aynı kaynaktan sınırlayıcı rakamlar"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yıllık enflasyon yüzde 44,57 olarak gerçekleşti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler bir oran veriyor ancak payda ya da karşılaştırılabilir bir daha geniş popülasyon belgelenmiyor; iki farklı kurumun farklı hesapları söz konusu.",
+   "alternative_explanation": "ENAG ve TÜİK farklı yöntemler kullanır; bu payda daraltması değil yöntem farkıdır.",
+   "missing_context": [
+    "Hesaplama yöntemlerinin ayrıntıları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız araştırma grubu ENAG",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Enflasyon Araştırma Grubu (ENAG) enflasyonu aylık yüzde 1,74, yıllık 44,57 olarak hesapladı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yıllık enflasyon, tüketici fiyatlarında yüzde 30,08",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ENAG'ın verisi için Mynet/Cumhuriyet \"bağımsız araştırma grubu ... açıkladı/yayımladı\", Diken \"hesapladı\", resmî veri için \"açıkladı/olarak kayıtlara geçti\" kullanılıyor; \"bağımsız\" ve \"hesapladı\" farklı çağrışım taşıyabilir.",
+   "alternative_explanation": "Fark kısmen ENAG'ın kendi tanımına ve kaynaktan gelen ifadeye dayanıyor olabilir.",
+   "missing_context": [
+    "Sözcük farkının çağrışım etkisi"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber bir veri açıklamasıdır; sorumluluğun belirsiz olduğu bir soruşturma ya da bir aktöre atanmış suçlama bulunmuyor.",
+   "alternative_explanation": "İstatistik duyurusu sorumluluk atfı içermez.",
+   "missing_context": [
+    "Sorumluluğun tartışıldığı bir bağlam"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Geçtiğimiz ay açıklanan Ekim enflasyonu da yüzde 2,58, yıllık olarak ise yüzde 29,77 olarak gerçekleşmişti.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "bir önceki yılın Aralık ayına göre yüzde 28,94 artış",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Onedio önceki ayın verisini, Posta yıl başından ve on iki aylık ortalamaya göre değişimleri ekleyerek açıklamayı zaman serisi bağlamına yerleştiriyor; AA sonrası kısa özetlerde bu bağlam yok.",
+   "alternative_explanation": "Zaman serisi bağlamı veri haberlerinde standarttır.",
+   "missing_context": [
+    "Hangi bağlamın tercih edildiğinin gerekçesi"
+   ]
+  }
+ ]
+}
