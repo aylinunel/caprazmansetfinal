@@ -1,0 +1,284 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan Katar Emiri Al Sani'yi kabul etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Şeyh Temim Al-Sani ile bir araya geldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı görüşme Ensonhaber ve Akit'te 'kabul etti', AA ve NTV'de 'görüştü', Mynet ve Aydınlık'ta 'bir araya geldi' diye anlatılıyor; 'kabul etti' hiyerarşik bir tonu çağrıştırabilir.",
+   "alternative_explanation": "'Kabul etti' diplomatik protokolde yerleşik bir terimdir; çağrışım farkı yerine resmî üslup olabilir.",
+   "missing_context": [
+    "Çağrışım farkını gösteren ölçüt",
+    "Protokol terminolojisinin kullanımı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Katar Emiri Al Sani'yi kabul etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Sayın Recep Tayyip Erdoğan",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erdoğan, İstanbul'da Katar Emiri'yle görüştü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiye Sabah 'Başkan Erdoğan', Türkiye Gazetesi 'Sayın Recep Tayyip Erdoğan', AA 'Cumhurbaşkanı Erdoğan', Haber7 yalnızca 'Erdoğan' diyor.",
+   "alternative_explanation": "'Başkan' ve 'Sayın' saygı ve üslup işaretidir; açık bir değerlendirme taşımaz. Unvan farkları kurumların yazım stili olabilir.",
+   "missing_context": [
+    "Etiketlerin değerlendirici yükünü gösteren ölçüt",
+    "Kurumların protokol üslubu rehberleri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İki ülke arasında 5 kritik anlaşma",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "karşılıklı savunma anlaşması da yer aldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "COP31 İklim Zirvesi'nin ardından diplomasi trafiğine hız kesmeden devam eden",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Görüşme, basına kapalı gerçekleşti.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Sabah anlaşma sayısını, Türkiye Gazetesi savunma anlaşmasını, Yeni Şafak COP31 sonrası diplomasi trafiğini, Posta görüşmenin basına kapalı olmasını öne çıkarıyor; AA ise yalnızca görüşmeyi bildiriyor.",
+   "alternative_explanation": "Farklı kurumlar aynı görüşmenin farklı ayrıntılarını farklı saatlerde güncel bilgiye göre seçmiş olabilir.",
+   "missing_context": [
+    "Başlıkların yazıldığı andaki bilgi durumu",
+    "Anlaşma metinleri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan ve Katar Emiri Şeyh Temim bin Hamed Al Sani'den kritik görüşme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Dolmabahçe'de kritik zirve",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "A Haber 'kritik görüşme', Yeni Şafak ve TGRT 'kritik zirve' ifadelerini kendi sesleriyle kullanıyor; AA aynı olguyu bu sıfat olmadan veriyor.",
+   "alternative_explanation": "'Kritik' diplomasi haberlerinde yaygın bir kalıp sıfattır ve değerlendirici yükü hafif olabilir.",
+   "missing_context": [
+    "Sıfatın kalıp mı değerlendirici mi olduğuna dair ölçüt",
+    "Kurumların benzer haberlerdeki olağan üslubu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "COP31 İklim Zirvesi'nin ardından diplomasi trafiğine hız kesmeden devam eden Cumhurbaşkanı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bedir Mutabakatı ele alınıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak görüşmeyi COP31 sonrası süregelen bir diplomasi trafiğine yerleştiriyor, Ensonhaber Bedir Mutabakatı gibi kurumsal bir sürece atıf yapıyor.",
+   "alternative_explanation": "Bu bağlam yalnızca iki kurumda var; çoğu başlık yalnızca olayı bildiriyor.",
+   "missing_context": [
+    "Diğer kurumların lede'lerinin tam metni",
+    "Önceki Türkiye-Katar zirveleri"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede iki seçeneği tek seçenek olarak sunmuyor; metinler bir diplomatik görüşmeyi bildiriyor.",
+   "alternative_explanation": "Haber olgusal bir görüşme bildirimi; seçenek karşıtlığı içermiyor.",
+   "missing_context": [
+    "Alternatif bir politikanın önerilip önerilmediği"
+   ]
+  }
+ ]
+}

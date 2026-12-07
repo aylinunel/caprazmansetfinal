@@ -1,0 +1,159 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan Katar Emiri Al Sani'yi kabul etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ensonhaber ve Akit 'kabul etti', AA ve NTV 'görüştü' diyor; aynı görüşme farklı fiillerle sunuluyor, ancak bu fark bir tercih veya yargıya bağlanmıyor.",
+   "alternative_explanation": "'Kabul etti' diplomatik protokolde resmî ziyaret karşılamasını anlatan olağan terimdir; çerçeveleme yerine protokol dili olabilir.",
+   "missing_context": [
+    "Okur yargısının terim farkına göre değiştiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhurbaşkanı ve Katar Emiri'nin statüleri açıkça belirtiliyor; ancak bu statünün bir iddianın değerlendirilmesinin yerine geçtiği gösterilmiyor.",
+   "alternative_explanation": "Devlet başkanı görüşmesinde unvanların belirtilmesi haberin olgusal gereğidir.",
+   "missing_context": [
+    "Otoriteye gerekçesiz uyulduğuna dair ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dolmabahçe'de kritik zirve",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İki ülke arasında 5 kritik anlaşma",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak, TGRT ve Sabah 'kritik zirve' ve '5 kritik anlaşma' ifadeleriyle önemi vurguluyor; ancak bu vurgu bir yargıya veya seçime bağlanmıyor.",
+   "alternative_explanation": "Diplomatik haberde 'kritik' sıfatı yaygın bir vurgu aracıdır.",
+   "missing_context": [
+    "Vurgunun bir karara bağlandığını gösteren metin",
+    "Anlaşmaların gerçek önemi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İşbirliğimiz artarak sürecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star başlığı işbirliğinin süreceği olumlu bir ifade aktarıyor; ancak bir alandaki olumlu izlenimin başka bir alandaki yargıya taşındığı gösterilmiyor.",
+   "alternative_explanation": "Başlık, iki ülke liderinin görüşmesindeki bir beyanı özetliyor; yargı üretimi değil.",
+   "missing_context": [
+    "Beyanın kime ait olduğu",
+    "İki ayrı alanda olumlu değerlendirme"
+   ]
+  }
+ ]
+}

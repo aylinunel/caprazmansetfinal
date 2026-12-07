@@ -1,0 +1,268 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SSK ve Bağ-Kur emeklileri ile memur ve memur emeklilerinin maaşlarına yansıyacak beş aylık zam oranının hesaplanmasında kullanılacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Aralık Ayı Kira Artış Oranı Ne Oldu?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "ENAG kasım ayı enflasyonunu açıkladı! Yıllık enflasyon yüzde 44,57 oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yurt İçi Üretici Fiyat Endeksi (Yİ-ÜFE) yüzde 1,31 artış gösterdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Ensonhaber emekli ve memur zammına, CNN Türk kira artışına, Milli Gazete yalnızca ENAG'ın yıllık rakamına, AA ise ÜFE'ye de vurgu yapıyor; aynı veri açıklaması farklı boyutlarda sunulmuş.",
+   "alternative_explanation": "Farklı okur kitlelerine hitap eden ekonomi haberleri aynı veriyi kendi ilgi alanlarına göre özetler.",
+   "missing_context": [
+    "Kurumların ilgili haberin diğer sürümleri",
+    "TÜİK ve ENAG'ın aynı olgu olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ENAG kasım ayı enflasyonunu açıkladı! Yıllık enflasyon yüzde 44,57 oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "enflasyon bir önceki aya göre yüzde 1,11, yıllık ise yüzde 30,08 arttı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete başlığı yalnızca ENAG'ın yıllık rakamını veriyor; aynı dönem için TÜİK'in daha düşük yıllık rakamı (yüzde 30,08) başka kurumların metinlerinde mevcut.",
+   "alternative_explanation": "Başlık rakamı açıkça ENAG'a atfediyor ('ENAG ... açıkladı'); bu bir genel sonuç değil, kaynağı belli bir bildirim olduğu için seçici sunumdan çok kaynak habercilik olabilir.",
+   "missing_context": [
+    "Milli Gazete'nin metninin tamamı",
+    "Genel bir sonuç iddiasının varlığı"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yıllık enflasyon yüzde 44,57 olarak gerçekleşti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde yıllık enflasyon oranı veriliyor; ancak oran bir pay veya payda çiftinden türetilen bir istatistik olarak açıklanmıyor ve karşılaştırma popülasyonu tanımlanmıyor.",
+   "alternative_explanation": "Enflasyon oranı bir endeks değişimidir; payda ve pay mantığı bu tür bir seçici istatistik analizine uymuyor.",
+   "missing_context": [
+    "Endeks sepeti ve ağırlıklar",
+    "Karşılaştırılabilir ikinci popülasyon"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ENAG'ın hesaplamalarına göre",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yıllık enflasyon yüzde 30,08 olarak gerçekleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yurt içi üretici fiyatlarında yüzde 28 olarak kayıtlara geçti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu için 'gerçekleşti', 'oldu', 'arttı', 'kayıtlara geçti' gibi fiiller kullanılıyor; farklar resmiyet düzeyinde.",
+   "alternative_explanation": "Fiil seçimi haber kalıplarına bağlıdır; çağrışım farkı yoktur.",
+   "missing_context": [
+    "Çağrışımsal farkı gösteren ölçüt"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kasım ayı enflasyon rakamları bugün açıklanacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler bir istatistik açıklamasını bildiriyor; sorumluluğun belirsiz olduğu bir soruşturma veya dava yok ve hiçbir başlık bir aktöre suç yüklemiyor.",
+   "alternative_explanation": "Konu veri duyurusudur; sorumluluk çerçevesine uygun değildir.",
+   "missing_context": [
+    "Sorumluluk tartışması içeren bir metin"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Geçtiğimiz ay açıklanan Ekim enflasyonu da yüzde 2,58, yıllık olarak ise yüzde 29,77 olarak gerçekleşmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "bir önceki yılın Aralık ayına göre yüzde 28,94 artış",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Onedio ve Posta kasım verisini önceki ay ve yıl başına göre karşılaştırmalı seriler içinde sunuyor; TRT Haber da ekim verisini anıyor.",
+   "alternative_explanation": "Enflasyon haberlerinde önceki dönem verisini anmak standart bir bağlam pratiğidir.",
+   "missing_context": [
+    "Kurumların kısa başlıklarında bağlamın bulunup bulunmadığı"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tüketici Fiyat Endeksi, ekim ayında bir önceki aya kıyasla yüzde 2,58 artarken, yıllık bazda yüzde 29,77 olarak gerçekleşmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TRT Haber ve Onedio ekim ayı enflasyonunu önceki ay referansı olarak aktarıyor; ancak bu değer sonraki bir tahmine veya karara bağlanmıyor, yalnızca karşılaştırma bilgisi olarak veriliyor.",
+   "alternative_explanation": "Önceki ayın rakamını anmak enflasyon haberlerinde standart bağlam sunumudur; çıpalama için gerekçesiz etki gösterilmesi gerekir.",
+   "missing_context": [
+    "Sonraki bir tahminin ekim verisine yaslandığını gösteren ifade",
+    "Ekim verisinin gerekçesiz ağırlık aldığına dair kanıt"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "TÜİK açıkladı! 2026 Kasım ayı enflasyon rakamları belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "ENAG: Yıllık enflasyon yüzde 44,57",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TÜİK (yıllık yüzde 30,08) ve ENAG (yıllık yüzde 44,57) farklı hesaplamalardır; farklı sayılar aynı olgunun farklı çerçevesi değil, farklı ölçümlerdir.",
+   "alternative_explanation": "Başlıklardaki sayısal fark, iki kurumun farklı yöntem ve kapsamından kaynaklanır; çerçeveleme etkisi değildir.",
+   "missing_context": [
+    "İki hesaplamanın yöntem karşılaştırması",
+    "Okur yargısının sunuma göre değiştiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız akademisyen ve ekonomistlerden oluşan ENAG",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye İstatistik Kurumu (TÜİK)",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar, ENAG'ı 'bağımsız akademisyen ve ekonomistlerden oluşan' diye tanıtıyor; TÜİK resmî kurum olarak anılıyor. Bunlar yetkinin tanımlanmasıdır, ancak statünün gerekçeli değerlendirmenin yerine geçtiği gösterilmiyor.",
+   "alternative_explanation": "Veri üreticisinin kurumsal kimliğini belirtmek şeffaflık gereğidir; karşılaştırmalı sunum bir kurumu otomatik üstün tutmuyor.",
+   "missing_context": [
+    "Otoriteye gerekçesiz üstünlük verildiğine dair ifade",
+    "İki hesaplamanın metodoloji karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Enflasyon rakamları için kritik gün!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah başlığı 'kritik gün' ve ünlem ile vurgu yapıyor; bu vurgu bir yargıya bağlanmıyor.",
+   "alternative_explanation": "Veri açıklama gününü 'kritik' diye adlandırmak ekonomi haberlerinde yaygın bir üsluptur.",
+   "missing_context": [
+    "Vurgunun bir karara bağlandığını gösteren metin"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Açıklanan veriler ekonomik göstergelere dair farklı bir tablo ortaya koydu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde açıkça belirtilmiş bir önceki inanç veya hipotez yok; Cumhuriyet ENAG verisinin 'farklı bir tablo' çizdiğini söylüyor, bu bir ön yargıyla seçici kanıt değerlendirmesi değil.",
+   "alternative_explanation": "Resmî ve bağımsız hesaplamaların ikisinin de aktarılması dengeli bir sunumdur.",
+   "missing_context": [
+    "Yazarın açıkça belirttiği bir ön inanç",
+    "Kanıtın asimetrik işlendiğini gösteren örnek"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız araştırma grubu ENAG",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ENAG 'bağımsız' sıfatıyla anılıyor; ancak bu olumlu sıfatın başka bir alandaki olumlu yargıya (ör. verinin doğruluğu) taşındığı metinde açıkça bağlanmıyor.",
+   "alternative_explanation": "'Bağımsız' bir tanımlayıcıdır; kurumun yapısını anlatır, doğrudan olumlu bir yargı üretmez.",
+   "missing_context": [
+    "İki alanda olumlu değerlendirme",
+    "İlk izlenimin ikinci yargıyı belirlediğini gösteren bağ"
+   ]
+  }
+ ]
+}
