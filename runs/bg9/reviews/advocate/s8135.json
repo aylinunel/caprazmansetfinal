@@ -1,0 +1,189 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kazada ilk belirlemelere göre 64 kişi yaralandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar ilk bildirilen 64 yaralı rakamını sunuyor; bu, sonraki 112 rakamına göre bir başlangıç değeri gibi duruyor.",
+   "alternative_explanation": "64 rakamı, Sağlık Bakanlığı'nın ilk bildirimidir ve sonradan güncellenen resmi sayılarla çelişmesi yayın saatlerinin farkından kaynaklanıyor olabilir; çıpalama değil gecikmiş güncelleme.",
+   "missing_context": [
+    "Kurumların rakamı güncelleme kararını nasıl verdiği",
+    "Hangi kurumun 64 rakamını sonradan düzelttiği"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde olumsuz bilginin olumlu bilgiye göre orantısız ağırlık aldığını gösteren bir karşılaştırma yok; haber doğası gereği olumsuz bir olay.",
+   "alternative_explanation": "Tren kazası zaten olumsuz bir olay olduğundan ölü ve yaralı sayısının verilmesi olağan haberciliktir.",
+   "missing_context": [
+    "Olumlu karşılaştırılabilir bilgi (ör. kurtarma başarısı) ile ağırlık kıyası"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da korkunç tren kazası: 64 kişi yaralandı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milliyet başlığı 'korkunç' sözcüğü ve ünlemle öne çıkan, duygusal bir ayrıntıyı başlığa taşıyor; ancak bu ayrıntının bir yargıya bağlandığı açık değil.",
+   "alternative_explanation": "Duygusal sözcük, ölümcül kazanın doğal tonunu yansıtan üslup tercihi olabilir; muhakeme hatası kanıtı değil.",
+   "missing_context": [
+    "Başlıktaki vurgunun okuyucu yargısına etkisini gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar 'kaza' ve 'facia' gibi farklı sözcükler kullanıyor, fakat rakamlar zamanla değiştiği için aynı olgunun eşdeğer sunumu kurulamıyor ve sunum ile bir yargı arasında açık bağ yok.",
+   "alternative_explanation": "Farklı rakamlar (4/88 ve 7/112) farklı yayın anlarını yansıtıyor; fark çerçeveden değil güncel veriden geliyor.",
+   "missing_context": [
+    "Eşdeğer olgular için açık karşılaştırma",
+    "Okuyucu tepkisine dair veri"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kazanın yaşandığı bölge geçmişteki ölümcül tren kazalarıyla biliniyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "BBC Türkçe bölgenin geçmiş kazalarına değiniyor ama bunu bir olasılık yargısının gerekçesi olarak kullanmıyor.",
+   "alternative_explanation": "Geçmiş kazalara atıf, bağlam vermek için yapılmış tarihsel bir not olabilir.",
+   "missing_context": [
+    "Bu anımsatmanın bir tahmine veya risk yargısına bağlanıp bağlanmadığı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır Sağlık ve Nüfus Bakanlığından yapılan açıklamada",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bakanlığı rakamların kaynağı olarak gösteriyor; bu ilgili bir otoritedir ancak statünün gerekçenin yerini aldığına dair bir işaret yok.",
+   "alternative_explanation": "Resmî sağlık makamına atıf, kaza sayısını bildirmenin normal ve meşru yoludur.",
+   "missing_context": [
+    "Resmî açıklamanın başka bir kaynakla çelişip çelişmediği"
+   ]
+  }
+ ]
+}

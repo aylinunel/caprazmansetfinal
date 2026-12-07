@@ -1,0 +1,232 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İÇİŞLERİ BAKANLIĞI 1.170 PERSONEL ALIMI BAŞVURU ŞARTLARI NELER?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar olayı (1170 sözleşmeli personel alımı duyurusu) doğrudan verir; bir sonuç ya da etkiyi olayın yerine koyan başlık yok. 'Başvuru şartları neler?' soru biçimi bir sonuç değil bilgi talebidir.",
+   "alternative_explanation": "Başlıklar ilanın kendisini (alım) bildirdiği için olay başlıkta yer alıyor; beklenen etki tartışması yok.",
+   "missing_context": [
+    "Alımın ekonomik ya da kurumsal etkisini anlatan bir başlık"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kamuda 1170 kişilik istihdam fırsatı! İçişleri Bakanlığı personel alımı yapacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı 1170 sözleşmeli personel alımı yapacak — İçişleri Bakanlığı, merkez ve taşra teşkilatında çalıştırılmak üzere sözlü sınav ile 1170 sözleşmeli personel alımı yapacak.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akşam kendi sesiyle 'istihdam fırsatı', vatan 'dev personel alımı' diyor; AA, DHA, star ve TRT aynı olguyu bu sözcükler olmadan aktarıyor. Değerlendirici sözcük var ama yoğunluğu ılımlı ve olguları aşıp aşmadığı belirsiz.",
+   "alternative_explanation": "'Fırsat' iş ilanı bağlamında yaygın, anlam yükü hafif bir sözcük; 'dev' ise 1170 kişilik alımın büyüklüğünü betimlemek için kullanılmış olabilir.",
+   "missing_context": [
+    "'Dev' kelimesinin geçmiş alımlarla kıyaslandığı bir ölçüt",
+    "Başlığın okur algısı",
+    "Nötr bir yazım ile karşılaştırmalı yayın"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kamuda 1170 kişilik istihdam fırsatı! İçişleri Bakanlığı personel alımı yapacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı 1170 sözleşmeli personel alımı yapacak — İçişleri Bakanlığı, merkez ve taşra teşkilatında çalıştırılmak üzere sözlü sınav ile 1170 sözleşmeli personel alımı yapacak.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda 'alım yapacak', 'alacak', 'istihdam' sözcükleri kullanılıyor; bu ayrım çağrışım değil sade bir eş anlamlılık. Farklı kayıt ve uzunlukta ifadeler arasında bağlamsal çağrışım farkı gösterilemiyor.",
+   "alternative_explanation": "Aynı eylemi anlatan eş anlamlı fiiller (alacak, alım yapacak) yalnızca üslup ve başlık uzunluğu farkıdır.",
+   "missing_context": [
+    "Aynı eylem için farklı çağrışımlı sözcük çifti"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Geniş kadro yelpazesi ve farklı mezuniyet düzeylerine açık pozisyonlarıyla dikkat çeken alım ilanında başvuru takvimi netleşti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde 'yüzünden', 'sonucunda' gibi nedensel bağ yok; yalnızca Resmi Gazete'de ilan edilen bir alım bildiriliyor. 'Bekleyiş sona erdi' ifadesi de nedensellik değil duyuru anlatımı.",
+   "alternative_explanation": "Haber bir ilan duyurusudur; neden-sonuç iddiası yoktur.",
+   "missing_context": [
+    "Nedensellik içeren bir cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma Genel Komutanlığı bünyesine de 9 bin uzman erbaş alımı yapılacak.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay tek bir alım ilanı; yinelenen ya da yapısal bir sorun tek vakaya indirgenmemiş. TGRT ve ahaber ise jandarma alımıyla bağlamı genişletiyor, yani tek vaka sunulduğu söylenemez.",
+   "alternative_explanation": "Duyuru tabanlı haberde örüntü anlatımı beklenmez; tek olay doğrudan haber değeri taşıyor.",
+   "missing_context": [
+    "Kamu personel alımlarının tarihsel eğilimi",
+    "Bağlamda listelenmiş önceki vakalar"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kamuda 1170 kişilik istihdam fırsatı! İçişleri Bakanlığı personel alımı yapacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "60 KPSS puanıyla kamuya girme fırsatı: İçişleri Bakanlığı 1170 personel alacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam ve akit gibi birkaç başlık 'fırsat' sözcüğünü seçip KPSS 60 puan figürüyle birleştiriyor; yönü olumlu. Ancak aynı başlıkta birden çok ayrı sunum tercihi bir araya gelmiyor, çoğu başlık yalnızca tek bir hafif sözcük içeriyor. Diğer kurumlar olguları bu sözcük olmadan veriyor, ama bu tek başına tutarlı bir yönlendirme kanıtı değil.",
+   "alternative_explanation": "Sözcükler iş ilanı haberlerinin standart tanıtım dilinden geliyor; aynı yönde tutarlı bir yönlendirme gösterilemiyor.",
+   "missing_context": [
+    "Her outlet için başlık ve girişte birden çok sunum tercihinin birlikte kullanıldığı örnek",
+    "Okur algısı verisi"
+   ]
+  }
+ ]
+}

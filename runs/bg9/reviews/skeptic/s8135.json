@@ -1,0 +1,223 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kazada ilk belirlemelere göre 64 kişi yaralandı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "7 kişi yaşamını yitirdi, 112 kişi yaralandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde 64 yaralı ilk tahmin, 112 yaralı sonraki rakam olarak geçiyor; ancak hiçbir satır sonraki hükmü ilk rakama bağlamıyor, aradaki fark sadece güncellenen bilanço.",
+   "alternative_explanation": "Farklı saatlerde yazılan başlıklar o anki resmî bilançoyu yansıtıyor; 64'te kalan haberler eski veriyi yinelemiş olabilir, bu bir çıpa değil gecikmiş güncellemedir.",
+   "missing_context": [
+    "Bir kurumun neden eski rakamda kaldığı (güncelleme gecikmesi mi, tercih mi) bilinmiyor.",
+    "Bakanlık açıklamalarının saat sırası."
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da korkunç tren kazası: 64 kişi yaralandı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 4 ölü, 88 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda 'korkunç', 'feci' gibi olumsuz sıfatlar var ama olay zaten ölümlü bir kaza; olumsuz bilgiye olumlu bilgiden orantısız ağırlık verildiğini gösteren bir karşılaştırma yok.",
+   "alternative_explanation": "Ölümlü bir demiryolu kazasında olumsuz tonun sebebi olayın kendisidir; haberde dengelenecek 'olumlu' karşı veri yoktur.",
+   "missing_context": [
+    "Aynı olay için olumlu/nötr karşılaştırma verisi.",
+    "Okur veya editör davranışına dair kanıt."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da iki tren çarpıştı! Çok sayıda ölü ve yaralı var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Vagonlar raydan çıktı: Onlarca kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ünlem ve 'çarpıştı' gibi çarpıcı ifadeler öne çıkıyor, fakat bunların bir yargı ya da tercihle bağlantılandığı, karşı kanıtın göz ardı edildiği metinde görülmüyor.",
+   "alternative_explanation": "Son dakika kaza haberlerinde çarpıcı üslup, bilgiyi hızla iletme alışkanlığıdır; muhakeme hatası kanıtı değildir.",
+   "missing_context": [
+    "Çarpıcı ayrıntının hangi karara/yargıya yol açtığına dair açıklama.",
+    "Aynı kurumların benzer olaylardaki üslubu."
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 4 ölü, 88 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "7 kişi öldü, 112 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "4 ölü/88 yaralı ile 7 ölü/112 yaralı eşdeğer tanımlar değil, farklı rakamlardır; bu nedenle aynı olgunun farklı çerçevesi koşulu karşılanmıyor.",
+   "alternative_explanation": "Rakam farkı, bilançonun zamanla yükselmesinden ya da farklı kaynaklardan (dha/akit 4-88, sol/cumhuriyet 7-112) gelir.",
+   "missing_context": [
+    "Hangi bilançonun hangi saatte resmî olduğu.",
+    "Okurun yargısının sunuma göre değiştiğine dair veri."
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kazanın yaşandığı bölge geçmişteki ölümcül tren kazalarıyla biliniyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "BBC Türkçe geçmiş kazalara değiniyor ama bunu olasılık ya da risk tahmininin gerekçesi yapmıyor; yalnızca arka plan bilgisi veriyor, hatırlama kolaylığına dayalı bir çıkarım yok.",
+   "alternative_explanation": "Geçmiş kazalara atıf, bölgenin güvenlik sicilini aktaran meşru bir bağlamdır.",
+   "missing_context": [
+    "Geçmiş kaza sayıları ve karşılaştırmalı sıklık verisi.",
+    "Atıfın sonraki bir yargıya bağlanıp bağlanmadığı."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır Sağlık ve Nüfus Bakanlığından yapılan açıklamada",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bakanlık, bilançonun resmî kaynağı olarak gösteriliyor (koşul 0); ancak bu rakamlara karşı bir iddia reddedilmiyor, otorite statüsü gerekçe olarak öne sürülmüyor.",
+   "alternative_explanation": "Ölü/yaralı sayısında ilgili bakanlık en yetkin kaynaktır; ona dayanmak uzmanlığa dayalı meşru bir tercihtir.",
+   "missing_context": [
+    "Bakanlık rakamlarıyla çelişen bağımsız kaynak olup olmadığı.",
+    "Bilançonun farklı saatlerdeki sürümleri."
+   ]
+  }
+ ]
+}

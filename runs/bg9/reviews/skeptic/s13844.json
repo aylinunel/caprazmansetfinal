@@ -1,0 +1,233 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı: 11 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: 14 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsünün çarpıştığı kazada 15 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yaralı sayısı 11, 14 ve 15 olarak dolaşıyor; erken rakam sonraki rakamlar için referans olabilir ama hiçbir metin bir yargıyı bu rakama sabitlemiyor.",
+   "alternative_explanation": "Sayı farkı olay sırasında güncellenen bilgiden (11, 14, 15) kaynaklanıyor; ahaber \"yaralı sayısı 15'e yükseldi\" diyerek güncellemeyi açıkça belirtiyor.",
+   "missing_context": [
+    "Rakamların zaman damgaları",
+    "Resmî nihai yaralı sayısı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yaralı sayısı 15'e yükseldi kaza kamerada",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: Çok sayıda yaralı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Kaza kamerada\" ve \"Çok sayıda yaralı var\" çarpıcı unsurlar; ancak bir yargıya veya sıklık çıkarımına bağlanmıyor.",
+   "alternative_explanation": "Kamera görüntüsü ve yaralı sayısı kaza haberinde standart haber unsuru; kanıt değerlendirmesi hatası gösterilmemiş.",
+   "missing_context": [
+    "Vurgunun yargıya etkisi",
+    "Az belirgin sunumlarla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'un göbeğinde tramvay ile İETT otobüsü çarpıştı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "t24 \"İstanbul'un göbeğinde\" ifadesi konumu vurguluyor; geçmiş kazalar ya da hatırlama kolaylığı bir tahmin için kullanılmıyor.",
+   "alternative_explanation": "Konum bilgisi olgusal; risk tahmini yok.",
+   "missing_context": [
+    "Önceki tramvay kazalarına atıf",
+    "Sıklık tahmini"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Fatih'te tramvay ile İETT otobüsü çarpıştı! Çok sayıda yaralı var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı! Yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar yaralıları öne çıkarıyor; ama olumlu bilgi (ör. ulaşımın yeniden başlaması, cumhuriyet lede'i) ile karşılaştırıp orantısız ağırlık verildiği gösterilmemiş.",
+   "alternative_explanation": "Kaza haberinde yaralanma bilgisi doğal olarak öncelikli; cumhuriyet ve ahaber seferlerin yeniden başladığını da aktarıyor.",
+   "missing_context": [
+    "Olumlu gelişmelerin başlıklarda yeri",
+    "Yargı/karar üzerindeki etki"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı: 11 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı! Yaralılar var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: Çok sayıda yaralı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"11 kişi yaralandı\", \"Yaralılar var\" ve \"Çok sayıda yaralı var\" aynı olay için farklı ayrıntı düzeyi sunuyor; denk olgular değil ve bir tercihe bağlanmıyor.",
+   "alternative_explanation": "Farklar eksik/erken bilgi ya da kısa başlık tercihinden kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Okur yargısına etkisi",
+    "Başlıklara ait lede içeriği"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 yaralı: T1 seferleri aksadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir alandaki olumlu izlenimin başka bir alandaki yargıyı etkilediğine dair işaret yok; yalnızca kaza ve seferlerin aksaması bildiriliyor.",
+   "alternative_explanation": "Kaza haberi değerlendirici içerik taşımıyor.",
+   "missing_context": [
+    "Olumlu izlenim ifadesi",
+    "Alanlar arası bağ"
+   ]
+  }
+ ]
+}

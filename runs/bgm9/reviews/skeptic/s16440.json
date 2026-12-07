@@ -1,0 +1,256 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Birçok ilde eğitime kar engeli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kars ve Kırklareli’nde eğitime kar arası",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "O ilçede okullar tatil edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Kar engeli\", \"kar arası\" ve \"okullar tatil edildi\" aynı karar için farklı sözcükler; \"tatil\" ile \"ara verildi\" arasında kapsam/çağrışım farkı olabilir.",
+   "alternative_explanation": "Fark çoğunlukla üslup; ayrıca taşımalı eğitim ve tüm okullar olmak üzere kararın kapsamı gerçekten farklı olabilir.",
+   "missing_context": [
+    "Her ilçedeki kararın kapsamı",
+    "Okurun sözcüklere yüklediği anlam"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kar yağışı eğitimi vurdu: Kırklareli ve Kars'ta bugün okullar tatil",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "takvim \"Kar yağışı eğitimi vurdu\" diyerek kara bir saldırgan rolü veriyor; \"kar engeli\" ise yerleşik kalıp.",
+   "alternative_explanation": "\"Vurdu\" hava durumu haberlerinde sık kullanılan yerleşik fiil; belirli bir eylem biçimi ima etmeyebilir. Kalıp dışı rol ataması şüpheli.",
+   "missing_context": [
+    "Fiilin kalıp olup olmadığı",
+    "Lede içinde sürdürülen metafor"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "7 ilde eğitime kar engeli! Okullar tatil edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "8 ilde eğitime kar engeli!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli’nin Demirköy ilçesinde eğitime kar engeli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Gümüşhane'de taşımalı eğitime kar engeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "star/akit kaç ilde, sabah/trthaber tek ilçe ya da il, aa ise Kars ve Kırklareli'ni öne çıkarıyor; ama bunlar aynı olgu değil, farklı günlerde farklı il kümeleri.",
+   "alternative_explanation": "Farklı sayı ve il listeleri aynı olgunun farklı sunumu değil, gelişen olayın farklı anlarını yansıtıyor.",
+   "missing_context": [
+    "Her başlığın kapsadığı gün/il kümesi",
+    "Resmî toplu liste"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli’nin Demirköy ilçesinde eğitime kar engeli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Gümüşhane'de taşımalı eğitime kar engeli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yozgat il merkezinde eğitime kar yağışından dolayı 1 günlük ara verildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sabah, trthaber, haber7 tek ilçe/ili ele alıyor; ancak bunlar yerel duyurular ve diğer kurumlar çok illi sayımı veriyor. Tek vakanın \"tüm hikâye\" sayılması şüpheli.",
+   "alternative_explanation": "Yerel haber olarak tek ilçeyi anlatmak olağan; bu, yapısal örüntünün dışlanması anlamına gelmez.",
+   "missing_context": [
+    "Bu kurumların aynı gün çok illi haberi",
+    "Yapısal bir sorun (altyapı vb.) bağlamı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aralık ayıyla birlikte etkisini artıran kar yağışı eğitimi de aksattı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Aralık ayıyla birlikte kış etkisini artırdı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "10 ilde eğitime kar engeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "onedio ve 10haber olayı \"Aralık ayıyla birlikte etkisini artıran\" kış eğilimine, star/akit çok illi bir tabloya yerleştiriyor.",
+   "alternative_explanation": "Mevsim bağlamı sıradan hava durumu haberi çerçevesi; \"tematik\" iddia için ek politika/veri serisi yok.",
+   "missing_context": [
+    "Önceki yıllara göre karşılaştırma",
+    "Bakanlık/valilik karar süreçleri"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Konya’nın altı ilçesinde eğitime kar engeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin iki seçenekli bir sunum yapmıyor; haberler okul kapanışlarını bildiriyor.",
+   "alternative_explanation": "Duyuru niteliğinde haber; seçenek kurgusu yok.",
+   "missing_context": [
+    "Ya...ya da yapısında ifade"
+   ]
+  }
+ ]
+}

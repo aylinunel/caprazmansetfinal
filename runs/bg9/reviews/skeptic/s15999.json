@@ -1,0 +1,235 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sağanak felaketi: Dere taştı mahsur kalan 66 kişi kurtarıldı! Araçlar suya gömüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "park halindeki araçlar suya gömüldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sabah \"sağanak felaketi\" ve \"suya gömüldü\" gibi çarpıcı ifadeleri öne çıkarıyor; bu vurgunun bir tahmin ya da yargıya bağlandığı yazılmamış.",
+   "alternative_explanation": "Olay gerçek bir taşkın; çarpıcı dil felaket haberlerinde alışılmış üslup. Hasar boyutu başlıktan çıkarılamıyor.",
+   "missing_context": [
+    "Vurgunun okur yargısına etkisi",
+    "Taşkının gerçek hasar boyutu"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Çatalca'da sel felaketi! Mahsur kalan 66 kişi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Valiliği, Çatalca'da selde mahsur kalan 66 kişinin kurtarıldığını açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Felaket\" gibi olumsuz sözcükler kullanılıyor ama aynı başlıklarda kurtarılan 66 kişi de öne çıkıyor; olumsuz kanıta orantısız ağırlık verildiği gösterilmemiş.",
+   "alternative_explanation": "Başlıklar hem hasarı hem kurtarmayı birlikte veriyor; olumsuz dil olayın doğası gereği.",
+   "missing_context": [
+    "Olumlu bilgilerin (can kaybı yok) başlıklarda yer alıp almadığı",
+    "Orantılılık ölçütü"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'un özellikle batısındaki ilçelerde etkili oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler geçmiş olayları hatırlatarak bir sıklık/risk tahmini yapmıyor; batı ilçelerindeki yağış bilgisi olgusal bağlam.",
+   "alternative_explanation": "Konu tek bir sel olayının anlık haberi; tahmin içeriği yok.",
+   "missing_context": [
+    "Daha önceki sellere atıf",
+    "Risk tahmini içeren ifade"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sel felaketi! Çatalca'da dere taştı, 32 kişi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Çatalca'da sel felaketi! Mahsur kalan 66 kişi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çatalca'da etkili olan sağanağın ardından meydana gelen selde mahsur kalan 39 kişi ekipler tarafından kurtarıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "32, 39 ve 66 gibi farklı kurtarılan sayıları farklı saatlerde yer alıyor, ama bir yargının önceki sayıya bağlandığı yok; sayı farkı güncellemelerden kaynaklı görünüyor.",
+   "alternative_explanation": "Kurtarma çalışması sürerken toplam sayı artmış (32, 39, 66); posta/anka erken verileri, valilik nihai sayıyı vermiş olabilir.",
+   "missing_context": [
+    "Her sayının zaman damgası",
+    "Sayıya dayalı bir karar"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sel alarmı! Çatalca'da mahsur kalan 66 kişi böyle kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'u sağanak yağış vurdu! Çatalca'da dere taştı, araçlar suya gömüldü... Çok sayıda kişi mahsur kaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Sel alarmı!\" ve \"Çok sayıda kişi mahsur kaldı\" duygu yüklü sunumlar; fakat duygu bir risk/fayda tahminine bağlanmamış.",
+   "alternative_explanation": "Alarm ifadesi dikkat çekme amaçlı başlık üslubu; yargıya bağlanmıyor.",
+   "missing_context": [
+    "Duygunun karara etkisi",
+    "Duygusuz sunumla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "park halindeki araçlar suya gömüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çatalca'da dere taştı; araçlar su altında kaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Suya gömüldü\" ile \"su altında kaldı\" aynı olgu için farklı sözcük kullanıyor; denk bir fark var ama okurun bir yargısına bağlanmamış.",
+   "alternative_explanation": "İki ifade aynı olayı anlatan eşanlamlılar; çerçeve etkisi gerektirecek bir tercih/karar bağlamı yok.",
+   "missing_context": [
+    "Okur tepkisi",
+    "Bir tercihe bağlanan açıklama"
+   ]
+  }
+ ]
+}

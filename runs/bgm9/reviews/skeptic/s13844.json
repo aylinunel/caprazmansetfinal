@@ -1,0 +1,268 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı: 11 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: 14 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsünün çarpıştığı kazada 15 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda oran veya pay yok; yalnızca 11, 14, 15 gibi yaralı sayıları var, pay ve payda belirlenemiyor.",
+   "alternative_explanation": "Sayı farkı olay sırasında güncellenen mutlak değerlerden kaynaklanıyor.",
+   "missing_context": [
+    "Sayıların zaman damgaları",
+    "Karşılaştırma nüfusu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsünün çarpıştığı kazada 15 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yaralı sayısı 15'e yükseldi kaza kamerada",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "15 yaralı: T1 seferleri aksadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: Çok sayıda yaralı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "aa/ensonhaber yaralı sayısını, ahaber/takvim kaza kamerasını, takvim T1 seferlerinin aksamasını, tgrt/milligazete \"çok sayıda yaralı\"yı öne çıkarıyor; aynı kazanın farklı boyutları ön planda.",
+   "alternative_explanation": "Boyutlar kazanın doğal parçaları (yaralı, kamera, ulaşım); okurun bir yöne itilmesi gerekmez.",
+   "missing_context": [
+    "Başlıkların saat sırası",
+    "Lede içerikleri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da tramvay ile özel halk otobüsü çarpıştı. Yaralılar var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay, otobüsle çarpıştı: 15 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı! Yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ntv \"özel halk otobüsü\", diğerleri \"İETT otobüsü\" diyor, diken \"tramvay, otobüsle çarpıştı\" yapısını kullanıyor; farklar olgusal ya da dilbilgisel, çağrışım farkı yok.",
+   "alternative_explanation": "ntv'nin farkı olgusal bir düzeltme veya ayrı bilgiden gelebilir (özel halk otobüsü); diken yalnızca cümle kuruluşu.",
+   "missing_context": [
+    "Otobüsün gerçek sahipliği",
+    "Başlıkların çağrışım etkisi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Olay yerine çok sayıda sağlık ekibi sevk edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir kazayı anlatıyor, ancak bağlamda tekrarlayan ya da yapısal bir sorun gösterilmediği için ilk koşul karşılanmıyor.",
+   "alternative_explanation": "Tek seferlik kaza haberinde tek vakaya odaklanma olağan.",
+   "missing_context": [
+    "Önceki tramvay-otobüs kazaları",
+    "Hat güvenliğine dair kurumsal bağlam"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Fatih'te tramvay ile halk otobüsü henüz bilinmeyen bir nedenle çarpıştı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay, otobüsle çarpıştı: 15 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kazanın nedeni belirsiz (ntv \"henüz bilinmeyen bir nedenle\"); başlıkların çoğu \"çarpıştı\" ile eşit özneli yapı kullanıyor, diken'in \"tramvay, otobüsle çarpıştı\" kuruluşu da belirli bir suçlama içermiyor.",
+   "alternative_explanation": "Karşılıklı eylem fiili (çarpıştı) simetrik; faillik ataması yok.",
+   "missing_context": [
+    "Kazanın soruşturma sonucu",
+    "Sürücülere dair bilgi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "bölgede geçici olarak aksayan ulaşım yeniden",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "15 yaralı: T1 seferleri aksadı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay haber konusu; ahaber ve takvim yalnızca seferlerin aksamasını anlatıyor, daha geniş bir eğilim ya da politika bağlamı yok.",
+   "alternative_explanation": "Ulaşım aksaması kazanın doğrudan sonucu; tematik bağlam değil.",
+   "missing_context": [
+    "Önceki kazalar ve istatistikler",
+    "Hat bakım/güvenlik bağlamı"
+   ]
+  }
+ ]
+}

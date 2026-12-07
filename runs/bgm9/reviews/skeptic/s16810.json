@@ -1,0 +1,248 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 bin 75 lira olan asgari ücret değişiyor! 2027 zammı için ilk toplantı tarihi netleşti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor: İlk toplantı için tarih belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İlk toplantı tarihi belli oldu: Terörsüz Türkiye'de yeni safha",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Başlıklar farklı boyutlara odaklanıyor: TGRT ücretin değişeceğine, birgün pazarlığa, akşam ise 'Terörsüz Türkiye'de yeni safha'ya vurgu yapıyor. Ne var ki bu başlıkların bir kısmı farklı olguları (iki ayrı komisyon) anlatıyor; bu nedenle 'aynı olgu' koşulu belirsiz kalıyor.",
+   "alternative_explanation": "Fark, farklı konulardan (İzleme Komisyonu ile Asgari Ücret Tespit Komisyonu) geliyor; aynı olgunun farklı boyutu yerine farklı haberler söz konusu.",
+   "missing_context": [
+    "İki olayın neden aynı kümede olduğu",
+    "Yalnızca asgari ücret haberleri içinde yapılmış karşılaştırma",
+    "Başlıkların ayrı ayrı okur etkisi"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 bin 75 lira olan asgari ücret değişiyor! 2027 zammı için ilk toplantı tarihi netleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor: İlk toplantı için tarih belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "TGRT başlığında ana yan tümcede 'asgari ücret değişiyor' ifadesi, toplantı tarihinin ardından beklenen sonuç olarak öne çıkıyor; birgün 'pazarlık başlıyor' da henüz gerçekleşmemiş bir süreci başlık yapıyor. Ancak toplantı tarihi de başlıkta yer aldığından olay ikincil kalmıyor.",
+   "alternative_explanation": "Başlıklar olayı (toplantı tarihi) zaten içeriyor ve 'değişiyor' ifadesi yaygın bir haber kalıbı; olay tamamen yer değiştirmiş değil.",
+   "missing_context": [
+    "TGRT lede metni (başlık dışında içerik yok)",
+    "Zam oranına ilişkin gerçek bir veri",
+    "Başlıkta olayın ne kadar yer tuttuğu"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Terörsüz Türkiye sürecinde yeni gelişme!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzleme Komisyonu'nun ilk toplantı tarihi belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta ve akşam 'Terörsüz Türkiye' ifadesini kendi sesiyle kullanıyor, diğerleri 'İzleme Komisyonu' diyor. Ancak bu bir aktörün etiketi değil süreç adı; aynı aktör için farklı lakap ya da unvan ve meşruiyet yargısı taşıyan bir etiket gösterilemiyor.",
+   "alternative_explanation": "'Terörsüz Türkiye' resmî sürecin yaygın adlandırması olabilir ve aktörü nitelemek yerine süreci adlandırıyor.",
+   "missing_context": [
+    "Aynı aktör için farklı unvanları gösteren başlıklar",
+    "'Terörsüz Türkiye' ifadesinin resmî bir ad olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Asgari ücret maratonu başlıyor: İlk toplantı 9 Aralık'ta",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor: İlk toplantı için tarih belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Memurlar 'maraton', birgün 'pazarlık', diğerleri 'ilk toplantı' diyor; aynı toplantıyı farklı sözcüklerle çağrıştırıyor. Çağrışım farkı olabilir ama yalnızca üslup farkı olması da mümkün.",
+   "alternative_explanation": "'Maraton' ve 'pazarlık' toplantı sürecinin uzunluğunu ya da yapısını anlatan olağan ifadeler; çağrışım farkı kasıtlı bir yönlendirme göstermiyor.",
+   "missing_context": [
+    "Sözcüklerin yorumlanış biçimine dair okur verisi",
+    "Başlıkların hangi içerik anlayışıyla yazıldığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonların Beklediği Haber Geldi: 2027 Asgari Ücret İlk Toplantı Tarihi Belli Oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücrette kritik süreç başlıyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Onedio 'Milyonların Beklediği Haber Geldi' ve turkiyegz 'kritik süreç başlıyor' kendi sesleriyle değerlendirici sözcükler kullanıyor; ntv, sözcü gibi kurumlar aynı gerçeği bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Bu ifadeler olayın gerçek önemini yansıtan olağan haber kalıplarıdır ve toplantı tarihini abartmıyor; 'milyonlar' sözcüğü etkilenen çalışan sayısına dayanıyor olabilir.",
+   "missing_context": [
+    "'Milyonlarca çalışan' iddiasının dayanağı",
+    "Yargı içermeyen eşdeğer bir başlık bulunması"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonlarca çalışanın merakla beklediği 2027 yılı asgari ücretini belirleme sürecinde takvim netleşti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde 'sonucunda', 'yüzünden' türünden nedensel bir bağ kurulmuyor; 'takvim netleşti' yalnızca bir tarih bildirimi. Nedensellik iddiası olmadığı için aşırı iddia yok.",
+   "alternative_explanation": "Başlıklar sıralı olayları (duyuru ve toplantı) bildiriyor, aralarında neden-sonuç iddiası yok.",
+   "missing_context": [
+    "Nedensel bir yan tümce",
+    "Olay ile sonuç arasındaki iddia edilen bağ"
+   ]
+  }
+ ]
+}

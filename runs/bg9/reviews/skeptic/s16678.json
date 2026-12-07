@@ -1,0 +1,111 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bursa-İstanbul seferlerine fırtına engeli: BUDO'dan 12 sefer iptali",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "BUDO'nun 12 seferi iptal edildi — BUDO'nun 12 seferi olumsuz hava koşulları nedeniyle iptal edildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 başlığı hava olayını 'fırtına engeli' diye anıyor, dha/cumhuriyet/hürriyet ise nötr biçimde 'olumsuz hava koşulları' diyor; ancak olgu (12 seferin iptali) aynı. Fark yalnızca sözcük düzeyinde ve bu farkın bir tercihe, kanaate ya da öneriye bağlandığı hiçbir yerde görünmüyor.",
+   "alternative_explanation": "Bir sefer iptal duyurusunun doğrudan aktarımı olduğu için başlıklar zaten duyurudaki ifadeyi kopyalıyor; 'fırtına' ifadesi muhtemelen yalnızca daha canlı bir üslup tercihidir.",
+   "missing_context": [
+    "Okurların bu başlıklara tepkisini gösteren veri",
+    "BUDO duyurusunun özgün metni ve 'fırtına' sözcüğünün kaynağı",
+    "Başlığa dayanan bir karar ya da yorum"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "BUDO'nun tüm 1 Aralık seferleri iptal edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Vapura binecekler dikkat: BUDO'nun 12 seferi iptal edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel 'tüm seferler' vurgusu ve akşam gazetesinin 'dikkat' uyarısı öne çıkarıcı ifadeler olsa da, bunların bir hükme ya da seçime bağlandığı yok; metin sadece sefer iptalini bildiriyor.",
+   "alternative_explanation": "Evrensel'in 'tüm' ifadesi muhtemelen olayın farklı gün (1 Aralık) ve kapsamla ilgili güncel bir haber sürümü olmasından, aksamın 'dikkat' uyarısı ise yolcuya hizmet amaçlı uyarı üslubundan kaynaklanıyor.",
+   "missing_context": [
+    "Başlıklardan çıkarılmış bir yargı ya da karar",
+    "İptalin gerçek kapsamının (12 sefer mi, tüm seferler mi) resmî duyuruyla karşılaştırması",
+    "Okur dikkatinin ölçümü"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde kolay hatırlanan örnek, yakın zamanlı olay ya da maruz kalma oranı bir tahmin veya risk yargısının gerekçesi olarak kullanılmıyor; yalnızca bir sefer iptali bildiriliyor.",
+   "alternative_explanation": "Haber, rutin bir ulaşım duyurusunun aktarımıdır; geçmiş iptallere atıf yapılmaması bir kısayol kullanıldığını göstermez.",
+   "missing_context": [
+    "Önceki sefer iptallerine yapılan atıf",
+    "Bir tahmin ya da risk değerlendirmesi içeren cümle"
+   ]
+  }
+ ]
+}

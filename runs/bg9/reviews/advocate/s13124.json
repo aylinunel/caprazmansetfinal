@@ -1,0 +1,175 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ölü ve yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar can kaybını ve yaralıları öne alıyor, ancak bu yangının bildirilen en önemli sonucu; olumlu bir karşılaştırma verisine göre orantısız ağırlık verildiğine dair bir işaret yok.",
+   "alternative_explanation": "Ölüm ve yaralanma haberi bu olayın temel haber değeri olduğundan başlıkta yer alması orantılıdır.",
+   "missing_context": [
+    "Olumsuz ve olumlu bilgilerin karşılaştırmalı ağırlığı",
+    "Başlık ağırlığının bir yargıyı etkilediğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de korkutan yangın! Ölü ve yaralılar var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yangın paniği! Yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete 'korkutan', Takvim 'yangın paniği' gibi duygusal ve çarpıcı ifadeleri öne alıyor; fakat bu çarpıcılık bir hükme ya da karşı kanıtı göz ardı eden bir çıkarıma bağlanmıyor.",
+   "alternative_explanation": "Çarpıcı sözcükler olayın gerçek ciddiyetini yansıtan başlık üslubu olabilir.",
+   "missing_context": [
+    "Çarpıcı ifadenin bir yargıya etkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde kolay hatırlanan örnek ya da yakın tarihli olay bir risk tahminine gerekçe yapılmıyor; metinler yalnızca bu yangını bildiriyor.",
+   "alternative_explanation": "Haber olayın kendisine odaklanıyor, genelleme yapmıyor.",
+   "missing_context": [
+    "Benzer yangınlara atıf",
+    "Bir risk tahmini ya da genelleme"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: Yaralılar var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: 1 kişi yaşamını yitirdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Vatan/TRT 'Yaralılar var' ile yetinirken Cumhuriyet 'yaşamını yitirdi' diyor; bu eşdeğer bir olgunun farklı sunumu değil, farklı bilgi düzeyi (ölüm bilgisi henüz doğrulanmamış ya da eksik).",
+   "alternative_explanation": "Kurumlar farklı saatlerde farklı bilgiye sahipti; erken başlıklar ölüm bilgisini içermiyor olabilir.",
+   "missing_context": [
+    "Başlıkların yayın saatine göre yetkililerin açıklaması"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir kişinin iç durumunu başkalarının anlayabileceğine dair bir inanç aktarılmıyor; haber olayın dışsal bilgilerini veriyor.",
+   "alternative_explanation": "İlgili bir mekanizma yok; yalnızca olay bildirimi.",
+   "missing_context": [
+    "Tanık ya da yaralı beyanı"
+   ]
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir eyleme bağlı ödül ya da ceza anlatılmıyor.",
+   "alternative_explanation": "Konu yangın olayıdır, teşvik içermiyor.",
+   "missing_context": []
+  }
+ ]
+}

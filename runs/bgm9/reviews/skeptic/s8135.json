@@ -1,0 +1,229 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren faciası: Yedi ölü 112 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 7 ölü, 112 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yenişafak ve Cumhuriyet aynı olay için 'tren faciası', Haber7, TRT Haber ve Posta 'tren kazası' diyor; ikisi de kendi sesleriyle yazılmış ve aynı rakamlar var. 'Facia' felaket çağrışımı taşır, 'kaza' daha nötr.",
+   "alternative_explanation": "'Facia' Türkçede ölümlü kazalar için yerleşik bir sözcük olabilir; fark üslup alışkanlığından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Kurumların kendi üslup kılavuzları.",
+    "Aynı kurumların benzer kazalarda tutarlı kullanım olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: Çok sayıda yaralı var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da iki tren çarpıştı! Çok sayıda ölü ve yaralı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar çoğunlukla aynı boyutu (ölü/yaralı sayısı) öne çıkarıyor; farklılıklar 'raydan çıktı' ve 'çarpıştı' gibi gelişen haberin farklı anlarını yansıtıyor, kâr-zarar türü ayrışma yok.",
+   "alternative_explanation": "Aksam yalnızca yaralıyı, Akit çarpışmayı yazıyor; bunlar farklı saatlerdeki bilgi düzeyini gösterir, bilinçli vurgu değil.",
+   "missing_context": [
+    "Her başlığın yazıldığı andaki mevcut bilgi.",
+    "Aynı kurumun sonraki sürümleri."
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 7 kişi öldü, 112 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde oran ya da pay yok; yalnızca mutlak ölü/yaralı sayıları var, pay-payda ayrımı yapılamadığı için daha dar bir paydaya dayalı bir iddia da bulunmuyor.",
+   "alternative_explanation": "Mutlak sayılar bir kaza haberinde standart bildirim biçimidir.",
+   "missing_context": [
+    "Kazaya karışan toplam yolcu sayısı.",
+    "Karşılaştırma popülasyonu."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da korkunç tren kazası: 64 kişi yaralandı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da feci tren kazası: 7 kişi öldü, 112 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 7 ölü 112 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Milliyet 'korkunç', Sözcü 'feci' sıfatını kendi sesiyle ekliyor; aynı olgular Haber7 ve TRT Haber'de bu sıfatlar olmadan veriliyor. Milliyet'te yalnızca 64 yaralı varken 'korkunç' denmesi olgunun ötesinde değerlendirme taşıyor.",
+   "alternative_explanation": "'Feci kaza' Türkçede ölümlü kazalar için sık kullanılan kalıp; ölçülü tondan sapma sınırlı olabilir.",
+   "missing_context": [
+    "Kurumların benzer kazalardaki sıfat kullanımı.",
+    "Başlığın editör mü yoksa ajans metni mi olduğu."
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 64 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'64 yaralı' tek rakamlı başlıklar genel bir sonuç iddiası ya da seçilmiş dönem değil, o anki bilançoyu bildiriyor; bağlamda aynı kaynağın sınırlayıcı rakamı da yok.",
+   "alternative_explanation": "Eksik ölü sayısı, ilk bilançonun yalnızca yaralıları içermesinden kaynaklanır; seçim değil güncelleme gecikmesidir.",
+   "missing_context": [
+    "Bakanlığın ilk açıklamasının tam metni.",
+    "Başlıkların güncellenip güncellenmediği."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: Çok sayıda kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da lede iki seçenekli bir ya-ya-da kurgusu sunmuyor; olay haberi seçenek sunmuyor.",
+   "alternative_explanation": "Konu bir kaza bilançosu olduğundan seçenek çerçevesi beklenmez.",
+   "missing_context": [
+    "Yorum/köşe yazılarında bir ikilem kurulup kurulmadığı."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: 1 kişi yaşamını yitirdi, 3 kişinin durumu ağır",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: Yaralılar var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "yangın paniği! Yaralılar var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı yangında BirGün ölü sayısı ve ağır yaralıları, TRT Haber ve Vatan genel olarak 'yaralılar var'ı, Takvim ise 'panik' duygusunu öne alıyor; aynı olgunun farklı boyutları ön plana çıkarılmış.",
+   "alternative_explanation": "Başlıklar farklı saatlerde ve farklı bilgi düzeylerinde yazılmış olabilir.",
+   "missing_context": [
+    "Başlıkların yayın saatine göre resmi açıklamalar"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de korkutan yangın!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bir kişi öldü, yedi yaralı var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "1 kişi yaşamını yitirdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı yangın Milli Gazete'de 'korkutan yangın', Takvim'de 'yangın paniği' diye anılırken CNN Türk 'yangın' demekle yetiniyor; ölüm için '10haber' 'öldü', BirGün 'yaşamını yitirdi' diyor. Çağrışımsal farklar var.",
+   "alternative_explanation": "'Yaşamını yitirdi' ve 'öldü' farkı büyük ölçüde üslup farkı olabilir; 'korkutan' ise yazar yorumu içeriyor.",
+   "missing_context": [
+    "Kurumların üslup kılavuzları"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler tek bir yangın olayını bildiriyor; konu ise yinelenen ya da yapısal bir sorun olarak sunulmuyor ve bağlamda böyle bir işaret yok.",
+   "alternative_explanation": "Son dakika yangın haberi doğası gereği tekil bir olaydır.",
+   "missing_context": [
+    "Bina güvenliği ya da benzer yangınlar hakkında bağlam"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay (yangın) haber olarak sunuluyor; başlık ya da girişlerde bir eğilim, seri ya da kurumsal bağlam yok.",
+   "alternative_explanation": "Son dakika yangın haberi tekil olay bildirimine uygun biçimdedir.",
+   "missing_context": [
+    "Yangın güvenliği denetimleriyle ilgili bağlam"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "evde ısıtıcısını açık bırakarak yangına neden olduğu tespit edilen 50 yaşındaki Günay F. tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Ensonhaber açık bir nedensel ifade kullanıyor (ısıtıcıyı açık bırakarak yangına neden olduğu); bu iddia 'tespit edilen' ve tutuklama ile destekleniyor, yani yalnızca eş zamanlılık değil. Üstelik bu metin Gaziosmanpaşa'daki başka bir yangını anlatıyor gibi duruyor.",
+   "alternative_explanation": "Nedensel iddia bir soruşturma bulgusu olarak veriliyor; tespitin kaynağı belirtilmemiş olsa da aşırı iddia sayılamaz.",
+   "missing_context": [
+    "Ensonhaber metninin hangi olayı anlattığı",
+    "Tespiti yapan makam"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hastaneye kaldırılan 8 kişiden 1’i",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Haberturk, Cumhuriyet ve Star oranı açıkça 'hastaneye kaldırılan 8 kişiden 1'i' olarak veriyor; pay ve payda belli ama iddia kendi alt grubuyla sınırlı, daha geniş nüfusa genellenmiyor.",
+   "alternative_explanation": "Hastaneye kaldırılanlar üzerinden verilen sayı olayın bilinen verisidir.",
+   "missing_context": [
+    "Binadaki toplam kişi sayısı",
+    "Olay yerinde yaralananlar ile hastaneye gidenler arasındaki fark"
+   ]
+  }
+ ]
+}

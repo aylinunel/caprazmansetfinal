@@ -1,0 +1,147 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 bin 75 lira olan asgari ücret değişiyor! 2027 zammı için ilk toplantı tarihi netleşti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzleme Komisyonu'nun ilk toplantı tarihi belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kümede iki ayrı haber (İzleme Komisyonu ve Asgari Ücret Tespit Komisyonu) birleşmiş durumda; başlıklar eşdeğer olgunun farklı sunumu değil, farklı olguların aktarımı. TGRT'nin '28 bin 75 lira olan asgari ücret değişiyor' ifadesi bir çerçeve olabilir ama bir hükme bağlanmamış.",
+   "alternative_explanation": "Başlık farkları aynı olaya ait değil, iki farklı komisyonun toplantı tarihine ait; fark haber konusundan kaynaklanıyor, sunumdan değil.",
+   "missing_context": [
+    "Kümenin neden iki farklı olayı içerdiği",
+    "Eşdeğer olguların aynı olay için karşılaştırması",
+    "Başlığa bağlanan bir tercih ya da yargı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonların Beklediği Haber Geldi: 2027 Asgari Ücret İlk Toplantı Tarihi Belli Oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor: İlk toplantı için tarih belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Onedio 'Milyonların Beklediği Haber Geldi' ve birgün 'pazarlığı başlıyor' gibi çarpıcı ifadelerle öne çıkarıyor; ancak metin bu çarpıcılığın bir yargıya ya da seçime yol açtığını göstermiyor, yalnızca toplantı tarihini bildiriyor.",
+   "alternative_explanation": "Duygusal vurgu, tıklama odaklı başlık üslubunun gereğidir ve haberin kendisi olan tarih bilgisi doğru aktarılıyor; yanlış bir çıkarım yok.",
+   "missing_context": [
+    "Bu vurgulu başlıklara dayanan bir okur yargısı",
+    "Başlıkların okur yönlendirmesi üzerindeki etkisi",
+    "Vurgusuz başlıklarla karşılaştırmalı davranış verisi"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: Asgari ücret için ilk toplantı tarihi belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin, hangi bilgilerin kimin dikkatini çektiğini değil sadece başlıkları içeriyor. Bir kümede iki farklı olayın bulunması eşit olmayan dikkat kanıtı sayılamaz; ayrıca hiçbir sonuca ya da eyleme bağlanmış.",
+   "alternative_explanation": "Ntv ve yenişafak yalnızca İzleme Komisyonu'nu, çoğu kurum asgari ücreti verdiğinden, farklılık editoryal konu seçiminden doğuyor.",
+   "missing_context": [
+    "Gerçekte hangi kurumun hangi bilgiyi görmezden geldiğine dair kayıt",
+    "Dikkat dağılımını sonuçla ilişkilendiren bir hesap"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hatırlanan bir öğe ile kaynağın karıştırıldığına dair hiçbir ifade yok; metin güncel bir toplantı tarihi duyurusu. Birleşmiş iki olay kaynak karışıklığı değil, küme oluşturmaya ait bir olgu.",
+   "alternative_explanation": "İki komisyon haberinin tek kümede olması otomatik kümelemenin sonucu olabilir; bir muhabirin kaynak karıştırdığı iddia edilmiyor.",
+   "missing_context": [
+    "Hatırlanan ve atfedilen bir bilgiye dair ifade",
+    "Bir düzeltme ya da kaynak uyuşmazlığı kaydı"
+   ]
+  }
+ ]
+}

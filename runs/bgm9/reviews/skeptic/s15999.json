@@ -1,0 +1,267 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sağanak felaketi: Dere taştı mahsur kalan 66 kişi kurtarıldı! Araçlar suya gömüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da sel felaketi! Çatalca'da dere taştı, 32 kişi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Çatalca'da sel felaketi! Mahsur kalan 66 kişi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da sel alarmı! Çatalca'da mahsur kalan 66 kişi böyle kurtarıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "sabah, posta, milligazete kendi sesleriyle \"felaketi\", akit/karar \"sel alarmı\" diyor; dha, ensonhaber ve ntv aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Büyük selde \"felaket\" konuşma diline uygun olabilir; ancak başlıktaki ölçek can kaybı yok bilgisiyle çelişebilir (karar lede'i kesik).",
+   "missing_context": [
+    "Can kaybı/yaralanma bilgisinin tamamı",
+    "Hasar boyutuna dair resmî açıklama"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "park halindeki araçlar suya gömüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çatalca'da dere taştı; araçlar su altında kaldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bölgede mahsur kalan 66 yurttaş güvenli alanlara tahliye edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı araç durumu için sabah/mynet \"suya gömüldü\", haberturk/ntv \"su altında kaldı\" diyor; evrensel kurtarmayı \"tahliye edildi\" olarak anıyor. \"Gömüldü\" daha dramatik çağrışımlı.",
+   "alternative_explanation": "İki ifade günlük dilde birbirinin yerine kullanılabiliyor; çağrışım farkı küçük olabilir.",
+   "missing_context": [
+    "Okurlar üzerindeki etki verisi",
+    "Aynı kurumun diğer haberlerindeki kullanım"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çatalca'da etkili olan sağanağın ardından meydana gelen selde mahsur kalan 39 kişi ekipler tarafından kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Çatalca Karamandere ve Karacaköy'de mahsur kalan 32 kişi itfaiye",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Valiliği, Çatalca'da selde mahsur kalan 66 kişinin kurtarıldığını açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde oran ya da pay yok, yalnızca kurtarılan kişi sayıları (32, 39, 66) var; pay-payda belirlenemiyor, sayı çelişkisi seçici istatistik değil güncelleme farkı.",
+   "alternative_explanation": "Sayı farkı farklı zaman noktalarını yansıtıyor; valilik nihai sayıyı 66 verdi.",
+   "missing_context": [
+    "Sayıların zaman damgaları",
+    "Valilik açıklamasının tam metni"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "park halindeki araçlar suya gömüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Valiliği, Çatalca'da selde mahsur kalan 66 kişinin kurtarıldığını açıkladı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'u sağanak yağış vurdu! Çatalca'da dere taştı, araçlar suya gömüldü... Çok sayıda kişi mahsur kaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "haberler/sondakika araçların suya gömülmesini, dha ve ensonhaber valiliğin kurtarma sayısını, mynet mahsur kalanları öne çıkarıyor; aynı olayın farklı boyutları.",
+   "alternative_explanation": "Boyutlar zamansal: ilk haberler hasara, sonraki haberler resmî kurtarma sayısına odaklanıyor; birbirini dışlamıyor.",
+   "missing_context": [
+    "Saatlere göre başlık değişimi",
+    "Okur etkisi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'un özellikle batısındaki ilçelerde etkili oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir sel olayını anlatıyor, ancak bağlamda yinelenen veya yapısal bir sorun gösterilmediğinden kalıbın ilk koşulu karşılanmıyor; anka/birgun lede'i batı ilçelerindeki yağışa da değiniyor.",
+   "alternative_explanation": "Tek seferlik doğa olayı; yapısal örüntü beklenen bir haber değil.",
+   "missing_context": [
+    "Çatalca'daki önceki taşkınlar",
+    "Altyapı/kentleşme bağlamı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Valilik, olaylarda can kaybı ve yaralanma",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin iki seçenekli bir kurgu sunmuyor; haberler olayı ve kurtarmayı aktarıyor.",
+   "alternative_explanation": "Afet haberinde seçenek sunumu yok; kural tetiklenmiyor.",
+   "missing_context": [
+    "Ya...ya da yapısında ifade"
+   ]
+  }
+ ]
+}

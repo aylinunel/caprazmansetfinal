@@ -1,0 +1,249 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "BDDK'dan milyonlarca kredi kartı kullanıcısını ilgilendiren düzenleme: Asgari ödeme oranı düşürüldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar başlığı BDDK'nın düzenlemesini (olay) ana yan cümlede veriyor; 'Böylece 150 bin TL dönem borcu...' sonucu ise lede'de yer alıyor. Başlığın kendisi sonuç değil olayı öne alıyor.",
+   "alternative_explanation": "Lede'deki örnek, kararın pratik etkisini açıklama amaçlı olabilir.",
+   "missing_context": []
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yüzde 40'tan yüzde 30'a düşürüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "yüzde 30 limitini de ekledi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Konut kredilerinde de düzenleme yapıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kredi kartı asgari ödeme oranı 2026 kaç oldu?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Takvim oranın düşüşünü, NTV yeni kademe eklenmesini, Yeni Şafak konut kredisi düzenlemesini, TGRT ise hesaplama sorusunu öne alıyor; aynı BDDK kararının farklı boyutları vurgulanmış.",
+   "alternative_explanation": "Farklı vurgular kararın çok parçalı içeriğinden (kart + konut) ve arama odaklı başlık yazımından kaynaklanabilir.",
+   "missing_context": [
+    "BDDK kararının resmi metni"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "200 bin liranın asgari ödeme oranı yüzde 30'a indi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "dönem borcunun yüzde 30’u",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Oran dönem borcunun yüzdesi olarak payda ve pay açısından tanımlı; Diken başlığı ise 100-200 bin bandı yerine '200 bin liranın' oranı diyerek kapsamı daraltılmış ya da belirsiz sunuyor. Bunun alt grup kapsamının dışına taşıp taşmadığı belirsiz.",
+   "alternative_explanation": "Başlık yer kısıtı nedeniyle kısaltılmış olabilir; lede kademeyi açıklıyor.",
+   "missing_context": [
+    "Diken başlığının tam metni",
+    "Kartların kademelere göre dağılımı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kritik bir karara imza attı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Milyonlarca kredi kartı sahibini ilgilendiren karar!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "A Haber kendi sesiyle kararı 'kritik' diye niteliyor ve 'milyonlarca' vurgusu ekliyor; CNN Türk aynı kararın oranlarını bu sözler olmadan veriyor.",
+   "alternative_explanation": "'Milyonlarca' bir ölçek bilgisi olabilir; 'kritik' ise yorumdur.",
+   "missing_context": [
+    "Kararın kart sahipleri üzerindeki gerçek etkisinin ölçüsü"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Konut kredilerinde de düzenleme yapıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Daha önce uygulanan yüzde 20 ve yüzde 40 oranlarına ek olarak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak kararı konut kredisi düzenlemesiyle aynı çerçevede, Onedio ise önceki oranlara ek olarak sunuyor; olay daha geniş bir düzenleme sürecinin içine yerleştiriliyor.",
+   "alternative_explanation": "Bu bağlamlar kararın gerçek içeriğini yansıtıyor olabilir; tematik çerçeve tek başına kusur değil.",
+   "missing_context": [
+    "Düzenlemenin önceki karar dizisi"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "BDDK kararıyla kredi kartlarının asgari ödeme oranı değişti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Böylece 150 bin TL dönem borcu bulunan ve limiti bu aralıkta olan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Sondakika/Haberler 'kararıyla', Karar ise 'Böylece' bağlacıyla nedensel dil kullanıyor; ancak bağın dayanağı bir idari kararın kendisi (BDDK kararı), yani yalnızca eşzamanlılık değil.",
+   "alternative_explanation": "Resmi karar ile oran değişikliği arasındaki bağ doğrudan ve doğrulanabilir.",
+   "missing_context": []
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Asgari ödeme oranı düşürüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kredi kartlarında asgari ödeme tutarı değişti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "yüzde 30 limitini de ekledi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı BDDK kararı Karar'da 'düşürüldü', NTV'de 'yüzde 30 limitini de ekledi', Memurlar'da nötr 'değişti' diye sunuluyor; aynı düzenlemenin kazanç/artış/nötr çerçeveleri farklı, ama okurun bir tercihe ya da yargıya yönlendiği metinde görünmüyor.",
+   "alternative_explanation": "Fark; kurumların aynı kararın farklı yönünü (kademe ekleme, oran indirimi) anlatmasından gelebilir ve karardaki gerçek değişiklikle uyumlu.",
+   "missing_context": [
+    "Eski ve yeni oran tablosu",
+    "Başlığın okurun davranışına etkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonlarca kredi kartı sahibini ilgilendiren karar!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber başlığı 'milyonlarca' vurgusuyla kararı öne çıkarıyor; ama bu vurgu bir tahmin, karar ya da karşı kanıtı yok sayma ile ilişkilendirilmiyor.",
+   "alternative_explanation": "'Milyonlarca' kart sahibi sayısına dair doğru bir ölçek bilgisi olabilir; öne çıkarma yargı hatası göstermez.",
+   "missing_context": [
+    "Gerçek kart sahibi sayısı",
+    "Vurgunun bir kararı etkilediğine dair veri"
+   ]
+  },
+  {
+   "card_id": "loss-aversion",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde kazanç ile kayıp karşılaştırması ya da kayba orantısız ağırlık verilen bir karar yok; haber bir düzenlemeyi bildiriyor.",
+   "alternative_explanation": "Konu bir yönetmelik değişikliği; bireysel risk tercihi içermiyor.",
+   "missing_context": [
+    "Kart sahiplerinin tercihlerini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "mental-accounting",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Para için öznel kategoriler oluşturulduğu ya da eşdeğer kaynakların farklı değerlendirildiği bir anlatı yok; haberler asgari ödeme oranlarını sıralıyor.",
+   "alternative_explanation": "Asgari ödeme oranı limit kademesine göre belirlenen bir düzenleme, zihinsel muhasebe örneği değil.",
+   "missing_context": [
+    "Borçlunun harcama kategorileri"
+   ]
+  },
+  {
+   "card_id": "cashless-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kredi kartlarında asgari ödeme oranlarında değişiklik",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin kredi kartı (nakitsiz ödeme) bağlamını içeriyor ancak bir satın alma, harcama tutarı ya da ödeme isteği sonucu ile nakit karşılaştırması yok; konu borç ödeme oranı.",
+   "alternative_explanation": "Haber bir düzenleme duyurusu; harcama davranışı anlatılmıyor.",
+   "missing_context": [
+    "Nakitle ve kartla harcama karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "bounded-rationality",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir kişinin yetersiz bilgi ya da zaman nedeniyle yeterli bir seçeneğe razı olduğu bir karar süreci anlatılmıyor.",
+   "alternative_explanation": "Düzenleme haberi, bireysel karar süreci içermiyor.",
+   "missing_context": [
+    "Kart sahiplerinin karar kriterleri"
+   ]
+  }
+ ]
+}

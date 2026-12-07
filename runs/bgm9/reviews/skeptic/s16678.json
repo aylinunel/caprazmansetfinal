@@ -1,0 +1,182 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bursa-İstanbul seferlerine fırtına engeli: BUDO'dan 12 sefer iptali",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "BUDO'nun 12 seferi iptal edildi — BUDO'nun 12 seferi olumsuz hava koşulları nedeniyle iptal edildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 başlığı olayı 'fırtına engeli' sözcükleriyle anlatırken dha ve diğerleri 'olumsuz hava koşulları' diyor; ikisi de aynı iptali anlatıyor ve fark kendi sesleriyle yazılmış.",
+   "alternative_explanation": "Fark bağlamsal çağrışımdan çok ayrıntı düzeyiyle ilgili olabilir: 'fırtına' belirli, 'olumsuz hava' genel bir ifade; duyuru metni de farklı kaynaklarca farklı biçimde özetlenmiş olabilir.",
+   "missing_context": [
+    "Duyurunun özgün metni",
+    "Hava durumunun gerçekten fırtına olup olmadığı",
+    "Haber7'nin farklı bir kaynak kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vapura binecekler dikkat: BUDO'nun 12 seferi iptal edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "BUDO olumsuz hava koşulları nedeniyle 12 seferini iptal etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıkların neredeyse tamamı aynı bilgiyi (BUDO, 12 sefer, iptal) aynı özne-nesne sırasıyla veriyor; aksam yolcuya seslenirken sondakika ve milliyet BUDO'yu özne yapıyor. Bu, boyut değil üslup ve özne farkı; maliyet-fayda gibi farklı bir boyut öne çıkmıyor.",
+   "alternative_explanation": "Tek bir resmî duyuru kaynağı olduğundan başlıkların benzerliği doğal; ufak fark, ajans metninin editörce yeniden yazılmasından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Başlıkların etkilenen kitleye göre ayrışıp ayrışmadığı",
+    "Aynı olayın farklı boyutlarını (etki, neden, güzergah) öne çıkaran bir başlık örneği"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da girişte 'ya... ya da...' ya da 'tek yol' türünden iki seçenek sunumu yok; metinler sadece iptali bildiriyor.",
+   "alternative_explanation": "Haber seçenek sunmayan bir duyuru niteliğinde; bu yüzden ikilem kurulması söz konusu değil.",
+   "missing_context": [
+    "İki seçenek sunan bir cümle",
+    "Alternatif ulaşım önerilerinin bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: BUDO'nun 12 seferi iptal edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay tek bir hava kaynaklı iptal duyurusu; bağlamda önceki iptaller, sayılar ya da yapısal bir sorun listelenmiyor. Yinelenen bir yapısal sorunun tek vakaya indirgendiği gösterilemiyor.",
+   "alternative_explanation": "Son dakika niteliğindeki bir ulaşım duyurusunda genel örüntüye yer verilmemesi normal haber pratiğidir; ayrıca ilk rapor niteliğindeki haberde örüntü henüz alakalı değil.",
+   "missing_context": [
+    "BUDO'nun önceki iptal sıklığı",
+    "Mevsimsel hava kaynaklı iptallere dair veri",
+    "Başlık ya da girişte örüntüye atıf olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "BUDO olumsuz hava koşulları nedeniyle 12 seferini iptal etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'BUDO ... iptal etti' etken çatısı özneyi belirtse de sorumluluk atfı değil, bir duyurunun aktarımıdır; gerekçe olarak hava koşulu açıkça belirtiliyor ve sorgulanan bir ihmal ya da soruşturma yok.",
+   "alternative_explanation": "Etken çatı ('iptal etti') ile edilgen çatı ('iptal edildi') arasındaki fark yalnızca dilbilgisel tercihtir; sorumluluk atfı için suçlama içeriği gerekir.",
+   "missing_context": [
+    "Bir soruşturma ya da sorumluluk tartışması",
+    "İptal kararını eleştiren bir söylem"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren faciası: 7 kişi hayatını kaybetti, 112 yaralı var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 7 ölü, 112 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet 'facia' ve 'hayatını kaybetti' derken Haber7 aynı olgu için 'kaza' ve 'ölü' sözcüklerini kullanıyor; sözcükler çağrışım gücü bakımından ayrışıyor.",
+   "alternative_explanation": "'Facia' bazı kurumlarda alışılmış bir üslup tercihi ve kayıt farkı olabilir; ancak çağrışım farkı metinde gözleniyor.",
+   "missing_context": [
+    "Kurumların kendi üslup kılavuzları"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 64 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 7 kişi öldü, 112 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet başlığı yalnızca yaralı sayısını öne çıkarırken Sol başlığı ölü ve yaralıyı birlikte veriyor; ancak bu fark farklı yayın anlarından da doğuyor olabilir.",
+   "alternative_explanation": "64 yaralı rakamı gelişen haberin erken aşamasına ait; farklı vurgu yerine farklı an söz konusu olabilir.",
+   "missing_context": [
+    "Rakamların güncellenme saatleri"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde pay veya oran içeren bir sunum yok; yalnızca mutlak ölü ve yaralı sayıları var.",
+   "alternative_explanation": "Mutlak sayılar paydası olmayan olağan haber verisidir.",
+   "missing_context": [
+    "Yolcu sayısı gibi bir payda"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mısır'da feci tren kazası: 7 kişi öldü, 112 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mısır'da tren kazası: 7 ölü, 112 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sözcü 'feci' sıfatını kendi sesiyle ekliyor; aynı rakamlar Haber7 ve TRT Haber'de bu sıfat olmadan veriliyor.",
+   "alternative_explanation": "Kaza ölümlü olduğundan 'feci' sıfatı yaygın bir anlatım kalıbı olabilir.",
+   "missing_context": [
+    "Kurumların başlık yazım pratiği"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir göstergeyi seçip genel bir sonuca bağlayan bir metin yok; farklı sayılar güncelleme farkından kaynaklanıyor.",
+   "alternative_explanation": "Eksik rakamlar kısa başlık biçiminden kaynaklanmış olabilir.",
+   "missing_context": [
+    "Aynı kaynaktan sınırlayıcı rakamlar"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum meseleyi iki seçeneğe indirgemiyor.",
+   "alternative_explanation": "Haber olgusal; seçenek sunumu içermiyor.",
+   "missing_context": []
+  }
+ ]
+}
