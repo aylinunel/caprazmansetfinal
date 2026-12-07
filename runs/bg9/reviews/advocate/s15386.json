@@ -1,0 +1,231 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "2 bozayının vurulduğu Soğuksu Milli Parkı'nın müdürü, görevden alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol aynı olguyu 'katledildi' ile, DHA 'vurulduğu' ile aktarıyor; sunum farkı gözleniyor, fakat metin iki anlatımın eşdeğer olduğunu ve bir yargının bu farktan etkilendiğini açıkça kurmuyor.",
+   "alternative_explanation": "'Katledildi' ve 'vuruldu' farklı yayın üslubunu yansıtıyor olabilir; olgu (iki ayının silahla öldürülmesi ve müdürün görevden alınması) aynı.",
+   "missing_context": [
+    "Sözcük farkının okur yargısına etkisi",
+    "Olayın resmî tanımı (kasıtlı av mı, kaza mı)"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara'da iki bozayının vurulması infial uyandırmıştı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet olayın 'infial uyandırdığını' belirtiyor; kamuoyunun duygusu anılıyor, ancak bu duygunun bir karar ya da risk/fayda tahminini ikame ettiği gösterilmiyor.",
+   "alternative_explanation": "Kamuoyu tepkisini aktarmak olağan bir haber öğesidir; bakanlığın kararını duygudan çok soruşturma sürecine bağlayan ifadeler de var.",
+   "missing_context": [
+    "Görevden almanın gerekçesi (ön inceleme bulguları)",
+    "Tepki ile karar arasında doğrudan bağlantı"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakanlık, yavru ayıların güvenliğini sağlamak için 25 kişilik uzman ekip",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim, Bakanlığın yavru ayılar için 25 kişilik ekip görevlendirdiğini aktarıyor (bir kaynak tahsisi kararı ve karar verici tanımlı: koşul 0); Sol 'anne ve yavru' vurgusu yapıyor. Ancak ayılara ya da daha az belirgin bir gruba kıyasla farklı kaynak ayrıldığı gösterilmiyor.",
+   "alternative_explanation": "Yavruların bulunması ve korunması acil bir ihtiyaç olduğundan kaynak tahsisi kimlik vurgusuna değil, gerçek ihtiyaca dayanıyor olabilir.",
+   "missing_context": [
+    "Aynı ihtiyaçtaki diğer vakalara ayrılan kaynak",
+    "Görevlendirmenin kriterleri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol 'katledildi' ve 'katliam' sözcükleriyle duygusal olarak çarpıcı bir ayrıntıyı öne çıkarıyor; ancak bunun bir yargıya ya da karşı bilginin yok sayılmasına bağlandığı gösterilmiyor.",
+   "alternative_explanation": "İki ayının silahla öldürülmesi gerçekten çarpıcı bir olay; öne çıkması haber değerinden kaynaklanabilir.",
+   "missing_context": [
+    "Vurgunun hangi yargıya yol açtığı",
+    "Daha az çarpıcı bilgilerin (soruşturma süreci) nasıl ele alındığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol lede'i olumsuz bir olayı ve tepkiyi aktarıyor; ancak karşılaştırılabilir olumlu bilgiye (örneğin yavruların sağlığı) kıyasla orantısız ağırlık verildiği gösterilmiyor.",
+   "alternative_explanation": "Olayın niteliği gereği olumsuz tonun baskın olması beklenir; diğer outletler yavruların sağlık durumunu da veriyor.",
+   "missing_context": [
+    "Sol'un yavruların durumuna yer verip vermediği",
+    "Ağırlığın bir kararı nasıl etkilediği"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tarım ve Orman Bakanlığı'ndan yapılan açıklamada",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Birçok outlet açıklamayı Tarım ve Orman Bakanlığı'na atfediyor (otorite tanımlı: koşul 0). Fakat bu atfın bir iddianın gerekçe yerine geçtiği ya da karşı kanıtın bastırıldığı görülmüyor.",
+   "alternative_explanation": "Görevden alma kararını bakanlık verdiği için kaynak gösterilmesi gereklidir.",
+   "missing_context": [
+    "Bakanlık dışı bağımsız doğrulama",
+    "Başlıkların açıklamayı sorgusuz aktarıp aktarmadığı"
+   ]
+  }
+ ]
+}

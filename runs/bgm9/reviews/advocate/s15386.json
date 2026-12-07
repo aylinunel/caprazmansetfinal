@@ -1,0 +1,253 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "2 bozayının vurulduğu Soğuksu Milli Parkı'nın müdürü, görevden alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı olay Sol'da 'katledildi', BirGün'de 'katledilmişti', DHA'da 'vurulduğu', Cumhuriyet'te 'öldürülmüştü' olarak adlandırılıyor; 'katletmek' şiddet ve ahlaki kınama çağrışımı taşırken 'vurmak' yalın eylemi bildiriyor.",
+   "alternative_explanation": "'Katledildi' kullanımı, hayvan hakları duyarlılığını yansıtan yerleşik bir üslup olabilir; yine de sözcük farkı çağrışım düzeyinde.",
+   "missing_context": [
+    "Bakanlık açıklamasındaki asıl ifade ('vurulması')",
+    "Outlet üslup rehberleri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 bozayının vurulduğu Soğuksu Milli Parkı'nın müdürü, görevden alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sol kendi sesiyle olayı 'katliam' diye niteliyor; DHA aynı olguyu bu sözcük olmadan, yalnızca 'vurulduğu' ile veriyor.",
+   "alternative_explanation": "'Katliam' çok sayıda canlının ölümü için kullanılır; iki ayı için bu kullanımın abartılı olup olmadığı üslup meselesi olabilir.",
+   "missing_context": [
+    "Sözcüğün tırnak içinde bir kaynağa atfedilip edilmediği (atfedilmemiş)"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "soruşturma süreci tüm yönleriyle devam etmektedir",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bakanlık açıklaması soruşturmanın sürdüğünü belirtiyor (sorumluluk henüz belirsiz: koşul 0); Sol başlığı, ayıların katledilmesi ile müdürün görevden alınmasını iki nokta üst üste ile yan yana getirerek müdürü olayla ilişkilendiriyor. Ancak başlık dilbilgisi açıkça müdüre kusur atfetmiyor ('görevden alındı' edilgen).",
+   "alternative_explanation": "Görevden alma, soruşturmanın tamamlanmasını beklemeden alınan idari bir tedbir olabilir; kusur atfı değil.",
+   "missing_context": [
+    "Müdürün sorumluluğuna dair somut bulgu",
+    "Görevden almanın gerekçesi (ön inceleme sonucu)"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakanlık, yavru ayıların güvenliğini sağlamak için 25 kişilik uzman ekip",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara'daki Soğuksu Milli Parkı'nda iki bozayının vurulmasıyla ilgili soruşturmada ilk somut adım atıldı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı görevden alma olgusunda Sol ayıların öldürülmesini, Takvim yavru ayıların korunması için görevlendirilen ekibi, Onedio ise soruşturmadaki 'ilk somut adım'ı öne çıkarıyor.",
+   "alternative_explanation": "Bakanlık açıklaması birden çok bilgi içerdiğinden (görevden alma, yavruların durumu, ekip) farklı outletler farklı kısımları seçmiş olabilir.",
+   "missing_context": [
+    "Bakanlık açıklamasının tam metni",
+    "Vurgu farkının okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2 bozayının vurulduğu Soğuksu Milli Parkı'nın müdürü, görevden alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tek bir olaya (iki ayının vurulması ve müdürün görevden alınması) odaklanıyor; ancak metin veya bağlamda yinelenen ya da yapısal bir sorun gösterilmiyor. Sol'un 'avlanma yasağı' ifadesi kural hatırlatması, örüntü değil.",
+   "alternative_explanation": "Olay tek bir vaka olduğundan tek vakaya odaklanma haberin doğal sınırıdır.",
+   "missing_context": [
+    "Milli parklarda benzer olayların sayısı veya önceki vakalar"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara'daki Soğuksu Milli Parkı'nda iki bozayının vurulmasıyla ilgili soruşturmada ilk somut adım atıldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Onedio olayı Teftiş Kurulu ön incelemesi ve soruşturmadaki 'ilk somut adım' ile kurumsal süreç içine, Sol ise milli parklardaki avlanma ve silahla giriş yasağı çerçevesine yerleştiriyor.",
+   "alternative_explanation": "Süreç bilgisi bakanlık açıklamasında zaten yer alıyor; bağlam editoryal tercih olmaktan çok olgunun parçası olabilir.",
+   "missing_context": [
+    "Önceki benzer vakalara dair veri",
+    "Yasağın uygulanmasına ilişkin bilgiler"
+   ]
+  }
+ ]
+}

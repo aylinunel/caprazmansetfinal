@@ -1,0 +1,234 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "60 KPSS puanıyla kamuya girme fırsatı: İçişleri Bakanlığı 1170 personel alacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit başlığının ilk yarısı adaylar için doğan imkanı ('kamuya girme fırsatı') öne alıyor, alımın kendisi iki nokta sonrasında geliyor; yine de olay başlıkta eksiksiz yer alıyor.",
+   "alternative_explanation": "Başlıkta olayın da bulunması nedeniyle, bu ifade sonuç çerçevesinden çok okuyucuyu çekmek için kullanılan bir giriş olabilir.",
+   "missing_context": [
+    "Başlığın ana yan cümlesinin hangisi sayıldığına dair ölçüt"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı’ndan dev personel alımı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kamuda 1170 kişilik istihdam fırsatı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "bekleyiş sona erdi!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Vatan 'dev', Akşam 'fırsat', Posta 'bekleyiş sona erdi!' gibi kendi sesleriyle değerlendirici sözcükler kullanıyor; AA ve DHA aynı bilgiyi 'sözleşmeli personel alımı yapacak' diyerek bu sözler olmadan veriyor.",
+   "alternative_explanation": "Bu sözcükler kamu alımı haberlerinde yerleşik tanıtım diliyle uyumlu olabilir.",
+   "missing_context": [
+    "Alım duyurusunun resmi metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı yüzlerce personel alacak!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı ve Jandarma binlerce personel alımı yapacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı’ndan dev personel alımı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı 1170 kişilik alım Türkiye Gazetesi'nde 'yüzlerce', TGRT'de 'binlerce', Vatan'da 'dev' olarak adlandırılıyor; ölçek çağrışımı farklı sözcükler seçilmiş.",
+   "alternative_explanation": "TGRT başlığı Jandarma alımını da kapsadığı için 'binlerce' demiş olabilir.",
+   "missing_context": [
+    "Her başlığın kapsadığı alım sayısı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve girişlerde nedensel bağ kuran ifade yok; haberler ilan içeriğini (tarih, şart, sayı) aktarıyor.",
+   "alternative_explanation": "Haber, resmi ilanın bilgilendirici özetidir.",
+   "missing_context": [
+    "Nedensel bir iddia bulunmadığına dair tam metin kontrolü"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler tek bir alım ilanını duyuruyor; yapısal bir sorunu tek vakayla anlatmıyor, ilanı kendi başına bir olay olarak veriyor.",
+   "alternative_explanation": "İlan duyurusu doğası gereği tek bir olaydır.",
+   "missing_context": [
+    "Kamu istihdamı politikası ya da önceki alımlar için bir bağlam"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "bekleyiş sona erdi! Geniş kadro yelpazesi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı 1170 sözleşmeli personel alımı yapacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Posta kendi lede'inde 'bekleyiş sona erdi!' gibi duygusal bir ifadeyle 'geniş kadro yelpazesi' vurgusunu birleştiriyor; ikisi de alımı olumlu gösteriyor. AA aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Posta'nın arama motoru odaklı uzun başlık yazım tarzı bunu açıklayabilir.",
+   "missing_context": [
+    "Duyurunun resmi kadro dağılımı"
+   ]
+  }
+ ]
+}

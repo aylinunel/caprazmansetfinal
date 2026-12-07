@@ -1,0 +1,123 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı yüzlerce personel alacak!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı ve Jandarma binlerce personel alımı yapacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı 1170 sözleşmeli personel alımı yapacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı 1170 kişilik alım Türkiye Gazetesi'nde 'yüzlerce', TGRT'de (Jandarma'nın 9 bin uzman erbaşıyla birlikte) 'binlerce', AA'da ise tam sayıyla veriliyor; ölçek anlatımı farklı.",
+   "alternative_explanation": "TGRT iki ayrı alımı (Bakanlık ve Jandarma) birlikte andığı için 'binlerce' demiş olabilir; bu bir sunum yanlılığı olmayabilir.",
+   "missing_context": [
+    "Okurun alım hakkındaki yargısına etkisi",
+    "Yüzlerce ve binlerce ifadelerinin sayısal karşılığı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı’ndan dev personel alımı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Vatan başlığı 'dev' sıfatıyla alımın büyüklüğünü öne çıkarıyor; ancak bu vurgu bir hükme, olasılık tahminine ya da karşı kanıtı yok sayan bir sonuca bağlanmıyor.",
+   "alternative_explanation": "'Dev' bir büyüklük betimlemesi; 1170 kişilik alım için okuyucuya ölçek hissi vermek amaçlı olabilir.",
+   "missing_context": [
+    "Vurgunun etkilediği bir karar ya da yargı",
+    "Daha az vurgulanan bilgilerle karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "optimism-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kamuda 1170 kişilik istihdam fırsatı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam başlığı alımı 'fırsat' diye anıyor; bu olumlu bir çerçeve ama belirli bir olasılık tahmini, çelişen veriye rağmen sürdürülen bir beklenti ya da kalibrasyon hatası içermiyor.",
+   "alternative_explanation": "'Fırsat' kamu alımı haberlerinde yerleşik bir ifade; aday için gerçek bir imkanı tarif ediyor.",
+   "missing_context": [
+    "Başvuru sayısı ve kontenjan oranı",
+    "Kabul olasılığına dair bir tahmin"
+   ]
+  }
+ ]
+}
