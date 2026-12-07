@@ -1,0 +1,215 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberlerde Başsavcılık ve TMSF'nin kararı kaynak olarak anılıyor; ancak bu kararın gerekçesiz biçimde kesin kanıt sayıldığına dair bir ifade yok, yalnızca resmi işlem aktarılıyor.",
+   "alternative_explanation": "Savcılık açıklamasının doğrudan aktarılması olağan haber pratiğidir; otoriteye atıf burada bilgi kaynağını göstermektedir.",
+   "missing_context": [
+    "Savcılık açıklamasının tam metni",
+    "Karşıt görüşlerin ya da itirazların haberde yer alıp almadığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ekim ayına aracında başından vurulmuş halde bulunmuştu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit, mal varlığına el koyma haberine Ballı'nın ölümüne ilişkin sert bir ayrıntı ekliyor; bu olumsuz bir ayrıntıdır ama olumlu bir karşı unsurla orantısız biçimde tartıldığı gösterilmiyor.",
+   "alternative_explanation": "Ölüm olayı soruşturmanın bilinen bir parçasıdır ve okura bağlam vermek için eklenmiş olabilir.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu gelişmelerin haberde olup olmadığı",
+    "Bu ayrıntının değerlendirmeyi nasıl etkilediği"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ekim ayına aracında başından vurulmuş halde bulunmuştu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "6 Ekim'de Çekmeköy'de aracının içinde ölü bulunan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit ve Anka, kayyum haberinin içine çarpıcı bir ölüm ayrıntısı yerleştiriyor; çarpıcı ayrıntı öne çıkarılmış durumda, fakat bunun bir hükme bağlandığı açık değil.",
+   "alternative_explanation": "Ölüm, soruşturmanın seyrini anlamak için gerçekten ilgili bir olgu olabilir; öne çıkarma haber değerinden de kaynaklanabilir.",
+   "missing_context": [
+    "Ayrıntının yargıya/sonuca etkisini gösteren bir cümle",
+    "Diğer kurumların bu ayrıntıyı neden dışarıda bıraktığı"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Finansal Kurumlar Birliği Yönetim Kurulu Başkanı ve Türkiye Basketbol Federasyonu Yedek Üyesi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet, Ballı'nın görevlerini sıralıyor; bu unvanlar tanıtıcıdır ve bir alandaki olumlu izlenimin başka bir alana taşındığı görülmüyor.",
+   "alternative_explanation": "Unvan sıralaması kimlik tanımlamasıdır, değerlendirme değildir.",
+   "missing_context": [
+    "Olumlu değerlendirme içeren bir ifade",
+    "Alanlar arası bağlantı kuran bir cümle"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dört şirkete daha kayyım atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "21, 9 ve 4 şirket sayıları ile ikinci dalga haberleri aynı olgunun farklı sunumu değil, farklı anlara ve farklı kararlara ait; eşdeğerlik koşulu karşılanmıyor.",
+   "alternative_explanation": "Başlık farkları, olayın gün içinde gelişmesinden (önce 21, sonra 4 şirket) kaynaklanıyor.",
+   "missing_context": [
+    "Aynı olgunun eşdeğer kazanç/kayıp çerçeveli anlatımı",
+    "Sunumun bir yargıya bağlandığını gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "just-world-hypothesis",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir kişinin sonucunun ahlaki hak edişe bağlandığına dair bir ifade yok; haberler hukuki işlemleri aktarıyor.",
+   "alternative_explanation": "El koyma ve kayyum atama, savcılık kararlarının aktarımıdır, ahlaki yargı değildir.",
+   "missing_context": [
+    "Hak ediş ya da karakter üzerine yorum"
+   ]
+  }
+ ]
+}

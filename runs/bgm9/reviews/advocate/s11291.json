@@ -1,0 +1,253 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dev operasyon",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete kendi sesiyle \"dev operasyon\" ifadesini kullanıyor; Sözcü gibi diğer kurumlar aynı olguyu bu değerlendirici ifade olmadan veriyor.",
+   "alternative_explanation": "\"Dev\" sözcüğü kararın kapsamına (21 şirket) işaret eden betimleyici bir kullanım olarak da okunabilir.",
+   "missing_context": [
+    "Milli Gazete'nin ledinin tamamı",
+    "Başlığın imzalı yorum olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "4 şirketin yönetimi TMSF'ye devredildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "21 şirkete kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak \"yönetimi devredildi\", diğerleri \"kayyum atandı\"; Turkiyegz \"TMSF yönetime geçti\" diyor. Aynı işlem için farklı sözcükler var, ama çağrışım farkı belirgin değil.",
+   "alternative_explanation": "Farklar üslup ve başlık uzunluğu tercihinden kaynaklanıyor olabilir; \"kayyum/kayyım\" farkı yazım meselesidir.",
+   "missing_context": [
+    "Sözcüklerin çağrışım farkını gösteren bir ölçüt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2 ismin de mal varlıklarına el konuldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında Adil Katılım Bankası'na kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler başlığa kişileri (2 isim), şirket sayısını ya da tek bir bankanın adını koyuyor; vurgulanan boyut değişiyor.",
+   "alternative_explanation": "Başlık farkları, aynı olgunun değil, ilk dalga (21 şirket) ve ikinci dalga (4 şirket) gibi farklı anların haberi olmasından doğuyor olabilir.",
+   "missing_context": [
+    "Farklı anlara ait haberlerin ayrıştırılması"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, ancak başlık dilbilgisi bir kişiye suç ya da sorumluluk yüklemiyor; edilgen \"atandı\" ve \"el konuldu\" yapıları kararı aktarıyor.",
+   "alternative_explanation": "El koyma ve kayyum atama, tedbir niteliğinde resmi kararlardır.",
+   "missing_context": [
+    "Suçlama ifade eden başlıkların varlığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adil Varlık Yönetim A.Ş. Yönetim Kurulu Başkanı Ali Emre Ballı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Finansal Kurumlar Birliği Yönetim Kurulu Başkanı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar Ballı'ya farklı unvanlarla atıf yapıyor (Adil Varlık, Finansal Kurumlar Birliği); fakat bu unvanlar meşruiyet değerlendirmesi taşımayan tanımlamalardır.",
+   "alternative_explanation": "Farklı unvanlar aynı kişinin birden çok görevinden kaynaklanıyor.",
+   "missing_context": [
+    "Meşruiyet yargısı taşıyan bir sıfat"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dev operasyon",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ballı kardeşlerin malvarlıklarına el konuldu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete başlığında hem \"dev operasyon\" ifadesi hem ünlem hem de \"ballı kardeşler\" adlandırması var; birden çok sunum tercihi görünüyor, fakat aynı yönde bir değerlendirme olduğu açık değil.",
+   "alternative_explanation": "Ünlem ve \"dev\" sözcüğü gazetenin genel başlık üslubunu yansıtıyor olabilir.",
+   "missing_context": [
+    "Aynı gazetenin diğer başlık üslubu",
+    "Ledenin tamamı"
+   ]
+  }
+ ]
+}
