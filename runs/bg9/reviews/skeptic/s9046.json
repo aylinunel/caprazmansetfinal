@@ -1,0 +1,234 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başsavcılık Adli Tıp’ın ‘zehirlenmedi’ raporuna itiraz etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Savcılıktan Kozinoğlu'nun ölümüne ilişkin rapora itiraz",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "akit raporu \"zehirlenmedi\" etiketiyle, ntv ise yalnızca \"rapora itiraz\" diye veriyor; sunum farkı var ama aynı raporun içeriğinin atıflı özeti ile yalın anlatımı arasında; bir tercih bu farka bağlanmıyor.",
+   "alternative_explanation": "akit ifadesi Adli Tıp raporunun içeriğini (zehirlenme bulgusu yok) özetliyor; çerçeveleme değil bağlam aktarımı olabilir.",
+   "missing_context": [
+    "Raporun tam metni",
+    "Okur yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaşif Kozinoğlu dosyasında dikkat çeken hamle!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "mezardan alınan örneklerde tespit edilen antimonun kaynağının açıklanmasını ve cezaevinde tükettiği gıdaların incelenmesini istedi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "turkiyegz \"dikkat çeken hamle!\" ve ensonhaber antimon/mezar örneği ayrıntısıyla çarpıcı unsurları öne çıkarıyor; ama bu ayrıntıların bir yargıya bağlandığı yazılmamış.",
+   "alternative_explanation": "Antimon ve gıda talepleri başsavcılık dilekçesinin gerçek içeriği; öne çıkarılması haber değeri.",
+   "missing_context": [
+    "Vurgunun yargıya etkisi",
+    "Ayrıntıların hacmine dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski MİT Mensubu Kaşif Kozinoğlu'nun şüpheli ölümüyle ilgili hazırlanan Adli Tıp raporuna itirazda bulundu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Raporda, ölümün kalp hastalığından kaynaklandığı ve zehirlenmeyi destekleyen tıbbi delil bulunmadığı değerlendirilmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hem Başsavcılık hem Adli Tıp Kurumu otorite olarak geçiyor; fakat başsavcılık ATK raporuna itiraz ediyor, yani bir otorite diğerine karşı gerekçeli tutum alıyor (antimon, gıda). Statüye karar verici ağırlık verildiği görülmüyor.",
+   "alternative_explanation": "Hukuki itiraz mekanizması normal prosedür; haberler iki kurumun tutumunu atıfla aktarıyor.",
+   "missing_context": [
+    "İtirazın gerekçeli metni",
+    "Okurun kurumlara güveni"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başsavcılık Kozinoğlu'nun cezaevinde yediği gıdaların da incelenmesini talep etti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Raporda, ölümün kalp hastalığından kaynaklandığı ve zehirlenmeyi destekleyen tıbbi delil bulunmadığı değerlendirilmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başsavcılık ek inceleme (gıda, ağır metal) istiyor; ama metinde başsavcılığın açık bir ön hipotezi ve karşı kanıtı gerekçesiz dışladığı yazılmamış.",
+   "alternative_explanation": "Ek tetkik talebi, belirsiz bulguları (antimon) netleştirmeye yönelik olağan bir usul adımı olabilir.",
+   "missing_context": [
+    "Savcılığın açık hipotezi",
+    "Raporun karşı kanıt değerlendirmesi"
+   ]
+  },
+  {
+   "card_id": "illusory-correlation",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Savcılık, raporda tespit edilen ağır metallere ve kalp krizi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin ağır metaller ile kalp krizi arasında bağ kuruyor gibi görünse de, bu ilişki haber kurumunun değil savcılık dilekçesinin içeriği ve haber bir ilişkiyi onaylamıyor.",
+   "alternative_explanation": "Olası zehirlenme-ölüm bağı tıbbi araştırma konusu; seçilmiş rastlantılardan çıkarım yapıldığı gösterilmemiş.",
+   "missing_context": [
+    "Antimon bulgusunun tıbbi anlamı",
+    "Rapordaki karşı bulgular"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Raporda, ölümün kalp hastalığından kaynaklandığı ve zehirlenmeyi destekleyen tıbbi delil bulunmadığı değerlendirilmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ATK raporundaki \"kalp hastalığı\" bulgusu bir referans noktası, fakat sonraki kararla (itiraz) ona sabitlenme değil, ona karşı çıkma var.",
+   "alternative_explanation": "İtiraz referans noktasından uzaklaşma yönünde; çıpa etkisi iddiası destek bulmuyor.",
+   "missing_context": [
+    "Savcılık dilekçesinin tamamı",
+    "Çıpaya gerekçesiz bağlılık ifadesi"
+   ]
+  }
+ ]
+}

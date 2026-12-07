@@ -1,0 +1,226 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni! Otopsi raporunda kanser bulgusu... Beyninde erime görüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın otopsi raporu ortaya çıktı: Ölüm nedeni kalp damar hastalığı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim başlığı 'kanser bulgusu' ve 'Beyninde erime görüldü' gibi çarpıcı ayrıntıları öne çıkarıyor; Karar ise yalnızca asıl ölüm nedenini (kalp damar hastalığı) başa alıyor. Vurgu farkı görünür, fakat bir yargının ya da kararın bu çarpıcı ayrıntıdan etkilendiği metinde gösterilmiyor.",
+   "alternative_explanation": "Otopsi raporundaki ek bulgular okur ilgisi çeken gerçek bilgilerdir; başlıkta yer almaları haber değeri taşır.",
+   "missing_context": [
+    "Çarpıcı ayrıntının başlıktaki yeri ile asıl ölüm nedeni arasındaki orantı",
+    "Okurun ölüm nedenine dair yargısı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni! Otopsi raporunda kanser bulgusu... Beyninde erime görüldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim başlığı yalnızca olumsuz bulguları (kanser, beyin değişikliği) sıralıyor; ancak karşılaştırılabilir olumlu bir bulguya kıyasla orantısız ağırlık verildiği gösterilmiyor. Raporda olumlu bir bulgu zaten yer almıyor (alkol/uyuşturucu yokluğu yalnızca lede'de).",
+   "alternative_explanation": "Bir ölüm nedeni raporunda olumsuz bulguların ağır basması olayın doğasından kaynaklanır.",
+   "missing_context": [
+    "Olumlu karşılaştırma verisi",
+    "Orantısız ağırlığın bir karara etkisi"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Otopsi raporunda tiroid kanseri detayı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kaşıkçı’nın ölümünün kalp damar hastalığı sonucu meydana geldiği belirtildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel başlıkta tiroid kanseri bulgusunu öne alırken TGRT lede'inde yalnızca kalp damar hastalığını anıyor; aynı raporun farklı bulgularına farklı dikkat verilmiş görünüyor. Fakat bu eşitsiz dikkatin bir sonuca ya da hataya bağlandığı gösterilmiyor.",
+   "alternative_explanation": "TGRT lede'inin kısa olması ve raporun ek bulgularının sonradan eklenmesi, eksikliği bilinçsiz bir dikkat sapmasından çok yer kısıtıyla açıklayabilir.",
+   "missing_context": [
+    "TGRT'nin devamındaki metin",
+    "Eşitsiz dikkatin bir yargıya etkisi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni! Otopsi raporunda kanser bulgusu... Beyninde erime görüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın otopsi raporu ortaya çıktı: Ölüm nedeni kalp damar hastalığı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim aynı rapor sonucunu 'kesin ölüm nedeni!' ve sansasyonel ayrıntılarla, Karar ise 'kalp damar hastalığı' ile yalın sunuyor; sunum farkı gözleniyor, fakat metin eşdeğerliği ve bir yargının bu farktan etkilendiğini kurmuyor.",
+   "alternative_explanation": "Farklı başlıklar aynı raporun farklı kısımlarını seçmiş olabilir; olgu aynı.",
+   "missing_context": [
+    "Sunum farkının okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ölümüyle sevenlerini ve MasterChef izleyicilerini yasa boğan Kaşıkçı'nın otopsi raporu tamamlandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Vatan'ın 'yasa boğan' ifadesi duygusal bir çerçeve kuruyor, fakat bu duygunun bir karar veya risk/fayda tahminine bağlandığı yok.",
+   "alternative_explanation": "İfade ölen kişiye duyulan genel üzüntüyü aktaran olağan haber dilidir.",
+   "missing_context": [
+    "Duygunun bir yargıyı nasıl etkilediği"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MasterChef Türkiye 2021 şampiyonu ve 'Kızıl Sakal' lakabıyla tanınan Eren Kaşıkçı'nın",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde dış ödülün bir etkinliğe olan içsel ilgiyi azalttığına dair bir kayıt yok; yarışma şampiyonluğu yalnızca kimlik bilgisi olarak geçiyor.",
+   "alternative_explanation": "Haber bir otopsi raporunu aktarıyor; motivasyon konusu bu olayla ilgisiz.",
+   "missing_context": [
+    "Ödül öncesi ve sonrası katılımı gösteren veri"
+   ]
+  }
+ ]
+}

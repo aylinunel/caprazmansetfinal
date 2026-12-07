@@ -1,0 +1,232 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MasterChef şampiyonu Eren Kaşıkçı'nın otopsi raporunda çarpıcı detay",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın otopsi raporu ortaya çıktı: Ölüm nedeni kalp damar hastalığı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sözcü kendi sesiyle raporu 'çarpıcı detay' olarak niteliyor; Karar aynı olguyu bu değerlendirme sözcüğü olmadan, yalnızca ölüm nedeniyle veriyor.",
+   "alternative_explanation": "'Çarpıcı' ve 'dikkat çeken' ifadeleri okur ilgisi çekme amaçlı kalıplaşmış başlık dilidir; yine de olgudan öte bir nitelendirme taşır.",
+   "missing_context": [
+    "Sözcüğün dayanağı olan ayrıntının başlıkta açıkça belirtilip belirtilmediği"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın otopsi raporu ortaya çıktı: Ölüm nedeni kalp damar hastalığı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Otopsi raporunda tiroid kanseri detayı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni! Otopsi raporunda kanser bulgusu... Beyninde erime görüldü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı otopsi raporunda Karar asıl ölüm nedenini (kalp damar hastalığı), Evrensel tiroid kanserini, Takvim ise kanser bulgusu ve beyin değişikliğini öne çıkarıyor.",
+   "alternative_explanation": "Rapor birden çok bulgu içerdiğinden outletler farklı bölümleri seçmiş olabilir; olgular çelişmiyor.",
+   "missing_context": [
+    "Raporun tam metni",
+    "Vurgu farkının okur algısındaki etkisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı'nın ölüm nedeni belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar 'ölüm nedeni belli oldu', 'kesin ölüm nedeni', 'ortaya çıktı', 'netleşti' gibi farklı sözcükler kullanıyor; sözcük farkı var, ancak çağrışım farkı kanıtlanmadı.",
+   "alternative_explanation": "Farklar başlıkların kısalık ve ilgi çekme tercihlerinden gelebilir.",
+   "missing_context": [
+    "Sözcük farkının yargı yönünü değiştirip değiştirmediği"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni! Otopsi raporunda kanser bulgusu... Beyninde erime görüldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim'in 'Beyninde erime görüldü' ifadesi sansasyonel, fakat tehdit veya felaket sözcüğü (alarm, felaket, dehşet vb.) sayılabilecek bir ifade içermiyor; haber bir risk bildirmeden raporun bulgularını aktarıyor.",
+   "alternative_explanation": "'Erime' ifadesi rapordaki tıbbi bulgunun gazete diline çevrilmiş hâli olabilir.",
+   "missing_context": [
+    "Bir tehdit ya da olasılık iddiası içeren ifade"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaşıkçı’nın ölümünün kalp damar hastalığı sonucu meydana geldiği belirtildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "TGRT ölümün 'kalp damar hastalığı sonucu' olduğunu belirtiyor (koşul 0), ancak bu Adli Tıp raporuna atfedilmiş bir bulgu; yalnızca birlikte-görülme ya da zaman sırasına değil, otopsi sonucuna dayanıyor.",
+   "alternative_explanation": "Otopsi raporundaki ölüm nedeni tespiti nedensel iddianın uzman kaynaklı dayanağıdır.",
+   "missing_context": [
+    "Raporun ayrıntılı gerekçesi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eren Kaşıkçı'nın Kilyos'taki evinde hayatını kaybetmesinin üzerinden aylar geçerken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Onedio otopsi sonucunu, ölümün üzerinden geçen aylık süreç içine yerleştiriyor; bir zaman ve soruşturma bağlamı kuruyor. Ancak bu bir eğilim, seri ya da kurumsal bir bağlam olarak açıkça işlenmiyor.",
+   "alternative_explanation": "Aylar geçtiği bilgisi yalnızca raporun gecikmesini belirten olgusal bir ayrıntı olabilir.",
+   "missing_context": [
+    "Benzer vakalarda rapor sürelerine dair bağlam"
+   ]
+  }
+ ]
+}

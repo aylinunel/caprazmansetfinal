@@ -1,0 +1,269 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MasterChef şampiyonu Eren Kaşıkçı'nın otopsi raporunda çarpıcı detay",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ölümüyle sevenlerini ve MasterChef izleyicilerini yasa boğan Kaşıkçı'nın otopsi raporu tamamlandı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MasterChef şampiyonu Eren Kaşıkçı'nın ölüm nedeni belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sözcü başlığı 'çarpıcı detay', Vatan lede'i 'yasa boğan' ifadesini kendi sesiyle kullanıyor; Dirilis ve Memurlar aynı olguyu bu değerlendirmeler olmadan veriyor.",
+   "alternative_explanation": "'Dikkat çeken/çarpıcı detay' tıklama odaklı başlık kalıplarından biri olup olay hakkında bir tutum değil bir merak uyandırma tekniğidir; 'yasa boğan' ise kamuoyu tepkisini betimleyen yaygın bir deyimdir.",
+   "missing_context": [
+    "Sözcü lede'i kesik; 'çarpıcı' bulunan ayrıntının ne olduğu başlıkta belirtilmiyor",
+    "Vatan lede'i yorum mu haber mi, belirtilmemiş"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın kesin ölüm nedeni! Otopsi raporunda kanser bulgusu... Beyninde erime görüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Şef Eren Kaşıkçı’nın otopsi raporu ortaya çıktı: Ölüm nedeni kalp damar hastalığı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Otopsi raporunda tiroid kanseri detayı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kaşıkçı’nın kanında alkol, uyuşturucu veya uyarıcı maddelere rastlanmazken",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığa kanseri ve 'beyninde erime'yi, Karar kalp damar hastalığı olan ölüm nedenini, Evrensel tiroid kanserini öne çıkarıyor; Takvim lede'inde ayrıca alkol/uyuşturucu bulunmadığını vurguluyor. Aynı otopsi raporunun farklı bulguları farklı başlıklara taşınıyor.",
+   "alternative_explanation": "Rapor birden çok bulgu içerdiği için her kurumun farklı bir bulguyu başa alması olağan bir haber seçimidir; farklar yanlışlık veya yönlendirme değil, kapsam farkı olabilir.",
+   "missing_context": [
+    "Raporun tam metni yok; hangi bulgunun önceliğinin resmî olarak ne olduğu bilinmiyor",
+    "Takvim ve Karar başlıklarının lede'leri tam görünmüyor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyninde erime görüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "daha önce beyin damar hastalığı geçirdiğine ilişkin bulgulara rastlandığı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kaşıkçı'nın kesin ölüm nedeni belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim 'beyninde erime görüldü' derken Cumhuriyet, Evrensel ve Karar 'beyin damar hastalığı geçirdiğine ilişkin bulgular' diyor; ilki daha dramatik bir görüntü çağrıştırıyor.",
+   "alternative_explanation": "'Erime' tıbbi raporda yer alan bir terimin (doku kaybı) gündelik dile çevrilmiş hali olabilir; bu durumda aynı bulgunun teknik ve halk dili karşılığı arasındaki bir kayıt farkıdır, çağrışım farkı değil.",
+   "missing_context": [
+    "Adli Tıp raporunun orijinal ifadesi bilinmiyor",
+    "Takvim'in 'erime' sözcüğünün tırnak içi mi alıntı mı olduğu belirtilmemiş"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Otopsi raporu çıktı: MasterChef Eren Kaşıkçı'nın ölüm nedeni belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar bir ölümün otopsi sonucunu bildiriyor; 'felaket', 'tehlike çanları' gibi tehdit sözcükleri yok. 'Dikkat çeken/çarpıcı' ifadeleri merak uyandırıyor ama tehdit bildirmiyor.",
+   "alternative_explanation": "Kişisel bir ölüm haberi olduğundan, kamu sağlığı tehdidi kurgusu yoktur; ağır hastalık bulguları rapor içeriğinin aktarımıdır.",
+   "missing_context": [
+    "Hiçbir kurumda halka yönelik bir risk veya uyarı dili yok"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adli Tıp Kurumu, Kaşıkçı'nın kalp damar hastalığı nedeniyle hayatını kaybettiğini belirledi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Otopsi: MasterChef şampiyonu Eren Kaşıkçı kalp damar hastalığından öldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Ölüm nedeni 'kalp damar hastalığı' ifadesi Adli Tıp Kurumu'na ve 'otopsi raporuna göre' atfedilerek veriliyor; kurumun kendi nedensellik iddiası değil, adli raporun aktarımı.",
+   "alternative_explanation": "Bu, adı geçen resmi bir rapora yapılan atıftır ve kart tanımındaki 'atıf yapılan rapor' muafiyetine girer.",
+   "missing_context": [
+    "Raporun tam metni yok; ancak nedensellik bir kurumsal tespit olarak sunuluyor"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eren Kaşıkçı'nın Kilyos'taki evinde hayatını kaybetmesinin üzerinden aylar geçerken, Adli Tıp Kurumu'nun hazırladığı otopsi raporu ortaya çıktı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ölümüne ilişkin yürütülen incelemede yeni bir gelişme yaşandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Onedio ve Vatan lede'leri otopsi raporunu aylardır süren bir olayın ve yürütülen incelemenin yeni halkası olarak konumlandırıyor.",
+   "alternative_explanation": "Bu bağlam cümleleri yalnızca zaman çizelgesini hatırlatan sade bilgi olabilir ve geniş bir trend ya da kurumsal analiz sunmuyor.",
+   "missing_context": [
+    "Önceki aşamalarda (ölümün bulunması, ilk açıklamalar) hangi bilgilerin verildiği metinde yok"
+   ]
+  }
+ ]
+}

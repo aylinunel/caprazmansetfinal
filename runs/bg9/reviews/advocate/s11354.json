@@ -1,0 +1,225 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 17 ölü! Düşme anı kamerada",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'nın Kemerovo bölgesinde düşen askeri nakliye uçağında 19 kişi öldü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Önce 17, sonra 19 ölü rakamı yayımlandı; erken rakam bir referans noktası olabilir (koşul 0). Ancak hiçbir metin sonraki 19 rakamını 17'ye dayandırmıyor ve rakam farkı bir akıl yürütme hatası olarak sunulmuyor.",
+   "alternative_explanation": "17 ile 19 farkı, Rus basınının erken tahmini ile Savunma Bakanlığı'nın sonraki resmî rakamı arasındaki doğal güncellemedir.",
+   "missing_context": [
+    "Hangi outlet'in rakamı neden güncellemediği veya güncellediği",
+    "Rakamın dayandırıldığı kaynak"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 17 ölü! Düşme anı kamerada",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri uçak düştü! Çok sayıda ölü var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber 'Düşme anı kamerada' ile görüntü vurgusunu, Haber7 'Çok sayıda ölü var' ile can kaybı vurgusunu başlığa taşıyor; çarpıcı ayrıntılar öne çıkıyor, fakat bunun bir yargıyı bozduğu gösterilmiyor.",
+   "alternative_explanation": "Kamera görüntüsü ve ölü sayısı habere özgü gerçek bilgilerdir; başlıkta yer almaları olağandır.",
+   "missing_context": [
+    "Vurgunun bir sonuç ya da karara etkisi",
+    "Öne çıkarılmayan bilgiler (resmî rakam, kaza nedeni)"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da korkunç kaza",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete olumsuz bir sıfat kullanıyor, ancak karşılaştırılabilir olumlu bir kanıta kıyasla olumsuz bilginin orantısız ağırlık aldığı gösterilmiyor; olayın kendisi zaten olumsuz bir olaydır.",
+   "alternative_explanation": "Ölümlü bir uçak kazasında olumsuz tonun baskın olması, olgunun kendisinden kaynaklanır; bir orantısızlık değildir.",
+   "missing_context": [
+    "Olumlu ya da dengeleyici bir bilginin (örn. kurtarma çalışmaları) varlığı",
+    "Karar üzerindeki etki"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dönemde peş peşe yaşanan havacılık kazalarına bir yenisi daha eklendi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete lede'i, olayı 'son dönemde peş peşe yaşanan havacılık kazaları'na bağlayarak yakın tarihli örnekleri bir genelleme için kullanıyor (koşul 0 kısmen); ancak bunun bir sıklık verisinin yerine geçtiği veya daha güçlü kanıtla çeliştiği gösterilmiyor.",
+   "alternative_explanation": "Kaza serisine gönderme, gerçek bir olay dizisine dayanıyor olabilir; bu durumda bir bellek kolaylığı değil, olgusal bir bağlam sunuyor.",
+   "missing_context": [
+    "'Son dönem' kazalarının sayısı ve karşılaştırma verisi",
+    "Genellemenin dayandığı istatistik"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da korkunç kaza: Askeri nakliye uçağı düştü, kurtulan olmadı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'nın Kemerovo bölgesinde düşen askeri nakliye uçağında 19 kişi öldü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete olguyu 'korkunç kaza' ve 'kurtulan olmadı!' ile, AA yalın biçimde sunuyor; sunum farkı görünür, ancak metin eşdeğerliği ve bir yargının bu farktan etkilendiğini kurmuyor.",
+   "alternative_explanation": "Olgular aynı; fark yayın organının üslup tercihinden gelebilir.",
+   "missing_context": [
+    "Sunum farkının okur algısını değiştirdiğine dair veri"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya’nın Kemerovo bölgesinde Rus ordusuna ait Antonov An-12 tipi askeri",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir alanda olumlu bir izlenimin başka bir alandaki yargıya taşındığına dair bir ifade yok; haberler kaza olgusunu aktarıyor.",
+   "alternative_explanation": "Olay bir kaza haberi olduğundan olumlu bir izlenim taşması beklenen bir bağlam değildir.",
+   "missing_context": [
+    "Olumlu bir değerlendirme ile ikinci bir yargı arasındaki ilişkiyi gösteren ifade"
+   ]
+  }
+ ]
+}

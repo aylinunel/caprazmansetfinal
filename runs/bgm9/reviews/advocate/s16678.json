@@ -1,0 +1,172 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bursa-İstanbul seferlerine fırtına engeli: BUDO'dan 12 sefer iptali",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "BUDO, olumsuz hava koşulları nedeniyle 12 seferini iptal etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 başlığı olayı 'fırtına engeli' diye adlandırırken sondakika, dha, sabah gibi kurumlar 'olumsuz hava koşulları' ifadesini kullanıyor; aynı iptal için farklı sözcükler kullanılmış.",
+   "alternative_explanation": "'Fırtına' meteorolojik duyurunun ayrıntısına dayanıyor olabilir; kayıt farkı da olabilir, çağrışım farkı kanıtlanmış değil.",
+   "missing_context": [
+    "BUDO duyurusunun asıl sözcükleri",
+    "Haber7'nin kaynağının fırtına uyarısı olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "BUDO'nun tüm 1 Aralık seferleri iptal edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Vapura binecekler dikkat: BUDO'nun 12 seferi iptal edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İşte etkilenen güzergahların listesi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı iptal olayında Evrensel kapsamı ('tüm seferler'), Akşam yolcuya uyarıyı, Takvim güzergah listesini, çoğu kurum ise sefer sayısını öne çıkarıyor; farklı boyutlar öne alınmış.",
+   "alternative_explanation": "Farklar uzunluk ve okuyucu hizmeti tercihlerinden ya da farklı duyuru sürümlerinden gelebilir.",
+   "missing_context": [
+    "Evrensel'in 'tüm seferler' ifadesinin duyuru tarihine ilişkin düzeltmesi",
+    "Duyurunun tam metni"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da girişte iki seçenekten başkasını dışlayan ifade yok; haber tek bir bilgi veriyor.",
+   "alternative_explanation": "Konu yalnızca iptal duyurusu; seçenek sunmak beklenen bir unsur değil.",
+   "missing_context": [
+    "Alternatif ulaşım seçeneklerinin sunulup sunulmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir duyuruyu aktarıyor; yapısal bir sorunu tek vakayla anlatma özelliği ya da bağlamda yinelenen bir sorun belirtisi bulunmuyor.",
+   "alternative_explanation": "Hava kaynaklı sefer iptali doğası gereği tekil duyurudur; yapısal çerçeve beklenmez.",
+   "missing_context": [
+    "Önceki iptallerin sıklığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İptalin nedeni olarak hava koşulları gösteriliyor; sorumluluğu belirsiz bir soruşturma ya da bir kişiye yüklenen suçlama yok.",
+   "alternative_explanation": "Bildirilen neden doğal bir olay; kimseye atfedilmiyor.",
+   "missing_context": [
+    "İptal kararının idari gerekçesi"
+   ]
+  }
+ ]
+}

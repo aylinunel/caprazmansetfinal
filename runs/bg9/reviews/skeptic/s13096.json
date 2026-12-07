@@ -1,0 +1,206 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'tan acı haber! Silah kazasında yaralanan asker şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MSB'den acı haber: Astsubay Çavuş Yalın Gergün şehit oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sondakika anonim \"asker\", star ise adıyla \"Astsubay Çavuş Yalın Gergün\" diyor; aynı olgu için farklı sunum var ama bir tercih/yargı bu farka bağlanmıyor.",
+   "alternative_explanation": "Anonim başlık kısalık ve ilk haber saatindeki isim eksikliğinden olabilir; isim sonradan MSB açıklamasıyla geldi.",
+   "missing_context": [
+    "Okur yargısına etkisi",
+    "MSB açıklamasının yayımlanma saati"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "22 yaşındaki Astsubay Çavuş Yalın Gergün'ün naaşı, memleketi Samsun'a getirildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Milli Savunma Bakanı Yaşar Güler, şehit asker için yayımladığı mesajda ailesine ve millete başsağlığı diledi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "hurriyet kurbanı yaşı ve memleketiyle kişiselleştiriyor; ancak metinde bir yardım/kaynak dağıtımı kararı ve karar vericisi yok.",
+   "alternative_explanation": "Ölüm haberinde kişinin adının ve yaşının verilmesi haber standardı; kaynak tahsisi yargısı içermiyor.",
+   "missing_context": [
+    "Bir kaynak tahsisi veya yardım kararı",
+    "Kimliği belirsiz bir grupla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'tan acı haber! Silah kazasında yaralanan asker şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MSB acı haberi duyurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Acı haber\" duygu ifadesi içeriyor; ancak bir duygu bir risk/fayda tahminine veya karara bağlanmamış.",
+   "alternative_explanation": "\"Acı haber\" Türkçe haber dilinde yerleşik bir taziye kalıbı; kanıt yerine duygu kullanıldığına dair işaret yok.",
+   "missing_context": [
+    "Duygunun bir karara bağlandığı ifade",
+    "Aynı olguya duygusuz sunum karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yapılan tüm müdahalelere rağmen kurtarılamayarak şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "22 yaşındaki Astsubay Çavuş Yalın Gergün'ün naaşı, memleketi Samsun'a getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "takvim \"tüm müdahalelere rağmen kurtarılamayarak\" ve hurriyet yaş/memleket ayrıntısıyla duygusal ayrıntı ekliyor; bunlar bir yargıya bağlanmıyor.",
+   "alternative_explanation": "Ayrıntılar ölümün seyrini ve cenaze haberini aktaran olgusal bilgi.",
+   "missing_context": [
+    "Vurgunun yargıya etkisi",
+    "Ayrıntısız sunumlarla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Silah kazasında yaralanan bir askerimiz şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yaralanan silah arkadaşımız İstihkam Astsubay Çavuş Yalın Gergün",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "trthaber \"askerimiz\", MSB alıntısı \"silah arkadaşımız\" diyor; ait olma dili var, ama bu dil bir kredibilite/suçlama farkına bağlanmıyor.",
+   "alternative_explanation": "\"Askerimiz\" ve \"silah arkadaşımız\" askeri kurum anma diline özgü; kaza nedeni konusunda grup lehine standart ayrımı gösterilmemiş. \"Silah arkadaşımız\" MSB alıntısı olduğundan kuruma ait.",
+   "missing_context": [
+    "Kazanın sorumluluğuna dair farklı standartlar",
+    "Karşılaştırılabilir başka olay"
+   ]
+  }
+ ]
+}

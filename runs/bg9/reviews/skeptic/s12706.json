@@ -1,0 +1,220 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 araç birbirine girdi! Otoyolda can pazarı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "işte ilk görüntüler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam 'can pazarı', Türkiye Gazetesi 'ilk görüntüler' ile olayı çarpıcılaştırıyor; ancak hiçbir yazı bu çarpıcılığı bir risk tahminine veya karar kriterinin atlanmasına bağlamıyor.",
+   "alternative_explanation": "Kaza haberinde dramatik başlık okur ilgisi içindir; çıkarılan bir hüküm olmadığı için yargı hatası göstermez.",
+   "missing_context": [
+    "Başlığın okuyucu yargısına etkisi",
+    "Aksam'ın metninin kalanı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kazada yaralanan 18 kişi, olay yerine sevk edilen ambulanslarla hastaneye kaldırıldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yaralılar hastaneye kaldırılarak tedavi altına alındı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler kazanın olumsuz sonuçlarını (yaralılar) anlatıyor, ama yaralılara yönelik müdahale ve tedavi bilgisi de veriliyor; olumsuz bilgiye orantısız ağırlık gösterilmiyor.",
+   "alternative_explanation": "Kaza haberi doğası gereği olumsuz olaydır; ölçüsüzlük için olumlu bir karşılaştırma verisi gerekir.",
+   "missing_context": [
+    "Eşdeğer olumlu bir haber",
+    "Kurumların benzer olaylardaki ağırlık dağılımı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gelen ilk bilgiler arasında çok sayıda yaralının olduğu yer aldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'İlk bilgiler' ifadesi erken bildirime işaret ediyor, fakat yazı bir tahmin ya da genelleme için hatırlanan örneklere dayanmıyor.",
+   "alternative_explanation": "'İlk bilgiler' hemen sonrasındaki eksik doğrulama durumunu bildirmek için kullanılan standart haber uyarısıdır.",
+   "missing_context": [
+    "Bir tahmin ya da genelleme cümlesi bulunmuyor",
+    "Okurun örnek hatırlama davranışı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu'nda 14 araç birbirine girdi: 15 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu'nun Sakarya geçişinde zincirleme kaza: 14 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika araç sayısıyla 15 yaralıyı, Anka 14 yaralıyı veriyor; rakamlar farklı ve aynı olgunun eşdeğer sunumları değil. Üstelik metin iki ayrı kazayı (Bağcılar ve Sakarya) karıştırıyor.",
+   "alternative_explanation": "15 ve 14 yaralı farkı ilk belirleme sonrası güncellemedir; çerçeveleme farkı olduğunu gösteren bir hüküm yok.",
+   "missing_context": [
+    "Resmi yaralı sayısı",
+    "Metne Bağcılar kazası ile Sakarya kazasının karışmasının kaynağı"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gelen ilk bilgiler arasında çok sayıda yaralının olduğu yer aldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kişi, kendi iç durumunu başkalarının fark edeceğine inanan biri olarak anlatılmıyor; haberler yalnızca trafik kazasını aktarıyor.",
+   "alternative_explanation": "Bir iç durum atfı olmaksızın kaza haberine bu kart uygulanamaz.",
+   "missing_context": [
+    "Bir kişinin iç durumuna dair açıklama bulunmuyor",
+    "Gözlemci tahmin farkı"
+   ]
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaza nedeniyle otoyolun Ankara yönü bir süre ulaşıma kapatılırken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde belirli bir eyleme bağlı ödül ya da ceza tarif edilmiyor; yol kapatma bir trafik tedbiri.",
+   "alternative_explanation": "Yolun kapatılması güvenlik önlemidir, bir davranışı değiştirme amaçlı teşvik değildir.",
+   "missing_context": [
+    "Ödül ya da ceza içeren bir cümle bulunmuyor",
+    "Davranış değişimi verisi"
+   ]
+  }
+ ]
+}

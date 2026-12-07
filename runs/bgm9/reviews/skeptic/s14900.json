@@ -1,0 +1,266 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "eski Kepez Belediye Başkanı Erdal Ö.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "eski Kepez Belediye Başkanı Erdal Öner",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "eski Kepez Belediye Başkanı E.Ö.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı eski başkan Yeni Şafak'ta 'Erdal Ö.', Karar'da 'Erdal Öner', A Haber'de 'E.Ö.' olarak anılıyor; bu tam ad ile baş harfler arasında bir ayrım ama değerlendirme taşımıyor.",
+   "alternative_explanation": "Baş harf kullanımı yargı sürecinde kimlik koruma ve yayın ilkeleri nedeniyle farklı olabilir; etiket değil adlandırma biçimi farkı.",
+   "missing_context": [
+    "Kurumların kişi adı yayımlama politikası",
+    "Etiketlerin değer yargısı içerip içermediği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi'ne yolsuzluk operasyonunda 21 tutuklama",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesine rüşvet soruşturması: 21 tutuklama",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "NTV olayı 'yolsuzluk operasyonu' diye, çoğu kurum ise 'rüşvet operasyonu/soruşturması' diye adlandırıyor; 'yolsuzluk' daha geniş ve olumsuz yargı çağrışımlı bir sözcük.",
+   "alternative_explanation": "Kurumlar aynı suçlamaları (rüşvet, ihaleye fesat) kısaltmak için farklı üst kavramlar seçmiş olabilir; NTV'nin 'yolsuzluk' sözcüğü başlık uzunluğu tercihi olabilir.",
+   "missing_context": [
+    "NTV'nin tam metni",
+    "Soruşturmanın resmi suç adlandırması"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi operasyonu: 21 kişi tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Eski belediye başkanının da aralarında bulunduğu 21 kişi tutuklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "24 şüpheli adliyede",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı tutuklama olgusu BirGün ve Hürriyet'te sayı, Yeni Şafak, T24 ve TGRT'de eski başkan (kişi), Habertürk ve Mynet'te önceki aşama (adliyeye sevk) üzerinden öne çıkarılıyor: sayı ile kişi vurgusu.",
+   "alternative_explanation": "Her başlık yalnızca bilgiyi kısaltıyor olabilir; haber değeri açısından eski başkanın adı doğal olarak öne çıkar.",
+   "missing_context": [
+    "Başlıkların tam lede metinleri",
+    "Yayın saatlerine göre aşama farkı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi'ne yönelik 'rüşvet' operasyonunda 24 şüpheli adliyede",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "rüşvet ve ihaleye fesat karıştırma iddiaları",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma ve yargılama süreci devam ediyor (koşul 0), ancak başlıklar etken özne olarak bir kişiyi suçlamıyor; 'iddiaları' gibi atıf işaretleri de yer alıyor ve edilgen çatı 'tutuklandı' kullanılıyor.",
+   "alternative_explanation": "Başlıklar yargı sürecinin evrelerini bildiriyor; sorumluluk ataması yapmıyor.",
+   "missing_context": [
+    "Başlıklarda atıf bulunmayan örneklerin tüm metinleri",
+    "Yargılamanın aşaması"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi odaklı \"rüşvet\" operasyonunda gözaltına alınan 24 kişiden 21’i tutuklandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay (tutuklama) haberin kendisi; başlık ve lede'ler olayı bir eğilim, seri ya da kurumsal sürece oturtmuyor, sadece işlem sonucunu aktarıyor.",
+   "alternative_explanation": "Haber sırf bir yargı işleminin sonucunu bildirdiği için geniş bir bağlam gerekmeyebilir.",
+   "missing_context": [
+    "Önceki belediye operasyonlarının sayısı",
+    "Kurumsal veya siyasi eğilimi gösteren bir bağlam"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kepez Belediyesi'ne yönelik 'rüşvet' operasyonunda 24 şüpheli adliyede",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Başlıklar tek bir belediye olayını anlatıyor ve geniş örüntüye atıf yapmıyor (koşul 1-2), ancak bağlam veya diğer kurumların haberleri olayın yinelenen ya da yapısal olduğunu göstermiyor (koşul 0 sağlanmıyor).",
+   "alternative_explanation": "Tek bir yargı işleminin haberi kendi başına eksik değil; yapısal bağlam ayrı analiz haberlerinde verilmiş olabilir.",
+   "missing_context": [
+    "Belediyelere yönelik diğer operasyonların kaydı",
+    "Kurumların analiz haberleri"
+   ]
+  }
+ ]
+}

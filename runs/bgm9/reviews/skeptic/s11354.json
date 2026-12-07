@@ -1,0 +1,263 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 17 ölü! Düşme anı kamerada",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da korkunç kaza: Askeri nakliye uçağı düştü, kurtulan olmadı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 19 ölü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "A Haber görüntüye ('Düşme anı kamerada'), Milli Gazete kurtulan olmamasına, Haber7 ve TGRT 'çok sayıda ölü' belirsizliğine, diğerleri ölü sayısına odaklanıyor.",
+   "alternative_explanation": "Farklar büyük ölçüde yayın saatinden ve bilgi akışından kaynaklanıyor: ilk raporlarda 17, Savunma Bakanlığı açıklamasından sonra 19 ölü bildirildi; bu, vurgu farkından çok güncellenen bilgidir.",
+   "missing_context": [
+    "17 ve 19 rakamlarının hangi saatte hangi kaynaktan geldiği başlıklarda ayrışmıyor",
+    "Görüntü iddiasının doğrulanıp doğrulanmadığı bilinmiyor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri kargo uçağı düştü: İlk belirlemelere göre 17 ölü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri uçak düştü: 17 can kaybı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 19 ölü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Kurumlar 'kargo/nakliye', 'ölü/can kaybı/hayatını kaybetti/yaşamını yitirdi' gibi eş anlamlı sözcükler kullanıyor; farklar kayıt ve uzunluk farkı, belirgin bir çağrışım farkı yok.",
+   "alternative_explanation": "Bunlar haber başlığı yazımında yaygın eşdeğer sözcüklerdir ve olayın nasıl değerlendirildiğine dair farklı bir tutum bildirmiyor.",
+   "missing_context": [
+    "Hiçbir kurumda olayı farklı çağrışımlı bir sözcükle (ör. kaza yerine saldırı) adlandıran ifade yok"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da korkunç kaza: Askeri nakliye uçağı düştü, kurtulan olmadı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 19 ölü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete 'korkunç' sıfatını ve ünlemi kendi sesiyle ekliyor; Sondakika, Haberler ve NTV aynı olguyu bu değerlendirici sözcük olmadan veriyor.",
+   "alternative_explanation": "Ölümlü bir uçak kazası için 'korkunç' demek duygusal bir tepkinin dile gelmesi olabilir; ölüm haberini sade biçimde aktarmak yüklü dil sayılmayabilir, ancak sıfat olgunun ötesinde bir nitelendirme ekliyor.",
+   "missing_context": [
+    "Milli Gazete'nin başlık dilinin genel üslubu hakkında bilgi yok"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya Savunma Bakanlığı, kazadan kurtulan olmadığını açıklarken, ilk belirlemelere göre uçağın teknik arıza nedeniyle düştüğünü bildirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kazanın teknik arızadan kaynaklandığı değerlendiriliyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Teknik arıza nedeniyle' ifadesi Habertürk'te Rusya Savunma Bakanlığı'na ve 'ilk belirlemelere' atfediliyor; Evrensel ve Türkiye Gazetesi de 'değerlendiriliyor' diyerek kesinlik bildirmiyor.",
+   "alternative_explanation": "Resmi kurumun ön tespitini aktarmak, haber kuruluşunun kendi nedensellik iddiası değildir; ifadeler atıflı ve ihtiyatlı.",
+   "missing_context": [
+    "Kaza soruşturmasının sonucu henüz yok; teknik arıza tespitinin kanıtı belirtilmemiş"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kazanın teknik arızadan kaynaklandığı belirtildi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda özne uçaktır ('uçak düştü'); hiçbir kurum bir kişi, kurum veya devlete sorumluluk atfeden bir başlık dili kullanmıyor.",
+   "alternative_explanation": "Kaza nedeni resmi olarak 'teknik arıza' diye açıklanmış; bu bir suçlama değil teknik tespit olarak aktarılıyor.",
+   "missing_context": [
+    "Pilot, bakım veya komuta zinciri sorumluluğuna dair bir iddia metinde yok"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dönemde peş peşe yaşanan havacılık kazalarına bir yenisi daha eklendi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 19 ölü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete lede'i kazayı 'peş peşe yaşanan havacılık kazaları' dizisinin bir halkası olarak konumlandırıyor; diğer kurumlar tekil olay olarak veriyor.",
+   "alternative_explanation": "Bu cümle genel bir bağlam sunmak için kullanılmış sıradan bir ek olabilir; hangi önceki kazalara atıf yapıldığı gösterilmediği için eğilim iddiası doğrulanmamış.",
+   "missing_context": [
+    "Hangi önceki kazaların kastedildiği ve zaman aralığı belirtilmemiş"
+   ]
+  }
+ ]
+}

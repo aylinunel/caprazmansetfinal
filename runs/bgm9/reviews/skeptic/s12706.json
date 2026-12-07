@@ -1,0 +1,255 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Otoyolda can pazarı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "TEM Otoyolu'nda feci kaza...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu'nun Sakarya geçişinde zincirleme kaza: 14 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akşam 'can pazarı', Cumhuriyet ve Posta 'feci kaza' diyor; bunlar kendi sesinde değerlendirme sözcükleri. Anka ve Habertürk aynı olguyu '14 yaralı' diye bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "'Feci' kaza haberlerinde yerleşik bir kalıp olabilir; yine de olguyu bildirmenin ötesinde bir değerlendirme içeriyor.",
+   "missing_context": [
+    "Kazanın gerçek ağırlığı (ölüm var mı)",
+    "Kurumların başka kaza haberlerinde kullandıkları sözcükler"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 araç birbirine girdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "karıştığı zincirleme kaza",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "midibüs ile minibüsün çarpıştığı kazada",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Kimi başlık 'birbirine girdi', kimi 'karıştığı', Yeni Şafak ise 'çarpıştığı' diyor; fiiller günlük anlatımdan resmi dile kadar değişiyor, çağrışım farkı belirsiz.",
+   "alternative_explanation": "Farklı fiiller çoğunlukla üslup ve kayıt farkı; ayrıca metin iki ayrı kazayı içerdiği için aynı olgu karşılaştırması tam değil.",
+   "missing_context": [
+    "Metindeki iki ayrı kazanın ayrımı",
+    "Fiillerin çağrışımına ilişkin okur verisi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sakarya'da Anadolu Otoyolu'nda 14 araç birbirine girdi: 15 yaralı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu'nun Sakarya geçişinde zincirleme kaza: 14 yaralı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "sağanak nedeniyle kayganlaşan yolda",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı Sakarya kazasında bazı başlıklar araç sayısını (14 araç), bazıları yaralı sayısını, Posta ise yolun sağanakla kayganlaşmasını öne çıkarıyor; farklı boyutlar vurgulanıyor.",
+   "alternative_explanation": "Başlıklar farklı aşamalarda güncellenen bilgileri kısaltıyor olabilir; vurgu farkı zorunlu olarak yönlendirme değildir.",
+   "missing_context": [
+    "Her kurumun lede'inin tamamı",
+    "Yayın sırası"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Otoyolda can pazarı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ilk belirlemelere göre 15 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Can pazarı' felaket çağrışımlı bir ifade, ancak aynı olayın metinlerinde ölüm bildirilmiyor ve yalnızca 14-15 yaralı veriliyor; bu orantısızlık işaret ediyor ama başlığın tamamı kesilmiş olduğundan kesin değil.",
+   "alternative_explanation": "'Can pazarı' deyimi çok sayıda araç karıştığında aşırı gerçek bir tarif de olabilir; sakin kaza haberlerinde dahi kullanılan kalıp bir söz.",
+   "missing_context": [
+    "Akşam'ın tam metni ve içerdiği risk bilgisi",
+    "Ölü sayısı kaydı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaza nedeniyle otoyolun Ankara yönü bir süre ulaşıma kapatılırken, güzergahta kontrollü ulaşım sağlanıyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay haberin kendisi; Anka'nın trafik bilgisi geniş bir eğilim ya da politika çerçevesi sunmuyor, sadece güncel durumu aktarıyor.",
+   "alternative_explanation": "Yol kapanması operasyonel bilgidir; eğilim ya da seriye atıf içermez.",
+   "missing_context": [
+    "Karayolu kazalarının istatistikleri",
+    "Başlıklarda kurumsal çerçeve bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu'nda zincirleme kaza: 14 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede 'ya bu ya şu' biçiminde yalnızca iki seçenek sunmuyor; metinler yalnızca kaza bildirimi içeriyor.",
+   "alternative_explanation": "Kaza haberinde seçenek sunmak söz konusu değil, kart uygulanamaz.",
+   "missing_context": [
+    "Ya...ya... yapısını içeren bir ifade bulunmuyor"
+   ]
+  }
+ ]
+}

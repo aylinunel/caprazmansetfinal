@@ -1,0 +1,223 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yapay zekanın gelişmesiyle insan ve makine arasındaki sınırların daha fazla tartışılması ve teknoloji bağımlılığına ilişkin endişelerin artması nedeniyle",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Seçim, yapay zekanın insanlarla robotlar arasındaki sınırları bulanıklaştırdığı bir dönemde, insan olmanın anlamı ve insan üretiminin değeri üzerine yoğunlaşmayı hedefliyor.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA seçimi 'teknoloji bağımlılığına ilişkin endişeler', Evrensel ise 'insan üretiminin değeri' çerçevesiyle gerekçelendiriyor; aynı karara iki farklı yorum çerçevesi veriliyor. Ancak metin eşdeğerliği ve bir yargının bu farktan etkilendiğini kurmuyor.",
+   "alternative_explanation": "Cambridge açıklamasının farklı bölümleri farklı outletlerce seçilmiş olabilir; iki çerçeve birbirini dışlamıyor.",
+   "missing_context": [
+    "Cambridge'in resmî gerekçe metni",
+    "Çerçeve farkının okur yargısındaki etkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2026 yılının kelimesi belli oldu! Yapay zeka çağında şaşırtan seçim",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet 'şaşırtan seçim' ile dikkat çekici bir nitelik öne sürüyor, ancak bu vurgunun bir yargı ya da karara bağlandığı ve karşı bilginin yok sayıldığı gösterilmiyor.",
+   "alternative_explanation": "Başlık, ilgi çekme amaçlı olağan bir sunum tarzıdır; sözlük seçimi konusunda bir karar verilmiyor.",
+   "missing_context": [
+    "'Şaşırtan' nitelemesinin dayanağı",
+    "Okurun hangi yargıya vardığı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge 2026 yılının kelimesini açıkladı: Bill Gates'ten dikkat çeken yorum",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü sözlük bilimcisi Colin McIntosh",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber başlığa Bill Gates'in yorumunu, diğer outletler ise sözlükbilimci Colin McIntosh'u koyuyor; otorite kişiler tanımlı (koşul 0). Ancak bu kişilerin statüsünün bir iddianın yerine geçtiği veya karşı görüşün bastırıldığı görülmüyor.",
+   "alternative_explanation": "Sözlük seçimi haberinde kurumun sözlükbilimcisine atıf yapmak olağandır; Gates yorumu ise ilgi çekmek için eklenmiş olabilir.",
+   "missing_context": [
+    "Gates yorumunun içeriği ve konuyla ilgisi (başlıkta kesik)",
+    "Başlıkta yorumun gerekçe olarak kullanılıp kullanılmadığı"
+   ]
+  },
+  {
+   "card_id": "mere-exposure-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü, 2026 yılının kelimesini \"human\" (insan) olarak belirledi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde tekrarlanan maruz kalmanın bir tercihe yol açtığına dair açık bir bağlantı yok; haberler seçimi gerekçeleriyle (yapay zeka tartışmaları) aktarıyor.",
+   "alternative_explanation": "Seçim, tekrarlı bir aşinalıktan değil, Cambridge'in belirttiği toplumsal ilgi artışından kaynaklanıyor görünüyor.",
+   "missing_context": [
+    "Seçim sürecine dair ayrıntılı veri (arama sayıları vb.)"
+   ]
+  },
+  {
+   "card_id": "delegation-creep",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü, yapay zeka teknolojilerinin hızla yaygınlaşmasıyla birlikte",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yapay zekâ yalnızca seçimin konusu olarak geçiyor; bir iş akışında yapay zekâya devredilen görevlerin zaman içinde genişlediğine dair bir kayıt yok.",
+   "alternative_explanation": "Haber bir sözlüğün yılın kelimesi seçimini aktarıyor; yapay zekâ kullanımı bir karar verme süreci olarak değil, tema olarak anılıyor.",
+   "missing_context": [
+    "Bir iş akışında yapay zekâ kullanımının önceki ve sonraki kayıtları"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge 2026 yılının kelimesini açıkladı: Bill Gates'ten dikkat çeken yorum",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber başlığı ünlü bir ismin yorumunu öne çıkarıyor, ancak bir alandaki olumlu izlenimin başka bir alandaki yargıya taşındığı ifadesi yok.",
+   "alternative_explanation": "İsim, sadece habere ek bir ilgi unsuru sağlamak için kullanılmış olabilir.",
+   "missing_context": [
+    "Gates'in yorumunun içeriği",
+    "Bu yorumun hangi yargıya bağlandığı"
+   ]
+  }
+ ]
+}

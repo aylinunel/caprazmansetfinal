@@ -1,0 +1,269 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başsavcılık Adli Tıp’ın ‘zehirlenmedi’ raporuna itiraz etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "mezardan alınan örneklerde tespit edilen antimonun kaynağının açıklanmasını ve cezaevinde tükettiği gıdaların incelenmesini istedi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "14 yıl sonra yeniden açılan dosyasına ilişkin Adli Tıp raporuna",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Savcılıktan Kozinoğlu'nun ölümüne ilişkin rapora itiraz",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "akit ATK'nın \"zehirlenmedi\" bulgusunu, ensonhaber antimon ve gıda talebini, tgrt davanın 14 yıl sonra yeniden açılmasını, ntv yalnızca itirazı öne çıkarıyor; aynı gelişmenin farklı boyutları ön planda.",
+   "alternative_explanation": "Hepsi aynı itiraz dilekçesinden çıkarılmış doğru bilgiler; hangi boyutun seçileceği kurumların haber değeri takdiri olabilir.",
+   "missing_context": [
+    "Dilekçenin tam metni",
+    "Her kurumun lede'indeki ikinci boyut"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski MİT Mensubu Kaşif Kozinoğlu'nun şüpheli ölümüyle ilgili hazırlanan Adli Tıp raporuna itirazda bulundu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Savcılıktan Kozinoğlu'nun ölümüne ilişkin rapora itiraz",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Silivri Cumhuriyet Başsavcılığından Kaşif Kozinoğlu kararı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "trthaber/kisadalga \"şüpheli ölüm\", ntv \"ölüm\", dirilis \"Kozinoğlu kararı!\" diyor; \"itiraz\" yerine \"karar\" sözcüğü başlıkta farklı bir anlam çağrıştırıyor.",
+   "alternative_explanation": "\"Şüpheli ölüm\" soruşturma dosyasının yerleşik niteleyicisi; \"karar\" ise başlık kısaltması olabilir. Çağrışım farkı kanıtlanmış değil.",
+   "missing_context": [
+    "Dirilis lede'inin içeriği",
+    "Kurum üslup tercihleri"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Raporda, ölümün kalp hastalığından kaynaklandığı ve zehirlenmeyi destekleyen tıbbi delil bulunmadığı değerlendirilmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kalp hastalığı sonucu öldüğü, zehirlenme bulgusunun görülmediği",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Kalp hastalığı sonucu öldüğü\" ifadesi nedensel, ama raporun bulgusu olarak Adli Tıp Kurumu'na atfedilmiş; kurumun kendi sesiyle bir nedensellik iddiası değil.",
+   "alternative_explanation": "Nedensel dil raporun içeriğini aktarıyor; dayanak yalnızca zaman sırası değil, Adli Tıp incelemesi.",
+   "missing_context": [
+    "Raporun tıbbi dayanakları",
+    "Savcılığın itiraz gerekçeleri"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaşif Kozinoğlu dosyasında dikkat çeken hamle!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başsavcılık Adli Tıp’ın ‘zehirlenmedi’ raporuna itiraz etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "turkiyegz \"dikkat çeken hamle!\" değerlendirici etiket, akit ise tırnaklı \"zehirlenmedi\" ile başlıkta sunum tercihi yapıyor; ikisinin aynı yöne işaret ettiği açık değil.",
+   "alternative_explanation": "Her başlıkta tek bir tercih var; iki ayrı kurum aynı başlıkta birleştirmiyor, bu da kural (aynı başlık ve lede'de en az iki tercih) için yetersiz.",
+   "missing_context": [
+    "Aynı kurumun lede'indeki ek tercihler",
+    "Tırnak işaretinin niyeti"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 yıl sonra yeniden açılan dosyasına ilişkin Adli Tıp raporuna",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Silivri Cezaevi’nde 2011 yılında hayatını kaybeden eski MİT görevlisi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tek itirazı anlatıyor; ancak tgrt ve hurriyet lede'leri 2011 ölümüne ve 14 yıl sonra yeniden açılan dosyaya atıf yaparak bağlam veriyor.",
+   "alternative_explanation": "Tek bir dosya haberde başlığın örüntüye değinmemesi olağan; yapısal bir sorun iddiası da yok.",
+   "missing_context": [
+    "Benzer şüpheli ölüm dosyaları",
+    "Kesik ledelerin tamamı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 yıl sonra yeniden açılan dosyasına ilişkin Adli Tıp raporuna",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Silivri Cezaevi’nde 2011 yılında hayatını kaybeden eski MİT görevlisi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "tgrt lede'i olayı 2011 ölümü ve yeniden açılan dosya zinciri içinde anlatıyor; ama bu yalnızca davanın kendi geçmişi, daha geniş bir eğilim ya da politika bağlamı değil.",
+   "alternative_explanation": "Dosya kronolojisi haberin ayrılmaz parçası; tematik çerçeve iddiası zayıf.",
+   "missing_context": [
+    "Kurumsal süreçlere dair daha geniş bağlam",
+    "Seri halinde benzer haberler"
+   ]
+  }
+ ]
+}

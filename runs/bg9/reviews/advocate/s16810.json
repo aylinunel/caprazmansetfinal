@@ -1,0 +1,167 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor: İlk toplantı için tarih belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret maratonu başlıyor: İlk toplantı 9 Aralık'ta",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücrette ilk toplantı 9 Aralık'ta yapılacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı toplantı tarihi BirGün'de 'pazarlık', Memurlar'da 'maraton', Ensonhaber'de nötr takvim olarak sunuluyor; olgusal içerik aynı, çerçeve sözcüğü farklı.",
+   "alternative_explanation": "Sözcük farkları başlık üslubundan gelebilir; metinde bir tercih ya da öneri bu çerçeveye bağlanmıyor.",
+   "missing_context": [
+    "Okurların bu başlıklara tepkisini gösteren veri",
+    "Çerçevenin bir öneri ya da yargıya bağlandığı bir metin"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 bin 75 lira olan asgari ücret değişiyor! 2027 zammı için ilk toplantı tarihi netleşti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT güncel ücret rakamını ve 'zam' sözünü başa koyarak öne çıkarıyor; ancak bu öne çıkarmanın bir hükme ya da ihmal edilen karşı kanıta bağlandığı görülmüyor.",
+   "alternative_explanation": "Rakam okuyucuya bağlam vermek için eklenmiş olabilir; karar süreciyle ilgisi yok.",
+   "missing_context": [
+    "Öne çıkarmanın bir çıkarımı çarpıttığını gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Asgari ücrette ilk toplantı tarihi belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzleme Komisyonu'nun ilk toplantı tarihi belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay kümesinde bazı kurumlar (NTV, Sözcü) TBMM İzleme Komisyonu toplantısını, bazıları (Habertürk, BirGün) Asgari Ücret Tespit Komisyonu toplantısını haberleştiriyor; kurumlar arasında eşit olmayan dikkat dağılımı gözleniyor.",
+   "alternative_explanation": "Her iki toplantı da aynı haber döngüsünde duyuruldu ve 'ilk toplantı tarihi belli oldu' kalıbı aynı olduğu için kurumlar farklı habere yönelmiş olabilir; bu bir hata sonucu bağlanmış değil.",
+   "missing_context": [
+    "Hangi haberin hangi kurum için editoryal öncelik olduğunu gösteren kayıt",
+    "Dikkat farkının bir hükme yol açtığına dair kanıt"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ilk toplantısını 3 Aralık",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ilk toplantısını 4 Aralık Cuma günü yapacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel İzleme Komisyonu toplantısını 3 Aralık, Cumhuriyet ise 4 Aralık olarak yazıyor; bu bir tarih tutarsızlığı ama kurumların hatırladıkları bir bilginin kaynağını karıştırdığına dair bir gösterge değil.",
+   "alternative_explanation": "Fark bir yazım hatası, sonradan düzeltme ya da farklı resmi duyuru olabilir.",
+   "missing_context": [
+    "Resmi duyurunun tarihi",
+    "Hangi sürümün düzeltilmiş olduğu"
+   ]
+  }
+ ]
+}

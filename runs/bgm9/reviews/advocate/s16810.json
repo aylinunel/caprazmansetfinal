@@ -1,0 +1,259 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 bin 75 lira olan asgari ücret değişiyor!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Doğrudan 8 milyona yakın çalışanı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Asgari ücret toplantısı haberinde TGRT mevcut ücret tutarını, BirGün pazarlık boyutunu, TRT Haber etkilenen çalışan sayısını öne alıyor; aynı olgunun farklı yönleri vurgulanmış. Küme ayrıca farklı bir olay olan İzleme Komisyonu haberlerini de içeriyor.",
+   "alternative_explanation": "Farklı vurgular okur hizmeti ve başlık uzunluğu tercihi olabilir.",
+   "missing_context": [
+    "Olayın iki ayrı habere (İzleme Komisyonu ve Asgari Ücret) bölünüp bölünmediği"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "28 bin 75 lira olan asgari ücret değişiyor! 2027 zammı için ilk toplantı tarihi netleşti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "TGRT başlığının ilk cümlesi henüz gerçekleşmemiş bir ücret değişikliğini ('değişiyor') bildiriyor; toplantı tarihi ise ikinci cümlede geliyor. Olay başlıkta da yer aldığı için sonuç-önde çerçeve tam değil.",
+   "alternative_explanation": "Ünlem cümlesi dikkat çekmek için konmuş olabilir; olay başlıkta eksiksiz mevcut.",
+   "missing_context": [
+    "Başlığın asıl olayı tek başına öne çıkarıp çıkarmadığına dair değerlendirme"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İlk toplantı tarihi belli oldu: Terörsüz Türkiye'de yeni safha",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzleme Komisyonu'nun ilk toplantı tarihi belli oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Akşam İzleme Komisyonu haberini 'Terörsüz Türkiye'de yeni safha' diye çerçeveliyor, Sözcü ise yalnızca komisyon adını kullanıyor; farklı adlandırma var ama bu bir aktörün meşruiyetine yönelik etiketten çok sürecin adı.",
+   "alternative_explanation": "'Terörsüz Türkiye' süreci için yerleşik bir kurum adı ya da slogan olabilir.",
+   "missing_context": [
+    "Etiketin yargı taşıyıp taşımadığına dair ölçüt"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Asgari ücret pazarlığı başlıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücret maratonu başlıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücrette kritik süreç başlıyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı toplantı için BirGün 'pazarlık', Memurlar 'maraton', Türkiye Gazetesi 'kritik süreç' diyor; sözcükler çatışma, dayanıklılık ve önem çağrışımlarıyla ayrışıyor.",
+   "alternative_explanation": "Bu sözcükler başlık geleneğine uygun gündelik kalıplar olabilir.",
+   "missing_context": [
+    "Toplantının resmi tanımı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonların Beklediği Haber Geldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İşte milyonların beklediği haber",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Asgari ücrette kritik süreç başlıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Onedio, A Haber ve Türkiye Gazetesi kendi sesleriyle 'milyonların beklediği haber' ve 'kritik süreç' gibi değerlendirici ifadeler kullanıyor; Ensonhaber 'ilk toplantı 9 Aralık'ta yapılacak' diyerek aynı bilgiyi bu sözler olmadan veriyor.",
+   "alternative_explanation": "'Milyonların beklediği' ifadesi geleneksel bir haber klişesi olabilir.",
+   "missing_context": [
+    "Beklentiyi doğrulayan bir anket ya da veri"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda ve girişlerde 'neden', 'yüzünden' gibi nedensel bir iddia yok; toplantı tarihi bildirimi zaman sırasıyla anlatılıyor.",
+   "alternative_explanation": "Zam beklentisi toplantıdan bağımsız bir çerçeve olabilir.",
+   "missing_context": [
+    "Toplantı ile ücret artışı arasında nedensel bir iddia olup olmadığı"
+   ]
+  }
+ ]
+}

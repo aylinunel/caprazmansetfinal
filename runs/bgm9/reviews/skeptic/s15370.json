@@ -1,0 +1,295 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İş insanı Cafer Mahiroğlu soruşturmasında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Halk TV'nin sahibi Cafer Mahiroğlu'na",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gazeteci Ece Üner gözaltına alınırken",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Cafer Mahiroğlu Hürriyet ve Ensonhaber'de 'iş insanı', DW Türkçe ve Anka'da 'Halk TV'nin sahibi' olarak; Ece Üner ise 'spiker', 'sunucu', 'gazeteci' olarak anılıyor. Etiketler farklı ve her biri kurumun kendi sesinde.",
+   "alternative_explanation": "Her etiket kişinin gerçek rollerinden birini adlandırıyor; 'iş insanı' ile 'sahibi' birbirini tamamlayan olgusal tanımlar olabilir. Değerlendirme yüklü olup olmadığı belirsiz.",
+   "missing_context": [
+    "Kurumların etiketi seçme nedeni",
+    "Etiketlerin değerlendirme taşıyıp taşımadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bu kez gazeteciler hedef alındı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Halk TV soruşturmasında yeni operasyon: Ece Üner ve eşi dahil 12 şüpheli hakkında gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "BirGün aynı operasyonu 'gazeteciler hedef alındı' diye anlatıyor; Takvim ise 'şüpheli hakkında gözaltı kararı' diyor. 'Hedef alındı' bir amaç ve mağduriyet çağrışımı taşırken 'şüpheli' hukuki, nötr bir sözcük.",
+   "alternative_explanation": "'Hedef alındı' basın özgürlüğü eleştirisi yapan kurumların alışılmış ifadesi olabilir ve soruşturmanın gazetecilere yönelmesi olgusal da olabilir.",
+   "missing_context": [
+    "Soruşturmanın gazetecilik faaliyetiyle ilgili olup olmadığı",
+    "BirGün'ün sonraki cümleleri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ece Üner ve Deniz Bayramoğlu gözaltına alındı: İşte haklarındaki para iddiası",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Halk TV soruşturmasında gazeteci Kürşad Oğuz'a ev hapsi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ulaş Eroğlu’nun da bulunduğu 9 şüpheli gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Ensonhaber para iddiasını, BBC Türkçe Oğuz'a verilen ev hapsini, Haber7 ise 9 gözaltını ve belediye yöneticisini öne çıkarıyor; Sol ve BirGün 12 kişilik gözaltı kararını. Aynı olayın farklı boyutları (suçlama, kişi, sayı) vurgulanıyor.",
+   "alternative_explanation": "Haber saat boyunca geliştiğinden başlıklar farklı aşamaları (karar, gözaltı, ev hapsi) bildiriyor; vurgu farkı kısmen akış farkıdır.",
+   "missing_context": [
+    "Her başlığın yayın saatinin aşamayla ilişkisi",
+    "Kurumların lede içinde ek bilgi verip vermediği"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Halk TV'ye kayyım atanmasıyla sonuçlanan Cafer Mahiroğlu soruşturmasında üçüncü dalga operasyon",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fonlama Operasyonu olarak bilinen soruşturma",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sol, olayı kayyım atanmasına varan bir soruşturma serisinin 'üçüncü dalga'sı olarak yerleştiriyor; TGRT ve Star da soruşturmanın daha önceki aşamalarına ve adına atıf yapıyor.",
+   "alternative_explanation": "Üçüncü dalga ifadesi olayı anlamak için gereken kronolojik bilgidir; seri içi anlatı doğal olarak haber diline girer.",
+   "missing_context": [
+    "Önceki iki dalganın kapsamı",
+    "Kayyım kararının gerekçesi"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bu kez gazeteciler hedef alındı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İşte haklarındaki para iddiası",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor; BirGün 'hedef alındı' edilgen cümlesiyle bir eylem failini ima ediyor ancak aktör (savcılık, hükümet) adlandırılmıyor; Ensonhaber ise 'iddia' sözcüğüyle atıf yapıyor.",
+   "alternative_explanation": "'Hedef alındı' kullanımı gözaltı kararını tanımlamanın kısa bir yolu olabilir; başlık adlandırılmış bir kişiye açık suç atfetmiyor.",
+   "missing_context": [
+    "Aktörün kim olduğu",
+    "Başlığın tam lede'i"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bu kez gazeteciler hedef alındı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Halk TV'ye kayyum atanan Cafer Mahiroğlu soruşturmasında üçüncü dalga operasyon gerçekleştirildi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cafer Mahiroğlu soruşturmasında 12 kişi hakkında gözaltı kararı!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "BirGün'ün lede'inde 'kayyum atanan' bilgisi ve 'bu kez gazeteciler hedef alındı' cümlesi birlikte kullanılıyor; Hürriyet aynı olguyu yalnızca 'soruşturmada 12 kişi hakkında gözaltı kararı' diye veriyor. Seçimlerin aynı yönde olduğu çıkarımı ise açık değil.",
+   "alternative_explanation": "'Kayyum atanan' resmi, olgusal bir bilgi; 'gazeteciler' ise gözaltı listesindeki mesleki kimliği yansıtıyor, yönlendirme kasıtlı olmayabilir.",
+   "missing_context": [
+    "BirGün'ün tam metni",
+    "Aynı kurumun benzer olaylardaki tutumu"
+   ]
+  }
+ ]
+}

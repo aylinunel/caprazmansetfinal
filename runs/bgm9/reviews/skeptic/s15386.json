@@ -1,0 +1,284 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara’da iki bozayı vurularak öldürülmüştü: Soğuksu Milli Park Müdürü görevden alındı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İki bozayının vurulduğu milli parkta müdür görevden alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sol 'katledildi', Sabah 'vurularak öldürülmüştü', Memurlar 'vurulduğu' diyor; 'katletmek' kasıt ve acımasızlık çağrıştırırken 'vurulmak' ve 'öldürülmek' daha betimleyici. Aynı hayvan ölümü farklı çağrışımlı fiillerle adlandırılıyor.",
+   "alternative_explanation": "'Vurulmak' Bakanlığın resmi açıklamasındaki sözcük olduğu için çoğu kurum aktarma yapıyor olabilir; 'katletmek' Sol'un haber dili tercihi olabilir, ancak bu yine de bir çağrışım farkıdır.",
+   "missing_context": [
+    "Ayıların ölümünün kasıtlı mı kaza mı olduğu belirtilmemiş",
+    "Sol'un kendi sesi mi yoksa tepkileri aktarma mı olduğu başlıkta ayrışmıyor"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara'da iki bozayının vurulması infial uyandırmıştı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "Sol'un başlığındaki 'katledildi' ve lede'indeki 'katliam' ile Mynet'in 'infial uyandırmıştı' ifadesi kurumların kendi sesiyle olayı olumsuz niteleyen sözcükler; TRT Haber ve DHA aynı olguyu ('vurulmasına ilişkin') nötr veriyor.",
+   "alternative_explanation": "'Tepki çekmişti' ifadesi kamuoyu tepkisinin gerçekliğine atıf yapıyor olabilir; Sol'un 'katliam' sözcüğü ise hayvan hakları haberciliğinde yaygın bir üslup tercihi olabilir. Ölen hayvan sayısı küçük olduğu için 'katliam' abartı sayılabilir.",
+   "missing_context": [
+    "Kamuoyu tepkisinin ölçeği veya kaynağı belirtilmemiş",
+    "Sol'un 'katliam' ifadesinin tırnak içinde bir kaynaktan mı alındığı bilinmiyor"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tarım ve Orman Bakanlığı, iki bozayı vurulunca Soğuksu Park Müdürü'nü görevden aldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda özne Bakanlıktır ve yapılan şey bir idari görevden almadır; bozayıları kimin vurduğu başlıkta belirtilmiyor. Haberler ve Sondakika'nın 'vurulunca/vurulduktan sonra' zaman bağlacı müdürü sorumlu kılmak yerine sıralamayı bildiriyor.",
+   "alternative_explanation": "Görevden alma Bakanlığın açıkladığı, 'ön inceleme neticesinde' atıflı bir idari işlemdir; bu bir suçlama değil, yönetimsel bir tedbirdir ve atıf (Bakanlık açıklaması) başlıkta/lede'de var.",
+   "missing_context": [
+    "Müdürün olaydaki rolü soruşturma sonuçlanmadığı için bilinmiyor",
+    "Bakanlığın görevden alma gerekçesini açıklayıp açıklamadığı belirsiz"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anne ve yavru bozayı katledildi: Soğuksu Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Milli Park Müdürü görevden alındı, yavruların sağlık durumu açıklandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara'da bozayıların öldürülmesi soruşturması: Milli Park Müdürü görevden alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara'da öldürülen iki bozayıyla ilgili soruşturma sürüyor: Soğuksu Milli Park müdürü görevden alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Sol hayvanların öldürülmesini ('katledildi'), Mynet yavruların sağlık durumunu, Karar soruşturmayı, Evrensel ise soruşturmanın sürdüğünü öne çıkarıyor; aynı görevden alma haberinin ölüm, yavrular ve soruşturma boyutları farklı vurgulanıyor.",
+   "alternative_explanation": "Mynet'in yavru vurgusu aynı açıklamada yer alan ek bilgiyi aktarıyor olabilir; Bakanlık açıklaması hem görevden almayı hem yavruların durumunu içeriyor.",
+   "missing_context": [
+    "Bakanlık açıklamasının tam metni olmadığı için hangi başlığın hangi kısmı öne çıkardığı doğrulanamıyor"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Metinler tek bir olayı (iki bozayının vurulması ve müdürün görevden alınması) bildirirken Sol lede'i milli parklardaki avlanma yasağına da atıf yapıyor; geniş örüntü hiç anılmıyor denemez, ancak yinelenen/yapısal bir sorun gösteren önceki vaka da yok.",
+   "alternative_explanation": "Bu bir soruşturma gelişmesi haberi olduğundan olayın tekil kalması beklenir; yapısal sorun iddiası olmadığı için tek vakaya indirgeme söz konusu değil.",
+   "missing_context": [
+    "Milli parklardaki benzer olaylara dair önceki vakalar bağlamda yok"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli parklarda avlanmanın ve alana silahla girmenin de yasak olmasına rağmen yaşanan katliam tepki çekmişti.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Tarım ve Orman Bakanlığı, Teftiş Kurulu'nun ön incelemesinin ardından Soğuksu Milli Park Müdürü'nün görevden alındığını duyurdu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sol lede'i olayı milli parklardaki avlanma ve silahla girme yasağı çerçevesine, Onedio ise Teftiş Kurulu ön incelemesi sürecine yerleştiriyor; tekil görevden alma haberi kurumsal ve hukuki bağlam içinde sunuluyor.",
+   "alternative_explanation": "Bu bağlam cümleleri yalnızca kuralı hatırlatan bilgi ya da Bakanlık açıklamasının aktarımı olabilir; haberin yorumunu önemli ölçüde değiştirmeyebilir.",
+   "missing_context": [
+    "Teftiş Kurulu sürecinin ne kadar süreceği ve kapsamı belirtilmemiş"
+   ]
+  }
+ ]
+}

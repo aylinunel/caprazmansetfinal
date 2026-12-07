@@ -1,0 +1,258 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Karaahmetoğlu CHP'den ayrıldı: Beyoğlu'nda gerekçe iç kavgalar",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "AK Parti’ye geçeceği konuşulan Beyoğlu Belediye Başkanvekili, CHP’den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Üç gündür ulaşılamıyordu! Beyoğlu Belediye Başkanvekili CHP'den istifa etti, AKP'ye geçebilir",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beyoğlu Belediye Başkanvekili Sefer Karaahmetoğlu CHP'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "sondakika istifanın gerekçesini, haberler/akit/sozcu olası AKP geçişini öne çıkarırken bianet/trthaber yalnızca istifa olgusunu veriyor; aynı olayın farklı boyutları ön planda.",
+   "alternative_explanation": "Gerekçe ve kulis iki ayrı haber unsuru; kurum seçimi haber değeri değerlendirmesinden olabilir.",
+   "missing_context": [
+    "Lede'lerdeki ikinci boyut",
+    "Gerekçenin Karaahmetoğlu'nun kendi açıklamasından geldiği bilgisi"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üç gündür ulaşılamıyordu! Beyoğlu Belediye Başkanvekili CHP'den istifa etti, AKP'ye geçebilir",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beyoğlu'nun AKP'ye geçmesi de gündeme geldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "sozcu başlığında \"Üç gündür ulaşılamıyordu!\" ünlemi ve \"AKP'ye geçebilir\" birlikte kullanılıyor; iki tercih var, fakat yönlerinin aynı değerlendirmeye işaret ettiği kesin değil.",
+   "alternative_explanation": "\"Ulaşılamıyordu\" ve \"AKP'ye geçebilir\" kulis bilgisinin iki parçası; trthaber gibi kurumlar aynı olguyu bu ek olmadan veriyor, ama ek kasıtlı yönlendirme olmayabilir.",
+   "missing_context": [
+    "Başlıktaki iddianın kaynağı",
+    "Sozcu'nun lede'inin tamamı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP'de istifa depremi Sefer Karaahmetoğlu partiden ayrıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Karaahmetoğlu CHP'den ayrıldı: Beyoğlu'nda gerekçe iç kavgalar",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beyoğlu Belediye Başkanvekili Sefer Karaahmetoğlu CHP'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sondakika/star \"ayrıldı\", diğerleri \"istifa etti\" diyor; star ayrıca \"istifa depremi\" yazıyor; kelime farkı var ama çoğu eşanlamlı.",
+   "alternative_explanation": "\"Ayrıldı\" ve \"istifa etti\" resmî anlamda aynı; \"deprem\" sözcüğü kurum üslubu olabilir. Çağrışım farkı kanıtsız.",
+   "missing_context": [
+    "Kurum üslup tercihi",
+    "Sözcüklerin okur algısı verisi"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Karaahmetoğlu CHP'den ayrıldı: Beyoğlu'nda gerekçe iç kavgalar",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Konu bir istifa; sondakika \"gerekçe iç kavgalar\" derken sorumluluğu belirli bir aktöre atamıyor, gerekçeyi Karaahmetoğlu'nun beyanı olarak (lede'lerde) aktarıyor.",
+   "alternative_explanation": "İç kavga ifadesi istifa eden kişinin kendi sözlerinden alınmış ve başka kurumlarda tırnak içinde verilmiş; kurumun kendi sorumluluk ataması sayılamaz.",
+   "missing_context": [
+    "Başlık ile lede atıf ilişkisi",
+    "Sorumluluğun belirsiz olduğu bir soruşturma"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyoğlu Belediye Başkanı İnan Güney'in tutuklanarak görevden uzaklaştırılması sonrasında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CHP'de istifa depremi Sefer Karaahmetoğlu partiden ayrıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Çoğu başlık tek bir istifayı anlatıyor; fakat bbcturkce lede'i İnan Güney'in tutuklanmasıyla bağlam veriyor, bu yüzden geniş örüntüye atıf yok denemez.",
+   "alternative_explanation": "Haber tek bir istifa olayı; kısa başlıkta geniş bağlam eksikliği normal.",
+   "missing_context": [
+    "İBB/Beyoğlu soruşturmaları bağlamı",
+    "CHP'den benzer istifalar"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AK Parti’ye geçeceği konuşulan Beyoğlu Belediye Başkanvekili, CHP’den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin iki seçenekli bir kurgu sunmuyor; \"AKP'ye geçebilir\" bir olasılık olarak bildiriliyor, tek yol diye sunulmuyor.",
+   "alternative_explanation": "Siyasi kulis haberi tek bir olasılığı aktarıyor; alternatifleri dışlamıyor.",
+   "missing_context": [
+    "Ya...ya da yapısında bir ifade"
+   ]
+  }
+ ]
+}

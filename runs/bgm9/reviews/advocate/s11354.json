@@ -1,0 +1,233 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ilk belirlemelere göre uçağın teknik arıza nedeniyle düştüğünü bildirdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 17 ölü! Düşme anı kamerada",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Son dönemde peş peşe yaşanan havacılık kazalarına bir yenisi daha eklendi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kaza olgusunda Habertürk kaza nedenini (teknik arıza), A Haber görüntüyü ('Düşme anı kamerada'), Milli Gazete ise kaza serisini öne çıkarıyor; AA ise yalnızca yer ve can kaybını veriyor.",
+   "alternative_explanation": "Farklı outletler farklı kaynaklara (Savunma Bakanlığı, Rus basını) dayandığı için farklı ayrıntıları öne çıkarmış olabilir.",
+   "missing_context": [
+    "Her outlet'in kaynağı",
+    "Vurgu farkının okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kazada uçakta 17 kişin...",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri uçak düştü: 17 can kaybı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar aynı olguyu 'öldü', 'hayatını kaybetti', 'yaşamını yitirdi', 'can kaybı' gibi sözcüklerle veriyor; sözcük farkı gözleniyor, ancak bunlar çağrışımdan çok kayıt düzeyi (register) farkı gibi görünüyor.",
+   "alternative_explanation": "Farklar yazım üslubu ve uzunluk tercihlerinden kaynaklanıyor olabilir; çağrışım farkı kanıtlanmadı.",
+   "missing_context": [
+    "Sözcük farkının yargı taşıyıp taşımadığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da korkunç kaza: Askeri nakliye uçağı düştü, kurtulan olmadı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rusya'nın Kemerovo bölgesinde düşen askeri nakliye uçağında 19 kişi öldü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete kendi sesiyle olayı 'korkunç kaza' olarak niteliyor; AA aynı olguyu bu sıfat olmadan, yalnızca yer ve can kaybıyla veriyor.",
+   "alternative_explanation": "'Korkunç' çok sayıda ölüm karşısında yaygın bir başlık sıfatıdır; bu nedenle olgunun ötesinde bir değerlendirme olup olmadığı tartışılabilir.",
+   "missing_context": [
+    "Sıfatın gerekçesi (ölü sayısı) başlıkta var mı",
+    "Milli Gazete'nin olağan üslubu"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ilk belirlemelere göre uçağın teknik arıza nedeniyle düştüğünü bildirdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Habertürk 'teknik arıza nedeniyle düştüğünü' belirtiyor (koşul 0), fakat bu Savunma Bakanlığı'na 'ilk belirlemelere göre' diye atfedilmiş bir değerlendirme; nedensel iddia ilgili outlet'in kendi tekniği değil, hedging içeren bir aktarım.",
+   "alternative_explanation": "Resmî kurumun ön bulgusunu aktarmak nedensel aşırı iddia değil, kaynağa atıflı raporlamadır.",
+   "missing_context": [
+    "Resmî soruşturmanın nihai sonucu",
+    "Arızaya ilişkin teknik veri"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rusya'da askeri nakliye uçağı düştü: 19 ölü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar kazayı fail içermeyen biçimde veriyor ('düştü'); bir aktör kendisine sorumluluk atfedilen özne olarak yazılmıyor, bu nedenle sorumluluğu önceden belirleyen bir dil görülmüyor.",
+   "alternative_explanation": "Olay bir kaza; kaza soruşturması tamamlanmadan nedensel atıf yapılmaması olağandır.",
+   "missing_context": [
+    "Soruşturma sürecinin durumu",
+    "Sorumlu aktör olduğunu öne süren bir başlık (örnekte yok)"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dönemde peş peşe yaşanan havacılık kazalarına bir yenisi daha eklendi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete lede'i kazayı 'son dönemde peş peşe yaşanan havacılık kazaları' serisinin bir halkası olarak yerleştiriyor; olay (düşen nakliye uçağı) belirli, bağlam ise geniş bir eğilim.",
+   "alternative_explanation": "Seriye gönderme, okurun olayı anlaması için faydalı bir bağlam olabilir; kaza sayısı doğrulanmadan çerçeve seçimi yine de yorumu yönlendirir.",
+   "missing_context": [
+    "Kaza serisinin gerçek sayısı ve tarihleri"
+   ]
+  }
+ ]
+}

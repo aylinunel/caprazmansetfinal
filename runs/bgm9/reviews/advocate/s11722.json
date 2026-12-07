@@ -1,0 +1,230 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yapay zekanın gelişmesiyle insan ve makine arasındaki sınırların daha fazla tartışılması ve teknoloji bağımlılığına ilişkin endişelerin artması nedeniyle",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Seçim, yapay zekanın insanlarla robotlar arasındaki sınırları bulanıklaştırdığı bir dönemde, insan olmanın anlamı ve insan üretiminin değeri üzerine yoğunlaşmayı hedefliyor.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cambridge 2026 yılının kelimesini açıkladı: Bill Gates'ten dikkat çeken yorum",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı seçimde AA teknoloji bağımlılığı endişesini, Evrensel insan üretiminin değerini, A Haber ise Bill Gates yorumunu öne çıkarıyor; aynı olgunun farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Bu boyutlar Cambridge'in farklı açıklamalarından gelmiş olabilir; outletler farklı bölümleri seçmiş olabilir.",
+   "missing_context": [
+    "Cambridge'in açıklamasının tam metni",
+    "Boyut seçiminin okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü 2026 yılının kelimesini seçti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü 2026 yılının kelimesini açıkladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Outletler aynı eylem için 'seçti', 'belirledi', 'açıkladı' ve 'ilan etti' gibi fiiller kullanıyor; fark gözleniyor ama çağrışım farkı yerine eşanlamlı çeşitlilik gibi duruyor.",
+   "alternative_explanation": "Fiil farkları başlık yazım alışkanlıklarından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Fiil farkının çağrışım düzeyinde yargı taşıyıp taşımadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yapay zeka teknolojilerinin hızla yaygınlaşmasıyla birlikte insan olma kavramına yönelik artan toplumsal ilgiyi gerekçe göstererek",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İngilizce dilinde her yılın son günleri, çeşitli büyük sözlüklerin ‘yılın kelimesi’ni seçme günleri.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar olayı yapay zekânın yaygınlaşmasıyla artan toplumsal ilgi içine, 10Haber ise sözlüklerin her yıl yaptığı 'yılın kelimesi' seçimleri serisi içine yerleştiriyor; olay (Cambridge açıklaması) belirli, bağlam geniş.",
+   "alternative_explanation": "Bu bağlamlar Cambridge'in kendi açıklamasında da yer alıyor olabilir; yine de seçilen bağlam okuyucunun yorumunu yönlendirir.",
+   "missing_context": [
+    "Karar'ın gerekçe cümlesinin Cambridge'ten alıntı olup olmadığı",
+    "Önceki yılların kelimeleriyle kıyas"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tanrılar, hayvanlar veya makinelerin aksine insanların sahip olduğu nitelik, kusur ve duygulara sahip olmak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Aksine' kalıbı bir tanım içinde karşıtlık kuruyor, fakat bir meseleyi iki seçeneğe indirgeyen 'ya... ya...' ya da 'tek yol' türünde bir ifade yok.",
+   "alternative_explanation": "Karşıtlık sözlük tanımının kendisidir; bir tartışma seçeneği sunmuyor.",
+   "missing_context": [
+    "İki seçenekten başka yol bulunmadığını söyleyen bir ifade"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü 2026 yılının kelimesini açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir açıklamaya odaklı, ancak yinelenen ya da yapısal bir sorunun varlığı bağlamda gösterilmiyor; bu nedenle tek vaka sunumu çerçeve kusuru sayılamaz.",
+   "alternative_explanation": "Konu doğası gereği tek bir yıllık sözlük seçimidir.",
+   "missing_context": [
+    "Yapısal bir sorun olduğuna dair bağlam"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cambridge Sözlüğü 2026 yılının kelimesini açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir sorumluluk, soruşturma ya da suçlama içermiyor; başlıklar bir sözlük seçimini aktarıyor, kimseye kusur atfedilmiyor.",
+   "alternative_explanation": "Haber doğası gereği sorumluluk çerçevesine uygun değildir.",
+   "missing_context": [
+    "Sorumluluğu belirsiz bir olay"
+   ]
+  }
+ ]
+}
