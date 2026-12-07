@@ -1,0 +1,220 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "TEM Otoyolu'nda feci kaza",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Otoyolda can pazarı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu'nun Sakarya geçişinde zincirleme kaza: 14 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "cumhuriyet ve posta 'feci kaza', aksam 'can pazarı' diyor; anka aynı olayı bu değerlendirici sözcükler olmadan veriyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 araç birbirine girdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "14 aracın karıştığı zincirleme trafik kazasında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay kimi kurumlarda 'birbirine girdi', kimilerinde 'karıştığı' diye anlatılıyor; ancak bu fark çağrışımdan çok üslup farkı da olabilir.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sakarya'da Anadolu Otoyolu'nda 14 araç birbirine girdi: 15 yaralı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Anadolu Otoyolu Sakarya kesiminde zincirleme kazada 14 kişi yaralandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kaza bir kurumda karışan araç sayısı, diğerinde yaralı kişi sayısı öne çıkarılarak sunuluyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 araç birbirine girdi! Otoyolda can pazarı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "'Can pazarı' tehlike çağrışımlı bir ifade ve başlıkta yaralı sayısı ya da kaynak verilmiyor; ancak başlığın ardında bir risk iddiası değil, bir kaza haberi var.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve girişler olayı daha geniş bir eğilim ya da seri içine yerleştirmiyor; yalnızca olayı aktarıyor.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek seçenek olarak sunan bir ifade yok.",
+   "alternative_explanation": "Gözlenen örüntü, haber akışındaki olağan editoryal tercihler ve olayın kendi doğası ile de açıklanabilir; yanlılık çıkarımı için yeterli kanıt yok.",
+   "missing_context": [
+    "Başlık ve girişin ötesinde tam haber metni",
+    "Editoryal karar sürecine dair kayıt"
+   ]
+  }
+ ]
+}
