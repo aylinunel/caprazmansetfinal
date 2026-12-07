@@ -1,0 +1,259 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan'dan Güney Kore'ye kritik ziyaret",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Güney Kore'yi ziyaret edecek",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erdoğan Güney Kore'ye gidecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi için AA 'Cumhurbaşkanı Erdoğan', Sabah/Akşam 'Başkan Erdoğan', Birgün yalnızca 'Erdoğan' diyor; unvan farkı var ama bu fark kimlik tanımının ötesinde bir değerlendirme taşımıyor.",
+   "alternative_explanation": "'Başkan' ve 'Cumhurbaşkanı' aynı makamın farklı kısaltmalarıdır; fark üslup tercihidir.",
+   "missing_context": [
+    "Unvan farkının değerlendirme yaptığını gösteren veri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Güney Kore'ye hareket etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan Güney Kore’ye gitti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Güney Kore'yi ziyaret edecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Ziyaret edecek', 'gidiyor', 'hareket etti' ve 'gitti' aynı eylemin zaman ve kayıt farklarıdır; çağrışım farkı pek yok.",
+   "alternative_explanation": "Fark zaman (gelecek ve geçmiş) ve resmî ile günlük dil farkından geliyor.",
+   "missing_context": [
+    "Çağrışım farkını gösteren ek örnek"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan'dan 8 yıl sonra Güney Kore'ye kritik ziyaret! Seul'de anlaşmalar imzalanacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan'dan Güney Kore'ye kritik ziyaret",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Güney Kore'yi ziyaret edecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Türkiye Gazetesi 'kritik ziyaret', Sabah 'kritik ziyaret', Ahaber 'önemli ziyaret' gibi değerlendirici sözcükleri kendi sesiyle kullanıyor; AA aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "'Kritik' ve 'önemli' sıfatları diplomatik haberlerde yerleşik kalıplar olabilir.",
+   "missing_context": [
+    "Sıfatın hangi ölçüte dayandığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "nükleer enerji, savunma sanayisi ve \"Made in Europe\" düzenlemesinin gündeme gelmesi bekleniyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Tarihsel süreçte güçlü bağların olduğu ülkeler arasındaki bu önemli ziyarette",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, Cumhurbaşkanı Recep Tayyip Erdoğan'ın",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı ziyaret için Evrensel gündeme gelecek 'Made in Europe' düzenlemesini, Habertürk ticaret-enerji-savunma iş birliğini, ANKA ise resmî görüşme programını öne çıkarıyor.",
+   "alternative_explanation": "Başlıklar farklı bilgileri (program, gündem) kapsadığı için vurgu farkı doğal olabilir.",
+   "missing_context": [
+    "Hangi bilgilerin hangi anda yayımlandığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan'dan 8 yıl sonra Güney Kore'ye kritik ziyaret! Seul'de anlaşmalar imzalanacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda 'yüzünden', 'sonucunda' gibi nedensel bağ kurulmuyor; 'anlaşmalar imzalanacak' bir beklenti ifadesidir.",
+   "alternative_explanation": "Nedensel ifade aranırsa metinlerde bulunmuyor.",
+   "missing_context": [
+    "Nedensel bir bağlaç içeren ifade"
+   ]
+  },
+  {
+   "card_id": "ad-hominem",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan'dan Güney Kore'ye kritik ziyaret",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir kişinin karakteri ya da geçmişi bir iddianın yerine konulmuyor; yalnızca ziyaret bildiriliyor.",
+   "alternative_explanation": "Haber yalnızca bir devlet ziyaretini bildiriyor.",
+   "missing_context": [
+    "Bir kişiyi nitelendiren ifade"
+   ]
+  }
+ ]
+}

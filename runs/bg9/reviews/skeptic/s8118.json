@@ -1,0 +1,120 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da eğitim uçağı iniş sırasında kaza kırıma uğradı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Hezarfen Havalimanı'nda eğitim uçağı pistten çıktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA, TRT Haber ve Memurlar 'kaza kırıma uğradı' derken Habertürk, NTV ve BirGün 'pistten çıktı' diyor; aynı olay farklı terimle anlatılıyor, ancak bu fark bir tercih ya da yargıya bağlanmıyor.",
+   "alternative_explanation": "'Kaza kırım' havacılıkta teknik bir terimdir; 'pistten çıktı' ise gündelik anlatımdır. Fark üslup farkıdır.",
+   "missing_context": [
+    "Okur yargısının terim farkına göre değiştiğine dair kanıt",
+    "Terimlerin resmî havacılık sınıflandırması"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Pilot yara almadan kurtuldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar kazayı bildiriyor ve çoğu yaralanma olmadığını da belirtiyor; olumsuz ve olumlu bilgiler birlikte veriliyor, olumsuza orantısız ağırlık verildiğine dair bir ifade yok.",
+   "alternative_explanation": "Bir kaza haberinin ilk satırında olay adı geçmesi olağandır; aynı metinde olumlu sonuç da bildiriliyor.",
+   "missing_context": [
+    "Olumlu ve olumsuz bilgiye verilen ağırlığın kıyaslaması",
+    "Değerlendirmenin etkilendiğine dair kayıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Pilottan hayati manevra",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İlk görüntüler geldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim 'hayati manevra' ve Sabah 'ilk görüntüler geldi' ile çarpıcı ayrıntıları öne çıkarıyor; ancak bunların bir yargıya veya seçime bağlandığına dair ifade yok.",
+   "alternative_explanation": "Takvim lede'i pilotun uçağı durdurmasına dair olgusal bir aktarım yapıyor; vurgu üslup tercihi olabilir.",
+   "missing_context": [
+    "Çarpıcı unsurun bir karara bağlandığını gösteren metin",
+    "Kazanın nedeni hakkındaki resmî inceleme"
+   ]
+  }
+ ]
+}

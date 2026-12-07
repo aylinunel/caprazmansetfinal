@@ -1,0 +1,281 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren saldırgan yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren katil Eskişehir'de yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren cani tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi Sözcü başlığında “saldırgan”, AA’da “zanlı”, Sondakika’da “şüpheli”, Sabah’ta “katil”, Mynet’te “cani” olarak adlandırılıyor; “katil” ve “cani” suçluluğu varsayan, yargı taşıyan etiketler.",
+   "alternative_explanation": "Olayın ağırlığı ve kişinin yakalanmış olması, bazı kurumların daha sert etiket kullanmasına yol açmış olabilir; yine de kurumun kendi sesindeki bu etiketler kimlik belirtmenin ötesinde bir yargı taşıyor.",
+   "missing_context": [
+    "Etiketlerin ledeler ya da savcılık açıklamasıyla desteklenip desteklenmediği",
+    "Sanığın ifadesi/itirafının hukuki durumu"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren Arif Sefa Özdemir tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Olayın şüphelisi Arif Sefa Özdemir'in tutuklandığı bildirildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet başlığı “8 kişiyi öldüren Arif Sefa Özdemir” diyerek eylemi isimli kişiye atfediyor, ancak ledede aynı kişi “olayın şüphelisi” olarak anılıyor; başlıkta atıf işareti yok.",
+   "alternative_explanation": "Şüpheli yakalanmış, videolar ve ifade ortaya çıkmış durumda; sorumluluğun “belirlenmemiş” olduğu söylenemez. Dahası, yargı süreci sürerken ledenin “şüpheli” demesi başlığın ihtiyatlı olduğunu da gösterir.",
+   "missing_context": [
+    "İfadenin ve delillerin hukuki değeri",
+    "Kurumun başlık yazım politikası"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren caninin ifadesi kan dondurdu! İşte cinayetlerin sebebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "8 kişiyi öldüren Afyonkarahisar canisi Eskişehir'de kıskıvrak yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi katleden saldırgan yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Vatan “kan dondurdu”, Posta “canisi... kıskıvrak yakalandı”, NTV ise “katleden” sözcüğünü kendi sesiyle kullanıyor; bunlar olgusal olmayan, değerlendirici sözcükler.",
+   "alternative_explanation": "AA, Sözcü ve Yeni Asya aynı olguyu “öldüren saldırgan” diyerek veriyor; yani yargı sözcükleri olmadan aynı bilgi aktarılıyor. Olayın vahameti sert dil kullanımını doğal kılmış olabilir.",
+   "missing_context": [
+    "Sözcüklerin atıfla mı kullanıldığı (başlıklarda atıf yok)"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi katleden saldırgan yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren saldırgan yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar İhsaniye'de 5 kişiyi öldüren şüpheli kaçarken 2 kişiyi daha katletti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı eylem için NTV “katleden”, Sözcü “öldüren”, Sondakika “katletti” yazıyor; fiil farkı sadece üslup değil, yan anlam (vahşet/katliam çağrışımı) düzeyinde de farklı.",
+   "alternative_explanation": "“Katletmek” Türkçe haber dilinde sık kullanılan bir fiil olabilir; ancak çağrışım farkı yine de var.",
+   "missing_context": [
+    "Fiil seçiminin okuyucu algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Katliamın ve kaçışın detayları ortaya çıktı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "3 ili alarma geçiren 133 kilometrelik kaçışın ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tek bir saldırgan ve olay üzerinde yoğunlaşıyor; ancak bağlam ya da diğer kurumlar sorunun yinelenen/yapısal olduğunu göstermiyor.",
+   "alternative_explanation": "Bu bir ilk dalga son dakika olayıdır; geniş örüntü henüz bilinmiyor ya da ilgili değil.",
+   "missing_context": [
+    "Benzer silahlı saldırıların geçmişi ya da rakamları"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren caninin ifadesi kan dondurdu! İşte cinayetlerin sebebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Saldırganın üç kişiyi borç anlaşmazlığı yüzünden, beş kişiyi ise kaçmak için araçlarını gasp etmeye çalışırken öldürdüğü iddia edildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Vatan başlığı “cinayetlerin sebebi” diyor, ledesi ise “alacak-verecek kavgası yüzünden” ifadesini kullanıyor; ancak bu nedensellik zanlının ifadesine dayandırılıyor (BBC ayrıca “iddia edildi” diyor).",
+   "alternative_explanation": "Neden, ifadede belirtilen bir kaynağa atfediliyor; yani nedensellik yalnızca birlikte olma ya da sıra ilişkisine değil, ifadeye dayanıyor. Bu atıf, iddia için güvenilir kaynak sayılır.",
+   "missing_context": [
+    "İfadenin doğruluğu ve hukuki statüsü"
+   ]
+  }
+ ]
+}

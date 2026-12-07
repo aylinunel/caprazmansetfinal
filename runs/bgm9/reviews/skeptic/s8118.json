@@ -1,0 +1,250 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Pilottan hayati manevra",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hezarfen Havalimanı'nda eğitim uçağı pistten çıktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığında 'hayati manevra' ifadesi kendi sesiyle kullanılıyor; Habertürk ve NTV aynı olguyu bu ifade olmadan veriyor.",
+   "alternative_explanation": "Takvim lede'inde pilotun uçağı emniyetli durdurduğunu aktarıyor; 'hayati' vurgusu bu aktarımın özeti olabilir.",
+   "missing_context": [
+    "Manevranın gerçek niteliğine dair teknik değerlendirme",
+    "Kurumun benzer haberlerdeki olağan üslubu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Pilot yara almadan kurtuldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çok sayıda ekip sevk edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Pilottan hayati manevra",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İniş sırasında kaza kırıma uğradı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Sondakika pilotun sağ kurtulmasını, Mynet kurtarma ekiplerini, Takvim pilotun manevrasını, Star uçağın hasarını başlığa taşıyor; aynı olay farklı boyutlarla verilmiş.",
+   "alternative_explanation": "Kısa başlıklarda farklı editörler aynı kazanın farklı ayrıntılarını (sonuç, müdahale, hasar) seçmiş olabilir.",
+   "missing_context": [
+    "Kurumların aynı haberin diğer sürümleri",
+    "Haber güncelleme saatleri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da eğitim uçağı iniş sırasında kaza yaptı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da eğitim uçağı iniş sırasında kaza kırıma uğradı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hezarfen Havalimanı'nda eğitim uçağı pistten çıktı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olay Aydınlık'ta 'kaza yaptı', AA ve TRT'de 'kaza kırıma uğradı', Habertürk ve NTV'de 'pistten çıktı' diye adlandırılıyor.",
+   "alternative_explanation": "'Kaza kırıma uğradı' havacılık terimidir; 'kaza yaptı' ise failliği ima edebilir. Ancak farklar belirgin çağrışım farkı kanıtlamaz.",
+   "missing_context": [
+    "Terimlerin çağrışımsal farkını gösteren ölçüt",
+    "Kazanın nedeninin belirlenip belirlenmediği"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çok sayıda ekip sevk edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda felaket veya tehdit sözcüğü yok; en güçlü ifade 'kaza kırıma uğradı' teknik terimi ve 'çok sayıda ekip sevk edildi' gibi olgusal bir bildirim.",
+   "alternative_explanation": "Havacılık kazası haberinin dili olgusaldır; korku çağrıştıran abartı bulunmuyor.",
+   "missing_context": [
+    "Tehdit vurgusu içeren başka bir başlık",
+    "Riskin ölçeği veya kaynağı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hezarfen Havalimanı'nda eğitim uçağı pistten çıktı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olayın kendisi haber; hiçbir başlık veya lede olayı daha geniş bir eğilim, seri veya havacılık güvenliği bağlamına yerleştirmiyor.",
+   "alternative_explanation": "Kısa olay bildirimlerinde kurumların tematik bağlam eklememesi olağandır.",
+   "missing_context": [
+    "Eğitim uçağı kazalarının geçmiş sayıları",
+    "Havalimanı güvenlik süreci bilgisi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hezarfen Havalimanı'nda eğitim uçağı pistten çıktı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık iki seçeneği tek seçenek olarak sunmuyor; metinler olgusal bir kaza bildirimi.",
+   "alternative_explanation": "Kaza haberi doğası gereği seçenek karşıtlığı içermez.",
+   "missing_context": [
+    "Alternatif bir yorumun önerilip önerilmediği"
+   ]
+  }
+ ]
+}

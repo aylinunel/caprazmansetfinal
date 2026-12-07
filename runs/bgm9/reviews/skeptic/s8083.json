@@ -1,0 +1,258 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Lydia Holding'in sahibi Enver Çevik serveti ne kadar, eşi kim ve şirketleri neler?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay için Sol “fon vurgunu”, T24 “fon soruşturması” diyor; Milli Gazete Çevik için “Lydia Holding’in sahibi” (diğerleri “Yönetim Kurulu Başkanı”) yazıyor.",
+   "alternative_explanation": "“Vurgun” ve “soruşturma” aynı şeyi değil (biri iddia edilen suç, diğeri hukuki süreç) farklı nesneleri adlandırıyor olabilir; “sahibi” ile “yönetim kurulu başkanı” da kısa ya da yaygın kullanım farkı olabilir.",
+   "missing_context": [
+    "Sözcük farklarının çağrışım düzeyinde etkisine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "'Fon' vurgununda Lydia Holding Yönetim Kurulu Başkanı Enver Çevik'e gözaltı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sol, Birgün ve Evrensel başlıklarında “fon vurgunu” kurum kendi sesiyle yazıyor; Cumhuriyet ise bunu tırnaklı “'Fon' vurgununda” biçiminde kullanıyor. “Vurgun” olgusal olmayan, suçluluk içeren bir değerlendirme.",
+   "alternative_explanation": "T24, Star, TRT ve diğerleri aynı olguyu “fon soruşturması” diyerek veriyor; yani değerlendirici sözcük olmadan da aynı bilgi aktarılabilir. Cumhuriyet’in tırnak işareti sözcüğü bir adlandırma olarak ödünç aldığını gösterebilir ama atıf yok.",
+   "missing_context": [
+    "“Fon vurgunu” ifadesinin bir kaynağa (savcılık, siyasetçi) ait olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Özgür Özel'in işaret ettiği Enver Çevik tekrar gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürerken başlıklar edilgen biçimde “gözaltına alındı” diyor; Sözcü başlığı Özel’in “işaret ettiği” diyerek bir atıf içeriyor. Başlık dilbilgisi suç sorumluluğunu kendi sesiyle Çevik’e vermiyor.",
+   "alternative_explanation": "“Gözaltı” başlı başına bir hukuki işlem bildirimidir; sorumluluk ataması yok, Özel atfı ise atıf işareti sayılır.",
+   "missing_context": [
+    "Ledede yer alan atıf işaretleri (Sözcü’nün lede metni kesik)"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Özgür Özel'in işaret ettiği Enver Çevik tekrar gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında 4 şüpheli gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü başlığı olguyu Özel’in işaret etmesi çerçevesinde, T24 ise şirket/unvan boyutuyla veriyor; Hürriyet ise 4 farklı şüpheliyi öne çıkarıyor.",
+   "alternative_explanation": "Hürriyet’in haberi farklı bir olguya (4 şüpheli, farklı gün) dair; fark vurgudan çok farklı olgu ya da gelişen haber akışından doğuyor olabilir. Sözcü’nün ifadesi de bir atıf olabilir.",
+   "missing_context": [
+    "Hürriyet ve Posta’nın aynı gün/olayı mı yazdığı",
+    "Sözcü’nün lede metni"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çevik 23 Eylül'de de gözaltına alınan isimler arasında yer almış, savcılık ifadesinin ardından aynı gün serbest bırakılmıştı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "önce mal varlığına tedbir getirilip sonra kaldırılan, 30 Ekim’de ise yeniden tedbir kararı getirilen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit ledesi Çevik’in 23 Eylül’deki gözaltısını, Sol ledesi tedbir kararlarının geçmişini veriyor; yani habere kişi dosyasının geçmişi ekleniyor.",
+   "alternative_explanation": "Bu bağlam aynı kişinin önceki işlemlerinden ibaret; bir politika/eğilim ya da kurumsal süreç gibi geniş çerçeve değil, olayın arka planı.",
+   "missing_context": [
+    "Fon soruşturmasının genel boyutuna dair rakam ya da tarihsel veri"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Lydia Holding'in sahibi Enver Çevik serveti ne kadar, eşi kim ve şirketleri neler?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması: Eski Takasbank genel müdürü ve 2 kişi tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlamda soruşturmanın genişlediği (BBC’de başka tutuklamalar, Hürriyet’te 4 gözaltı) görülürken, Milli Gazete yalnızca Çevik’in serveti ve eşine odaklanıyor.",
+   "alternative_explanation": "Diğer kurumlar “fon soruşturması” sözünü kullanarak daha geniş soruşturmayı anıyor; Milli Gazete başlığı bir profil sorgusuna yanıt veriyor olabilir. Metin kesik olduğu için ledesinde örüntü anılmış olabilir.",
+   "missing_context": [
+    "Milli Gazete’nin lede metni",
+    "Başlığın soruşturmanın yapısal boyutuna atıf yapıp yapmadığı"
+   ]
+  }
+ ]
+}

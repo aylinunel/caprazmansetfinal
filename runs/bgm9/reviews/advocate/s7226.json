@@ -1,0 +1,283 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren katil Eskişehir'de yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "8 kişiyi öldüren Afyonkarahisar canisi Eskişehir'de kıskıvrak yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldürüp, 1 kişiyi yaraladıktan sonra Eskişehir'de yakalanan zanlı sevk edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da silahla 8 kişiyi öldüren şahıs yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi için Sabah 'katil', Posta 'cani', AA 'zanlı', Birgün 'şahıs', Haber7 'saldırgan' diyor; 'katil' ve 'cani' kimlik tanımından öte değerlendirme içeriyor.",
+   "alternative_explanation": "Çok sayıda cinayetin işlendiği bir olayda ağır sözcükler kurumların yerleşik dilinden gelebilir.",
+   "missing_context": [
+    "Kişinin hukuki durumu (tutuklu ya da hüküm giymiş)"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren katil Eskişehir'de yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "8 kişiyi pompalı tüfekle öldürdüğü iddia edilen saldırgan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürerken Sabah 'öldüren katil' diyerek etkin özne yapısıyla suçu atıfsız veriyor; Posta ise 'iddia edilen' atfı ekliyor, yani aynı olayda iki farklı uygulama var.",
+   "alternative_explanation": "Kişi yakalanmış ve ifadesi var; kimi kurumlar kesin dil kullanmayı haklı görmüş olabilir.",
+   "missing_context": [
+    "Mahkeme kararı",
+    "Başlığın tam atıf yapısı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren caninin ifadesi kan dondurdu! İşte cinayetlerin sebebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "8 kişiyi öldüren Afyonkarahisar canisi Eskişehir'de kıskıvrak yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldürüp, 1 kişiyi yaraladıktan sonra Eskişehir'de yakalanan zanlı sevk edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Vatan 'kan dondurdu', Posta 'canisi' ve 'kıskıvrak' gibi değerlendirici sözcükleri kendi sesiyle kullanıyor; AA aynı olguyu bunlar olmadan veriyor.",
+   "alternative_explanation": "Dehşet verici bir olayın anlatımında bu sözcükler gazetecilik alışkanlığı olabilir.",
+   "missing_context": [
+    "Kurumun editoryal çizgisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar İhsaniye'de 5 kişiyi öldüren şüpheli kaçarken 2 kişiyi daha katletti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar İhsaniye'de 5 kişiyi öldüren şüpheli 2 kişi daha öldürdü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi katleden saldırgan yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı eylem için 'katletti' / 'katleden' ile 'öldürdü' / 'öldüren' farklı çağrışımlı fiillerdir; biri şiddeti daha ağır niteliyor.",
+   "alternative_explanation": "Fiil farkı biçemsel çeşitlilik olabilir; anlamları aynı eyleme gönderiyor.",
+   "missing_context": [
+    "Çağrışım farkının okuyucuda karşılık bulup bulmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Afyonkarahisar'da 8 kişiyi öldüren caninin ifadesi kan dondurdu! İşte cinayetlerin sebebi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay tek bir saldırgan ve vaka üzerinden aktarılıyor; ancak bağlam yinelenen ya da yapısal bir sorun gösteren önceki vakalar listelemiyor.",
+   "alternative_explanation": "Belirli bir saldırı haberinde yapısal çerçeve henüz ilgili olmayabilir.",
+   "missing_context": [
+    "Benzer olayların sayısı ya da önceki vakalar"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Alacak-verecek kavgası yüzünden kurduğu pusuda 3 kişiyi katleden zanlının",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Saldırganın üç kişiyi borç anlaşmazlığı yüzünden, beş kişiyi ise kaçmak için araçlarını gasp etmeye çalışırken öldürdüğü iddia edildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Vatan 'yüzünden' bağıyla neden belirtiyor, ancak başlık bunu saldırganın ifadesine atıfla ('ifadesi') veriyor; BBC de 'iddia edildi' diyor. Bu nedensellik bir sanık beyanına dayanıyor ve yalnızca birlikte oluşa dayanmıyor.",
+   "alternative_explanation": "Neden bilgisi savcılık ifadesinden gelen bir aktarım olabilir.",
+   "missing_context": [
+    "İfadenin doğruluğunu gösteren kanıtlar",
+    "Savcılık iddianamesi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol “Fon vurgunu”, T24 ise “Fon soruşturması” diyor; sözcük farkı var, ancak metinde bu farkın bir okuyucu yargısına ya da kararına bağlandığına dair hiçbir işaret yok ve iki sunumun karar açısından eşdeğer olduğu belirtilmiyor.",
+   "alternative_explanation": "Farklı adlandırma kurumların hukuki titizlik düzeyindeki editoryal politikasından doğuyor olabilir; çerçeve etkisi için bir tercih/yargı gözlemi gerekir.",
+   "missing_context": [
+    "Okuyucu yargısı ya da tercihi verisi",
+    "Başlık farkının karar açısından eşdeğerlik iddiası"
+   ]
+  },
+  {
+   "card_id": "messenger-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Özgür Özel'in işaret ettiği Enver Çevik tekrar gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü başlığı Enver Çevik’in gözaltısını “Özgür Özel’in işaret ettiği” diye ilişkilendiriyor; ancak başlıkta Özel’in belirli bir iddiası ya da onun kabul/reddi yok, mesajın kimin ağzından geldiğine bağlı bir değerlendirme gözlenmiyor.",
+   "alternative_explanation": "Siyasi isim, okuyucunun olayı hatırlaması için bağlam referansı olarak eklenmiş olabilir; haber, bir iddiayı değerlendirmiyor.",
+   "missing_context": [
+    "Özel’in tam olarak neyi işaret ettiği",
+    "Aynı iddianın farklı mesajcıyla farklı karşılandığı karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "milyarlarca liralık şüpheli işleme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Lydia Holding'in sahibi Enver Çevik serveti ne kadar, eşi kim ve şirketleri neler?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Anka “milyarlarca liralık şüpheli işlem”, Milli Gazete “serveti ne kadar” gibi çarpıcı ayrıntılar öne çıkarıyor; yine de bu ayrıntıların bir yargıya ya da karara bağlandığı açık değil.",
+   "alternative_explanation": "Tutarın büyüklüğü haberin gerçek içeriği olabilir; profil başlığı arama niyetine uygun bir editoryal formattır.",
+   "missing_context": [
+    "Çarpıcı ayrıntıların hangi yargıyı etkilediği",
+    "Karşıt/daha az çarpıcı bilgilerin nasıl ele alındığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu: Lydia Holding Yönetim Kurulu Başkanı Enver Çevik gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıkta “vurgun” gibi olumsuz sözcük var, fakat olumsuz sözcük tek başına orantısız ağırlık göstermez ve karşılaştırılabilir bir olumlu bilgi metinde bulunmuyor.",
+   "alternative_explanation": "Gözaltı haberi doğal olarak olumsuz bir olgudur; ağırlık olayın niteliğine orantılı olabilir.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilgi",
+    "Değerlendirmeye etkisini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında 4 şüpheli gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bankacılık Düzenleme ve Denetleme Kurumu (BDDK) Başkan Yardımcısı Muhammet Erişen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet BDDK Başkan Yardımcısı gibi yetkili isimlerden söz ediyor; ancak bu unvanlar bir iddianın kabulü için otorite olarak kullanılmıyor, yalnızca gözaltına alınanların kimliğidir.",
+   "alternative_explanation": "Unvan, haber değeri taşıyan kimlik bilgisidir; bir otoriteye boyun eğme ya da uzman görüşüne ağırlık verme gözlenmiyor.",
+   "missing_context": [
+    "Bir iddianın unvan nedeniyle kabul edildiğini gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çevik 23 Eylül'de de gözaltına alınan isimler arasında yer almış, savcılık ifadesinin ardından aynı gün serbest bırakılmıştı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir alanda olumlu bir izlenimin başka bir alandaki yargıya taşındığı görülmüyor; Çevik haberde olumsuz bağlamda (gözaltı) anılıyor.",
+   "alternative_explanation": "Unvanlar kimlik belirtmek içindir; halo etkisi için olumlu bir izlenim şarttır ve burada yok.",
+   "missing_context": [
+    "Olumlu bir izlenim ya da değerlendirmenin varlığı"
+   ]
+  }
+ ]
+}

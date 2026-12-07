@@ -1,0 +1,283 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Muhalefette yaprak dökümü!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ankara kulisleri hareketli!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Erdoğan rozetlerini taktı: 9 belediye başkanı AK Parti'ye katıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit 'yaprak dökümü', TGRT 'kulisleri hareketli' gibi değerlendirici ifadeleri kendi sesiyle kullanıyor; Sözcü aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "'Hareketli kulisler' siyaset muhabirliği jargonudur; yine de 'yaprak dökümü' belirgin değerlendirici yük taşır.",
+   "missing_context": [
+    "Kurumların benzer haberlerdeki olağan üslubu"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Muhalefette yaprak dökümü!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Akit, muhalefetteki ayrılışları sonbahar yaprak dökümü imgesiyle anlatıyor; bu doğal çürüme/çözülme metaforu.",
+   "alternative_explanation": "'Yaprak dökümü' Türkçe siyaset dilinde yerleşik bir deyimdir ve donmuş kalıp olabilir.",
+   "missing_context": [
+    "Metaforun yerleşik deyim olup olmadığı",
+    "Metaforun rol atayan bir anlatıya dönüşüp dönüşmediği"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2 büyükşehir ve 7 ilçe belediye başkanı AKP'ye katıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan'dan yeni isimlere rozet",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan rozetlerini takacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiye 'Cumhurbaşkanı Erdoğan', 'Başkan Erdoğan' ve yalın 'Erdoğan', aynı partiye 'AK Parti' ve 'AKP' deniyor.",
+   "alternative_explanation": "Unvan ve kısaltma farkları üslup ve geleneğe bağlıdır; 'Başkan' ve 'AKP' tanımlayıcı olup açık bir değerlendirme içermez.",
+   "missing_context": [
+    "Her etiketin değerlendirici yükünü gösteren ölçüt",
+    "Kurumların etiket kullanımındaki tutarlılık"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "tutuklanmasının ardından meclis oylamasıyla koltuğa oturan 9 belediye başkanı ve başkanvekili AKP'ye katıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Rozetlerini Cumhurbaşkanı Erdoğan takacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Candan Yüceer ve Büşra Özdemir rozetlerini taktı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan: Aramıza hoş geldiniz",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet ve Agos belediye başkanlarının nasıl göreve geldiğini, Star ve Hürriyet Erdoğan'ın rozet takmasını ve sözlerini, NTV iki isimli belediye başkanını öne çıkarıyor.",
+   "alternative_explanation": "Çok katılımcılı bir törenin farklı unsurları farklı editörlerce öne çıkarılabilir.",
+   "missing_context": [
+    "Törenin tam programı",
+    "Kurumların editoryal çizgileri"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP'den ve Yeni Parti'den istifa ederek AK Parti'ye geçen belediyelerin sayısı her geçen gün artıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yerel seçimlerde muhalefet partilerinin listelerinden seçilen ya da seçilmiş başkanların tutuklanmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak geçişleri süregelen artan bir eğilim içine, Cumhuriyet ve Agos ise tutuklamalar ve meclis oylamaları bağlamına yerleştiriyor.",
+   "alternative_explanation": "Bu bağlam bilgisi yalnızca birkaç kurumda var; ayrıca ek bağlam olgusal ve doğrulanabilirdir.",
+   "missing_context": [
+    "Diğer kurumların lede'lerinin tam metni",
+    "Önceki geçişlerin resmî sayımı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ankara kulisleri hareketli! 9 belediye başkanı daha AK Parti'ye geçiyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Muhalefetteki peş peşe istifalar Ankara kulislerini oldukça hareketlendirdi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 büyükşehir ve 7 ilçe belediye başkanı AK Parti'ye katıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "TGRT başlıkta 'kulisleri hareketli' etiketi ve 'daha' sayısı, lede'de 'peş peşe istifalar' vurgusu kullanıyor; Habertürk aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "İki tercihin aynı değerlendirici yönde olduğu açık değil; 'hareketli' tek başına olumlu ya da olumsuz bir yön taşımayabilir.",
+   "missing_context": [
+    "İki tercihin aynı yönde olduğunu gösteren ölçüt",
+    "TGRT'nin benzer haberlerdeki başlık stili"
+   ]
+  }
+ ]
+}
