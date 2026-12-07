@@ -1,0 +1,194 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturması kapsamında, Dünya Gazetesi'nin sahibi Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Sol, savcılık soruşturmasını ve gözaltını bildiriyor; savcılık otoritesi haberin kaynağı olarak anılıyor ama bir iddiaya karar ağırlığı veren veya karşı görüşü reddeden bir ifade yok.",
+   "alternative_explanation": "Gözaltı haberlerinde savcılık kaynağını belirtmek standart doğrulama pratiğidir; otoriteye boyun eğme değil kaynak atfıdır.",
+   "missing_context": [
+    "Güner'in savunmasına veya itirazına dair bilgi yok",
+    "Gözaltı gerekçesinin ayrıntıları"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "iş insanı Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar \"iş insanı\" demesi bir unvan/meslek bilgisidir; olumlu bir alandan başka alana yansıyan bir yargı veya izlenim ifade edilmiyor.",
+   "alternative_explanation": "Meslek tanıtımı habercilikte olağan kimlik bilgisidir; olumlu bir değerlendirme sayılmaz.",
+   "missing_context": [
+    "Metinde kişiye dair olumlu bir değerlendirme yok",
+    "Halo etkisi için gerekli iki ayrı alan bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında sıcak gelişme! Umut Güner gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması derinleşiyor! Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit \"sıcak gelişme\", Akşam \"derinleşiyor\" gibi vurgulu ifadeler kullanıyor, ama bu vurgu bir tahmine ya da tercihe bağlanmıyor.",
+   "alternative_explanation": "Süregelen bir soruşturmada yeni bir gözaltını \"gelişme\" diye nitelemek olağan haber üslubudur.",
+   "missing_context": [
+    "Vurgunun bir yargıya dayanak yapılıp yapılmadığı",
+    "Soruşturmanın gerçekten derinleşip derinleşmediği"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya gazetesinin sahibi Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Gözaltı doğası gereği olumsuz bir olay; karşılaştırılabilir olumlu bilgiye kıyasla orantısız ağırlık verildiği gösterilmiyor.",
+   "alternative_explanation": "Olumsuz içerik, haberin konusundan (gözaltı) kaynaklanıyor; ayrıca değerlendirme yanlılığı belirtisi yok.",
+   "missing_context": [
+    "Dengeleyici bir gelişme (örn. serbest bırakılma) bulunmuyor",
+    "Karar vericinin bu olumsuz bilgiye göre bir kararı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi’nin ortağı Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya gazetesinin sahibi Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Ortağı\" ve \"sahibi\" aynı olgunun eşdeğer sunumu olmayabilir: Karar yüzde 10,22 doğrudan pay verdiği için sahiplik kavramı tartışmalı; bu, çerçeve değil olgu farkı.",
+   "alternative_explanation": "Sözcük farkı ortaklık oranlarındaki karmaşıklığı yansıtıyor olabilir; farklı kurumlar farklı doğrulukta sahiplik tarifi vermiş olabilir.",
+   "missing_context": [
+    "Güner'in Dünya Holding'deki gerçek pay ve yönetim yapısı",
+    "Okur yargısının bu ifadelere göre değiştiğine dair kanıt"
+   ]
+  }
+ ]
+}

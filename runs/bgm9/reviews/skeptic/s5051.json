@@ -1,0 +1,265 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi'nin patronu Umut Güner fon soruşturmasından gözaltında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "iş insanı Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi’nin ortağı Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Yenişafak \"patronu\", Karar \"iş insanı\", Sözcük \"ortağı\", çoğu kurum \"sahibi\" diyor. \"Patron\" konuşma dilinde, \"iş insanı\" nötr; ayrıca \"sahibi/ortağı\" farkı olgusal bir fark da olabilir.",
+   "alternative_explanation": "Farklı etiketler Güner'in paylarındaki karmaşıklığı (Bulls Yatırım Holding yüzde 20,45, kendisi yüzde 10,22) yansıtıyor olabilir.",
+   "missing_context": [
+    "\"Patron\" sözcüğünün Yenişafak'ın olağan kullanımı olup olmadığı",
+    "Güner'in mülkiyet ve yönetim payı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında sıcak gelişme! Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında Umut Güner gözaltında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit \"sıcak gelişme\", Akşam \"derinleşiyor\", Milli Gazete/TGRT \"yeni gelişme\", TRT yalnızca \"gözaltında\" diyor; aynı olgu farklı sıfat/fiillerle veriliyor.",
+   "alternative_explanation": "Bunlar güncel haber sunumu kalıpları olabilir; yan anlam farkı bulunsa bile ölçülebilir kanıt yok.",
+   "missing_context": [
+    "Sözcük farklarının okur algısına etkisi",
+    "\"Sıcak gelişme\" gibi ifadelerin başka haberlerde kullanım sıklığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Umut Güner neden gözaltına alındı? Fon soruşturması",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması derinleşiyor! Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya gazetesinin ortaklarından Umut Güner gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Dirilis gözaltı nedenine, Akşam soruşturmanın genişlemesine, diğerleri Güner'in ortaklık konumuna odaklanıyor; ledelerde (Sol, Evrensel, Karar) Bulls Yatırım bağlantısı öne çıkıyor.",
+   "alternative_explanation": "Başlık farkları tek bir olaya ilişkin farklı bilgi katmanlarıdır; kısa başlıklarda tamamlayıcı bilgi tercih edilmiş olabilir.",
+   "missing_context": [
+    "Başlık seçimleri arasında sistematik bir değerlendirme yönü olup olmadığı",
+    "Lede metinlerinin tamamı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturması kapsamında, Dünya Gazetesi'nin sahibi Umut Güner gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor; ancak başlıklar edilgen (\"gözaltına alındı\") ve savcılık soruşturması kapsamında olduğunu belirtiyor; suçluluk veya kusur atfı yapılmıyor.",
+   "alternative_explanation": "Gözaltı, sorumluluğun belirlenmesinden önceki usul işlemidir; başlık yalnızca işlemi bildiriyor.",
+   "missing_context": [
+    "Suç isnadı içeren ifade bulunmuyor",
+    "Savcılığın resmi açıklaması"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Gazetesi sahibi fon soruşturmasından gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "\"Fon soruşturmasından gözaltında\" biçimi iki olay arasında bağ kuruyor gibi okunsa da bu bağ savcılığın açıklamasına (soruşturma kapsamında gözaltı) dayanıyor, yalnızca birlikte olma değil.",
+   "alternative_explanation": "Gözaltı ile soruşturma arasında resmi bir bağ vardır; kurum bunu aktarıyor.",
+   "missing_context": [
+    "Dirilis'in \"neden\" sorusunun cevabı",
+    "Haberlerde nedensellik bağlacı kullanılıp kullanılmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dünya Holding ile fonları için tasfiye kararı verilen Bulls Yatırım Holding arasında ortaklık bulunuyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Evrensel ve Sol, Güner gözaltısını Bulls Yatırım Holding ve fon tasfiyesi bağlamıyla ilişkilendiriyor; yani lede geniş örüntüye atıf yapıyor ve \"tek vaka\" koşulu karşılanmıyor.",
+   "alternative_explanation": "Çoğu başlık yalnızca gözaltını bildiriyor, ancak bunlar kısa duyuru niteliğinde; ledelerde bağlam bulunuyor.",
+   "missing_context": [
+    "Başlık düzeyinde bağlamın verilip verilmediği",
+    "Fon soruşturmasının önceki aşamaları"
+   ]
+  }
+ ]
+}
