@@ -2806,7 +2806,7 @@ kbd{font-family:var(--ff-m);font-size:11px;padding:1px 5px;border:1px solid curr
   /* URLs: u-YYYY-MM.bin, fetched once after the page is up; resolves when every article has a.u. */
   var urls = null;
   window.cmUrls = function () {
-    if (!urls) urls = Promise.all(window.DATA.meta.packs.months.map(function (m) { return load("u-" + m + ".bin"); }))
+    if (!urls) urls = Promise.all(window.DATA.meta.packs.loaded.map(function (m) { return load("u-" + m + ".bin"); }))
       .catch(function (e) { urls = null; throw e; })  /* a failed load can be retried */
       .then(function (ps) {
         var by = window.CM_ART;  /* the app's id -> article map (app.js ART); no second 388k-key map */
@@ -2817,7 +2817,7 @@ kbd{font-family:var(--ff-m);font-size:11px;padding:1px 5px;border:1px solid curr
   };
   var ledes = null;
   window.cmLedes = function () {
-    if (!ledes) ledes = Promise.all(window.DATA.meta.packs.months.map(function (m) { return load("l-" + m + ".bin"); }))
+    if (!ledes) ledes = Promise.all(window.DATA.meta.packs.loaded.map(function (m) { return load("l-" + m + ".bin"); }))
       .catch(function (e) { ledes = null; throw e; })  /* a failed load can be retried */
       .then(function (ps) {
         var map = new Map();
@@ -2829,8 +2829,25 @@ kbd{font-family:var(--ff-m);font-size:11px;padding:1px 5px;border:1px solid curr
 
   status("Veri yükleniyor", "Olaylar ve kurumlar hazırlanıyor…");
   window.CM_LOGO = JSON.parse(document.getElementById("cm-logo").textContent);
+  /* Only recent months when the first page needs nothing older: home, or an event inside those months.
+     Opening any other page reloads with every month, so the app never sees D.A change under its caches. */
+  function recentOnly(core, recent) {
+    var h = location.hash.replace(/^#/, "") || "/", q = h.indexOf("?"), p = q < 0 ? h : h.slice(0, q);
+    if (p === "/") return true;
+    if (p !== "/olay") return false;
+    var id = new URLSearchParams(q < 0 ? "" : h.slice(q + 1)).get("e"), e = core.E.filter(function (x) { return x.i === id; })[0];
+    return !!e && recent.indexOf(e.f.slice(0, 7)) >= 0 && recent.indexOf(e.l.slice(0, 7)) >= 0;
+  }
+
   load("core.bin").then(function (core) {
-    var months = core.meta.packs.months, done = 0, member = {};
+    var all = core.meta.packs.months, days = Object.keys(core.meta.perDay).sort();
+    var since = new Date(Date.parse(days[days.length - 1]) - 30 * 864e5).toISOString().slice(0, 7);
+    var recent = all.filter(function (m) { return m >= since; });
+    var partial = !!core.ST && recent.length < all.length && !/[?&]all\b/.test(location.search) && recentOnly(core, recent);  /* ?all: every month */
+    var months = core.meta.packs.loaded = partial ? recent : all, done = 0, member = {};
+    if (partial) addEventListener("hashchange", function (ev) {  /* added before the app's own listener */
+      if (!recentOnly(core, recent)) { ev.stopImmediatePropagation(); location.reload(); }
+    });
     core.E.forEach(function (e) { e.a.forEach(function (i) { member[i] = e.i; }); });
     status("Veri yükleniyor", "Başlıklar yükleniyor: 0 / " + months.length + " ay");
     return Promise.all(months.map(function (m) {
@@ -3333,7 +3350,8 @@ function notices(D, rulesIn) {
     });
     D.E.forEach(function (e) {
       var il = 0, outs = {};
-      e.a.forEach(function (i) { if (byArt[i]) il++; else outs[ix.ART[i].s] = 1; });
+      /* an older event's articles are absent while only recent months are loaded (loader.js); such pages show none */
+      e.a.forEach(function (i) { if (byArt[i]) il++; else if (ix.ART[i]) outs[ix.ART[i].s] = 1; });
       var news = Object.keys(outs), all = e.a.length, share = all ? il / all : 0;
       events[e.i] = { all: all, ilan: il, haber: all - il, share: share,
         isIlan: all > 0 && share >= PARAMS.ilanEventShare,
@@ -3431,6 +3449,7 @@ function clusters(D) {
     var ix = index(D), byEvent = {}, copyOf = {}, flowsAll = {}, flowsKnown = {}, blocAll = {}, blocKnown = {};
     var total = 0, copies = 0, perOutlet = {}, perOutletAll = {};
     D.E.forEach(function (e) {
+      if (!e.a.every(function (i) { return ix.ART[i]; })) return;  /* not loaded yet (loader.js recent months) */
       total += e.a.length;
       e.a.forEach(function (i) { var s = ix.ART[i].s; perOutletAll[s] = (perOutletAll[s] || 0) + 1; });
       var groups = {};
@@ -4435,7 +4454,9 @@ var WIN = (function () {
     stored: st ? " (" + f(a) + " – " + f(st) + " verisi)" : "" };
 })();
 var STAT = {};
-D.A.forEach(function (a) {
+/* season totals from core (ST), so they hold while only recent months are loaded; older packs: count here */
+if (D.ST) Object.keys(D.ST).forEach(function (k) { var x = D.ST[k]; STAT[k] = { n: x[0], pol: x[1], sum: x[2], days: x[3] }; });
+else D.A.forEach(function (a) {
   var s = STAT[a.s] || (STAT[a.s] = { n: 0, pol: 0, sum: 0, days: {} }), d = a.d.slice(0, 10);
   s.n++; s.days[d] = (s.days[d] || 0) + 1;
   if (a.p) { s.pol++; s.sum += a.v; }
@@ -7867,7 +7888,12 @@ function methodSecs() {
     "site haritaları (XML sitemap) üzerinden derlenmiştir. Her site haritasından pencereye düşen adresler seçilmiş, adres yolu haber dışı " +
     "bir bölümü (spor, magazin, burç, ilan vb.) gösteren kayıtlar dışlanmış, kalan sayfalardan başlık ve yayın zamanı okunmuştur. " +
     "Toplama robots.txt kurallarına uyularak ve istekler aralıklandırılarak yapılmıştır; gün sınırları Türkiye saatine (UTC+3) göredir. " +
-    "12 karakterden kısa başlıklar ve aynı kurumda yinelenen adresler çıkarılmıştır.</p>" +
+    "12 karakterden kısa başlıklar ve aynı kurumda yinelenen adresler çıkarılmıştır. " +
+    /* scraper run 47550127220, capped days listed in its capped.csv on backfill-data */
+    "Kısmi toplanan 37 kurum için 1 Eylül–4 Aralık 2026 dönemi 5 Aralık'ta ek bir taramayla tamamlanmıştır. Bu tarama yalnızca haber " +
+    "bölümlerini kapsamış ve kurum başına günde en çok 30 haber kaydetmiştir. 14 kurumda (10haber, ANKA, Cumhuriyet, Diken, Habertürk, " +
+    "Milli Gazete, Mynet, NTV, Sabah, Sözcü, Star, Takvim, Yeni Şafak, Yeni Yaşam) bu sınıra her gün ulaşılmıştır; bu kurumların günlük " +
+    "başlık sayıları gerçek yayın hacminin altında kalabilir, kurumlar arası hacim karşılaştırmaları bu yüzden temkinle okunmalıdır.</p>" +
     '<figure class="fig" style="margin-top:20px">' + diaPipeline() + '<figcaption class="fig-take">Şekil 1. Veri hattı. Her kutudaki sayı o aşamadan sonra kalan birim sayısıdır.</figcaption></figure>' +
     "<h3>2.3 Kapsama</h3><p>" + (D.FD || []).length + " kurumdan " + D.meta.sources.length + " tanesinden veri alınabilmiştir. " +
     (V2.missing || []).length + " kurumun arşivine ulaşılamamıştır (sunucunun istekleri reddetmesi ya da bulunabilir bir arşiv site " +

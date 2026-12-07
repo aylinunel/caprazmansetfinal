@@ -83,9 +83,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
         return { n: fs.length, bad, zero: /(^|\D)0 bulgu/.test(line), line };
       });
       if (hasYz && !rv.n) fails.push(`${tag}: AI review block opened but no finding rendered`);
-      // Medyanın oyunları comes first; without a media review it says "incelenemedi" rather than showing an empty group.
+      // Medyanın oyunları comes first when shown; a finished media review with no findings is left out (findingGroups).
       const grp = await page.evaluate(() => [...document.querySelectorAll(".v7-grp")].map((g) => [g.dataset.grp, g.textContent.includes("incelenemedi"), g.querySelectorAll(".ai-card").length]));
-      if (hasYz && (!grp.length || grp[0][0] !== "medya")) fails.push(`${tag}: Medyanın oyunları group is not first`);
+      if (hasYz && (!grp.length || (grp.some((g) => g[0] === "medya") && grp[0][0] !== "medya"))) fails.push(`${tag}: Medyanın oyunları group is not first`);
       if (hasYz && grp[0] && !grp[0][1] && !grp[0][2]) fails.push(`${tag}: empty Medyanın oyunları group without an incelenemedi note`);
       if (route === "#/olay?e=s5031") {   // every live finding of both passes is shown (pending media cards stay in Yönetim)
         const want = await page.evaluate(() => [DATA.BG, DATA.BGM].reduce((n, B) => {
