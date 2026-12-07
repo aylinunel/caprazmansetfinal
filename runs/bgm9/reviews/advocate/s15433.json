@@ -1,0 +1,260 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda yasaklı bölgeye giren bir petrol tankeri daha mayına çarptı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Körfez'de gerilim tırmanıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol başlığında tankerin yasaklı bölgeye girmesi öne çıkıyor, Cumhuriyet yalnızca çarpışmayı veriyor, Takvim ise bölgesel gerilimi vurguluyor; vurgulanan boyut değişiyor.",
+   "alternative_explanation": "Farklar, kurumların farklı anlarda yayımlamasından ve İran'ın açıklamasının farklı bölümlerini seçmesinden kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Kurumların kaynak açıklamanın hangi bölümünü kullandığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Petrol tankeri alev alev yandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda üçüncü petrol tankeri de ''mayına çarptı''",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Ahaber \"alev alev yandı\", Cumhuriyet \"mayına çarptı\", Mynet ve Karar \"patladı\" diyor; aynı olay için eylem sözcüğü ve yoğunluk farklı.",
+   "alternative_explanation": "\"Patladı\" ve \"alev aldı\", İran açıklamasındaki ifadeleri yansıtıyor olabilir.",
+   "missing_context": [
+    "Kaynak açıklamadaki asıl sözcükler"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda peş peşe patlamalar!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Ahaber \"panik\", Akit \"peş peşe patlamalar\" gibi tehdit ve felaket çağrışımlı sözcükleri kendi sesiyle kullanıyor; başlıklarda riskin ölçeği ya da kaynağı belirtilmiyor.",
+   "alternative_explanation": "Tanker patlamaları gerçek ve ciddi olaylar olduğu için sözcükler orantılı da sayılabilir.",
+   "missing_context": [
+    "Risk ölçeği ve kaynağı",
+    "Ahaber ledinin içeriği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Ahaber başlığı \"panik\" ve \"alev alev\" gibi değerlendirici sözcükler içeriyor; Cumhuriyet ve diğerleri aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Dramatik başlık, gazetenin genel üslubunun parçası olabilir.",
+   "missing_context": [
+    "Ahaber başlık üslubunun genel tablosu"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Körfez'de gerilim tırmanıyor: Hürmüz Boğazı'nda tanker mayına çarptı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim başlığında olay (tankerin mayına çarpması) başlıkta da yer alıyor; \"gerilim tırmanıyor\" bir değerlendirme ama olayın yerine geçen bir sonuç projeksiyonu olarak sunulmuyor.",
+   "alternative_explanation": "\"Gerilim tırmanıyor\" mevcut durumun betimlemesi olabilir.",
+   "missing_context": [
+    "Gelecek tahmini içeren başlıklar"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Körfez'de gerilim tırmanıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şubat ayından bu yana ABD",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Böylece aynı gün içinde mayına çarpan tanker sayısı üçe yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim olayı bölgesel gerilim ve Şubat'tan bu yana süren sürece, Star ise aynı gün içindeki tanker serisine yerleştiriyor.",
+   "alternative_explanation": "Bu bağlam eklemeleri okuyucuya olayı anlamlandırmak için verilmiş olabilir.",
+   "missing_context": [
+    "Takvim ledinin devamı"
+   ]
+  }
+ ]
+}

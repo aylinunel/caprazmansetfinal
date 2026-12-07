@@ -1,0 +1,291 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP bağlantılı karanlık finans çarkına yönelik yürütülen dev kara para aklama soruşturmasında bomba bir gelişme yaşandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Emir Sarıgül ev hapsiyle tahliye edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit lede'i kendi sesiyle 'karanlık finans çarkı', 'dev', 'bomba bir gelişme' ifadelerini kullanıyor; Cumhuriyet, BirGün ve AA aynı olguyu (ev hapsiyle tahliye) bu değerlendirici sözler olmadan veriyor.",
+   "alternative_explanation": "'Dev soruşturma' ve 'bomba gelişme' bazı kurumlarda sıradan haber kalıbı olabilir; 'karanlık finans çarkı' ise açıkça değerlendirmedir.",
+   "missing_context": [
+    "Akit'in bu ifadeleri dosya tanımından alıp almadığı.",
+    "Soruşturmanın gerçek ölçeği."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İtirafçı olan Emir Sarıgül ev hapsi şartıyla serbest bırakıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün oğlu Emir Sarıgül, etkin pişmanlıktan faydalanarak tahliye edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erzincan Milletvekili Mustafa Sarıgül'ün oğlu Emir Sarıgül",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı aktör için Evrensel 'itirafçı', Akit/Takvim 'etkin pişmanlıktan faydalanan', Anka 'Erzincan Milletvekili'nin oğlu' gibi farklı adlar kendi seslerinde kullanılıyor (koşul 1); 'itirafçı' kimlik tanımının ötesinde güvenilirlik çağrışımı taşıyabilir.",
+   "alternative_explanation": "'İtirafçı' ceza hukukunda kullanılan teknik bir terimdir; bu kullanım hukuki durum bildirimi olabilir, değerlendirme olmayabilir.",
+   "missing_context": [
+    "Terimin dosyadaki hukuki dayanağı.",
+    "Kurumların aynı etiketi başka olaylarda kullanımı."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Emir Sarıgül, etkin pişmanlıktan faydalanarak tahliye edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Emir Sarıgül ev hapsiyle tahliye edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "babasının YENİ Parti’nin kuruluş sürecinde Özgür Özel’e elden para verdiğini iddia etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı tahliye kararında Sondakika/Haberler/Dirilis 'etkin pişmanlık' (iş birliği), Cumhuriyet/Diken/BirGün 'ev hapsi' (tahliye şartı), Dirilis lede'i ise ifadedeki siyasi para iddiasını öne çıkarıyor; boyut farkı belirgin ve aynı saat aralığında.",
+   "alternative_explanation": "Başlıklar farklı bilgi kaynaklarına (mahkeme kararı, ifade) dayanıyor olabilir; vurgu farkı kaynak çeşitliliğinden doğabilir.",
+   "missing_context": [
+    "Adli kararın tam metni.",
+    "Başlıkların yazıldığı andaki bilgi."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İtirafçı olan Emir Sarıgül ev hapsi şartıyla serbest bırakıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Emir Sarıgül, etkin pişmanlıktan faydalanarak tahliye edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Emir Sarıgül ev hapsiyle tahliye edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olgu (soruşturmada iş birliği ve ev hapsiyle çıkış) Evrensel'de 'itirafçı olan', diğerlerinde 'etkin pişmanlıktan faydalanarak', bazılarında yalnızca 'ev hapsiyle tahliye' olarak adlandırılıyor; 'itirafçı' ile 'etkin pişmanlık' ve hiç değinmeme farklı çağrışımlar taşıyor.",
+   "alternative_explanation": "'İtirafçı' ve 'etkin pişmanlık' hukukta birbirine bağlı kavramlardır; sözcük farkı teknik kayıt farkı olabilir.",
+   "missing_context": [
+    "Mahkeme kararındaki teknik ifade.",
+    "Kurumların benzer dosyalarda tercih ettiği terim."
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün oğlu Emir Sarıgül, etkin pişmanlıktan faydalanarak tahliye edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CHP bağlantılı karanlık finans çarkına yönelik yürütülen dev kara para aklama soruşturmasında bomba bir gelişme yaşandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'daki kara para aklama soruşturmasında tutuklanan Emir Sarıgül'e \"ev hapsi\" şartıyla tahliye",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit'in başlık ve lede'inde parti bağlantısı etiketi ('CHP bağlantılı'), 'karanlık finans çarkı' ve 'bomba gelişme' gibi değerlendirici sözler ve 'etkin pişmanlık' seçimi aynı yönde bir bütün çiziyor. AA aynı olguları bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Bu tercihler tek tek soruşturma dosyasındaki ifadelerin aktarımı da olabilir; ortak bir yön, yayın çizgisinden ya da kaynaktan gelebilir.",
+   "missing_context": [
+    "Akit'in kullandığı kaynağın tam metni.",
+    "Akit'in benzer haberlerdeki dili."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül ailesine yönelik 'kara para aklama' soruşturması kapsamında Mustafa Sarıgül’ün oğlu Emir Sarıgül ev hapsi kararıyla adli kontrol uygulanarak tahliye edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CHP bağlantılı karanlık finans çarkına yönelik yürütülen dev kara para aklama soruşturmasında bomba bir gelişme yaşandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor (koşul 0). Akit lede'i soruşturmayı 'karanlık finans çarkı' diye niteleyerek suç yapısını önceden kesin gibi sunuyor ve iddia işareti taşımıyor; ancak başlık dilbilgisinde kimseye özne olarak suç atfı yok, Yeni Şafak ve AA ise 'iddia/soruşturma' çerçevesini koruyor.",
+   "alternative_explanation": "'Etkin pişmanlık' hükmü hukuki bir terim olarak olgusal bildirim yapıyor olabilir; Akit'in nitelemesi de dosya bilgisine dayanabilir.",
+   "missing_context": [
+    "Soruşturma dosyasının kapsamı.",
+    "Akit başlığının tam lede'i."
+   ]
+  }
+ ]
+}

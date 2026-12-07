@@ -1,0 +1,188 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Altınbaş ailesinin kontrolündeki Sümer Varlık'a kayyım atandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sümer Varlık Yönetim'e TMSF kayyum olarak atandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel şirketi \"Altınbaş ailesinin kontrolündeki\" diye niteliyor, diğerleri yalnızca şirket adını veriyor; ayrıca \"kayyum\"/\"kayyım\" yazımları ayrışıyor.",
+   "alternative_explanation": "Yazım farkı yalnızca imla/kayıt farkıdır; aile bağlantısı belirtmek ise bilgi eklemek de olabilir.",
+   "missing_context": [
+    "Farkın çağrışımının okuyucuda ayrıştığına dair veri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni yönetim kurulu belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında tutuklanmıştı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber7 yeni yönetim kurulunu, Cumhuriyet eski yöneticinin tutukluluğunu, AA/NTV ise yalnızca atamayı öne çıkarıyor; aynı olgunun farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Ek ayrıntılar kaynak (KAP açıklaması) içeriğinden gelen doğal seçimler olabilir.",
+   "missing_context": [
+    "Başlıkların yayın saatinden bağımsız seçim gerekçesi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum iki seçeneği tek yol olarak sunmuyor; başlıklar tek bir idari olguyu bildiriyor.",
+   "alternative_explanation": "Haber bir ihtimal tartışması değil, kesinleşmiş bir atamadır.",
+   "missing_context": [
+    "Alternatif bir yönetim seçeneği önerisi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Altınbaş Holding'in ardından",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Birgün olayı Altınbaş Holding'e yönelik önceki atamanın ardından konumlayarak daha geniş örüntüye atıf yapıyor; bu nedenle tekil vaka çerçevesi tamamlanmıyor.",
+   "alternative_explanation": "Çoğu kurum kısa bir tek olay duyurusu veriyor; bu kısalık format gereğidir.",
+   "missing_context": [
+    "Kayyum atamalarının yapısal seyrini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sümer Varlık Yönetim'e TMSF kayyum olarak atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürerken (Ensonhaber) başlıklar atamayı pasif bildiriyor; belirli bir kişiye sorumluluk yüklemiyor.",
+   "alternative_explanation": "Başlık yalnızca idari işlemi bildirir, suç atfı yapmaz.",
+   "missing_context": [
+    "Soruşturmanın aşaması",
+    "Suçlamaya ilişkin attribüsyon ifadeleri"
+   ]
+  }
+ ]
+}

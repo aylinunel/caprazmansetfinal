@@ -1,0 +1,230 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı için kritik açıklama! Atama dağılımı belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "SON DAKİKA | Öğretmen atama dağılımı belli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "MEB'in 15 bin öğretmen adayı için kontenjan dağılımı açıklandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Haber7, CNN Türk, Sabah ve BirGün aynı duyuruyu 'atama' diye adlandırırken T24, Hürriyet ve diğerleri 'kontenjan dağılımı' ve 'hazırlık eğitimine alınacak adaylar' diyor; 'atama' kadro güvencesi çağrışımı taşıyor, 'kontenjan/alım' ise hazırlık eğitimi kapısını anlatıyor (koşul 2).",
+   "alternative_explanation": "'Öğretmen ataması' gündelik dilde tüm öğretmenlik alım sürecini kapsayan yaygın bir kısaltma olabilir.",
+   "missing_context": [
+    "MEB duyurusunun resmî terimleri.",
+    "Bu kurumların önceki duyurulardaki terim kullanımı."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı için başvurular 9-15 Aralık'ta: İşte kontenjan dağılımları",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Zirvenin sahibi yine değişmedi! MEB, 15 bin öğretmen adayının kontenjan dağılımını açıkladı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "MEB 15 bin öğretmen adayı için kontenjan dağılımını duyurdu: İşte ilk 5 bölüm",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı MEB duyurusunda Yeni Şafak başvuru tarihini, Türkiye Gazetesi en çok kontenjan alan branş sıralamasını, Mynet ilk 5 bölümü öne çıkarıyor; boyut farkı belirgin. Bunlar aynı duyurunun farklı ayrıntıları olduğundan çatışan bir çerçeve değil, ayrıntı seçimi.",
+   "alternative_explanation": "Duyuru birden çok bilgi içerdiği için farklı kurumlar farklı ayrıntıyı başlığa taşımış olabilir; yön farkı kanıtı yok.",
+   "missing_context": [
+    "MEB duyurusunun tam içeriği.",
+    "Başlık tercihlerinin okur ilgisine göre yapılıp yapılmadığı."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı alımına ilişkin alan bazlı kontenjan dağılımı hafta sonu açıklanacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da lede iki seçeneği tek seçenek olarak sunmuyor; kontenjan duyurusu seçenek kurgusu içermiyor.",
+   "alternative_explanation": "Konu bir idari duyuru; ikili seçenek çerçevesi yok.",
+   "missing_context": [
+    "Yorum içeriklerinde bir ikilem kurulup kurulmadığı."
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2026 MEB-AGS sonuçlarına göre yapılacak başvurular, 9-15 Aralık'ta elektronik ortamda alınacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde 'sonuçlarına göre' bir dayanak bildiriyor, ancak bir şeyin başka bir şeye yol açtığını öne süren nedensellik ifadesi (yüzünden, sonucunda) yok.",
+   "alternative_explanation": "'AGS sonuçlarına göre' idari bir ölçüt göstergesidir, nedensellik iddiası değil.",
+   "missing_context": [
+    "Metinde gizli bir nedensellik iddiası olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayının branş kontenjanları hafta sonu belli olacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay tek bir kişi ya da vaka değil, 15 bin kişilik bir kontenjan duyurusu; yapısal bir sorunu tek vaka üzerinden anlatma durumu yok.",
+   "alternative_explanation": "Haber idari bir duyuruyu aktarıyor; vaka-yapı karşıtlığı beklenmez.",
+   "missing_context": [
+    "Öğretmen istihdamının yapısal sorunlarına dair bağlam."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakan Tekin: 15 bin öğretmen adayının branş dağılımı hafta sonu açıklanacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay, sorumluluğu belirlenmemiş bir soruşturma ya da inceleme değil, bir kontenjan duyurusu; başlıkta kimseye blam atanmıyor.",
+   "alternative_explanation": "Başlıklar bakanlığın planını bildiriyor; suçlama ya da hesap sorma bağlamı yok.",
+   "missing_context": [
+    "Duyurunun bir tartışma ya da denetimle bağlantısı."
+   ]
+  }
+ ]
+}

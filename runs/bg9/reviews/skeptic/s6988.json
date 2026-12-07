@@ -1,0 +1,228 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İtirafçı olan Emir Sarıgül ev hapsi şartıyla serbest bırakıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Emir Sarıgül ev hapsiyle tahliye edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel 'serbest bırakıldı', diğerleri 'tahliye edildi' diyor; aynı olgunun sözcük farkı var (koşul 0), ama metin bir yargı ya da tercihi bu sunum farkına bağlamıyor ve eşdeğerlik üzerinden bir çıkarım yapılmıyor.",
+   "alternative_explanation": "'Tahliye' ve 'serbest bırakıldı' hukuki haber dilinde neredeyse eşanlamlıdır; fark üslup tercihidir.",
+   "missing_context": [
+    "Okurun yargısının sözcüğe göre değiştiğine dair veri."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı Örgütlü Suçlar Soruşturma Bürosu tarafından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit lede'i soruşturmayı yürüten makamı (Başsavcılık Örgütlü Suçlar Bürosu) anıyor (koşul 0); ancak bu statü bir iddianın gerekçesi yapılmıyor ve karşı kanıt bastırılmıyor.",
+   "alternative_explanation": "Soruşturma makamını kaynak göstermek haber yazımında olağan bir atıf biçimidir.",
+   "missing_context": [
+    "Başsavcılığın resmî açıklama metni.",
+    "Savunmanın görüşü."
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP bağlantılı karanlık finans çarkına yönelik yürütülen dev kara para aklama soruşturmasında bomba bir gelişme yaşandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit lede'i soruşturmayı önceden 'CHP bağlantılı karanlık finans çarkı' olarak nitelendiriyor; bu bir önyargıya işaret edebilir, fakat metin önceki bir beklentiyi açıkça beyan edip karşı kanıtı seçici olarak elediğini göstermiyor.",
+   "alternative_explanation": "İfade, haberin kaynağının soruşturma dosyası tanımını aktarıyor olabilir; asimetrik kanıt işleme için ikinci bir kıyas gerekir.",
+   "missing_context": [
+    "Akit'in önceki haberlerindeki tutumu.",
+    "Soruşturma dosyasının resmî tanımı."
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "CHP bağlantılı karanlık finans çarkına yönelik",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Erzincan Milletvekili Mustafa Sarıgül'ün oğlu Emir Sarıgül",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler grup (parti) bağlantısını anıyor (koşul 0); ancak kart kendi grubunu kayırmayı arar, burada bir parti bağlantısı olumsuz çerçevede geçiyor (karşı grubu karalama), yani kendi grubuna daha uygun standart uygulandığı gösterilmiyor.",
+   "alternative_explanation": "Parti bağlantısı soruşturma konusunun doğal bir parçası (Mustafa Sarıgül milletvekili); haber kaynağında yer alan bir olgu olabilir.",
+   "missing_context": [
+    "Aynı kurumun kendi yakın partisindeki benzer iddialara yaklaşımı.",
+    "Bağlantının gerçekliği."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "bomba bir gelişme yaşandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'bomba bir gelişme' diyerek haberi çarpıcılaştırıyor; ancak bu çarpıcılığın bir yargıya/seçime bağlandığı ve karşı kanıtın göz ardı edildiği metinde görülmüyor.",
+   "alternative_explanation": "'Bomba gelişme' dramatik ama yaygın bir haber kalıbıdır; muhakeme hatası kanıtı değil.",
+   "missing_context": [
+    "Çarpıcı ifadenin okuyucu yargısını etkilediği veri.",
+    "Akit'in diğer haberlerdeki söylemi."
+   ]
+  },
+  {
+   "card_id": "messenger-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Babam, Özgür Özel’e 350 bin dolar verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol'un lede'inde Emir Sarıgül'ün ifade ettiği bir iddia (koşul 0, belirli bir iddia) aktarılıyor; ancak iddianın kabul ya da reddinin kaynağın itibarına bağlandığına dair bir ifade yok.",
+   "alternative_explanation": "İddia ifade olarak aktarılıyor; bir kişinin ifadesinin habere konu olması, iddianın kaynağa göre değerlendirildiğini göstermez.",
+   "missing_context": [
+    "İddiaya verilen karşılık (inkar/doğrulama).",
+    "Aynı iddianın başka bir kaynaktan nasıl karşılandığı."
+   ]
+  }
+ ]
+}

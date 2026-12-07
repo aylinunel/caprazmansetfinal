@@ -1,0 +1,248 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA I Antalya'da istifa depremi: Başkan Vekili Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Siyaset gündemini sarsan son dakika gelişmesi Antalya'dan geldi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Antalya Büyükşehir Belediye Başkanvekili Büşra Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sabah 'istifa depremi', A Haber 'siyaset gündemini sarsan' sözleriyle olguyu (bir istifa) abartılı bir etki tonuyla sunuyor; Haberler ve T24 aynı olguyu bu sözler olmadan veriyor.",
+   "alternative_explanation": "'Deprem' siyasi haberlerde yerleşik bir kalıp; Antalya'da başkan vekilinin istifasının yerel siyaseti sarsması da gerçekten olası bir olgu olabilir.",
+   "missing_context": [
+    "Gelişmenin gerçek siyasi etkisi.",
+    "Sabah ve A Haber'in benzer haberlerdeki üslubu."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya'da CHP'den iki istifa: Fahri Duran ve Büşra Özdemir partiden ayrıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "AKP'ye katılacağı iddia edilmişti: Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir CHP'den istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Antalya Büyükşehir Belediye Başkanvekili Büşra Özdemir CHP’den istifa etti: Yarın AK Parti’ye geçmesi bekleniyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı istifa olgusunda Hürriyet iki istifanın sayısını, Evrensel 'AKP'ye katılacağı iddia' dalını, TGRT ise 'yarın AK Parti'ye geçmesi' beklentisini öne çıkarıyor; farklı boyutlar aynı saat aralığında (19:46-22:29) yayımlandı.",
+   "alternative_explanation": "Hürriyet ve Sözcü'nün Fahri Duran'ı da içermesi bir ek olgu (ikinci istifa); bu farklı olgu bildirimi de olabilir.",
+   "missing_context": [
+    "Fahri Duran'ın istifasının zamanı.",
+    "Başlıkların yazıldığı andaki bilgi."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'ye katılacağı iddia edilmişti: Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir CHP'den istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "AK Parti'ye katılması bekleniyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Evrensel/Sol 'AKP' ve 'iddia edilmişti' derken, Akit/TGRT 'AK Parti' ve 'bekleniyor' diyor; aynı olgu için farklı sözcükler kendi seslerinde (koşul 1). Ancak 'AKP' ile 'AK Parti' çoğunlukla parti adı kısaltma tercihi, 'iddia' ile 'bekleniyor' ise kesinlik derecesi farkı; çağrışım farkı mı kayıt farkı mı belirsiz.",
+   "alternative_explanation": "Farklı kurumların parti adını yazma biçimi uzun süredir yerleşik bir üslup konusudur.",
+   "missing_context": [
+    "Kurumların parti adı yazım kuralları.",
+    "Haberde iddianın kaynağı."
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rota AK Parti mi? Antalya'da Büşra Özdemir CHP'den istifa etti: Gözler Ankara'ya çevrildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı 'Rota AK Parti mi?' diye öngörüyle başlıyor, fakat olay (istifa) aynı başlıkta ve ana cümlelerden biri olarak yer alıyor; olay yalnızca lede'de ya da hiç yer almıyor koşulu karşılanmıyor.",
+   "alternative_explanation": "Başlık soru biçiminde bir beklentiyi önce koyup olayı hemen ardından veriyor; olay kaybolmuyor.",
+   "missing_context": [
+    "Başlığın tam metni.",
+    "TGRT, Akit gibi başka başlıkların yapısı (olay önde)."
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA I Antalya'da istifa depremi: Başkan Vekili Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rota AK Parti mi?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah 'istifa depremi', Takvim 'rota' benzetmesi kullanıyor (koşul 0); ancak 'siyasi deprem' kalıplaşmış bir deyim, 'rota' sorusu da bir yön belirtiyor; metin bir düşman, çare ya da savunma gibi roller atamıyor.",
+   "alternative_explanation": "Deprem ve rota siyasi haber dilinde kalıplaşmış mecazlardır; yeni bir mantık getirmezler.",
+   "missing_context": [
+    "Mecazın okurda ek anlam yaratıp yaratmadığı."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya Büyükşehir Belediye Başkanvekili Büşra Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir istifadır; sorumluluğu belirlenmemiş bir soruşturma, dava ya da inceleme söz konusu değil, dolayısıyla koşul 0 karşılanmıyor.",
+   "alternative_explanation": "Başlıklar bir kişinin kendi kararını bildiriyor; suçlama ya da sorumluluk atfı yok.",
+   "missing_context": [
+    "İstifanın bir soruşturmayla bağlantısı olup olmadığı (Böcek'in tutukluluğu bağlamı)."
+   ]
+  }
+ ]
+}

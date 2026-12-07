@@ -1,0 +1,113 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Binlerce gencin hayallerini süsleyen dev kadro alımında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta ledinde duygusal ve çarpıcı bir ifade (hayal, dev kadro) kullanıyor; ancak bu ifade bir yargı ya da seçimle ilişkilendirilmiyor, yalnızca ilanın çekiciliğini anlatıyor.",
+   "alternative_explanation": "Duygusal dil, okuyucu çekmeye yönelik başlık üslubu olabilir; bir muhakeme hatası göstermez.",
+   "missing_context": [
+    "Çarpıcı ayrıntının bir karara dayanak yapıldığını gösteren cümle"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başvurular 7 Aralık'ta bitiyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "JANDARMA 9 BİN UZMAN ERBAŞ ALIMI BAŞLADI!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Memurlar son tarihi, Vatan ise başvuruların başladığını öne çıkarıyor; farklı vurgu var ancak bu farkın bir tercih ya da yargı doğurduğu metinde bağlanmıyor.",
+   "alternative_explanation": "Aynı ilanın farklı yönleri (başlangıç ve bitiş) farklı günlerde öne çıkarılmış olabilir.",
+   "missing_context": [
+    "Sunum farkının okurun kararına etkisi",
+    "Eşdeğer seçenekler"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı, Jandarma Genel Komutanlığına 9 bin uzman erbaş alımı yapılacağını duyurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler ilanın kaynağını (Akademi Başkanlığı) gösteriyor; kaynak belirtilmiş, fakat otoritenin gerekçe yerine geçtiğine ya da itirazın bastırıldığına dair bir işaret yok.",
+   "alternative_explanation": "Resmi ilan haberlerinde kaynağı belirtmek standart doğrulama pratiğidir.",
+   "missing_context": [
+    "Otoritenin kararına karşı çıkan bir görüş",
+    "Kararın gerekçelendirilmesi"
+   ]
+  }
+ ]
+}

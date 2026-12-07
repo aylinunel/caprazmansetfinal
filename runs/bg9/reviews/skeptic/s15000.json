@@ -1,0 +1,218 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakan Tekin: 15 bin öğretmen adayının branş dağılımı hafta sonu açıklanacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Millî Eğitim Bakanı kaynak olarak gösteriliyor (koşul 0); ancak bakanın sözü bir iddiayı reddetmek ya da karşı kanıtı bastırmak için kullanılmıyor, yalnızca bir takvim duyurusu aktarılıyor.",
+   "alternative_explanation": "Kontenjan ve sınav takvimini bakanlığın kendisi duyuruyor; bu kaynağa dayanmak uzmanlık ve yetkiye dayalı meşru bir haber pratiğidir.",
+   "missing_context": [
+    "Bakanlık açıklamasına karşı çıkan bir görüş.",
+    "Duyurunun resmî metni."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı için kritik açıklama! Atama dağılımı belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 'kritik açıklama' ifadesiyle haberin önemini vurguluyor; fakat bu vurgunun bir yargıya ya da karar tercihine bağlandığı ve karşı kanıtın göz ardı edildiği metinde görülmüyor.",
+   "alternative_explanation": "Binlerce adayı ilgilendiren bir kontenjan duyurusunun 'kritik' diye sunulması okur için bilgilendirici bir vurgu olabilir.",
+   "missing_context": [
+    "Vurgunun okur kararlarını etkileyip etkilemediği.",
+    "Haber7'nin benzer duyurulardaki dili."
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı alımına ilişkin alan bazlı kontenjan dağılımı hafta sonu açıklanacak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı için alan bazında kontenjan dağılımı belli oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Açıklanacak' (gelecek) ile 'belli oldu' (gerçekleşmiş) aynı bilginin eşdeğer iki tanımı değil, olayın iki farklı aşamasıdır; koşul 0 çürütülüyor.",
+   "alternative_explanation": "Fark, açıklamadan önceki ve sonraki günlerde yayımlanan haberlerin zaman farkından ileri geliyor.",
+   "missing_context": [
+    "Başlıkların yayın saatleri.",
+    "Sunumun bir yargıyı değiştirdiğine dair kanıt."
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Akademide eğitim gören 10 bin adayın şubat sonunda süreci tamamlayarak göreve başlaması beklenirken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar lede'inde 10 bin adayın göreve başlaması ve ardından 15 bin kontenjan gibi iki sayı geçiyor (koşul 0 için bir referans), ancak sonraki 15 bin kararı ilk sayıya dayandırılmıyor ve bir tahmin hatası da gösterilmiyor.",
+   "alternative_explanation": "10 bin ve 15 bin farklı kohortlara ait planlama rakamları olabilir; ardışık değil bağımsız sayılardır.",
+   "missing_context": [
+    "10 bin ve 15 bin rakamlarının ilişkisi.",
+    "Kontenjan kararının gerekçesi."
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üç yıldır birinci olan Sınıf Öğretmenliği 3 bin 976 kontenjanla ilk sıradaki yerini korurken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin bir alanın kontenjan sıralamasını bildiriyor; bir alandaki olumlu izlenimin başka bir alana yayıldığına dair yargı yok.",
+   "alternative_explanation": "Kontenjan sıralaması, atama ihtiyacına dayalı idari bir listedir; ilişkisiz bir yargı yayılımı gözlenmiyor.",
+   "missing_context": [
+    "Olumlu izlenim hangi alanda tanımlanıyor.",
+    "Alanlar arasında bağlantı olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Adayların başvuruları 9 Aralık 2026'da başlayacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir faaliyeti kendi zevki için yapan bir kişi ve ödül kaldırılması sonrası ilgi düşüşü yok; yalnızca bir başvuru takvimi aktarılıyor. Etki hiç gösterilemiyor.",
+   "alternative_explanation": "Bu bir idari başvuru duyurusu; içsel motivasyon-dış ödül ilişkisini ele alan bir içerik değil.",
+   "missing_context": [
+    "Adayların motivasyonuna dair veri.",
+    "Bir ödül ve önceki taban düzeyi."
+   ]
+  }
+ ]
+}

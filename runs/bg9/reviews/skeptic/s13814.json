@@ -1,0 +1,129 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Binlerce gencin hayallerini süsleyen dev kadro alımında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma saflarına 9 bin yeni güç katılıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta ve Akşam duygusal/çarpıcı ifadeler kullanıyor, ancak bu ifadelerin bir yargıya, tahmine ya da tercihe gerekçe yapıldığı yazılmıyor; hepsi duyuru haberi.",
+   "alternative_explanation": "Kamuya açık bir personel ilanında \"dev kadro\", \"yeni güç\" gibi ifadeler okur ilgisini çekmeye yönelik üslup tercihidir; karar süreci tarif edilmiyor.",
+   "missing_context": [
+    "Bu vurgunun herhangi bir değerlendirmeyi etkilediğine dair kanıt",
+    "Kontenjanın başka alımlarla karşılaştırılması"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma 9 bin uzman erbaş alımı yapacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "JANDARMA 9 BİN UZMAN ERBAŞ ALIMI BAŞLADI!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Yapacak\" ve \"başladı\" başlıkları aynı olgu değil; biri duyuruyu, diğeri başvuru dönemini bildiriyor; zaman noktası farklı olduğundan eşdeğerlik koşulu sağlanmıyor.",
+   "alternative_explanation": "Haber 23 Kasım'dan 24 Kasım'a kadar yayıldığı için \"yapacak\" ve \"başladı\" ifadeleri sürecin farklı aşamalarını doğru aktarıyor olabilir.",
+   "missing_context": [
+    "Kuruma göre ilan ve başvuru zamanlarının tam kronolojisi",
+    "Okurun bu çerçeveye göre davranış değiştirdiğine dair veri yok"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı, Jandarma Genel Komutanlığına 9 bin uzman erbaş alımı yapılacağını duyurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Kurum, alımı yapan ve duyuran taraf olduğu için kaynak olarak anılıyor; metinde bir karşı iddia veya endişe yok, dolayısıyla otoriteye boyun eğme değil resmi duyuru aktarımı var.",
+   "alternative_explanation": "Personel alımı duyurusunun kaynağı zaten ilgili kurumdur; bu durumda otoriteye atıf bir kanıt standartı gereğidir.",
+   "missing_context": [
+    "Duyuruya itiraz eden ya da şartları eleştiren bir görüş yok",
+    "Otorite statüsünün hangi karara ağırlık verdiği belirsiz"
+   ]
+  }
+ ]
+}

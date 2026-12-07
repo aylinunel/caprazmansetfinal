@@ -1,0 +1,217 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberlerde olay İran Devrim Muhafızları'nın açıklamasına atfediliyor; kaynak otorite olarak belirtilmiş, ancak açıklamanın değerlendirmeye gerek duyulmadan doğru kabul edildiğine dair bir gerekçe ya da itirazın bastırıldığı görülmüyor.",
+   "alternative_explanation": "Çatışma bölgesinde olayı yalnızca tarafın kendisi duyurduğu için kaynak atfı doğrulama dürüstlüğüdür.",
+   "missing_context": [
+    "Bağımsız doğrulama (gemi sahibi, denizcilik kuruluşları)",
+    "Açıklamanın karşıt görüşleri"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İran Ordusu Deniz Kuvvetleri Halkla İlişkiler Birimi’nden yapılan açıklamada",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda iki petrol tankerinin mayına çarptığını açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı olay bazı kurumlarda Devrim Muhafızları, bazılarında Ordu Deniz Kuvvetleri açıklamasına atfediliyor; bu farklı atıf biçimidir ama bir hatırlama kaynağı karışıklığı olarak belgelenmiyor.",
+   "alternative_explanation": "Muhafızlar ve Ordu iki ayrı açıklama yapmış, ya da farklı tarihlerdeki farklı olayları aktarmış olabilir.",
+   "missing_context": [
+    "Asıl açıklamanın metni",
+    "Hangi kurumun hangi olayı duyurduğu"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda 1 petrol tankeri mayına çarptı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı'nda 2 petrol tankeri mayına çarptı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA \"1\", Ensonhaber \"2\" tanker diyor; farklı sayılar var ama bir kararın ya da tahminin ilk sayıya bağlandığı belirtilmiyor.",
+   "alternative_explanation": "Sayı farkı, olayın günler içinde gelişmesinden ve yeni tankerlerin eklenmesinden kaynaklanıyor.",
+   "missing_context": [
+    "Sayıya dayalı bir tahmin ya da karar",
+    "Zaman sıralaması"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği! Petrol tankeri alev alev yandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ahaber başlığı olumsuz ve yoğun bir dil kullanıyor; ancak olumsuz bilginin karşılaştırılabilir olumlu bilgiye göre orantısız ağırlıklandırıldığı gösterilmiyor.",
+   "alternative_explanation": "Tanker yangını gerçekten olumsuz bir olaydır; dil olayın doğasını yansıtıyor olabilir.",
+   "missing_context": [
+    "Olumlu ya da dengeleyici bilgilerin varlığı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hürmüz Boğazı’nda peş peşe patlamalar!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hürmüz'de mayın paniği! Petrol tankeri alev alev yandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit ve Ahaber, çarpıcı ve canlı ifadeleri öne çıkarıyor (peş peşe patlamalar, alev alev); ancak bu canlılığın bir yargı ya da çıkarım yönünde kullanıldığı açık değil.",
+   "alternative_explanation": "Patlama ve yangın haberlerinde canlı dil olağan başlık üslubudur.",
+   "missing_context": [
+    "Çarpıcı ayrıntının yargıya etkisi",
+    "Daha sönük ayrıntıların göz ardı edildiğine dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Böylece aynı gün içinde mayına çarpan tanker sayısı üçe yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star bugünkü olay sayısını aktarıyor; kolay hatırlanan örneklerin olasılık yargısına dayanak yapıldığı yok.",
+   "alternative_explanation": "Sayıların güncellenmesi olayın seyrini bildirir, olasılık yargısı değildir.",
+   "missing_context": [
+    "Risk ya da sıklık tahmini yapan bir cümle"
+   ]
+  }
+ ]
+}

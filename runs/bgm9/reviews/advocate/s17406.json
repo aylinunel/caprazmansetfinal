@@ -1,0 +1,252 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenle aranıyordu, Sırbistan’da enselendi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Firar Sırbistan'da son buldu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Suç örgütü elebaşı Alaettin Onur Çavuşoğlu Sırbistan’da yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit \"enselendi\", Akşam \"firar son buldu\" gibi değer yüklü sözcükler kullanıyor; TRT Haber aynı olguyu \"yakalandı\" ile nötr aktarıyor.",
+   "alternative_explanation": "Bu sözcükler gündelik gazete dilinde olağan sayılabilir; yine de olgudan fazlasını ima ediyor.",
+   "missing_context": [
+    "Kurumların yayın dili politikası"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suç örgütü lideri Alaettin Onur Çavuşoğlu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırmızı bültenle aranan çete lideri",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Avcılarlı Şeytan Onur",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi TGRT'de \"suç örgütü lideri\", 10Haber'de \"çete lideri\", Milli Gazete'de \"Avcılarlı Şeytan Onur\" olarak anılıyor; \"çete\" ve lakap tanımlamanın ötesinde değerlendirme taşıyor.",
+   "alternative_explanation": "Resmî açıklamada da \"suç örgütü elebaşı\" ifadesi geçtiği için etiketler kaynaktan devralınmış olabilir.",
+   "missing_context": [
+    "Etiketlerin ne kadarının resmî açıklamadan geldiği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sırbistan’da enselendi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sırbistan'da yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sırbistan'da teslim alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı olay için \"yakalandı\", \"enselendi\", \"teslim alındı\", \"iade edildi\", \"getirildi\" kullanılıyor; \"enselendi\" belirgin biçimde farklı çağrışım taşıyor.",
+   "alternative_explanation": "İade/getirildi farkı süreç aşaması (karar mı, varış mı) farkını da yansıtıyor olabilir.",
+   "missing_context": [
+    "Yayın saatine göre sürecin hangi aşamada olduğu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 ayrı yakalama kararı var.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Alaettin Onur Çavuşoğlu kimdir, neden aranıyordu?",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sırbistan'da yakalanan Alaettin Onur Çavuşoğlu'nun teslim işlemleri başladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "NTV yakalama kararı sayısını, Milli Gazete kişinin geçmişini, Haberler teslim sürecini öne çıkarıyor; aynı olgunun farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Farklı yayın saatleri olayın farklı aşamalarını yansıtıyor olabilir.",
+   "missing_context": [
+    "Başlık güncelleme geçmişi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık iki seçeneği tek yol olarak sunmuyor; haber bir iade olgusunu bildiriyor.",
+   "alternative_explanation": "Olay kesinleşmiş bir iadedir, seçenek tartışması yoktur.",
+   "missing_context": [
+    "Alternatif bir hukuki yol önerisi"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İade talebinin kabul edilmesinin ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde \"ardından\" yalnızca zaman sırasını bildiriyor; açık bir \"yüzünden/sonucunda\" nedensellik iddiası yok.",
+   "alternative_explanation": "Süreç sırası (yakalama, talep, kabul, nakil) idari akışın olağan tarifidir.",
+   "missing_context": [
+    "Sıralı olaylar arasında nedensel iddia"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon krizini haberleştirmişlerdi: Gazeteciler Şaban Sevinç ve Mustafa Balcı hakkında tahliye kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ömer Çelik'in fotoğrafını paylaşmışlardı: Mustafa Balcı'ya beraat, Şaban Sevinç'e hapis cezası",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "18 yıla kadar hapis isteniyordu: Şaban Sevinç ve Mustafa Balcı hakkında mahkemeden karar çıktı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı karar farklı boyutlarda sunuluyor: Cumhuriyet haberleştirdikleri konuyu (Fon krizi), Bianet paylaşılan fotoğrafı, Takvim 18 yıllık hapis istemini, Sol ise 48 günlük tutukluluğu ve tahliyeyi öne çıkarıyor.",
+   "alternative_explanation": "Kararın birden çok boyutu olduğundan her kurum için ayrı bir ayrıntı seçmek olağandır; bu, aynı olgunun farklı yönlerinin seçimidir. Haber aşaması farkı yok.",
+   "missing_context": [
+    "Her kurumun lede ile başlığın bütünlüğü",
+    "Yayın anları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturmasına ilişkin haber ve paylaşımları gerekçe gösterilerek 9 Ekim’den bu yana tutuklu bulunan gazeteciler",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasını haberleştirmişlerdi: Gazeteciler Mustafa Balcı’ya beraat, Şaban Sevinç’e ceza ve tahliye!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sevinç \"halkı yanıltıcı bilgiyi alenen yayma\" suçundan 1 yıl 3 ay cezaya çarptırıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mahkeme Şaban Sevinç'e 1 yıl 3 ay hapis verip tahliyesine hükmetti; Balcı beraat etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Sol soruşturmayı 'fon vurgunu' diye, T24 ve Yeni Şafak 'fon soruşturması' diye anıyor; 'vurgun' bir suç değerlendirmesi taşıyor. Benzer şekilde Birgün 'cezaya çarptırıldı' derken Haberler 'hapis verip' diyor.",
+   "alternative_explanation": "'Fon vurgunu' vakanın halk arasındaki adı da olabilir; bu durumda fark kurumun kendi değerlendirmesi değil kamuda yerleşmiş addır.",
+   "missing_context": [
+    "Vakanın resmi adı",
+    "Kelimelerin kurumların kendi üslubuna göre karşılığı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Savcı Sözcü.com.tr editörü Mustafa Balcı’nın üç ayrı suçlamadan da beraatına",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında kamuoyunu yanıltıcı paylaşımlar yaptıkları iddiasıyla tutuklanan gazeteciler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "10haber 'Sözcü.com.tr editörü' unvanını ekliyor, diğerleri 'gazeteci' diyor; bu unvan tanımlayıcı. Türkiye Gazetesi'nin 'yanıltıcı paylaşımlar yaptıkları iddiasıyla' ifadesi atıflı. Hiçbir etiket tanımlamanın ötesinde bir değerlendirme taşımıyor.",
+   "alternative_explanation": "Unvan farkı kimlik bilgisinin ayrıntısı olup değerlendirme yüklü bir sıfat değildir; atıflı ifade de kurumun kendi etiketi sayılmaz.",
+   "missing_context": [
+    "Etiketlerin başlık dışındaki kullanımı",
+    "Kurumların diğer haberlerde aynı kişi için kullandığı sıfatlar"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon krizini haberleştirmişlerdi: Gazeteciler Şaban Sevinç ve Mustafa Balcı hakkında tahliye kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturmasına ilişkin haber ve paylaşımları gerekçe gösterilerek 9 Ekim’den bu yana tutuklu bulunan gazeteciler",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet 'Fon krizini haberleştirmişlerdi' ve Sol '9 Ekim'den bu yana tutuklu' diyerek kararı daha geniş bir fon soruşturması ve tutukluluk süreci içine yerleştiriyor; ancak bu bir eğilim ya da seri değil, aynı davanın öyküsü.",
+   "alternative_explanation": "Arka plan bilgisi haberin anlaşılması için verilmiş olabilir; tematik çerçeveleme yerine olağan bağlam cümlesidir.",
+   "missing_context": [
+    "Başlıkların geri kalanı",
+    "Daha geniş basın özgürlüğü bağlamının bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında kamuoyunu yanıltıcı paylaşımlar yaptıkları iddiasıyla tutuklanan gazeteciler",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mahkeme Şaban Sevinç'e 1 yıl 3 ay hapis verip tahliyesine hükmetti; Balcı beraat etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Dava ilk derece kararıyla sonuçlanmış, sorumluluk mahkeme tarafından belirlenmiş görünüyor; Haberler'de özne mahkeme ve fiil hapis vermek, yani failin suçlanması değil kararın aktarımı. Türkiye Gazetesi 'iddiasıyla' atfı kullanıyor.",
+   "alternative_explanation": "Aktif cümle yapısı mahkeme kararını bildirmenin olağan biçimidir; kişiye yöneltilmiş bir suçlama değildir.",
+   "missing_context": [
+    "Kararın kesinleşip kesinleşmediği",
+    "Başlıkta atıf işaretinin bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Savcı Balcı’ya beraat, Sevinç’e ceza istedi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin yalnızca iki seçenek sunmuyor; Mynet başlığındaki beraat/ceza karşıtlığı iki ayrı sanığın iki ayrı talebini aktarıyor.",
+   "alternative_explanation": "Başlık, iki kişi için iki ayrı karar durumunu özetliyor; ya/ya da kurgusu yok.",
+   "missing_context": [
+    "Üçüncü bir seçeneğin başlıkta dışlanıp dışlanmadığı"
+   ]
+  }
+ ]
+}

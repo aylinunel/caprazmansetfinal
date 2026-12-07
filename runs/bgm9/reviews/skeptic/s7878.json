@@ -1,0 +1,256 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan ABD Başkanı Trump ile görüştü: Barış için çabalarımız sürecek",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Trump ile görüştü: İran gerilimi ve Ukrayna gündemde",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İki lider, Türkiye-ABD ikili ilişkileri ile bölgesel ve küresel gelişmeleri ele aldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan görüşmede, ABD Başkanı Trumpa Türk Devletleri Teşkilatı Zirvesine verdiği destek için de teşekkür",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak Erdoğan'ın barış söylemini, Sözcü İran gerilimi ve Ukrayna gündemini, Hürriyet ikili ilişkileri ve bölgesel gelişmeleri, TRT Haber ise Trump'a Türk Devletleri Teşkilatı zirvesi için teşekkürü öne çıkarıyor. Aynı görüşmenin farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Görüşme çok konulu olduğundan farklı kurumların farklı ayrıntıyı seçmesi doğaldır; bazı başlıklar resmî açıklamanın farklı bölümlerinden alınmış olabilir.",
+   "missing_context": [
+    "İletişim Başkanlığı açıklamasının tam metni",
+    "Başlıkların yayın anları"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP Genel Başkanı ve Cumhurbaşkanı Recep Tayyip Erdoğan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "SON DAKİKA | Başkan Erdoğan, ABD Başkanı Trump ile görüştü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "BirGün Erdoğan'dan 'AKP Genel Başkanı ve Cumhurbaşkanı' diye, Sabah 'Başkan Erdoğan' diye söz ediyor; ikisi de unvan/rol bildiren tanımlayıcı etiketlerdir, kimlik bilgisinin ötesinde bir değerlendirme taşımıyorlar.",
+   "alternative_explanation": "Parti başkanlığı Erdoğan'ın fiilî bir rolüdür; 'Başkan' kısaltması yaygın bir hitap biçimidir. Etiket farkı değer yargısını değil unvan tercihini gösterir.",
+   "missing_context": [
+    "Kurumların diğer haberlerde aynı kişi için kullandığı etiketler"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Görüşmede iki ülke ilişkileri, İran-ABD gerilimi, Ukrayna-Rusya savaşı konuları gündeme geldi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Görüşmede İran'la süren savaş ve Ukrayna-Rusya savaşı ele alındı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Görüşmede, ABD ile İran arasındaki savaşın sona ermesi için diplomasi yolunu işaret eden Başkan Erdoğan, ’Türkiye olarak barış için",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı konu TGRT ve Sözcü'de 'İran-ABD gerilimi', Mynet'te 'İran'la süren savaş', Sabah'ta 'ABD ile İran arasındaki savaş' olarak adlandırılıyor. 'Gerilim' ile 'savaş' kelimeleri farklı şiddet çağrışımı taşıyor.",
+   "alternative_explanation": "Kurumlar resmî açıklamadaki ifadeyi farklı biçimde özetlemiş olabilir; ayrıca olayın aşaması (gerilim mi savaş mı) kurumlarca farklı değerlendirilmiş olabilir.",
+   "missing_context": [
+    "Resmî açıklamadaki asıl ifade",
+    "Gerçek durumun hukuki nitelendirmesi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile telefonda görüştü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Görüşmede iki ülke ilişkileri, İran-ABD gerilimi, Ukrayna-Rusya savaşı konuları gündeme geldi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Başlıklar görüşmeyi tek bir olay olarak bildiriyor; TGRT lede'i gündem maddelerini sıralıyor ama olayı bir eğilim, seri ya da politika sürecine yerleştirmiyor.",
+   "alternative_explanation": "Gündem maddeleri görüşmenin içeriğidir, geniş bağlam sunma çabası değil.",
+   "missing_context": [
+    "Önceki Erdoğan-Trump görüşmelerine atıf"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan görüşmede, ABD Başkanı Trumpa Türk Devletleri Teşkilatı Zirvesine verdiği destek için de teşekkür",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TRT Haber'in 'destek için de teşekkür' ifadesi bir şükran bildirimidir ve Erdoğan'a atfedilmiştir; kurumun kendi nedensel iddiası yok.",
+   "alternative_explanation": "Teşekkür cümlesi resmî açıklamayı aktarır; nedenselliği kurumun kendi sesiyle öne sürmez.",
+   "missing_context": [
+    "Başlık ile gövde arasındaki bağ"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Masada İran ve Ukrayna vardı! Cumhurbaşkanı Erdoğan ile Trump telefonda görüştü!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit'in 'masada ... vardı' ifadesi yerleşik bir deyimdir (gündemde olmak); düşman, çare ya da savunma gibi roller atamıyor.",
+   "alternative_explanation": "'Masada olmak' gündem maddesi anlamında standart haber dilidir; metafor olarak çerçeve yaratmıyor.",
+   "missing_context": [
+    "Gövde metindeki başka metaforlar"
+   ]
+  }
+ ]
+}

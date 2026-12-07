@@ -1,0 +1,246 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dev operasyon: 21 şirkete TMSF kayyım atandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milligazete kendi sesiyle \"dev operasyon\" diyor; Akşam aynı olguyu bu sözcük olmadan veriyor.",
+   "alternative_explanation": "\"Dev\", 21 şirket ve iki kişinin tüm varlığı gibi ölçeği tarif eden bir niceleme olabilir; değerlendirici bir yük taşıdığı kesin değildir.",
+   "missing_context": [
+    "\"Dev\" sözcüğünün nesnel ölçüte dayanıp dayanmadığı",
+    "Milligazete'nin diğer başlıklardaki benzer kullanımı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "TMSF yönetime geçti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "4 şirketin yönetimi TMSF'ye devredildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurumlar \"kayyım atandı\", \"yönetime geçti\", \"devredildi\" gibi farklı fiiller kullanıyor ama bunlar aynı hukuki işlemi biraz farklı üslupla anlatıyor.",
+   "alternative_explanation": "Fark üslup ve yazım (kayyum/kayyım) düzeyinde; çağrışım farkı değil, redaksiyon tercihi olabilir.",
+   "missing_context": [
+    "Bu fiillerin okurda farklı çağrışım yarattığına dair kanıt yok"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ballı çiftinin malına el konuldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akşam başlığı yalnızca şirket sayısını, Sondakika başlığı ayrıca kişilerin mal varlığına el koymayı öne çıkarıyor; aynı olgunun farklı boyutları olabilir.",
+   "alternative_explanation": "İkinci dalgada 4 ve 9 şirket haberleri ayrı bir anı anlattığından fark gelişen hikâyeden doğuyor olabilir; ledeler her iki boyutu da zaten içeriyor.",
+   "missing_context": [
+    "Başlık farkının okuyucu algısına etkisi",
+    "Kurumların başlığı kısaltma kısıtı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 21 şirkete kayyum atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, ancak başlıklar edilgen (\"atandı\") ve özne olarak yargı kararını veriyor; kimseye suç veya kusur yüklenmiyor.",
+   "alternative_explanation": "El koyma ve kayyum, tedbir niteliğinde kararlardır; sorumluluğun belirlenmesinden bağımsız idari/koruma işlemini bildirir.",
+   "missing_context": [
+    "Metinlerde iddia/şüphe işaretlerinin yeterliliği",
+    "Suç isnadı içeren bir başlık bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Finansal Kurumlar Birliği Yönetim Kurulu Başkanı ve Türkiye Basketbol Federasyonu Yedek Üyesi Ali Emre Ballı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ballı kardeşlerin malvarlıklarına el konuldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet unvanlarla, Milligazete \"ballı kardeşler\" ile anıyor; biri kimlik bilgisi, diğeri hatalı/oyunlu bir kısaltma, ama meşruiyet yargısı taşıdığı gösterilmiyor.",
+   "alternative_explanation": "Unvan farkları kaynak sınırlamasından veya uzunluk tercihinden gelir; \"ballı\" soyadı kullanımı basit bir kelime oyunu da olabilir.",
+   "missing_context": [
+    "\"Kardeşler\" ifadesinin doğru olup olmadığı",
+    "Etiketin okur algısını yönlendirdiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dev operasyon: 21 şirkete TMSF kayyım atandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yalnızca Milligazete başlığında birden fazla öğe (nitelemeli \"dev operasyon\", ünlem, \"ballı kardeşler\") var; diğer kurumlarda tutarlı bir yönlendirme görünmüyor.",
+   "alternative_explanation": "Tek kurumun ifade tercihi ile genel bir yön kazandırma amacı birbirinden ayrılmalıdır; kısa başlık üslubu olabilir.",
+   "missing_context": [
+    "Milligazete'nin lede metni (başlık dışı)",
+    "Aynı olguyu bu birleşim olmadan veren kurumlar var ancak yön tutarlılığı doğrulanmadı"
+   ]
+  }
+ ]
+}

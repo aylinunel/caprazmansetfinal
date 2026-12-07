@@ -1,0 +1,203 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başvurular 7 Aralık'ta bitiyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başvuru nasıl yapılır, şartlar neler?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma saflarına 9 bin yeni güç katılıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı alım ilanı için Memurlar son başvuru tarihini, Haberler başvuru yöntemi ve şartları, Akşam ise jandarmaya katılan \"yeni güç\"ü öne çıkarıyor.",
+   "alternative_explanation": "Farklı başlıklar, okurun arama niyetine (tarih, şart) göre yazılmış SEO tarzı başlıklar olabilir.",
+   "missing_context": [
+    "Başlıkların yayın saatine göre ilanın hangi aşamasında olduğu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma saflarına 9 bin yeni güç katılıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma 9 bin uzman erbaş alımı yapacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam \"yeni güç katılıyor\" derken diğer kurumlar \"alım yapacak\" diyor; aynı olay için farklı sözcükler var ve ilki daha kutlayıcı bir çağrışım taşıyor olabilir.",
+   "alternative_explanation": "Fark üslup ya da kısa başlık tercihinden doğuyor olabilir.",
+   "missing_context": [
+    "Çağrışım farkını doğrulayacak bağımsız bir ölçüt"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dev kadro alımında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma 9 bin uzman erbaş alımı yapacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Posta kendi anlatımında \"dev kadro alımı\" ve \"hayallerini süsleyen\" gibi değerlendirici sözcükler kullanıyor; AA, Star gibi kurumlar aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "\"Dev\" ifadesi 9 bin kişilik büyüklüğe işaret eden anlatım olabilir.",
+   "missing_context": [
+    "Posta ledinin devamı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneği tek yol gibi sunan bir ya-ya-da yapısı yok; metinler ilan ve başvuru bilgisi veriyor.",
+   "alternative_explanation": "Haberler bilgilendirme amaçlıdır, seçenek daraltma içermez.",
+   "missing_context": [
+    "Alternatif sunumlar"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda neden-sonuç bağlantısı kuran bir ifade yok; alım duyurusu aktarılıyor.",
+   "alternative_explanation": "Metinler olguları sıralıyor, nedensellik iddia etmiyor.",
+   "missing_context": [
+    "Nedensel bir bağlaç içeren cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin veya bağlam yapısal ve tekrarlayan bir sorunu tek vakayla anlatmıyor; konu rutin bir personel alımıdır.",
+   "alternative_explanation": "Alım ilanı tek bir duyurudur, yapısal bir mesele değildir.",
+   "missing_context": [
+    "Yapısal bir sorunu gösteren bağlam"
+   ]
+  }
+ ]
+}

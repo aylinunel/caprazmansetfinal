@@ -1,0 +1,220 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "bandwagon-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya'da CHP'den iki istifa: Fahri Duran ve Büşra Özdemir partiden ayrıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet aynı gün iki belediye yöneticisinin istifa ettiğini bildiriyor; bu sayım olgusal, ancak istifaların birbirini gerekçelendirdiği ya da popülerliğin bir karara delil yapıldığı hiçbir metinde yok.",
+   "alternative_explanation": "İki istifanın aynı gün gelmesi koordineli bir siyasi geçiş veya parti içi tartışma sürecinin sonucu olabilir; bu, çoğunluğa uyma değil bağımsız kararların örtüşmesidir.",
+   "missing_context": [
+    "İstifaların gerekçesi.",
+    "Başka istifaların olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Büşra Özdemir CHP’den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Antalya'da CHP'den iki istifa: Fahri Duran ve Büşra Özdemir partiden ayrıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'İstifa etti' ve 'partiden ayrıldı' aynı olguyu farklı sözcüklerle anlatıyor (koşul 0 kısmen), ancak metinde bir yargı ya da tercih bu sunum farkına bağlanmıyor.",
+   "alternative_explanation": "İstifa ve ayrılma eşanlamlı olarak kullanılan sıradan haber dili sözcükleridir.",
+   "missing_context": [
+    "Sunum farkının okur yargısını değiştirdiğine dair veri."
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'ye geçeceği iddia edilen Antalya Büyükşehir Belediye Başkan Vekili Büşra Özdemir, CHP’den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metin parti üyeliklerini (CHP, AKP) açıkça adlandırıyor, fakat bir güvenilirlik, suçlama ya da fayda farkını bu üyelikle ilişkilendiren bir ifade içermiyor.",
+   "alternative_explanation": "Partiler olayın doğal tarafları; yalnızca parti adının anılması grup yanlılığı kanıtı sayılmaz.",
+   "missing_context": [
+    "Kurumların benzer geçişlerde farklı partilere yaklaşımı.",
+    "Başlık yazarlarının gerekçeleri."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Siyaset gündemini sarsan son dakika gelişmesi Antalya'dan geldi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber lede'i gelişmeyi 'siyaset gündemini sarsan' diyerek öne çıkarıyor (koşul 0, çarpıcı ve yakın bir ayrıntıya yargı bağlıyor); ancak hatalı bir çıkarım ya da karşı kanıtın görmezden gelinmesi gösterilmiyor.",
+   "alternative_explanation": "Başkan vekilinin parti değiştirmesi gerçekten siyasi gündemi hareketlendiren bir gelişme olabilir; vurgu haber değerine dayanıyor.",
+   "missing_context": [
+    "Gelişmenin gerçek siyasi etkisi.",
+    "A Haber'in benzer olaylardaki dili."
+   ]
+  },
+  {
+   "card_id": "social-norms",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Özdemir'in istifasının birkaç gündür kamuoyunda konuşulduğunu belirten CHP İl Başkanı Hasan Şahin",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir grubun davranış beklentisi ya da onayı açıkça tanımlanmıyor; istifanın 'konuşulduğu' belirtiliyor ama bu normatif bir beklenti ya da onay değil.",
+   "alternative_explanation": "Kamuoyundaki tartışma, olayın önceden sızdığını bildiren bilgi unsurudur; kural/norm göstergesi değil.",
+   "missing_context": [
+    "Partinin ya da seçmenin istifaya dair beklentisi.",
+    "Normdan sapmaya yönelik bir tepki."
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya Büyükşehir Belediyesi'nde beklenen gelişme: Başkan vekili Büşra Özdemir, CHP'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star, istifayı 'beklenen gelişme' diye anıyor (önceden bir beklenti var, koşul 0), ama karşı kanıt seçici biçimde dışlanmıyor; asimetrik değerlendirme gösterilmiyor.",
+   "alternative_explanation": "Mynet'te CHP İl Başkanı da istifanın birkaç gündür konuşulduğunu belirtiyor; 'beklenen' ifadesi bu olgusal bilgiyle uyumlu.",
+   "missing_context": [
+    "Beklentinin dayanağı.",
+    "Yanlışlanabilecek diğer olası senaryolar."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Görüşmede iki ülke ilişkileri, İran-ABD gerilimi, Ukrayna-Rusya savaşı konuları gündeme geldi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Görüşmede, ABD ile İran arasındaki savaşın sona ermesi için diplomasi yolunu işaret eden Başkan Erdoğan, ’Türkiye olarak barış için",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT 'İran-ABD gerilimi' derken Sabah 'ABD ile İran arasındaki savaş' diyor; bu iki betimleme aynı olguya ait değil, hatta farklı şiddet düzeyi ima ediyor. Eşdeğerlik kurulamadığı gibi bir yargıya bağlandığı da gösterilmedi.",
+   "alternative_explanation": "Farklı kelime seçimi, kurumların durumu farklı değerlendirmesinden veya Erdoğan'ın kendi sözlerini aktarmasından kaynaklanabilir.",
+   "missing_context": [
+    "Erdoğan'ın aktarılan sözünün tam metni",
+    "Okurun hangi ifadeyle ne anladığı"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan ABD Başkanı Trump ile görüştü: Barış için çabalarımız sürecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak, Cumhurbaşkanı Erdoğan'ın 'Barış için çabalarımız sürecek' sözünü başlığa taşıyor; bir otoritenin sözü aktarılıyor ama bu söz bir iddianın ya da kararın tek gerekçesi olarak sunulmuyor, ayrıca itiraz edilen bir karşı görüş de yok.",
+   "alternative_explanation": "Devlet başkanının açıklamasını başlığa taşımak, görüşme haberlerinde olağan bir haber değeri tercihidir; otorite yanlılığına işaret etmez.",
+   "missing_context": [
+    "Erdoğan'ın sözünün başka kaynakla sınanıp sınanmadığı",
+    "Karşıt görüşlerin varlığı"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Masada İran ve Ukrayna vardı! Cumhurbaşkanı Erdoğan ile Trump telefonda görüştü!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'Masada İran ve Ukrayna vardı!' ünlemiyle çarpıcı bir kalıp kullanıyor ama bu ifade bir yargı ya da seçime bağlanmıyor; sadece görüşmenin gündemini tanıtıyor.",
+   "alternative_explanation": "Başlığın merak uyandıran biçimi tıklama odaklı bir üsluptur; vurgunun bir yargıyı bozduğuna dair kanıt yok.",
+   "missing_context": [
+    "Görüşmenin resmî açıklaması",
+    "Başlığın okur yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan görüşmede, ABD Başkanı Trumpa Türk Devletleri Teşkilatı Zirvesine verdiği destek için de teşekkür",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TRT Haber'in lede'i Erdoğan'ın Trump'a verdiği destek için teşekkür ettiğini aktarıyor; ancak bir alandaki olumlu izlenimin başka bir alandaki değerlendirmeye aktarıldığına dair metinde açık bir bağ yok.",
+   "alternative_explanation": "Teşekkür bir diplomatik nezaket ifadesidir ve resmî açıklamadan aktarılmıştır; halo etkisi değil.",
+   "missing_context": [
+    "Cumhurbaşkanlığı açıklamasının tam metni",
+    "Başka bir alandaki değerlendirme"
+   ]
+  }
+ ]
+}

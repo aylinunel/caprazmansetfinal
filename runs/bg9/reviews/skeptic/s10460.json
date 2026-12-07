@@ -1,0 +1,226 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA | Yeni Parti'de rüşvet ve istifaların gölgesinde ilk kurultay: Özgür Özel genel başkan seçildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yeni Parti'de Özgür Özel yeniden genel başkan seçildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah başlığı seçim sonucunu 'rüşvet ve istifaların gölgesinde' diye sunarken Haber7 yalnızca sonucu veriyor. Bunlar eşdeğer betimlemeler değil; Sabah'ın başlığı ek bir iddia olgusu (rüşvet, istifa) içeriyor.",
+   "alternative_explanation": "Fark, çerçeveden çok Sabah'ın daha fazla olguyu (rüşvet iddiaları, istifalar) başlığa taşımasından kaynaklanıyor; olgu eşdeğerliği kurulamıyor.",
+   "missing_context": [
+    "Rüşvet iddialarının ve istifaların doğrulanması",
+    "Okur tercihi veya yargısına dair gözlem"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti, ilk kurultayını rüşvet iddiaları ve partideki istifa depreminin gölgesinde gerçekleştirdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah'ın 'istifa depremi' ifadesi öne çıkan, çarpıcı bir ayrıntı; ancak metin bu çarpıcılığı bir yargıya ya da karara bağlamıyor ve karşıt kanıtı yok sayıldığına dair bir iz yok.",
+   "alternative_explanation": "Başlık, haberin muhalefet açısından önemli bulunan bağlamını vurguluyor olabilir; bu bir bilişsel yanlılık gösterisi değildir.",
+   "missing_context": [
+    "Rüşvet iddiası ve istifaların kaynağı",
+    "Diğer kurumların bu ayrıntıyı neden vermediği"
+   ]
+  },
+  {
+   "card_id": "bandwagon-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kurultayda 1202 delegeden 1157’si oy kullandı. Geçerli sayılan 1154 oyun tamamını alan Özgür Özel, yeniden genel başkan seçildi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Tek aday olarak yarışan mevcut Genel Başkan Özgür Özel, delegelerin büyük çoğunluğunun oyunu alarak görevine yeniden seçildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Oy sayısı ('1154 oyun tamamı') seçim sonucunun kendisidir; metin bu çoğunluk desteğini bir iddianın doğruluğuna ya da liderin liyakatine kanıt olarak sunmuyor.",
+   "alternative_explanation": "Delege oyları parti içi seçim sonucudur; çoğunluk bilgisi olgusal sonuç bildirimidir, popülerlik argümanı değil.",
+   "missing_context": [
+    "Çoğunluğun bir iddiayı haklı çıkarmak için kullanıldığı bir ifade"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti, ilk kurultayını rüşvet iddiaları ve partideki istifa depreminin gölgesinde gerçekleştirdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah, seçim sonucunun yanında yalnızca olumsuz bağlamı (rüşvet iddiaları, istifa) öne çıkarıyor; ancak karşılaştırılabilir olumlu kanıtın dışarıda bırakıldığı ya da bunun orantısız olduğu metinde gösterilmiyor.",
+   "alternative_explanation": "Seçimin gölgelendiği bilgisi haber değeri taşıyan bir bağlam olabilir; olumsuzluğa özgü bir ağırlık veya orantısızlık ayrıca kanıtlanmalı.",
+   "missing_context": [
+    "Dengeleyici olumlu gelişmeler",
+    "Sabah'ın başka parti haberlerindeki tutumu"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kurultaya CHP davet edilmedi. Tutuklu yedi belediye başkanı partiye katıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol'un lede'i CHP'nin davet edilmediğini ve tutuklu belediye başkanlarının partiye katıldığını bildiriyor; gruplar anılıyor ama bir grup aidiyetine bağlı kredibilite, suçlama ya da yarar farkı gösterilmiyor.",
+   "alternative_explanation": "Davet listesi ve katılım olgusal ayrıntıdır; ayrımcı bir değerlendirme standardı yok.",
+   "missing_context": [
+    "Kurumların partilere farklı standart uygulayıp uygulamadığına dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "tutuklu İBB Başkanı ve Cumhurbaşkanı adayı Ekrem İmamoğlu'nun mesajı izletildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet, tutuklu İBB Başkanı İmamoğlu'nun mesajının izletildiğini aktarıyor; bu bir otorite/unvana işaret eder, ancak bir karar ya da iddia onun statüsüne dayandırılmıyor.",
+   "alternative_explanation": "Mesajın izletilmesi kurultayın programına ait bir olgudur; otoriteye ayrıcalıklı ağırlık verildiği gösterilmedi.",
+   "missing_context": [
+    "Mesajın içeriği",
+    "Başlığın gövdeyle ilişkisi"
+   ]
+  }
+ ]
+}

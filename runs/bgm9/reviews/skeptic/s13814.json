@@ -1,0 +1,229 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Uzman erbaş alımı resmen duyuruldu! Jandarma saflarına 9 bin yeni güç katılıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Başvurular 7 Aralık'ta bitiyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Başvuru nasıl yapılır, şartlar neler?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı alım için Akşam kurum kazanımını, Memurlar son başvuru tarihini, Haberler ise şartları ve başvuru yolunu öne çıkarıyor; boyutlar farklı görünüyor.",
+   "alternative_explanation": "Bu farklar, okurun arama niyetine (ne zaman, nasıl, şartlar) uyum sağlayan hizmet habercilik başlıklarıdır; olgunun lehine/aleyhine çerçevesi değildir.",
+   "missing_context": [
+    "Başlık seçimlerinin sistematik bir değerlendirme yönü olup olmadığı",
+    "Okuyucu etkisine dair veri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma 9 bin uzman erbaş alımı yapacak",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma 9 bin uzman erbaş alacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Alım yapacak\" ve \"alacak\" aynı eylemin iki kalıbı; çağrışım farkı değil, kısalık ve üslup farkı var.",
+   "alternative_explanation": "Sözcük farkı başlık uzunluğu ve haber ajansı kalıbından gelir; yan anlam farkı olmadığı için fark yalnızca register düzeyindedir.",
+   "missing_context": [
+    "Başka bir olgu için kullanılan farklı yan anlamlı bir sözcük bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Binlerce gencin hayallerini süsleyen dev kadro alımında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma 9 bin uzman erbaş alımı yapacak",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Posta kendi sesiyle \"hayallerini süsleyen dev kadro\" diyor; bu, ilan olgusunun ötesinde olumlu yük taşıyan ifade. Aynı olgu diğer kurumlarda bu söz olmadan veriliyor.",
+   "alternative_explanation": "İfade okur ilgisi yakalamayı hedefleyen tanıtım üslubu olabilir; yine de olgu (9 bin alım) ifadesiz olarak da aktarılabiliyor.",
+   "missing_context": [
+    "Kadronun gerçekten \"dev\" sayılıp sayılmayacağı için tarihsel alım karşılaştırması",
+    "Posta lede metninin tam hali"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma uzman erbaş alımı ne zaman? Başvuru nasıl yapılır, şartlar neler?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar soru ve bilgilendirme biçiminde; iki seçenekli ya/ya da kurgusu veya \"tek yol\" ifadesi yok.",
+   "alternative_explanation": "Başvuru rehberi başlıkları, bir karar ikilemi değil, yönlendirme sorularıdır.",
+   "missing_context": [
+    "Başka seçeneklerin (örn. farklı kuvvetler) tanıtılıp tanıtılmadığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Resmi Gazete'de yayımlandı: Jandarma 9 bin uzman erbaş alımı yapacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde \"yüzünden/sonucunda\" tarzı bir nedensellik kurulmuyor; yalnızca yayım ve duyuru bildiriliyor.",
+   "alternative_explanation": "Yenisafak başlığındaki iki öğe arasında iki nokta üst üste, sebep değil kaynak belirtir.",
+   "missing_context": [
+    "Başlıklarda bir olay ile sonuç arasında kurulmuş bağ bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Jandarma ve Sahil Güvenlik Akademisi Başkanlığı, 2027 yılı için 9 bin erkek uzman erbaş alımı yapılacağını duyurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir kişiyi değil, kurumsal bir alım ilanını anlatıyor; tek vaka üzerinden yapısal sorun anlatımı yok.",
+   "alternative_explanation": "Personel alımı duyuruları doğası gereği duyuru içeriğidir; yapısal bir sorun iddiası taşımaz.",
+   "missing_context": [
+    "Önceki yıl alım sayıları veya işsizlik gibi bağlam bilgisi verilmemiş"
+   ]
+  }
+ ]
+}

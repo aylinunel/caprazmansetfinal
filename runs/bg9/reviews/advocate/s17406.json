@@ -1,0 +1,138 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Firar Sırbistan'da son buldu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akşam \"firar son buldu\" diye, Haberler ise \"teslim işlemleri başladı\" diye sunuyor; ancak metin bu iki sunumun eşdeğerliğini ya da bir yargıya bağlandığını söylemiyor.",
+   "alternative_explanation": "Başlık farkı süreç aşamasının (yakalama, teslim, varış) farklı anlarda yayımlanmasından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Okuyucu yargısındaki fark",
+    "Sunumların eşdeğerliğine dair açık ifade"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanlığı duyurdu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet haberi İçişleri Bakanlığı'nı kaynak olarak öne çıkarıyor; ancak bu kaynağın statüsüne, değerlendirmeyi atlayacak biçimde ağırlık verildiği gösterilmiyor.",
+   "alternative_explanation": "İade, resmî bir idari işlem olduğundan bakanlığın açıklamasına dayanmak olgusal doğrulamadır.",
+   "missing_context": [
+    "Bakanlık açıklamasına karşı bağımsız doğrulama ya da itiraz"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Avcılarlı Şeytan Onur",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "SON DAKİKA I 11 ayrı yakalama kaydı bulunuyordu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete ve Sabah çarpıcı bir lakap ve \"son dakika\" etiketi gibi dikkat çekici ayrıntıları öne çıkarıyor, ancak bu ayrıntının bir yargıya yanlış ağırlık verdiği açıkça gösterilmiyor.",
+   "alternative_explanation": "Lakap ve yakalama sayısı, kişiyi tanıtan olgusal bilgi olabilir; son dakika etiketi biçimsel bir sunumdur.",
+   "missing_context": [
+    "Vurgunun okuyucu algısına etkisi",
+    "Sönük sunumlarla karşılaştırmalı davranış"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber zaten bir suç örgütü liderinin yakalanmasını anlatıyor; olumsuz bilginin karşılaştırılabilir olumlu bilgiden orantısız ağırlık aldığına dair kayıt yok.",
+   "alternative_explanation": "Aranan bir kişinin sabıka bilgisini aktarmak olayın bağlamı olarak orantılıdır.",
+   "missing_context": [
+    "Olumlu ya da dengeleyici bilgi karşılaştırması"
+   ]
+  }
+ ]
+}

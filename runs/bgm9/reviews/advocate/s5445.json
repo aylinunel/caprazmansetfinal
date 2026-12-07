@@ -1,0 +1,237 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ablası Serpil Bahçeli hayatını kaybetti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kız kardeşi Serpil Bahçeli hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar, Akit, Mynet \"ablası\"; diğerleri \"kız kardeşi\" diyor. Aynı kişiye farklı akrabalık ifadeleri atfediliyor, ancak ifadeler meşruiyete ilişkin bir değerlendirme taşımıyor.",
+   "alternative_explanation": "Fark, yaş sıralamasına dair bilgi (abla) ile genel akrabalık ifadesi (kız kardeş) arasındaki tercihten ibaret.",
+   "missing_context": [
+    "Gerçek yaş sıralaması",
+    "Meşruiyet yargısı taşıyan sıfat"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bahçeli'nin kız kardeşi Serpil Bahçeli vefat etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Devlet Bahçeli'nin kız kardeşi yaşamını yitirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "NTV ve TRT \"vefat etti\", BirGün \"yaşamını yitirdi\", çoğu kurum \"hayatını kaybetti\" yazıyor; aynı olgu için farklı fiiller var ama fark çağrışımdan çok üslup düzeyinde.",
+   "alternative_explanation": "Fiil farkları, kurumların yayın dili tercihine bağlı olabilir.",
+   "missing_context": [
+    "Çağrışım farkını gösteren bir ölçüt"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan'dan taziye",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Serpil Bahçeli'ye son görev!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Hiç evlendi mi, çocuğu var mı, nereli?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı vefat için Ahaber cumhurbaşkanının taziyesini, Takvim cenaze törenini, Milli Gazete ise Serpil Bahçeli'nin kişisel ve ailevi bilgilerini başlığa taşıyor.",
+   "alternative_explanation": "Farklı başlıklar, haberin gün içindeki gelişen aşamalarını (vefat, taziye, cenaze) izliyor olabilir.",
+   "missing_context": [
+    "Başlıkların aşama sırası"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Uzun yıllar Ankara'da kardeşi Devlet Bahçeli ile aynı evde yaşayan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Karar ledinde kişisel yaşam bilgisi veriliyor; bu bir eğilim, seri ya da kurumsal sürece yerleştirme değil.",
+   "alternative_explanation": "Ek bilgi okuyucuya kimlik tanıtımı sağlıyor.",
+   "missing_context": [
+    "Daha geniş bir eğilimi gösteren çerçeve"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vefat haberinin ardından Bahçeli'nin memleketi Osmaniye'de taziye çadırı kuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinler \"ardından\" ile zaman sırası bildiriyor; nedensel bir bağlaç ya da ilişki iddiası yok.",
+   "alternative_explanation": "Taziye çadırı, vefatın doğal toplumsal sonucudur ve zaman sırası olarak aktarılmıştır.",
+   "missing_context": [
+    "Nedensel iddia içeren bir cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir kişinin vefatıdır; bağlamda yinelenen ya da yapısal bir sorun yok, bu yüzden tek vakanın yapısal bir sorunun yerine geçmesi söz konusu değil.",
+   "alternative_explanation": "Taziye haberi doğası gereği bireyseldir.",
+   "missing_context": [
+    "Yapısal bir sorunu gösteren bağlam"
+   ]
+  }
+ ]
+}

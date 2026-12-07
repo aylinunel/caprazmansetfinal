@@ -1,0 +1,225 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Göçük altında kalan işçiden acı haber",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Güngören'de göçük altından kurtarılan işçi hastanede hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber başlığı \"acı haber\" ve ünlemle olayı duygusal olarak niteliyor; Haber7 aynı olguyu bu ifade olmadan veriyor.",
+   "alternative_explanation": "\"Acı haber\" kalıbı Türkçe haberde yaygın bir taziye kalıbı olup tarafsız bilgi eşdeğeri de sayılabilir.",
+   "missing_context": [
+    "Kurumun yayın politikası"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Toprak altında kalan işçi hastanede hayatını kaybetti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bir işçi öldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Güngören’de toprak kayması!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı ölüm için \"hayatını kaybetti\", \"vefat etti\", \"öldü\", \"yaşamını yitirdi\"; olay için \"göçük\" ile \"toprak kayması\" kullanılıyor.",
+   "alternative_explanation": "Farklar büyük ölçüde kayıt (resmî/ günlük) farkıdır; çağrışım farkı gösterilemiyor.",
+   "missing_context": [
+    "Çağrışım farkını doğrulayan okur verisi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "enkaz altında kalan işçi çıkarıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Güngören'de inşaat alanında göçük! 1 işçi hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Mynet başlığı kurtarma/çıkarılma boyutunu, Sabah ölüm sayısını, Sondakika yalnızca kazayı öne çıkarıyor; aynı olgunun farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Başlıkların yayın saatleri farklı olduğundan olayın bilinen aşaması değişmiş olabilir.",
+   "missing_context": [
+    "Başlıkların güncellenme geçmişi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sekmen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar tek işçi hikâyesini aktarıyor ancak bağlamda iş kazalarının yapısal/yinelenen niteliğini gösteren bir veri yok.",
+   "alternative_explanation": "Tek olay haberi olduğu için olayın kendisini anlatmak olağandır.",
+   "missing_context": [
+    "Önceki iş kazaları ya da istatistikler"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede olayı bir eğilim ya da politika sürecine yerleştirmiyor.",
+   "alternative_explanation": "Olay haberi geçerli bir olgusal çerçevedir.",
+   "missing_context": [
+    "İş sağlığı ve güvenliği bağlamı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "toprak kayması sonucu göçük altında kalan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "henüz bilinmeyen nedenle toprak kayması",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber nedensel \"sonucu\" kalıbını kullanıyor ama bu kazanın doğrudan fiziksel ilişkisini anlatıyor; Posta ise nedenin bilinmediğini belirtiyor.",
+   "alternative_explanation": "Toprak kayması ile gömülme arasında gözlenen fiziksel nedensellik açıktır, aşırı iddia değil.",
+   "missing_context": [
+    "Kaza nedeni soruşturması"
+   ]
+  }
+ ]
+}
