@@ -1,0 +1,248 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Ergun rüşvet ve örgüt üyeliği iddiasıyla gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ergun'a 'suç işlemek amacıyla kurulan örgüte üye olma' ve 'rüşvet' suçlamaları yöneltildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı gözaltı için Son Dakika 'iddiasıyla' derken Sözcü 'suçlamaları yöneltildi' diyor; 'iddia' kesinlik düzeyini düşüren, 'suçlama' resmî bir isnadı bildiren sözcük olarak farklı çağrışım taşıyor.",
+   "alternative_explanation": "Fark, kaynak metnin (savcılık açıklaması) farklı özetlenmesinden doğuyor olabilir; her iki sözcük de hukuken yaygın kullanılıyor.",
+   "missing_context": [
+    "Savcılık açıklamasının orijinal ifadesi",
+    "Başlıklarda tırnak içi sözlerin kime ait olduğu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması Borsa İstanbul'a uzandı: Genel Müdür Korkmaz Enes Ergun gözaltında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Korkmaz Enes Ergun gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı gözaltını Karar soruşturmanın yayılması ('Borsa İstanbul'a uzandı') açısından, Sabah ve TGRT gibi çoğu outlet ise yalnızca kişiyi ve eylemi öne çıkararak veriyor.",
+   "alternative_explanation": "Başlık uzunluğu ve kurumsal üslup tercihleri nedeniyle farklı ayrıntılar seçilmiş olabilir.",
+   "missing_context": [
+    "Karar'ın lede metninin tamamı",
+    "Vurgu farkının algıya etkisi"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması Borsa İstanbul'a uzandı: Genel Müdür Korkmaz Enes Ergun gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Karar'ın 'uzandı' ve 'sarsan' sözcükleri mecazi, ancak yerleşik deyimler; bir düşman, çare ya da savunma rolü atamıyor ve bir eylem yönü önermiyor.",
+   "alternative_explanation": "'Soruşturma uzandı' ve 'piyasaları sarsan' gazetecilikte kalıplaşmış ifadelerdir.",
+   "missing_context": [
+    "Metnin ilerisinde savaş/hastalık gibi tutarlı bir metafor sistemi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması Borsa İstanbul'a uzandı: Genel Müdür Korkmaz Enes Ergun gözaltında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gelişme: Borsa İstanbul Genel Müdürü Ergun gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar, TRT Haber ve Star gibi outletler olayı ayrı bir gözaltı olarak değil, süren fon soruşturmasının bir halkası ('uzandı', 'yeni gelişme') olarak çerçeveliyor.",
+   "alternative_explanation": "Başsavcılığın açıklaması zaten fon soruşturması kapsamında olduğunu belirttiği için bu bağlam, editoryal tercih değil olgunun parçası olabilir.",
+   "missing_context": [
+    "Soruşturmanın önceki aşamalarına dair rakamlar veya tarihler"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Korkmaz Enes Ergun gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek bir kişiye (Ergun) odaklı olsa da bağlam bölümünde yinelenen/yapısal bir sorunun belirtisi yok; başlıkların birçoğu zaten 'fon soruşturması'nı anıyor, yani tek vakaya sıkışmıyor.",
+   "alternative_explanation": "Olay doğası gereği tek bir gözaltı kararıdır; kişi odaklılık konunun gereğidir.",
+   "missing_context": [
+    "Benzer önceki vakalar veya kurumsal süreç verisi"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'de sermaye piyasalarını sarsan fon soruşturmasında kritik bir gelişme yaşandı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması Borsa İstanbul'a uzandı: Genel Müdür Korkmaz Enes Ergun gözaltında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Korkmaz Enes Ergun gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Karar başlığı ve lede'inde dramatize eden iki seçim birlikte görünüyor: 'sermaye piyasalarını sarsan... kritik bir gelişme' ve 'uzandı'; ikisi de olayı tırmanan bir kriz yönünde okutuyor. Sabah ve TGRT aynı olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "'Kritik' ve 'sarsan' ifadeleri olayın gerçekten büyüklüğüne dair dürüst bir değerlendirme olabilir; iki ifade aynı editoryal alışkanlığın ürünü sayılabilir.",
+   "missing_context": [
+    "Karar'ın piyasa etkisi iddiasının dayanağı",
+    "Yayın çizgisinin genel dramatik üslubu"
+   ]
+  }
+ ]
+}

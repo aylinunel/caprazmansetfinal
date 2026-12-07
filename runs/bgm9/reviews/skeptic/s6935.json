@@ -1,0 +1,284 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üçlü savunma paktında tarihi adım: Mekke Anlaşması TBMM'den geçti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye'yi savaş riskine sokan Mekke Anlaşması, TBMM'den geçti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mekke Anlaşması TBMM'de kabul edildi — Türkiye, Pakistan ve Suudi Arabistan arasında imzalanan Mekke Ortak Savunma Anlaşması'nın onaylanmasının uygun bulunmasına ilişkin kanun teklifi TBMM Genel Kurulu'nda kabul edildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Star başlığında 'tarihi adım', Evrensel başlığında 'savaş riskine sokan' kendi sesleriyle değerlendirici ifadeler olarak geçiyor; aynı olgu NTV'de bu sözcükler olmadan verilmiş.",
+   "alternative_explanation": "'Tarihi' sözcüğü bir anlaşmanın onayı için sıradan bir haber dili olabilir; Evrensel'in ifadesi yayın çizgisini yansıtan bir yorum satırı niteliğinde olabilir. Yine de iki ifade de olgunun ötesine geçiyor.",
+   "missing_context": [
+    "Evrensel ve Star metinlerinin yorum mu haber mi olduğu belirtilmemiş",
+    "'Savaş riski' iddiasının kaynağı veya bir muhalefet açıklamasından alıntı olup olmadığı başlıkta görünmüyor"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mekke Anlaşması'nın ilk maddesi kabul edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye'yi savaş riskine sokan Mekke Anlaşması, TBMM'den geçti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Başlıkların ana yüklemi olayın kendisini (maddenin kabulü, anlaşmanın geçmesi) bildiriyor; olası bir sonuç öne alınmıyor. Evrensel'deki 'savaş riski' yalnızca yan tümcede ve olay yine ana yüklemde.",
+   "alternative_explanation": "Evrensel'in 'riske sokan' ifadesi bir projeksiyon içerse de bu, sonucun olayın yerine geçmesi değil olayın nitelenmesidir.",
+   "missing_context": [
+    "Hiçbir başlıkta gelecek zamanlı bir etki cümlesi yok; olası sonuçlara dair haber gövdesi görünmüyor"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "[sondakika · 23:01] Mekke İttifakı teklifinin ilk maddesi TBMM'de kabul edildi, CHP olumlu oy verecek",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Anlaşmaya Yeni Parti, İYİ Parti, DEM Parti ve Yeni Yol Grubu hayır oyu kullandı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Anlaşmaya göre, bir ülkeye yapılan saldırı üç ülkeye de yapılmış sayılacak.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sondakika CHP'nin desteğini, TGRT hayır oyu veren partileri, Posta ise anlaşmanın saldırı maddesini öne çıkarıyor; aynı kabul olayının farklı yönleri vurgulanıyor.",
+   "alternative_explanation": "Çoğu fark yayın saatinden geliyor: ilk madde kabulü (gece), tüm teklifin kabulü (ertesi gün) farklı anlara ait; vurgu farkı olay ilerledikçe değişen bilgiyi yansıtıyor olabilir.",
+   "missing_context": [
+    "Yayın saatlerine göre hangi aşamanın (ilk madde mi, tüm teklif mi) bildirildiği ayrıştırılmalı",
+    "Bu başlıkların lede'lerinin tamamı kesik görünüyor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mekke İttifakı TBMM'de kabul edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mekke Anlaşması TBMM'de kabul edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Üçlü savunma paktında tarihi adım",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Hürriyet 'Mekke İttifakı', NTV 'Mekke Anlaşması', Star 'savunma paktı' diyor; ittifak ve pakt anlaşmadan daha güçlü bir bağlılık çağrıştırıyor olabilir.",
+   "alternative_explanation": "'Mekke İttifakı' ifadesi birçok kaynakta ve metnin içinde de kullanılan yaygın bir ad olabilir (Posta lede'inde de geçiyor); bu durumda farklı çağrışımdan çok farklı bir adlandırma tercihi söz konusu.",
+   "missing_context": [
+    "Anlaşmanın resmi adı ile ittifak adının hangisinin yerleşik olduğu bilinmiyor",
+    "Çağrışım farkının okur algısına etkisine dair veri yok"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhur İttifakı'na destek veren CHP'nin de oylarıyla TBMM Genel Kurulu'nda kabul edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CHP anlaşmaya destek verdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "CHP birkaç kurumda geçiyor ama çoğu yalnızca partinin adıyla anıyor; DW'nin 'Cumhur İttifakı'na destek veren' nitelemesi bir kimlik/konum betimlemesi ve meşruiyet yargısı taşıdığı gösterilemiyor.",
+   "alternative_explanation": "DW'nin ifadesi oylama arka planını açıklayan bilgi cümlesi olabilir; farklı sıfatlar ya da unvanlar karşılaştırması için aynı aktörü farklı yargı içeren adlarla anan ikinci bir kurum yok.",
+   "missing_context": [
+    "Aktörün CHP mi, anlaşma mı olduğu belirsiz; etiket kartı için aynı aktöre verilmiş çatışan sıfatlar metinde yok"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üçlü savunma paktında tarihi adım: Mekke Anlaşması TBMM'den geçti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mekke Anlaşması TBMM'de kabul edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star başlığında 'tarihi adım' değerlendirmesi var; 'üçlü savunma paktı' adlandırması ikinci bir seçim sayılabilir mi belirsiz. Aynı olgu NTV'de bu birleşim olmadan verilmiş.",
+   "alternative_explanation": "'Pakt' tarafsız bir tanımlayıcı olabilir; bu durumda tek bir tercih (olumlu sözcük) söz konusu olur ve spin değil yük yüklü dil olur. Evrensel ise tek yönlü olumsuz, ama lede'i sayısal ve nötr.",
+   "missing_context": [
+    "Star'ın lede'i görünmüyor; başlıkla aynı yönde ikinci bir seçim olup olmadığı doğrulanamıyor"
+   ]
+  }
+ ]
+}

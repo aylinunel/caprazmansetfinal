@@ -1,0 +1,272 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gizli tanık 'para karşılığı yayın' dedi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıkaya’ya yöneltilen suçlama değişti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Para karşılığı yayın ve dezenformasyon suçlaması",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "28 milyonluk transfer: Gizli tanık ne dedi?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "sondakika/takvim gizli tanık ve para karşılığı yayın iddiasını, t24 suçlamanın değiştiğini, hurriyet/ntv ise ceza süresini öne çıkarıyor; aynı iddianamenin farklı boyutları ön planda.",
+   "alternative_explanation": "İddianamenin hem ceza talebi hem tanık beyanı içermesi, kurumların farklı boyutları seçmesini doğal kılar; seçimin yönü değerlendirme taşımıyor olabilir.",
+   "missing_context": [
+    "İddianame tam metni",
+    "Her kurumun lede içindeki ikinci boyut"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hapis istemi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "5 yıl 3 aya kadar hapis talebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "hapsi istendi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Hapis istemi\", \"hapis talebi\" ve \"hapsi istendi\" aynı eylemi farklı yazıyor; fark kayıt/biçim düzeyinde, çağrışım farkı gösterilmiyor.",
+   "alternative_explanation": "Yazım farkı üslup ve başlık uzunluğu kaygısından kaynaklanıyor olabilir; \"hapsi istendi\" (karar) biraz daha kısa ve sert duyulsa da eşanlamlı.",
+   "missing_context": [
+    "Çağrışım farkını ölçen veri",
+    "Kurum üslup rehberleri"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gizli tanık 'para karşılığı yayın' dedi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "gizli tanıktan 'para karşılığı yayın' iddiası",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Dava henüz açılmamış, süreç iddianame aşamasında; fakat başlıklar sorumluluğu atamıyor, \"dedi\", \"iddiası\", \"istemi\" ile savcılığa/gizli tanığa atıf yapıyor.",
+   "alternative_explanation": "Atıf işaretleri (iddia, istem, talep) birçok başlıkta mevcut; faillik ataması olarak okunamaz.",
+   "missing_context": [
+    "Atıf içermeyen başlık örneği",
+    "Mahkemenin kabul durumu"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İBB soruşturmasına ilişkin yayınlar, gizli tanık beyanları",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "aynı medya çevresi içerisinde yer aldığı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tek iddianameyi anlatıyor; ancak ahaber/posta/anka ledelerinde İBB soruşturması ve diğer isimlere atıf var, yani geniş örüntüye kısmen değiniliyor.",
+   "alternative_explanation": "Haberin konusu tek bir iddianame olduğundan başlıkta tek vakaya odaklanma olağan; ledelerde bağlam veriliyor.",
+   "missing_context": [
+    "Yapısal örüntüyü gösteren önceki dava listesi",
+    "Kesik lede metinlerinin tamamı"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tutuklu gazeteciler Cem Küçük ve Tahir Sarıkaya",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yorumcu Cem Küçük ve Beyaz TV sunucusu Tahir Sarıkaya",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "gazeteci Cem Küçük ve Tahir Sarıkaya",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişiler anka'da \"Tutuklu gazeteciler\", diken'de \"Yorumcu ... sunucu\", takvim'de \"gazeteci\" olarak anılıyor; etiketler farklı.",
+   "alternative_explanation": "\"Tutuklu\" bir hukuki statü bilgisi, \"gazeteci/yorumcu/sunucu\" meslek tanımı; hiçbiri kimlik tanımının ötesinde açık değer yargısı taşımıyor.",
+   "missing_context": [
+    "Kişilerin gerçek tutukluluk durumu",
+    "Etiketlerin kurum içi kullanım örüntüsü"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hapis istemi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede iki seçenekli bir kurgu sunmuyor; konu iddianame ve ceza talebi.",
+   "alternative_explanation": "Metinler hukuki süreç bildirimi; seçenek kurgusu yok.",
+   "missing_context": [
+    "İki seçenekli sunumu gösteren ifade"
+   ]
+  }
+ ]
+}

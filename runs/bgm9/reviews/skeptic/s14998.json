@@ -1,0 +1,259 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ahlaksızlıkları, rezillikleri bir bir ayyuka çıkmıştı: Mustafa Sarıgül’ün dokunulmazlık fezlekesi Meclis’te",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dokunulmazlık dosyası Meclis'e ulaştı: 5 ayrı suçlama yer alıyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit başlığı 'ahlaksızlıkları, rezillikleri' sözcükleriyle henüz yalnızca fezleke aşamasındaki bir dosyayı kendi sesiyle olumsuz niteliyor; Sabah aynı olguyu sayısal ve nötr biçimde veriyor.",
+   "alternative_explanation": "Akit'in ifadesi okuyucuda zaten yerleşik bir kamuoyu algısına gönderme yapan bir yorum satırı olabilir; ancak başlıkta kime ait olduğu gösterilmiyor ve haber metni için yorum etiketi yok.",
+   "missing_context": [
+    "'Ahlaksızlıkları, rezillikleri' ifadesinin kime ait olduğu (Akit'in sesi mi, bir kaynak mı) belirtilmemiş",
+    "Akit lede'i metinde yok"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dokunulmazlık dosyası Meclis'e ulaştı: 5 ayrı suçlama yer alıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dokunulmazlık dosyası TBMM'de Karma Komisyona iletildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "cinsel saldırı, çocuğun cinsel istismarı, suç örgütü kurma, mal varlığı değerlerini aklama ve haksız mal edinme suçlamalarıyla hazırlanan fezleke",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sabah ve Cumhuriyet başlığa suçlama sayısını ('5 ayrı suçlama'), Sondakika usul adımını (Karma Komisyon'a iletilme), Evrensel ise suçlamaların niteliğini (cinsel saldırı vb.) taşıyor; aynı olayın sayı, süreç ve suç türü boyutları farklı öne çıkarılıyor.",
+   "alternative_explanation": "Çoğu başlık 'dosyası Meclis'te' kalıbında özdeş; farklar farklı saatlerde gelen bilgi katmanlarını (ilk haber, sonra komisyona sevk, sonra suçlamalar) yansıtıyor olabilir.",
+   "missing_context": [
+    "Hangi bilginin hangi saatte açıklandığı net değil",
+    "Evrensel'in suçlama listesinin Başsavcılık metniyle birebir örtüşüp örtüşmediği doğrulanmadı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül'ün fezlekesi Meclis'te",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dokunulmazlık dosyası TBMM'de",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Fezleke' (Akşam, Evrensel) ve 'dokunulmazlık dosyası' (Sol, TRT Haber) aynı belgeyi adlandırıyor; ancak biri hukuki terim, diğeri gündelik karşılığı ve ikisi arasında yargı bildiren bir çağrışım farkı gösterilemiyor.",
+   "alternative_explanation": "'Dosya' sözcüğü okurun anlayacağı sade karşılık olarak tercih edilmiş olabilir; 'fezleke' ise teknik terimdir. Bu bir kayıt farkıdır, tutum farkı değil.",
+   "missing_context": [
+    "Ayrıca 'dokunulmazlığın kaldırılması istemi' (Memurlar) gibi biçimler de var; çağrışım karşılaştırması için yargı içeren bir ayrım görülmüyor"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ahlaksızlıkları, rezillikleri bir bir ayyuka çıkmıştı: Mustafa Sarıgül’ün dokunulmazlık fezlekesi Meclis’te",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bağımsız Erzincan Milletvekili Mustafa Sarıgül'ün dokunulmazlığının kaldırılması istemiyle hazırlanan fezleke Meclis Başkanlığı'na gönderildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit başlığında iki olumsuz sıfat ve 'ayyuka çıkmıştı' ifadesi birlikte olumsuz yönde birleşiyor, ancak hepsi aynı türden değerlendirici sözcük ve lede metni görünmüyor; ayrı tür bir seçim (etiket + seçilmiş rakam gibi) doğrulanamıyor.",
+   "alternative_explanation": "Birden çok sözcük aynı değerlendirici ton tercihinden ibaret olabilir; bu durumda spin değil tek bir yüklü dil örneği söz konusu olur.",
+   "missing_context": [
+    "Akit lede'inin içeriği yok; başlık dışında ikinci bir sunum tercihi doğrulanamıyor"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Meclis'te dokunulmazlık tartışması! Mustafa Sarıgül'ün fezlekesi yeni bir dönemin başlangıcı mı olacak?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "A Haber başlığı fezlekenin Meclis'e ulaşmasını bildirmek yerine 'yeni bir dönemin başlangıcı mı olacak?' sorusuyla olası bir sonuca öne çıkarıyor; ancak olayın kendisi başlığın ilk yarısında yine de anılıyor.",
+   "alternative_explanation": "Soru kalıbı bir tahmin değil, tartışma açma biçimi olabilir; ayrıca lede görünmediği için olayın başka yerde verilip verilmediği bilinmiyor.",
+   "missing_context": [
+    "A Haber lede'i metinde yok",
+    "'Yeni dönem' ifadesinin neyi kastettiği belirtilmemiş"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Meclis'te dokunulmazlık tartışması! Mustafa Sarıgül'ün fezlekesi yeni bir dönemin başlangıcı mı olacak?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "28. dönem Erzincan Milletvekili Mustafa Sarıgül hakkında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "A Haber başlığı fezlekeyi 'dokunulmazlık tartışması' ve 'yeni bir dönem' çerçevesine yerleştirerek tekil bir dosya haberini daha geniş bir siyasi süreç içinde sunuyor.",
+   "alternative_explanation": "Bu çerçeveleme tek başına kusur sayılmaz; 'yeni dönem' ifadesi soru biçiminde ve belirsiz olduğundan genel bir trend iddiasından çok spekülasyon da olabilir.",
+   "missing_context": [
+    "'Yeni dönem'in hangi önceki dokunulmazlık dosyalarına dayandığı belirtilmemiş",
+    "Diğer kurumlarda benzer bağlam yok"
+   ]
+  }
+ ]
+}

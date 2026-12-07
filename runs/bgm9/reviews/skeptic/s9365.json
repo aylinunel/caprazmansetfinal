@@ -1,0 +1,257 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski CHP'li milletvekili Mustafa Sarıgül'le",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erzincan Milletvekili Mustafa Sarıgül ailesine",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgüller soruşturmasında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi için Akit 'eski CHP'li milletvekili', Kısadalga 'Erzincan Milletvekili', Haber7 ise aileyi 'Sarıgüller' diye adlandırıyor; etiketler farklı. Ancak hangisinin tanımlamanın ötesinde bir değer yargısı taşıdığı açık değil.",
+   "alternative_explanation": "Farklı unvanlar, kişinin yaşamındaki farklı dönemleri (geçmiş parti üyeliği, mevcut/önceki vekillik) olgusal olarak anlatıyor olabilir; 'Sarıgüller' ise başlık kısaltmasıdır.",
+   "missing_context": [
+    "Kişinin güncel siyasi statüsü",
+    "Kurumların bu isme ilişkin önceki etiketleri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "dev bir operasyon için düğmeye basıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon: 17 gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber kendi sesiyle 'dev bir operasyon' ve 'düğmeye basıldı' diyor; aynı olguyu NTV 'yeni operasyon: 17 gözaltı kararı' diye değerlendirme sözcüğü olmadan veriyor. Yani aynı bilgi iki biçimde sunuluyor.",
+   "alternative_explanation": "'Sıcak gelişme' ve 'dev' son dakika haberciliğinde yerleşik klişelerdir; yine de değerlendirme sözcüğü olarak sayılırlar.",
+   "missing_context": [
+    "A Haber'in 'dev' nitelemesinin dayanağı (operasyonun ölçeği)",
+    "Metnin tamamı (kesilmiş lede)"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 19 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon: 15 kişi gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Kimi başlık karar sayısını, kimi yakalanan sayısını öne çıkarıyor; ama ikisi de aynı boyut (sayı) ve resmi bildirimin iki aşaması olduğundan farklı boyut vurgusu tartışmalı.",
+   "alternative_explanation": "Sayı farkı haberin gelişen saatlerinde değişen resmi rakamlardan kaynaklanıyor olabilir; vurgu seçimi değil güncelleme farkı.",
+   "missing_context": [
+    "Rakamların resmi güncelleme zamanı",
+    "Başlıkların hangisinin ilk bildirimde kullanıldığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aralarında Ömer Sarıgül'ün de bulunduğu 27 kişi daha önce tutuklanmıştı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül ve ailesine yönelik kara para aklama soruşturmasında yeni operasyon dalgası başlatıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Evrensel ve CNN Türk, olayı önceki tutuklamalar ve 'yeni operasyon dalgası' ifadesiyle süregelen bir soruşturma çizgisine yerleştiriyor.",
+   "alternative_explanation": "Önceki tutuklamaların anılması yalnızca yeni gözaltıların anlaşılması için gereken olgusal arka plandır; geniş politika çerçevesi kurmuyor.",
+   "missing_context": [
+    "Soruşturmanın zaman çizelgesi",
+    "Yeni dalganın öncekilerle ilişkisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eş zamanlı baskınlarda 17 şüpheli",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "27 zanlının tutuklandığı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "yeni operasyon düzenlendi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Ahaber 'baskın', çoğu kurum 'operasyon'; Mynet 'zanlı', çoğu kurum 'şüpheli' diyor. Çağrışım farkı olabilir ama biri tek kurumda, diğeri kayıt farkı olabilir.",
+   "alternative_explanation": "'Baskın' ve 'zanlı' kurumun sabit yazım kuralı olabilir; çağrışım farkı kasıtlı yönlendirme olarak kanıtlanmıyor.",
+   "missing_context": [
+    "Kurumların stil kılavuzu",
+    "Aynı kurumun önceki haberlerinde kullandığı sözcükler"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon: 17 gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda ve lede'lerde 'çünkü', 'yüzünden' gibi bir nedensellik ifadesi yok; sadece gözaltı kararı ve operasyon bildiriliyor.",
+   "alternative_explanation": "Metin eylem ve sonucu bildiriyor; nedensellik iddiası yok, 'iddialarına ilişkin' ifadesi atıf niteliğinde.",
+   "missing_context": [
+    "Nedensellik beyanı içeren bir metin bulunmuyor"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tablo ağırlaşıyor!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Can kaybı giderek artıyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete ve A Haber ölü sayısının artışını çarpıcı ifadelerle öne çıkarıyor; bu çarpıcılık bir hükme, olasılık tahminine veya karşı kanıtın yok sayılmasına bağlanmıyor.",
+   "alternative_explanation": "Can kaybı artışı canlı gelişen bir felaket haberinde gerçek bir durum güncellemesidir; vurgu olguya karşılık geliyor.",
+   "missing_context": [
+    "Başlığın okur yargısını değiştirdiğine dair veri",
+    "Karşılaştırmalı vurgu ölçümü"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ demir-çelik fabrikasında patlama: 17 işçi hayatını kaybetti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Konu başlı başına ölümlü bir iş kazası olduğundan olumsuz içerik olgunun kendisidir; olumlu bir karşı kanıta kıyasla orantısız ağırlık verildiği gösterilmiyor.",
+   "alternative_explanation": "Bir patlamanın ölü sayısını bildirmek orantılı bir tepkidir; ağırlık hata değil olay şiddetine uygun.",
+   "missing_context": [
+    "Olumlu ya da kurtarılan insan sayısına ilişkin eşdeğer haber",
+    "Aynı kurumların benzer olaydaki oranları"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Olaydan saatler sonra Erdoğan yaptığı açıklamada 16 işçinin yaşamını yitirdiğini açıkladı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir Valisi Süleyman Elban, patlamada 10 kişinin hayatını kaybettiğini",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhurbaşkanı ve Vali açıklamaları kaynak olarak aktarılıyor; ancak yazılar bu açıklamalara karşı kanıtı bastıracak şekilde karar verici ağırlık yüklemiyor. Sol'un 17'lik başlığı lede'indeki 16'lık resmi rakamdan bile ayrışıyor.",
+   "alternative_explanation": "Kriz haberinde resmi makam rakamlarını aktarmak tek doğrulanabilir bilgi kaynağına başvurmaktır; otoriteye boyun eğme değil.",
+   "missing_context": [
+    "Rakamların resmi bildiri saatleri",
+    "Bağımsız sayım"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ilk belirlemelere göre üç kişi vefat etti, üçü ağır 14 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "can kaybı 17'ye yükseldiği öğrenildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Asya 14:21'de 'ilk belirlemelere göre' 3 ölü bildirirken başka kurumlar 12:31'de 17'ye ulaşmıştı; bu, eski rakamın tutulması gibi görünse de metin kendi gerekçesini ya da bir revizyon reddini açıklamıyor.",
+   "alternative_explanation": "Eski rakam muhtemelen eski haber akışının tekrar yayınlanması veya editoryal gecikmedir; sabit rakamı referans noktası olarak kullanma iddiası yok.",
+   "missing_context": [
+    "Yeni Asya'nın başlık güncelleme zaman damgası",
+    "Haberin ilk yayın zamanı"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "17 işçi hayatını kaybetti, 1'si ağır 12 işçi yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde adı verilen bir mağdur yok; kayıplar sayısal olarak bildiriliyor ve herhangi bir kaynak dağıtımı ya da yardım kararı tartışılmıyor.",
+   "alternative_explanation": "Sayısal bildirim kimliksiz mağdur sunumudur; kimlik vurgusunun etkisi hakkında kanıt yok.",
+   "missing_context": [
+    "Mağdurların kimlikleri",
+    "Yardım ya da tazminat kararı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'de demir çelik fabrikasında patlama: 10 kişi yaşamını yitirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "HABAŞ fabrikasında patlama: 17 ölü, 12 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklardaki 10, 17 ve 3 gibi farklı ölü sayıları aynı olgunun farklı sunumu değil, farklı zamanlardaki farklı rakamlar; dolayısıyla 'eşdeğer betimleme' koşulu sağlanmıyor.",
+   "alternative_explanation": "Sayı farkı ölü sayısının saat saat güncellenmesinden kaynaklanıyor; çerçeveleme farkı değil.",
+   "missing_context": [
+    "Her rakamın yayımlanma saati ve kaynağı",
+    "Okur kararlarını ölçen veri"
+   ]
+  }
+ ]
+}

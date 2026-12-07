@@ -1,0 +1,310 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2015'teki hain saldırıda gelişme!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şehidimizin kanı yerde kalmadı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Devlet unutmadı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı ailesinin yanında şehit eden zanlılardan biri yakalandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      3
+     ]
+    }
+   ],
+   "mechanism": "A Haber 'hain saldırı', Karar 'Şehidimizin kanı yerde kalmadı', TGRT/Türkiye Gazetesi 'Devlet unutmadı!' ifadelerini kendi sesleriyle kullanıyor; aynı olgu NTV'de bu duygusal ifadeler olmadan veriliyor.",
+   "alternative_explanation": "Şehit anmaya dair dil Türk basınında yerleşik bir üslup olabilir ve 'Devletimiz unutmaz' Bakan Çiftçi'ye atfedilen bir söz (Sabah, Aydınlık) olabilir; ancak A Haber ve Karar bunu atıf olmadan başlıkta kendi cümlesi yapmış.",
+   "missing_context": [
+    "Takvim ve Türkiye Gazetesi'ndeki 'Devletimiz unutmaz' ifadesinin bakan sözünden alıntı olup olmadığı başlıkta işaretlenmemiş",
+    "Karar ve A Haber metninin yorum bölümü mü haber mi olduğu belirtilmemiş"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2015'te öldürülen Binbaşı Arslan Kulaksız'ın firari şüphelisi yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Şehit Binbaşı Arslan Kulaksız'ın faili yakalandı! Bakan Çiftçi: Devlet unutmaz",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı şehit eden zanlı yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "BirGün 'öldürülen' ve 'firari şüphelisi' derken Sabah 'şehit' ve 'faili', NTV 'zanlı' diyor; 'fail' kesin sorumluluğu, 'şüpheli/zanlı' ise yargı öncesi durumu çağrıştırıyor ve 'şehit' ile 'öldürülen' arasında anlam farkı var.",
+   "alternative_explanation": "'Şehit' sözcüğü resmi bir statüyü belirten kurumsal terim olabilir; ayrıca İçişleri Bakanlığı açıklamasında 'fail' denmiş olabilir ve kurumlar açıklamadaki sözcüğü aktarıyor olabilir.",
+   "missing_context": [
+    "Bakanlık açıklamasının orijinal sözcüğünün 'fail' mi 'şüpheli' mi olduğu bilinmiyor",
+    "Mahkeme sürecinde sanığın suçu kesinleşmiş mi, metinde belirtilmiyor"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 yıl sonra 3 terörist yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı 2015 yılında ailesinin yanında şehit eden terörist yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şehit Binbaşı Arslan Kulaksız'ın firari şüphelisi yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı şehit eden zanlı yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi (İ.Y.) Takvim ve TGRT'de 'terörist', Cumhuriyet'te 'firari şüpheli', NTV'de 'zanlı' olarak anılıyor; 'terörist' kesin suçlayıcı bir yargı içerirken 'şüpheli' masumiyet karinesini korur.",
+   "alternative_explanation": "Takvim'in 'terörist' ifadesi Bakanlığın PKK bağlantısı açıklamasını izliyor olabilir; İçişleri Bakanlığı resmi dilinde de bu terim yerleşik olabilir.",
+   "missing_context": [
+    "Takvim ve TGRT'deki 'terörist' ifadesinin kaynağı Bakanlık açıklamasından mı geldiği netleşmiyor",
+    "Şüphelinin hakkında hüküm verilip verilmediği bilinmiyor"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 yıl geçse de hesap sorulacak: Şehit Binbaşı Arslan Kulaksız’ın faillerinden biri yakalandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Şehit Binbaşı Arslan Kulaksız'ın firari faili Tatvan'da yakalandı! Bakan Çiftçi: 'Devletimiz unutmaz!'",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Jandarma Binbaşı Arslan Kulaksız'ı şehit eden fail ile 2 şüpheli ortak operasyonla yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak geçen zamana ve hesap sorma vurgusuna, Aydınlık bakan sözüne ve yakalanma yerine, CNN Türk ise ortak operasyona odaklanıyor; aynı yakalama olayının farklı boyutları (zaman, devletin tavrı, operasyon) öne çıkarılıyor.",
+   "alternative_explanation": "Başlık farkları, İçişleri Bakanlığı'nın açıklamasının farklı kısımlarını alıntılamak gibi kısa başlık seçiminden doğmuş olabilir; hepsi aynı olguyu bildiriyor.",
+   "missing_context": [
+    "Bakanlık açıklamasının tam metni olmadığı için hangi bölümün öne çıkarıldığı doğrulanamıyor"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Devletimiz unutmaz! Şehit Binbaşı Arslan Kulaksız’ın firari faili ile 2 şüpheli 11 yıl sonra Tatvan’da yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "11 yıl sonra 3 terörist yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı ailesinin yanında şehit eden zanlılardan biri yakalandı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim başlığı slogan ('Devletimiz unutmaz!'), 'firari fail' etiketi ve '11 yıl sonra' zaman seçimini; lede ise 'terörist' etiketini birleştiriyor ve hepsi devleti kararlı, şüpheliyi kesin suçlu gösteren aynı yöne işaret ediyor. NTV aynı olguyu 'zanlı' diliyle ve bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Her unsur tek başına İçişleri Bakanlığı açıklamasından devralınmış olabilir ve Takvim yalnızca resmi dili aktarıyor olabilir; bu durumda birleşim yayıncının değil kaynağın seçimidir.",
+   "missing_context": [
+    "Takvim metninin hangi bölümlerinin doğrudan Bakanlık açıklaması olduğu ayrışmıyor"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 yıl geçse de hesap sorulacak: Şehit Binbaşı Arslan Kulaksız’ın faillerinden biri yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şehit Binbaşı Arslan Kulaksız'ın firari şüphelisi 11 yıl sonra yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak ve Cumhuriyet başlıkları yakalamayı 2015 saldırısına bağlayan 11 yıllık zaman çizgisi içine koyuyor; ancak bu, genel bir eğilim veya kurumsal süreç değil, tek bir olayın geçmişi.",
+   "alternative_explanation": "'11 yıl sonra' ifadesi haber değeri taşıyan basit bir süre bilgisidir; geniş bir terörle mücadele eğilimi ya da siyasa bağlamı kurmak anlamına gelmeyebilir.",
+   "missing_context": [
+    "Terörle mücadele politikası veya benzer önceki yakalamalara dair bir bağlam yok",
+    "Yeni Şafak'ın lede'inin tam metni görünmüyor"
+   ]
+  }
+ ]
+}

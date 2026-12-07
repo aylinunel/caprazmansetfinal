@@ -1,0 +1,272 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'de demir çelik fabrikasında yangın",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'de demir çelik fabrikasında patlama! 4 Cumhuriyet savcısı görevlendirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "HABAŞ patlaması: Şirketin yönetim kurulu başkanı adli kontrolle serbest",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Habertürk olayı yangın olarak, Akşam soruşturma görevlilerini, BBC Türkçe şirket yöneticisinin adli sürecini öne çıkarıyor; Sol ise işçi ölümlerini. Aynı patlamanın farklı boyutları ön plana alınmış.",
+   "alternative_explanation": "Yayın saatleri 24 saat boyunca yayıldığından başlıklar haberin farklı evrelerini izliyor; vurgu farkı kısmen haber akışından kaynaklanır.",
+   "missing_context": [
+    "Başlıkların yayın sırasının ayrıntıları",
+    "Her kurumun içeriğinin tamamı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yaşanan elim kazanın ardından",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "17 işçinin hayatını kaybettiği patlamaya ilişkin soruşturmada",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "üç kişi vefat etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Posta olayı 'elim kaza' diye, Evrensel ve Diken 'patlama' ve 'soruşturma' diye anıyor; 'kaza' sözcüğü sorumluluğu azaltan, 'patlama' nötr bir çağrışım taşıyor. 'Vefat etti' ise yalnızca kayıt farkı.",
+   "alternative_explanation": "'Elim kaza' Türkçede haber dilinde yerleşik bir kalıp olabilir; 'kaza' kelimesi nedeni belirlenmeden de kullanılabilir.",
+   "missing_context": [
+    "Kazanın nedeninin resmi tespiti",
+    "Posta'nın başka kaza haberlerinde kullandığı kalıp"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tablo ağırlaşıyor!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'de demir çelik fabrikasında şiddetli patlama!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Tablo ağırlaşıyor' ve 'şiddetli patlama' değerlendirme içeren sözcükler, fakat çoğu somut durumu (ölü sayısının artması, patlamanın büyüklüğü) tarif ediyor.",
+   "alternative_explanation": "Sözcükler ölü sayısının gerçekten artmasını ve patlamanın büyüklüğünü anlatan betimleyici ifadeler olabilir; AA ise aynı olguyu bu sözcükler olmadan veriyor, fakat bu sadece üslup farkı olabilir.",
+   "missing_context": [
+    "Patlamanın gerçek şiddetine ilişkin teknik bilgi",
+    "İfadelerin kurumun kendi sesi olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Demir çelik fabrikasında patlama: Bir yaralı daha hayatını kaybetti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'de demir çelik fabrikasında yangın",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Memurlar ve Habertürk olayı tek bir olay olarak veriyor ve geniş bir iş güvenliği örüntüsüne atıf yok; ancak bağlam ya da diğer kurumlar böyle yinelenen bir yapıyı göstermiyor.",
+   "alternative_explanation": "Anlık bir patlama haberinde tek vakaya odaklanmak son dakika haberi için olağan; yapısal bağlam sonraki haberlerde verilmiş olabilir.",
+   "missing_context": [
+    "Önceki iş kazalarının kaydı",
+    "Kurumların sonraki analiz haberleri"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şirketin yönetim kurulu başkanı Mehmet Rüştü Başaran dahil iki şüpheli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Olayla ilgili olduğu değerlendirilen 5 şüpheli gözaltına alındı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma devam ediyor (koşul 0) ve 'şüpheli' sözcüğü kullanılıyor; ancak başlıkların dilbilgisi bir kişiyi fail yapan etken cümle kurmuyor ve 'ilgili olduğu değerlendirilen' ifadesi atıf niteliğinde.",
+   "alternative_explanation": "Hukuki süreci aktaran başlıklar sorumluluk atamıyor; 'şüpheli' kullanımı masumiyet karinesine uygun.",
+   "missing_context": [
+    "Savcılık iddianamesi",
+    "Sorumluluğun kimde olduğuna dair resmi bulgu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "patlamanın ardından gözaltına alınan 11 kişiden 9'u tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "4 Cumhuriyet savcısı görevlendirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "BBC Türkçe ve Akşam olayı yargı sürecinin bir adımı olarak anlatıyor; ancak bu bir eğilim ya da seri değil, tek olayın kurumsal takibi.",
+   "alternative_explanation": "Yargı sürecini bildirmek olayın doğal sonraki evresidir; geniş bir politika veya eğilim çerçevesi sunmuyor.",
+   "missing_context": [
+    "İş güvenliği istatistikleri veya benzer vakalar",
+    "Başlıkların tam lede metinleri"
+   ]
+  }
+ ]
+}

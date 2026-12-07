@@ -1,0 +1,262 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı: 11 kişi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsünün çarpıştığı kazada 15 kişi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: 14 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metindeki rakamlar (11, 14, 15) yaralı sayısıdır; pay ve payda tanımlı bir oran sunulmuyor.",
+   "alternative_explanation": "Rakam farkı olay sırasında güncellenen sayımdan kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Bir oran ve paydası",
+    "Karşılaştırılabilir ikinci nüfus"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da İETT otobüsü ile tramvay çarpıştı! 15 yaralı: T1 seferleri aksadı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yaralı sayısı 15'e yükseldi kaza kamerada",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yaralılar var, ulaşım durdu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı çarpışma haberinde Takvim ve Karar T1 hattındaki aksamayı, Ahaber ve Haber7 kaza anının kamerada olmasını, Sözcü ve Sabah ise yaralı sayısını başlığa taşıyor; vurgu boyutu ulaşım, görüntü ve sayı arasında değişiyor.",
+   "alternative_explanation": "Başlıklar farklı saatlerde farklı bilgilere dayandığı için vurgu farkı güncelleme sırasından doğmuş olabilir.",
+   "missing_context": [
+    "Her kurumun yayın saati ve elindeki ilk bilgi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile otobüs çarpıştı: Çok sayıda yaralı var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay ile İETT otobüsü çarpıştı! Yaralılar var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da tramvay ile özel halk otobüsü çarpıştı. Yaralılar var — İstanbul Fatih'te tramvay ile halk otobüsü henüz bilinmeyen bir nedenle çarpıştı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kazada TGRT ve Milli Gazete 'çok sayıda yaralı var', Sondakika, Habertürk ve diğerleri 'yaralılar var' diyor; 'çok sayıda' büyüklük vurgusu ekliyor. NTV ayrıca aracı 'özel halk otobüsü' diye adlandırıyor.",
+   "alternative_explanation": "'Çok sayıda' 15 yaralı için betimleyici ve yerinde olabilir; araç adı farkı gerçek bir bilgi farkı da olabilir.",
+   "missing_context": [
+    "Yaralı sayısının o anki resmî değeri",
+    "Aracın İETT mi özel halk otobüsü mü olduğu"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'un göbeğinde tramvay ile İETT otobüsü çarpıştı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar tek bir kazayı bütün hikâye gibi anlatıyor; ancak bağlam kazaların tekrarlandığına ya da yapısal bir sorun olduğuna dair bir şey göstermiyor.",
+   "alternative_explanation": "Son dakika kaza haberleri doğası gereği tekil olaya odaklanır.",
+   "missing_context": [
+    "Hattaki önceki kazalar",
+    "Kurumsal süreç ya da istatistik"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "henüz bilinmeyen bir nedenle çarpıştı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fatih'te tramvay, otobüsle çarpıştı: 15 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "NTV kazanın nedeninin henüz bilinmediğini belirtiyor, yani sorumluluk belirsiz. Diken başlığında tramvay özne, otobüs 'otobüsle' biçiminde tamlayıcı konumunda; bunun failliği tramvaya yüklediği net değil, diğer başlıklar ise iki aracı eşit konumda 'ile' bağıyla veriyor.",
+   "alternative_explanation": "Türkçede 'X, Y'yle çarpıştı' yapısı sıradan bir dilbilgisi seçimidir ve suçlama içermeyebilir.",
+   "missing_context": [
+    "Kaza soruşturmasının durumu",
+    "Başlık dilbilgisinin kasıtlı olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'un göbeğinde tramvay ile İETT otobüsü çarpıştı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "T24 'İstanbul'un göbeğinde' diyerek yeri öne çıkarıyor ama bu bir seri, eğilim ya da kurumsal süreç bağlamı değil; başka başlık/girişte de geniş çerçeve yok.",
+   "alternative_explanation": "Kaza haberi olay bildirimidir ve geniş bağlam beklenmesi gerekmez.",
+   "missing_context": [
+    "Tramvay-otobüs kazalarına ilişkin geçmiş veriler"
+   ]
+  }
+ ]
+}

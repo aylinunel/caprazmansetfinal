@@ -1,0 +1,270 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2015'teki hain saldırıda gelişme!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şehit Binbaşı Kulaksız'ın faili Bitlis'te yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber kendi sesiyle saldırıyı 'hain' sıfatıyla niteliyor; TRT Haber aynı olguyu bu sözcük olmadan, yalnızca yakalanma gerçeğiyle veriyor.",
+   "alternative_explanation": "'Hain' sözcüğü milli bir ihtilaf dilinde kalıplaşmış olabilir; yine de aynı gerçeği değerlendirme sözcüğü olmadan veren başlıklar var.",
+   "missing_context": [
+    "A Haber'in sözcüğü kendi adına mı kullandığı (başlıkta tırnak yok)",
+    "Yayın çizgisinin olağan üslubu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı şehit eden zanlı yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı 2015 yılında ailesinin yanında şehit eden terörist yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "NTV 'zanlı', TGRT 'terörist' diyor; aynı yakalama için seçilen sözcükler bir yargı derecesi bakımından farklı çağrışım taşıyor.",
+   "alternative_explanation": "Haber ajansı metinlerinde 'zanlı' hukuki ihtiyat dili, 'terörist' ise bakanlık açıklamasının sözcüğü olabilir; seçim yazım politikasından gelebilir.",
+   "missing_context": [
+    "TGRT sözcüğünü bakanlık açıklamasından alıp almadığı",
+    "Mahkeme kararı olmadığı için hukuki sıfatın uygunluğu"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2015 yılında Binbaşı Kulaksız'ı ailesinin yanında şehit eden firari şüpheli yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Binbaşı Arslan Kulaksız'ı 2015 yılında ailesinin yanında şehit eden terörist yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi (firari İ.Y.) DHA'da 'firari şüpheli', TGRT'de 'terörist' olarak adlandırılıyor; ikinci etiket kimlik bildirmenin ötesinde hüküm içeriyor.",
+   "alternative_explanation": "TGRT, bakanlığın kullandığı terör örgütü bağlantısı ifadesini kısaltmış olabilir; mahkûmiyet olmadan 'terörist' etiketi ise iddia niteliğinde kalır.",
+   "missing_context": [
+    "İ.Y.'nin örgüt bağlantısına ilişkin yargısal bir karar",
+    "Etiketin bakanlık metninden birebir alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 yıl geçse de hesap sorulacak: Şehit Binbaşı Arslan Kulaksız’ın faillerinden biri yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Şehit Binbaşı Arslan Kulaksız'ın firari şüphelisi 11 yıl sonra yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Muş ve Bitlis polisinin ortak operasyonuyla Tatvan'da yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı yakalama olgusunda Yeni Şafak 'hesap sorulacak' (devletin kararlılığı), Cumhuriyet '11 yıl sonra' (zaman aralığı), Aydınlık ise ortak operasyonu öne çıkarıyor.",
+   "alternative_explanation": "Başlık alanı sınırlı olduğundan farklı yazarlar kendi okur beklentisine göre farklı ayrıntı seçmiş olabilir; olgular aynı kalıyor.",
+   "missing_context": [
+    "Boyut seçiminin okur algısındaki etkisi",
+    "Lede bölümlerinin tam metni (bazıları kesik)"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Devletimiz unutmaz! Şehit Binbaşı Arslan Kulaksız’ın firari faili ile 2 şüpheli 11 yıl sonra Tatvan’da yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "11 yıl sonra 3 terörist yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2015 yılında Binbaşı Kulaksız'ı ailesinin yanında şehit eden firari şüpheli yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim aynı başlık+lede içinde hem slogan ('Devletimiz unutmaz!') hem etiket ('3 terörist') kullanıyor; ikisi de aynı olumlu-devlet/olumsuz-fail yönünde; T24 olguyu bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Slogan bakan sözünün aktarımı, 'terörist' ise bakanlık dili olabilir; bu durumda iki tercih bağımsız editoryal seçim sayılmaz.",
+   "missing_context": [
+    "Sloganın alıntı mı özgün mü olduğu",
+    "Takvim'in genel yayın çizgisiyle kıyas"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 yıl geçse de hesap sorulacak: Şehit Binbaşı Arslan Kulaksız’ın faillerinden biri yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak olayı '11 yıl geçse de' diyerek uzun bir süreç içine yerleştiriyor; ancak bir eğilim, seri ya da kurumsal süreç (ör. benzer davalar) belirtilmiyor.",
+   "alternative_explanation": "'11 yıl' ifadesi yalnızca saldırı tarihiyle yakalama arasındaki geçen süreyi belirten olgusal bir bilgi olabilir.",
+   "missing_context": [
+    "Aynı türden eski davalara ya da politika sürecine atıf",
+    "Lede'nin tam metni"
+   ]
+  }
+ ]
+}

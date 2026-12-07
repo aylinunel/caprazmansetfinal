@@ -1,0 +1,265 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hakan Bahçetepe’ye 6 yıl 3 ay hapis cezası",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Hakan Bahçetepe hakkında tahliye kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe'ye ev hapsiyle tahliye",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı karar duruşması için Sabah başlığa 6 yıl 3 ay hapis cezasını, Sondakika ve BirGün ise yalnızca tahliyeyi/ev hapsini taşıyor; aynı kararın mahkumiyet ve serbest kalma boyutları ayrı ayrı öne çıkarılıyor.",
+   "alternative_explanation": "Karar tek bir duruşmada açıklandığı için farklı başlıklar aynı bilginin kısaltılmış biçimi olabilir; kısa başlık yazımında tahliye, okurun en çok merak ettiği sonuç olduğu için seçilmiş olabilir.",
+   "missing_context": [
+    "Başlıkların kesik lede kısımlarında hapis cezasının hangi kurumlarda yer aldığı tam bilinmiyor",
+    "Sondakika ve Haberler'in gövde metni yok"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "haksız mal edinme ve suçtan kaynaklanan malvarlığı değerlerini aklama suçlarından ayrı ayrı beraat etti. Rüşvetten 6 yıl 3 ay hapis cezası aldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Metinlerde beraat edilen iki suçlama ile rüşvet mahkumiyeti birlikte veriliyor; kısa başlıklar tahliyeyi seçse de genel bir sonuç iddia edilmiyor ve sınırlayıcı rakamlar lede'de bulunuyor.",
+   "alternative_explanation": "Sondakika/Haberler gibi tek cümlelik başlıklar, haberin tamamını özetlemek yerine yalnızca ana olguyu (tahliye) bildiriyor olabilir.",
+   "missing_context": [
+    "Bağlamda aynı kaynaktan sınırlayıcı rakam verilmemiş; seçilen gösterge ile çelişen veri görünmüyor"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Hakan Bahçetepe ev hapsine çıktı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe tahliye edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "rüşvet suçlamasıyla 6 yıl 3 ay hapis cezasına çarptırıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe'ye rüşvetten 6 yıl 3 ay hapis cezası verildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "10Haber 'ev hapsine çıktı', NTV/DW 'tahliye edildi' diyor; ceza için ise 'çarptırıldı' (Sol, Evrensel) ile 'verildi' (DW) farklı fiiller. 'Çarptırıldı' daha olumsuz, 'verildi' daha yalın.",
+   "alternative_explanation": "Bu farklar büyük olasılıkla ajans/haber kalıbı alışkanlığıdır; 'çarptırıldı' Türkçe haber dilinde ceza için yerleşik standart fiildir ve belirgin bir çağrışım farkı taşımıyor olabilir.",
+   "missing_context": [
+    "Çağrışım farkının yayın çizgisiyle ilişkisi için kurum geçmişi yok",
+    "'Ev hapsine çıktı' ifadesinin 10Haber'de yerleşik mi olduğu belirsiz"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Görevden uzaklaştırılan eski Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe'ye ev hapsi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul 10. Ağır Ceza Mahkemesi, CHP'li siyasetçiye rüşvet suçundan 6 yıl 3 ay hapis cezası verdi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa Belediye Başkanı Hakan Bahçetepe tahliye edildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim 'eski' belediye başkanı derken Evrensel, NTV ve Cumhuriyet 'Belediye Başkanı' diyor; Onedio ise 'CHP'li siyasetçi' etiketini kullanıyor. 'Eski' sıfatı görevinin meşruiyetine dair bir yargı taşıyabilir.",
+   "alternative_explanation": "Bahçetepe görevden uzaklaştırılmış durumda olduğundan 'eski' ifadesi hukuki durumu yanlış ama kaba bir kısaltma olabilir; 'CHP'li' ise tarafsız bir parti kimliği bilgisidir ve meşruiyet yargısı taşımayabilir.",
+   "missing_context": [
+    "Başkanlık sıfatının hukuken devam edip etmediği metinde netleşmiyor",
+    "'Eski' sıfatının editoryal tercih mi hata mı olduğu bilinmiyor"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mahkeme, Bahçetepe hakkındaki kararını açıklarken, sanığın ev hapsi şartıyla tahliyesine hükmetti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık veya lede iki seçenekli bir ya/ya da çerçevesi kurmuyor; metinler bir mahkeme kararını bildiriyor.",
+   "alternative_explanation": "Mahkeme kararı (beraat/mahkumiyet/tahliye) zaten hukuki olarak sonlu seçeneklere sahip ve haber bunu yalnızca aktarıyor.",
+   "missing_context": [
+    "Yorum veya köşe yazısı bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gaziosmanpaşa Belediye Başkanı Bahçetepe'ye 17 ay sonra ev hapsiyle tahliye",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'17 ay sonra' yalnızca zaman sırası bildiriyor; hiçbir başlıkta 'nedeniyle', 'yüzünden' gibi açık bir nedensellik bağı kurulmuyor.",
+   "alternative_explanation": "Süre bilgisi, tutukluluk süresini aktaran nötr bir bilgidir; karar kaynağı olarak mahkeme açıkça gösteriliyor.",
+   "missing_context": [
+    "Tutukluluk ile karar arasında nedensellik iddiası içeren başka bir metin yok"
+   ]
+  }
+ ]
+}

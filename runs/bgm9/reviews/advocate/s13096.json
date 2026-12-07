@@ -1,0 +1,246 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MSB duyurdu: Şırnak'ta silah kazasında yaralanan asker şehit oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "MSB duyurdu: Şırnak'ta silah kazası sonucu yaralanan asker hayatını kaybetti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "tedavi gördüğü hastanede yaşamını yitirdi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı ölüm olgusu bazı kurumlarda 'şehit oldu', BirGün'de 'hayatını kaybetti', Cumhuriyet'te 'yaşamını yitirdi' sözcükleriyle veriliyor; birincisi ulusal-dinî bir yüceltme çağrışımı taşırken diğerleri nötr kalıyor.",
+   "alternative_explanation": "'Şehit' MSB'nin resmî açıklamasındaki terimdir ve çoğu kurum bunu aktarır; fark kurum üslubu ya da yayın politikasından da kaynaklanabilir.",
+   "missing_context": [
+    "Kurumların kendi sözcük seçim politikaları",
+    "BirGün ve Cumhuriyet'in aynı haberde ayrıca 'şehit' kelimesini kullanıp kullanmadığı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'tan acı haber! Silah kazasında yaralanan asker şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MSB acı haberi duyurdu: Astsubay Çavuş Yalın Gergün silah kazası sonucu şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MSB duyurdu: Şırnak'ta silah kazası sonucu yaralanan asker hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sondakika, Haberler ve Yeni Şafak kendi başlık sesinde 'acı haber' değerlendirme ifadesini kullanıyor; BirGün aynı olguyu bu ifade olmadan 'hayatını kaybetti' diyerek veriyor.",
+   "alternative_explanation": "'Acı haber' Türkçe haber dilinde yerleşik bir ölüm bildirimi kalıbıdır ve yoğun bir yargı taşımayabilir.",
+   "missing_context": [
+    "İfadenin kurum içi üslup kılavuzundaki yeri"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'ta silah kazasında şehit olan astsubay memleketine getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet başlığı yalnızca tek kişinin naaşının getirilişine odaklanıyor; ancak bağlam ya da diğer kurumlar silah kazalarının yinelenen/yapısal bir sorun olduğunu göstermiyor.",
+   "alternative_explanation": "Tek bir şehit haberi doğası gereği tekil bir olaydır; yapısal bağlam beklenmesi zorunlu değildir.",
+   "missing_context": [
+    "Önceki silah kazalarına ilişkin veriler",
+    "Kurumsal süreç ya da istatistik"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Silah kazasında bir asker şehit oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Astsubay Yalın Gergün şehit oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "MSB: Şırnak'ta silah kazasında yaralanan Astsubay şehit oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı ölüm olgusunda Habertürk başlığı kişiyi anonim bırakıp 'bir asker' diyor, Akit/T24 adı ve rütbeyle kişiyi öne çıkarıyor, Hürriyet ise olayı memlekete getirilişe taşıyor; vurgu sayı-kişi ekseninde değişiyor.",
+   "alternative_explanation": "Farklı başlıklar yayın saati ve editoryal alana göre bilgi kısıtı ya da uzunluk sınırından ötürü farklı ayrıntı seçmiş olabilir.",
+   "missing_context": [
+    "Kurumların aynı saatte hangi bilgilere sahip olduğu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'tan acı haber! Silah kazasında yaralanan asker şehit oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay tek bir ölüm olarak veriliyor; başlık ve girişlerde bir seri, eğilim ya da kurumsal süreç göndermesi görülmüyor.",
+   "alternative_explanation": "Bakanlık duyurusu doğası gereği olay odaklıdır; geniş çerçeve eksikliği bir teknik değil haber türünün özelliğidir.",
+   "missing_context": [
+    "Silah kazalarının sıklığına dair veri"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MSB acı haberi duyurdu: Astsubay Çavuş Yalın Gergün silah kazası sonucu şehit oldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak 'silah kazası sonucu şehit oldu' diyerek nedensel bir bağ kuruyor; ancak bu bağ MSB duyurusuna atfedilmiş ve yalnızca eş-zaman ya da sıra kanıtına dayandığı gösterilmiyor.",
+   "alternative_explanation": "Yaralanma ve ölüm arasındaki nedensellik resmî tıbbi açıklamadan gelir; bu, dayanaksız nedensel abartı değildir.",
+   "missing_context": [
+    "Tıbbi/adli rapor",
+    "Kazanın soruşturma durumu"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığının yürüttüğü, Ömer Sarıgül'ün de aralarında bulunduğu çok sayıda kişinin tutuklandığı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde Başsavcılık adı geçiyor ancak bu kurum bir iddianın kime ait olduğunu belirtmek için anılıyor; yazı bir otoritenin sözüne karar verici ağırlık vermiyor ve karşı bir iddiayı statü yüzünden elemiyor.",
+   "alternative_explanation": "Soruşturmayı yürüten makamın adının verilmesi standart haber atfıdır; otoriteye boyun eğme değil, kaynağın belirtilmesidir.",
+   "missing_context": [
+    "Hiçbir muhabirin ya da yorumcunun bir uzman görüşüne dayanarak sonuç çıkarıp çıkarmadığı",
+    "Savcılık açıklamasının tam metni"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eş zamanlı baskınlarda 17 şüpheli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "dev bir operasyon için düğmeye basıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber, operasyonu 'dev' ve 'düğmeye basıldı' gibi çarpıcı imgelerle öne çıkarıyor; ancak bu çarpıcılığın bir yargıya ya da karşı kanıtın göz ardı edilmesine bağlandığı metinde görülmüyor.",
+   "alternative_explanation": "Son dakika dilinde dramatik ifade yazım üslubudur; aynı olguyu sade veren NTV ve Hürriyet metinleri sayıyı aynı bildirdiği için olgu çarpıtılmıyor.",
+   "missing_context": [
+    "Okurun bu ifadeden sonra hangi yargıya vardığına dair veri",
+    "A Haber'in önceki operasyon haberlerindeki üslubu"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 19 kişi hakkında gözaltı kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon: 15 kişi gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Biri gözaltı kararını, öbürü fiilen yakalananları öne alıyor; bu iki sayı aynı şey değil (karar sayısı ve yakalanan sayısı), dolayısıyla eşdeğer betimleme koşulu karşılanmıyor ve bir tercih ya da hüküm bu sunuma bağlanmıyor.",
+   "alternative_explanation": "Başlıklar kolluk verilerinin farklı aşamalarını bildiriyor: karar sayısı ile uygulanan gözaltı sayısı. Fark üslup değil içeriktir.",
+   "missing_context": [
+    "Gözaltı kararı ile yakalama sayılarının resmi dökümü",
+    "Okur algısını ölçen bir karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ömer Sarıgül'ün de bulunduğu 27 kişi daha önce tutuklanmıştı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Önceki 27 tutuklama bir referans olabilir fakat metin, yeni gözaltı sayısını bu rakama dayandırmıyor; sadece arka plan olarak anılıyor.",
+   "alternative_explanation": "Önceki tutuklamaların anılması bağlam vermek içindir; sayılar (15-19) farklı kaynak güncellemelerinden gelen bildirim farklarıdır.",
+   "missing_context": [
+    "Rakam değişikliklerinin hangi saatte hangi resmi açıklamadan geldiği",
+    "Hiçbir yargı ya da tahmin cümlesi bulunmuyor"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Eski CHP'li milletvekili Mustafa Sarıgül'le ilgili",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Erzincan Milletvekili Mustafa Sarıgül ailesine",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'eski CHP'li', Kısadalga ise 'Erzincan Milletvekili' diyor; bu kimlik tanımı ama bir gruba kayırma veya itibarsızlaştırma bağlanmıyor, benzer vakalara farklı ölçüt uygulandığı da gösterilmiyor.",
+   "alternative_explanation": "Parti geçmişi ve seçim bölgesi kişiyi tanıtmak için kullanılan olgusal etiketlerdir; farklılık biçim farkı olabilir.",
+   "missing_context": [
+    "Aynı kurumların başka partili isimlere ilişkin soruşturmalardaki başlıkları",
+    "Kurumların kendi okur kitlesine ilişkin veri"
+   ]
+  }
+ ]
+}

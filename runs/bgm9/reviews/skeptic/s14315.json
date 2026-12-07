@@ -1,0 +1,279 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "fon vurgunu soruşturması kapsamında yeniden gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında Kemal Akkaya gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında Bulls Yatırım Yönetim Kurulu Başkanı yeniden gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "ensonhaber/karar/evrensel kendi sesleriyle \"fon vurgunu\" derken dha \"sermaye piyasası soruşturması\", sozcu \"fon soruşturması\" diyor; aynı soruşturma için \"vurgun\" suç hükmü çağrışımı taşıyor.",
+   "alternative_explanation": "\"Fon vurgunu\" kamuoyunda yerleşmiş bir dosya adı olabilir; kurumların ayrı adlandırmaları üslup tercihi olabilir.",
+   "missing_context": [
+    "\"Fon vurgunu\" ifadesinin resmî kullanımı",
+    "Kurumların önceki adlandırmaları"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgununda yeni gelişme: Bulls Yatırım Başkanı Kemal Akkaya yeniden gözaltında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "fon vurgunu soruşturması kapsamında yeniden gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında Kemal Akkaya gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "\"Vurgun\" kelimesi karar ve ensonhaber/evrensel'de kendi sesleriyle kullanılıyor ve değer yargısı taşıyor; dha aynı olguyu bu kelime olmadan veriyor.",
+   "alternative_explanation": "Terim dosyanın halk arasındaki adı olabilir; değerlendirmeyi okura yönlendirme niyeti bu metinden çıkarılamaz.",
+   "missing_context": [
+    "Terimin kaynağı (savcılık mı, basın mı)",
+    "Soruşturmanın hukuki nitelendirmesi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 3 gözaltı! Bulls Yatırım Başkanı yeniden gözaltında",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "turkiyegz \"3 gözaltı\" sayısını, ntv/memurlar yalnızca Akkaya'yı öne çıkarıyor; sayı karşısında kişi vurgusu aynı olayın farklı boyutu.",
+   "alternative_explanation": "Akkaya'nın tanınmış yönetici olması kişiyi öne almayı doğal kılabilir; iki boyut birbirini dışlamıyor ve lede'lerde ikisi de var.",
+   "missing_context": [
+    "Okur algısına etkisi",
+    "Başlık dışındaki lede içerikleri"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya 3. kez gözaltında!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Daha önce iki kez gözaltına alınan Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Akkaya daha önce de 23 Eylül ve 7 Kasım'da iki kez gözaltına alınmış ve adli kontrolle serbest bırakılmıştı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlam yinelenen gözaltıları gösteriyor ama başlıklar (\"3. kez\", \"yeniden\") örüntüyü zaten açıkça belirtiyor; tek vaka tüm hikâye gibi sunulmuyor.",
+   "alternative_explanation": "Kısa başlıklarda tarih ve sayı verilmesi örüntüye atıf sayılır; BBC ve cumhuriyet ledeleri geçmiş gözaltıları ayrıntılandırıyor.",
+   "missing_context": [
+    "Kesik ledeler (takvim, cumhuriyet)",
+    "Başka şüphelilerin durumları"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım YK Başkanı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Başkanı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Bulls Yatırım Yönetim Kurulu Başkanı\", \"YK Başkanı\" ve \"Yatırım Başkanı\" aynı kişi için unvan varyantları; hiçbiri kimlik ötesinde değer yargısı taşımıyor.",
+   "alternative_explanation": "Farklar başlık uzunluğu kısıtından kaynaklanan kısaltmalar.",
+   "missing_context": [
+    "Değer yüklü sıfat içeren başlık örneği"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya 3. kez gözaltında!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "soruşturma derinleşerek devam ediyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "\"3. kez\" ve takvim ledesindeki \"soruşturma derinleşerek devam ediyor\" olayı daha geniş bir soruşturma sürecine yerleştiriyor.",
+   "alternative_explanation": "Tekrarlanan gözaltı sayısı başlığa girmesi haber değeri nedeniyle olabilir; rakamlar zaman serisi değil tek kişinin geçmişi.",
+   "missing_context": [
+    "Soruşturmanın genel ölçeği ve süreci",
+    "Sürecin hukuki aşaması"
+   ]
+  }
+ ]
+}

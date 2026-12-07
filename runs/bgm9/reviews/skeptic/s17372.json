@@ -1,0 +1,285 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga operasyon! 9 şüpheli yakalandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni gelişme: 9 şüpheli gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "11 şüpheli gözaltında, 2 isim firari!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 şüphelinin ise yurt dışında olduğu tespit",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "turkiyegz \"9 şüpheli yakalandı\", birgun \"gözaltına alındı\" diyor; milligazete \"2 isim firari\" derken hurriyet/tgrt aynı kişiler için \"yurt dışında olduğu tespit edildi\" yazıyor; kelime farkı çağrışımda ayrışıyor (firari = kaçak).",
+   "alternative_explanation": "Yakalandı/gözaltına alındı polis dilinde yakın anlamlı; \"firari\" yargı dilinde de kullanılan teknik bir terim olabilir.",
+   "missing_context": [
+    "milligazete lede'i (başlık dışında dayanak)",
+    "2 kişi için firarilik kararı olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 9 gözaltı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 11 kişi hakkında gözaltı kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 13 yeni gözaltı kararı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Başlıklar aynı operasyonu \"9 gözaltı\", \"11 kişi hakkında karar\" ve \"13 gözaltı kararı\" ile veriyor; hangi rakamın öne çıktığı kurumdan kuruma değişiyor (yakalanan / karar verilen).",
+   "alternative_explanation": "Bu fark vurgu değil sayılan kategorinin farkı olabilir; olumlu-olumsuz karşıtlığı gibi yönlendirme göstergesi yok.",
+   "missing_context": [
+    "13 rakamının doğrulanması",
+    "Resmî açıklama metni"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 şüpheli gözaltında, 2 isim firari!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 kişi aranıyor",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 şüphelinin ise yurt dışında olduğu tespit",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yurt dışındaki 2 kişi için milligazete \"firari\", sondakika/haberler \"aranıyor\", hurriyet \"yurt dışında\" diyor; etiketler farklı.",
+   "alternative_explanation": "\"Firari\" hakkında yakalama kararı bulunan kişilere yönelik resmî terim olabilir; kimlik tanımlamasının ötesinde değerlendirme taşıdığı kesin değil.",
+   "missing_context": [
+    "2 kişinin hukuki statüsü",
+    "Etiketin resmî kaynakta geçip geçmediği"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga: 11 kişi hakkında gözaltı kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında farklı tarihlerde alınan gözaltı ve tutuklama kararlarına ilişkin bilgiler.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlam soruşturmanın sürdüğünü gösteriyor, ancak başlıklar \"yeni dalga\", \"daha gözaltı\" ile geniş örüntüye zaten atıf yapıyor; tek vakayı tüm hikâye gibi sunmuyor.",
+   "alternative_explanation": "Başlıkların kısa olması örüntü anlatısını dışlamaz; mynet de farklı tarihli kararlara değiniyor.",
+   "missing_context": [
+    "Önceki operasyonların ayrıntıları",
+    "Lede metinlerinin tamamı (bazıları kesik)"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaynağı belirsiz para aklandığı iddialarına ilişkin soruşturma kapsamında haklarında gözaltı kararı verilen",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül ailesine yönelik yürütülen kara para aklama soruşturmasında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor ama başlıklar failliği bir kişiye atamıyor; konu \"soruşturma\" öznesiyle kuruluyor, birçok metinde \"iddialarına ilişkin\" atıf var.",
+   "alternative_explanation": "\"Kara para aklama soruşturması\" savcılığın tanımladığı suç türünün adıdır; suçlama olarak değil süreç adı olarak okunabilir.",
+   "missing_context": [
+    "Suçlamanın savcılık açıklamasındaki hali",
+    "Atıf işaretlerinin başlıklarda eksik olduğu örnekler"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga: 11 kişi hakkında gözaltı kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında farklı tarihlerde alınan gözaltı ve tutuklama kararlarına ilişkin bilgiler.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Başlıklar \"yeni dalga\", \"daha gözaltı\" diyerek olayı bir operasyon serisine yerleştiriyor; mynet farklı tarihli kararları anıyor.",
+   "alternative_explanation": "\"Yeni dalga\" kalıplaşmış haber dili olabilir; geniş bağlamı gerçekten anlatan ayrıntı bu metinlerde sınırlı. Ayrıca sabah başka bir soruşturmayı (Mahiroğlu) veriyor, olay kapsamı bulanık.",
+   "missing_context": [
+    "Önceki dalgaların tarihleri ve sayıları",
+    "sabah haberinin aynı olayla ilişkisi"
+   ]
+  }
+ ]
+}

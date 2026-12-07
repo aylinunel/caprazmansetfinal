@@ -1,0 +1,181 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya 3. kez gözaltında!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 3 gözaltı! Bulls Yatırım Başkanı yeniden gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"3. kez gözaltında!\" ve ünlem vurgusu tekrarı öne çıkarıyor; fakat bu vurgunun bir yargıya/seçime bağlandığı yazılmamış.",
+   "alternative_explanation": "Aynı kişinin üçüncü gözaltısı doğrudan haber değeri taşıyan bir olgu; vurgu olgusal tekrarı bildiriyor.",
+   "missing_context": [
+    "Vurgunun okuyucu yargısına etkisi",
+    "Gözaltının nedenine dair bilgi"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 3 gözaltı! Bulls Yatırım Başkanı yeniden gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sondakika \"gözaltına alındı\" derken turkiyegz \"yeniden gözaltında\" diyor; \"yeniden\" bilgisi bazı başlıklardan düşmüş, ama bu denk betimleme değil eksik olgu.",
+   "alternative_explanation": "Başlık kısaltması \"yeniden\" bilgisini atlamış olabilir; okur tercihine bağlayan ifade yok.",
+   "missing_context": [
+    "Başlık-lede birlikte okuma",
+    "Bir yargıya bağlanan ifade"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Daha önce hakkında ev hapsi kararı verilen Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Önceki ev hapsi kararı bir referans noktası olabilir ama sonraki bir yargı onunla ilişkilendirilmiyor.",
+   "alternative_explanation": "Önceki karar geçmişi, kişinin yeniden gözaltına alınmasının bağlamını vermek için aktarılıyor.",
+   "missing_context": [
+    "Sonraki tahmin/karar",
+    "Referansın gerekçesiz ağırlık aldığına dair ifade"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Daha önce iki kez gözaltına alınan Bulls Yatırım Yönetim Kurulu Başkanı Kemal Akkaya",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Daha önce iki kez gözaltına alınan\" geçmiş olaylara atıf; bunlar bir sıklık ya da risk çıkarımı için dayanak yapılmıyor.",
+   "alternative_explanation": "Geçmiş gözaltılar soruşturmanın seyrini anlatan kayıtlı olgular.",
+   "missing_context": [
+    "Hatırlanabilirliğe dayalı bir tahmin ifadesi"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bulls Yatırım YK Başkanı Kemal Akkaya serbest bırakıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon vurgununda yeni gelişme: Bulls Yatırım Başkanı Kemal Akkaya yeniden gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Çoğu kurum gözaltını öne çıkarırken bbcturkce sonraki saatte serbest bırakılmayı başlığa taşıyor; bu zaman farkı, olumsuz kanıtın orantısız ağırlıklandırıldığını göstermez.",
+   "alternative_explanation": "Başlıklar farklı saatlerde yazıldı (11:xx ve 13:54); BBC daha yeni gelişmeyi bildiriyor.",
+   "missing_context": [
+    "Serbest bırakılmanın diğer kurumlarca güncellenip güncellenmediği",
+    "Olumsuz/olumlu başlıkların kurum bazında oranı"
+   ]
+  }
+ ]
+}

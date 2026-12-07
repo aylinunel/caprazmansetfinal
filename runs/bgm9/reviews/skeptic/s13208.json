@@ -1,0 +1,260 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "terörist başı Abdullah Öcalan ile görüşmek üzere",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "terör örgütü PKK lideri Abdullah Öcalan ile görüşmek üzere",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kürt Halk Önderi Abdullah Öcalan ile görüştükten sonra",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişi Haber7 ve Sabah'ta 'terörist başı', Cumhuriyet'te 'PKK lideri', Yeni Yaşam'da 'Kürt Halk Önderi' olarak anılıyor; ilk ve sonuncusu kimliklendirmenin ötesinde açık bir değer yükü taşıyor.",
+   "alternative_explanation": "'PKK lideri' olgusal bir tanımlama; 'terörist başı' ise resmi dilde yerleşik bir ifadeye dayanıyor olabilir. Yine de etiketler farklı ve kurumun kendi sesinde.",
+   "missing_context": [
+    "Kurumların bu ifadeleri atıfla mı kendi sesleriyle mi kullandığı",
+    "Kurumların önceki haberlerindeki alışkanlık etiketi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Öcalan ile görüşmek üzere İmralı Adası'na gittiler",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İmralı Adası'na hareket etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Gitti', 'gittiler', 'hareket etti', 'görüştü' gibi farklı fiiller var ama çoğunlukla zaman kipi ve kayıt farkı; bağlam, ziyaretin farklı aşamalarına (gidiş ve dönüş) denk geliyor olabilir.",
+   "alternative_explanation": "Farklı saatlerde yayımlanan başlıklar gidiş, görüşme ve dönüş aşamalarını bildirdiği için fiil farkı olguyu farklı anlatmaktan çok aşama farkını yansıtır.",
+   "missing_context": [
+    "Her başlığın hangi saatte ve hangi aşamayı bildirdiği",
+    "Fiillerin çağrışımına dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "terörist başı Abdullah Öcalan ile görüşmek üzere",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "DEM Parti heyeti Öcalan ile görüştü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Haber7 ve Sabah 'terörist başı', Takvim 'elebaşı' gibi değerlendirme içeren sözcükler kullanıyor; Hürriyet aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Terör örgütüne karşı resmî dilde kullanılan bir kalıp olabilir; yine de olgusal tanımlamanın ötesinde yargı taşıyor.",
+   "missing_context": [
+    "İfadelerin tırnak ya da atıf içinde olup olmadığı",
+    "Kurumun başka haberlerindeki tutarlılık"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "PKK/KCK'nın silah bırakma ve mağaraları boşaltma sürecini takip edecek İzleme Komisyonu gündemiyle",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Heyet son olarak 13 Eylül'de adaya gitmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim ziyareti silah bırakma sürecini izleme komisyonu bağlamına, Sol ve Agos önceki ziyaret tarihiyle seri bağlamına yerleştiriyor; geniş bağlam sunumu.",
+   "alternative_explanation": "Süreç ve önceki ziyaret bilgisi okuyucunun olayı anlaması için gereken olgusal bağlamdır, kasıtlı çerçeve olmayabilir.",
+   "missing_context": [
+    "Süreçle ilgili resmi belgeler",
+    "Başlıkların hedef kitlesi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İmralı heyeti iki ay sonra İmralı Adası'nda",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "DEM Parti heyeti 18.kez İmralı'ya gitti: Gündem İzleme Komisyonu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yarın açıklama yapılması bekleniyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı ziyaret Agos'ta ziyaretler arası süre, Takvim'de ziyaret sayısı ve komisyon gündemi, BirGün ve T24'te beklenen açıklama üzerinden öne çıkıyor; farklı boyutlar vurgulanıyor.",
+   "alternative_explanation": "Farklı boyutlar aynı olayın birbirini dışlamayan yönleri; vurgu farkı okur ilgisine göre doğal çeşitlilik olabilir.",
+   "missing_context": [
+    "Başlıkların yayın sırası",
+    "Her kurumun lede'inde hangi bilgilerin yer aldığı"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "görüşmenin ardından İmralı Adası'ndan döndü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Ardından' yalnızca zaman sırasını bildiriyor; nedenselliği 'yüzünden' ya da 'sonucunda' ile kuran bir ifade yok.",
+   "alternative_explanation": "Sadece ardışıklık bildirimi var; nedensel bir iddia bulunmuyor.",
+   "missing_context": [
+    "Nedensellik beyanı içeren bir cümle bulunmuyor"
+   ]
+  }
+ ]
+}

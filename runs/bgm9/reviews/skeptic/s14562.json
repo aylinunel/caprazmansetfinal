@@ -1,0 +1,296 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlülere yönelik zehir operasyonu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ünlülere dev uyuşturucu operasyonu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ünlülere yönelik uyuşturucu operasyonu: Özcan Deniz",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akşam 'zehir operasyonu', Sabah 'dev uyuşturucu operasyonu' diyor; ikisi de kendi sesinde değerlendirme/duygu yüklü sözcük. Yeni Şafak ise aynı olguyu 'uyuşturucu operasyonu' diye nötr veriyor.",
+   "alternative_explanation": "'Zehir' uyuşturucu için yerleşik bir deyim, 'dev' ise haberin ölçeğini anlatmak için kullanılıyor olabilir.",
+   "missing_context": [
+    "'Dev' ifadesinin dayanağı (operasyonun gerçek ölçeği)",
+    "Kurumların önceki operasyon başlıkları"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlülere uyuşturucu operasyonunda gizli tanık detayı: 35 kişiye gözaltı kararı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ünlülere uyuşturucu operasyonu: Özcan Deniz, Deniz Çakır ve TÜSİAD yöneticisi İzzet Özilhan dahil 35 kişiye gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "ifadeleri ortaya çıktı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim gizli tanık detayını, Sol iş dünyasından İzzet Özilhan'ı, DHA ve BirGün ise sanıkların ifadelerini ve suçlamaları reddini öne çıkarıyor; aynı soruşturmanın farklı boyutları.",
+   "alternative_explanation": "Takvim ve Sol lede'lerinde farklı olgusal ayrıntılar sunuyor; bu farklar aynı bilginin farklı yazımı olabilir.",
+   "missing_context": [
+    "Her başlıkta yer almayan bilginin lede'de bulunup bulunmadığı",
+    "Soruşturma dosyasındaki bilgi"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anadolu Grubu Yönetim Kurulu Üyesi İzzet Özilhan",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "TÜSİAD yöneticisi İzzet Özilhan",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "şarkıcı Özcan Deniz",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "oyuncu Özcan Deniz",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "İzzet Özilhan T24'te 'Anadolu Grubu Yönetim Kurulu Üyesi', Sol'da 'TÜSİAD yöneticisi'; Özcan Deniz 'şarkıcı' ya da 'oyuncu' olarak anılıyor. Etiketler farklı ama hepsi mesleki kimlik; değerlendirme içerdiği görülmüyor.",
+   "alternative_explanation": "Farklı unvanlar kişinin gerçekten birden çok rolü olmasından ve kurumların farklı kaynaklara dayanmasından kaynaklanabilir.",
+   "missing_context": [
+    "Kişilerin resmi unvanları",
+    "Etiketlerin yargısal içeriği"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlülere yönelik zehir operasyonu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "35 zanlı için gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "35 şüpheli hakkında gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akşam 'zehir operasyonu' derken diğerleri 'uyuşturucu operasyonu' diyor; Hürriyet 'zanlı', çoğu kurum 'şüpheli' kullanıyor. 'Zehir' sözcüğü sadece kayıt değil çağrışım farkı da taşıyor.",
+   "alternative_explanation": "'Zehir' ve 'uyuşturucu' bağlamda eşanlamlı kullanılan sözcükler olabilir; 'zanlı' ile 'şüpheli' hukuki olarak yakındır.",
+   "missing_context": [
+    "Kurum stil kılavuzları",
+    "Okuyucu algı verisi"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen uyuşturucu soruşturması kapsamında 35 şüpheli hakkında gözaltı kararı verildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, sorumluluk belirsiz (koşul 0); fakat başlıklar kişileri fail yapan etken cümle yerine 'gözaltı kararı verildi' diye bildiriyor ve savcılığa atfediyor, bir kusur ataması yok.",
+   "alternative_explanation": "Başlıklar yalnızca resmi işlemi bildiriyor; sorumluluğu belirlemiyor.",
+   "missing_context": [
+    "Suçlamaların kesinleşip kesinleşmediği",
+    "Başlıklarda kişilere doğrudan eylem atfı bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlü isimlere yönelik yürütülen uyuşturucu soruşturmasında yeni bir operasyon başlatıldı. Soruşturma kapsamında 35 ünlü isim hakkında gözaltı kararı verildi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "35 şüpheli hakkında gözaltı kararı verildiğini bildirdi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "A Haber başlıkta 'yeni operasyon!' ve 'İsim listesi A Haber'de' ile merak uyandırıyor, lede'de ise 35 şüphelinin hepsini 'ünlü isim' diye sunuyor; Hürriyet ve Milliyet aynı olguyu yalnızca '35 şüpheli' olarak veriyor.",
+   "alternative_explanation": "Sensasyonel tercihler tıklanma ve son dakika üslubunun standart parçaları olabilir; ayrıca listede iş insanı da olduğu için 'ünlü' sayısı abartılmış olsa da kasıt gösterilmiyor.",
+   "missing_context": [
+    "35 kişinin tamamının ünlü olup olmadığı",
+    "A Haber'in tam metni (kesilmiş)"
+   ]
+  }
+ ]
+}

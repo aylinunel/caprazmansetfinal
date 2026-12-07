@@ -1,0 +1,200 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'tan acı haber! Silah kazasında yaralanan asker şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "MSB duyurdu: Şırnak'ta silah kazası sonucu yaralanan asker hayatını kaybetti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika/haberler başlığı 'acı haber' ile, BirGün ise 'hayatını kaybetti' ile aynı ölümü aktarıyor; ifade farkı var ama bu farkın bir yargı ya da tercihe bağlandığı hiçbir yerde belirtilmiyor.",
+   "alternative_explanation": "Şehit haberlerinde 'acı haber' kalıbı ve resmî MSB açıklamasındaki 'şehit' sözcüğü sektör alışkanlığıdır; çerçeve etkisi için gereken yargı/tercih bağlantısı metinde yok.",
+   "missing_context": [
+    "Okurun bu başlıklardan sonra verdiği bir yargı ya da tercih",
+    "Başlıkların karar açısından eşdeğer olduğunun metinde açıkça belirtilmesi"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "22 yaşındaki Astsubay Çavuş Yalın Gergün'ün naaşı, memleketi Samsun'a getirildi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Silah kazasında bir asker şehit oldu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı kurumlar kişiyi adı ve yaşıyla (22 yaşındaki Yalın Gergün, memleketi Samsun) öne çıkarırken Habertürk başlığı 'bir asker' demekle yetiniyor; bu kimliklendirme farkı gözlenebilir.",
+   "alternative_explanation": "Askerî ölüm haberlerinde isim vermek bakanlık açıklamasından gelen standart bilgidir; herhangi bir yardım ya da kaynak tahsisi kararı ya da karar vericisi metinde yoktur.",
+   "missing_context": [
+    "Bir yardım/kaynak dağıtım kararı",
+    "Daha az kimliklendirilmiş bir gruba verilen karşılaştırılabilir yanıt"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Şırnak'tan acı haber! Silah kazasında yaralanan asker şehit oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Milli Savunma Bakanı Yaşar Güler, şehit asker için yayımladığı mesajda ailesine ve millete başsağlığı diledi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda duygusal sözcükler ('acı haber', 'başsağlığı') var; ancak hiçbir duygu bir risk/fayda tahminiyle ya da karar ölçütüyle ilişkilendirilmiyor.",
+   "alternative_explanation": "Cenaze ve şehit haberlerinde taziye dili geleneksel bir kurumsal nezaket biçimidir, yargı bozulması kanıtı değildir.",
+   "missing_context": [
+    "Bir kararla ya da risk tahminiyle açıkça bağlanmış duygu ifadesi",
+    "Duygu değişirken olgular sabitken tahminin değiştiğini gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "22 yaşındaki Astsubay Çavuş Yalın Gergün'ün naaşı, memleketi Samsun'a getirildi.",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "Olayı vermeyen etkin kurumlar: diken, milligazete",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet olayın sonraki, duygusal olarak çarpıcı evresini (naaşın memlekete getirilmesi) öne çıkarıyor ve Diken ile Milli Gazete olayı hiç vermiyor; bu seçim farkı gözlenir ama bir yargıya bağlanmıyor.",
+   "alternative_explanation": "Naaşın getirilmesi haberin doğal ikinci aşamasıdır; Diken ve Milli Gazete'nin yer vermemesi editoryal kapasite ya da gündem tercihi olabilir.",
+   "missing_context": [
+    "Çarpıcı ayrıntının bir hükme bağlandığını gösteren ifade",
+    "Daha az çarpıcı bilgilerin ağırlıklandırılışına dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "silah arkadaşımız İstihkam Astsubay Çavuş Yalın Gergün",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "Olayı vermeyen etkin kurumlar: diken, milligazete",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Alıntılanan MSB açıklamasında 'silah arkadaşımız' ifadesi grup aidiyetini gösteriyor; ancak bu bir kurum açıklaması olup yargı, kredibilite ya da kaçınma farkına bağlanmıyor.",
+   "alternative_explanation": "Kurum kendi personelinden 'silah arkadaşımız' diye söz eder; bu aidiyet dili tarafgir bir karar değil resmî duyuru kalıbıdır.",
+   "missing_context": [
+    "Gruba göre farklı ölçüt uygulandığını gösteren benzer vaka",
+    "Aidiyetin bir hükme bağlandığını belirten ifade"
+   ]
+  }
+ ]
+}

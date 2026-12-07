@@ -1,0 +1,250 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Oxford 2026 yılının kelimesini açıkladı! Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yılın kelimesi \"slopaganda\" oldu: Oxford yapay zekâ propagandasını seçti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "haberler başlığı yüzde 1.300 artış rakamını, sondakika başlığı kelimenin anlamını (yapay zekâ propagandası) öne çıkarıyor; aynı olgu farklı boyutlarda sunuluyor.",
+   "alternative_explanation": "Fark, maliyet-fayda gibi yönlendirici bir karşıtlık değil, aynı bilginin iki doğal bölümü (rakam ve tanım) olabilir.",
+   "missing_context": [
+    "Başlıkların okur algısına etkisi",
+    "Aynı kurumdaki lede ile başlık karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yapay zeka propagandasına yeni ad",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yapay zeka çağında yeni manipülasyon silahının adı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "sozcu \"yeni ad\" derken milliyet başlığı aynı kavrama \"manipülasyon silahı\" diyor; aynı şey için farklı kelimeler kullanılmış.",
+   "alternative_explanation": "Milliyet'in tırnak içi ifadesi bir sunum üslubu olabilir; \"ad\" ile \"silah\" farkı çağrışımda mı yoksa yalnızca üslupta mı belirsiz.",
+   "missing_context": [
+    "Milliyet ifadesinin kaynak metinde olup olmadığı",
+    "İki ifadenin çağrışım farkını ölçen veri"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yapay zekâ çağının karanlık yüzü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İşte o kelimenin çarpıcı anlamı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Oxford, 2026 yılının kelimesi olarak \"slopaganda\"yı seçti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "turkiyegz kendi sesiyle \"karanlık yüzü\", ahaber \"çarpıcı anlamı\" diyor; aa aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Başlık süsü ve yaygın tık odaklı üslup olabilir; sözcükler kasıtlı bir yönlendirme göstermez, yalnızca metindeki kullanımı tarif edilebilir.",
+   "missing_context": [
+    "Başlıkların editoryal bağlamı"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Yüzde 1.300\" artışın payı ve paydası (hangi korpus, hangi kelime sayısı) metinde belli değil.",
+   "alternative_explanation": "Rakam Oxford'un kendi dil verisinden aktarılmış olabilir; tek rakamın aktarımı seçici karşılaştırma değil.",
+   "missing_context": [
+    "Artışın başlangıç sayısı ve veri havuzu",
+    "Karşılaştırılabilir başka kelimelerin artış oranları"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İşte o kelimenin çarpıcı anlamı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yapay zeka endişesi Oxford sözlüğüne girdi!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "ahaber başlığında \"endişesi\" ve \"çarpıcı\" birlikte kullanılmış; ikisi de olumsuz/duygusal yönde ama farklı türde iki sunum tercihi sayılabilir mi belirsiz.",
+   "alternative_explanation": "İki sözcük aynı tür (duygusal sıfat) olduğundan ayrı sunum tercihleri sayılmayabilir; aa gibi kurumlar aynı olguyu sade veriyor.",
+   "missing_context": [
+    "Başlık-lede birlikte okuma",
+    "Rakam seçimi gibi ikinci bir tercih"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kavram, ABD ara seçimleri öncesinde yaygınlaşan içeriklerle gündeme...",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "ahaber lede'i olayı ara seçim öncesi içerik akışına, haberler başlığı ise yıllık artış trendine yerleştiriyor.",
+   "alternative_explanation": "Bağlam eklemek haber değeri olan olguyu açıklamak için olağan bir tercih; ayrıca \"Devamı\" kesik olduğu için bağlamın tamamı görülemiyor.",
+   "missing_context": [
+    "ahaber lede'inin kesilmeyen hali",
+    "Seri ya da önceki yılların verisi"
+   ]
+  }
+ ]
+}

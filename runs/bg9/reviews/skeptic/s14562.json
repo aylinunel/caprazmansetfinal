@@ -1,0 +1,213 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlülere dev uyuşturucu operasyonu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah 'dev' sıfatı ve ünlü isimleri öne çıkarıyor; bu çarpıcı ama başlıkta bir yargı, sıklık tahmini ya da karar bu çarpıcılığa bağlanmıyor.",
+   "alternative_explanation": "Ünlülerin adının öne çıkması haber değerinin doğal sonucu; olayın konusu zaten ünlülerdir.",
+   "missing_context": [
+    "Başlığın okur yargısı üzerindeki etkisini gösteren veri",
+    "Karşı kanıtın bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ünlülere yeni operasyon dalgası!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Yeni dalga' ifadesi önceki operasyonları anımsatıyor ama hiçbir metin kolay hatırlanan örnekleri bir tahmin, risk ya da genelleme gerekçesi olarak kullanmıyor.",
+   "alternative_explanation": "'Dalga' önceki benzer operasyonlara gönderme yapan haber diliyle ilgili olabilir, bir tahmin sezgisi değil.",
+   "missing_context": [
+    "Önceki dalgaların kapsamı",
+    "Okurun sıklık tahmini"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı, ünlülere yönelik uyuşturucu ve fuhuş soruşturmasında 35 şüpheli hakkında gözaltı kararı verildiğini bildirdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başsavcılık otorite olarak anılıyor ve açıklamayı yapan kurum o; fakat bu bir kaynak atfı, bir iddiayı statü yüzünden doğru kabul etme veya karşı kanıtı bastırma değil.",
+   "alternative_explanation": "Soruşturmanın resmi kaynağını belirtmek habercilikte normal doğrulama uygulamasıdır.",
+   "missing_context": [
+    "Başsavcılık açıklamasının tam metni",
+    "Bağımsız bir doğrulamanın olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üç isim de ifadelerinde uyuşturucu madde kullanmadıklarını söyleyerek suçlamaları reddetti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "DHA ve BirGün gibi sonraki metinler sanıkların reddini de aktarıyor; yani olumsuz iddia ile karşıt beyan birlikte veriliyor, orantısız ağırlık görülmüyor.",
+   "alternative_explanation": "Soruşturma haberinin içeriği doğası gereği olumsuz olaydır; ağırlığın orantısız olduğu karşılaştırmalı pozitif kanıtla gösterilmiyor.",
+   "missing_context": [
+    "Aynı kurumların aklama veya takipsizlik haberlerine ayırdığı yer",
+    "Pozitif nitelikte karşılaştırılabilir haber"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Özcan Deniz ve Deniz Çakır dahil 20 isim gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "35 gözaltı kararı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak 20 gözaltına alınanı, diğerleri 35 gözaltı kararını öne çıkarıyor; bunlar eşdeğer iki sunum değil, farklı olgular (uygulanan ve verilen karar). Bir tercihin bu farka bağlandığı da yok.",
+   "alternative_explanation": "Rakam farkı resmi sürecin farklı aşamalarından (karar, yakalama, adliyeye sevk) gelen güncellemelerden kaynaklanır.",
+   "missing_context": [
+    "Saat bazlı resmi rakam güncellemeleri",
+    "Sunum farkının okur kararına etkisi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Anadolu Grubu Yönetim Kurulu Üyesi İzzet Özilhan, Özcan Deniz, Deniz Çakır ve Burcu Özberk gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir kişinin olumlu bir alandaki izleniminden başka bir alandaki olumlu yargıya geçiş yok; unvanlar (şarkıcı, oyuncu, yönetim kurulu üyesi) yalnızca tanıtım için veriliyor.",
+   "alternative_explanation": "Meslek veya kurum unvanı kimlik bilgisidir; olumlu yargı yerine nötr tanımlama olabilir.",
+   "missing_context": [
+    "Başlıkta olumlu bir değerlendirme cümlesi bulunmuyor",
+    "Kişilerin ilgili alandaki itibarı"
+   ]
+  }
+ ]
+}

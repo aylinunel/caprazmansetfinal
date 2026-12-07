@@ -1,0 +1,260 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İki ilde eğitime kar engeli: Okullar tatil edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kars ve Kırklareli’nde eğitime kar arası",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli'nin iki ilçesinde eğitime bir gün ara verildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı karar Karar, Star ve Posta'da 'okullar tatil edildi', AA/Cumhuriyet/NTV'de 'eğitime ara verildi', Yeni Asya'da 'kar arası' diye adlandırılıyor; 'tatil' dinlenme çağrışımı taşırken 'ara' geçici bir kesinti çağrıştırır.",
+   "alternative_explanation": "Resmi duyurularda her iki sözcük de kullanılır; kurum üslubu farkı olabilir.",
+   "missing_context": [
+    "Valilik duyurularının asıl sözcüğü"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kar yağışı eğitimi vurdu: Kırklareli ve Kars'ta bugün okullar tatil",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Kırklareli ve Kars'ta eğitime kar engeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim 'Kar yağışı eğitimi vurdu' diyerek karı özne, eğitimi mağdur konumuna koyuyor; 'kar engeli' ise yerleşik bir kalıp olduğundan ikinci koşul yalnızca Takvim için tartışmalı.",
+   "alternative_explanation": "'Vurdu' Türkçe haber dilinde sıkça kullanılan bir deyimsel kalıp olabilir; savaş metaforu kuruyor sayılmayabilir.",
+   "missing_context": [
+    "İfadenin deyim mi metafor mu olduğu",
+    "Takvim'in başka haberlerdeki kullanımı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli'nin iki ilçesinde eğitime bir gün ara verildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "7 ilde eğitime kar engeli! Okullar tatil edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Konya’nın altı ilçesinde eğitime kar engeli",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kar tatili olayında Cumhuriyet iki ilçeyi, Star yedi ili, Mynet yalnızca Konya'nın altı ilçesini başlığa taşıyor; kapsam ve coğrafi boyut kurumdan kuruma değişiyor.",
+   "alternative_explanation": "Kurumlar haberin farklı günlerindeki güncellemeleri aktarmış olabilir; zaman farkı kapsamı değiştirir.",
+   "missing_context": [
+    "Her başlığın yayın günü ve kaynak listesi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kırklareli’nin Demirköy ilçesinde eğitime kar engeli",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "7 ilde eğitime kar engeli! Okullar tatil edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yozgat il merkezinde eğitime kar yağışından dolayı 1 günlük ara verildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sabah yalnızca Demirköy'ü, Haber7 yalnızca Yozgat il merkezini haberleştiriyor; Star ise aynı olayın 7 ile yayıldığını gösteriyor, yani tekil vaka bütün hikâye gibi sunuluyor.",
+   "alternative_explanation": "Başlık alanı kısıtı ve bölgesel okur kitlesi nedeniyle yerel ayrıntı seçilmiş olabilir.",
+   "missing_context": [
+    "Sabah ve Haber7'nin diğer haberlerde geniş bağlam verip vermediği"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Aralık ayıyla birlikte etkisini artıran kar yağışı eğitimi de aksattı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yurt genelinde etkisini gösteren kar yağışı ve soğuk hava, eğitimde aksamalara neden oldu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Onedio olayı 'Aralık ayıyla birlikte etkisini artıran kar yağışı' diye, Türkiye Gazetesi 'yurt genelinde etkisini gösteren' bir sürecin parçası olarak mevsimsel ve ülke çapı bir eğilime yerleştiriyor.",
+   "alternative_explanation": "Mevsim girişi haber kalıbı olabilir ve analitik bir bağlam sunmayabilir.",
+   "missing_context": [
+    "Önceki yıllara ait verilerin bulunmaması"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üç ilde okullara kar engeli! Kırklareli, Sinop ve Kars'ta eğitime ara verildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda iki seçeneğin tek seçenek olarak sunulduğu bir ifade bulunmuyor; 'Kırklareli ve Kars' yalnızca olay yerlerini sayıyor.",
+   "alternative_explanation": "İki ilin sayılması bir ya-ya-da önermesi değil, bir yer listesidir.",
+   "missing_context": [
+    "Gerçek bir 'ya… ya…' ifadesi"
+   ]
+  }
+ ]
+}

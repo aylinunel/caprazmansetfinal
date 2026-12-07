@@ -1,0 +1,226 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sağanak felaketi: Dere taştı mahsur kalan 66 kişi kurtarıldı! Araçlar suya gömüldü",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Taşkın nedeniyle sokakta park halinde bulunan araçlar da suya gömüldü.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Suya gömüldü' ve 'felaket' gibi çarpıcı sözcükler bazı kurumlarda öne çıkıyor, yine de metin bu canlılığı bir yargı ya da sıklık çıkarımına bağlamıyor.",
+   "alternative_explanation": "Araçların suya gömülmesi görüntü olarak gerçek bir ayrıntıdır; haber değeri nedeniyle seçilmiş olabilir.",
+   "missing_context": [
+    "Vurgunun bir karara bağlandığını gösteren ifade",
+    "Çarpıcı olmayan bilgilerin ağırlığına dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sel felaketi! Çatalca'da dere taştı, 32 kişi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Valilik, olaylarda can kaybı ve yaralanma",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta 'sel felaketi' diyerek olumsuz yönü büyütürken Karar, Valiliğin can kaybı ve yaralanma olmadığını aktarıyor; olumsuz ve olumlu bilgi arasında orantısız ağırlık kurulduğuna dair açık belge yok.",
+   "alternative_explanation": "Sel felaketi niteliği olayın gerçek boyutuna (66 kişi mahsur) bağlı bir değerlendirme olabilir.",
+   "missing_context": [
+    "Olumsuz ve olumlu bilgilere verilen ağırlığın karşılaştırması",
+    "Bunun bir değerlendirmeye etkisi"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'u sağanak yağış vurdu! Çatalca'da dere taştı, araçlar suya gömüldü... Çok sayıda kişi mahsur kaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde kolay hatırlanan örnek ya da son zamanlarda yaşanan olaylar bir tahmin gerekçesi olarak kullanılmıyor.",
+   "alternative_explanation": "Haberler yalnızca tek bir sel olayını aktarıyor; kendi başına bir olasılık yargısı yok.",
+   "missing_context": [
+    "Hatırlanabilirliğe dayalı bir tahmin ya da genelleme"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Çatalca'da dere taştı, araçlar su altında kaldı: 66 kişi kurtarıldı — Çatalca'da etkili olan sağanağın ardından meydana gelen selde mahsur kalan 39 kişi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "mahsur kalan 32 kişi itfaiye, AFAD, Çatalca ve Silivri Belediyesi ekiplerinin çalışmalarıyla kurtarıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kurtarılan kişi sayısı 66, 39 ve 32 olarak farklı ilk değerlerle veriliyor; bu değerler referans noktası olabilir ama sonraki bir yargının bunlara dayandığı gösterilmiyor.",
+   "alternative_explanation": "Sayı farkı olay sürerken güncellenen resmî rakamdan kaynaklanabilir (Valilik 66 açıklamış).",
+   "missing_context": [
+    "Sonraki bir tahmin ya da karar",
+    "Sayıların hangi saatteki resmî verilere dayandığı"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'u sağanak yağış vurdu! Çatalca'da dere taştı, araçlar suya gömüldü... Çok sayıda kişi mahsur kaldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da sağanak felaketi: Dere taştı mahsur kalan 66 kişi kurtarıldı! Araçlar suya gömüldü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Duygusal başlık dili ('vurdu', 'felaketi') var; ama bir duygu bir risk ya da fayda tahminine bağlanmıyor.",
+   "alternative_explanation": "Doğal afet haberlerinde duygusal dil üslup meselesidir, yargının yerine geçtiği gösterilmemiş.",
+   "missing_context": [
+    "Duygu ile karar arasında açık bağ",
+    "Duygu değişirken olguların sabit kaldığını gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da sağanak felaketi: Dere taştı mahsur kalan 66 kişi kurtarıldı! Araçlar suya gömüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çatalca'da dere taştı: Araçlar suda kaldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah 'sağanak felaketi' ile, TGRT/Star ise yalnızca 'dere taştı, araçlar suda kaldı' ile aynı olayı veriyor; ifade ve vurgu farkı gözlenir ancak bir tercihe bağlanmıyor.",
+   "alternative_explanation": "Başlık farkı üslup ve uzunluk sınırlarından kaynaklanabilir.",
+   "missing_context": [
+    "Okurun yargısına dair kanıt",
+    "Eşdeğerliğin metinde belirtilmesi"
+   ]
+  }
+ ]
+}

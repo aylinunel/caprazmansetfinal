@@ -1,0 +1,214 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Oxford 2026 yılının kelimesini açıkladı! Kullanımı bir yılda yüzde 1.300 arttı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yılın kelimesi \"slopaganda\" oldu: Oxford yapay zekâ propagandasını seçti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "haberler başlığı kullanım artışı rakamını, sondakika başlığı kelimenin anlamını (yapay zekâ propagandası) öne çıkarıyor; vurgu farkı var ama aynı olgunun iki yüzü.",
+   "alternative_explanation": "Başlık yazarları aynı haberi farklı okuyucu merakına göre (rakam mı, anlam mı) paketlemiş olabilir; bir tercih ya da yargıyı yönlendirme iddiası metinde yok.",
+   "missing_context": [
+    "Okurun bu başlıklara tepkisini gösteren veri",
+    "Başlıkların bir karar veya tercihe bağlandığına dair ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İşte o kelimenin çarpıcı anlamı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Çarpıcı\" sıfatı ahaber başlığında belirgin bir vurgu yapıyor, fakat bu bir yargı ya da seçimle ilişkilendirilmemiş.",
+   "alternative_explanation": "Sondaki \"çarpıcı\" ifadesi tıklama odaklı standart başlık süsü olabilir; haberin olgusal içeriği diğer kurumlarla aynı.",
+   "missing_context": [
+    "Vurgunun bir değerlendirmeyi nasıl etkilediğine dair açık bağlantı",
+    "Karşılaştırılabilir az belirgin sunumlar"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Oxford University Press, 2026 Yılın Kelimesi olarak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Oxford'a göre geçen yıla kıyasla yüzde 1.300 arttı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Oxford otoriter kaynak olarak anılıyor ve rakam \"Oxford'a göre\" diye atfedilmiş; ancak otoriteye karar verici ağırlık verildiğine dair gerekçe cümlesi yok.",
+   "alternative_explanation": "Sözlük yayıncısının yılın kelimesini seçmesi haberin kendisidir; kurumun haber konusu olması otoriteye boyun eğme anlamına gelmez.",
+   "missing_context": [
+    "Bir iddianın yalnızca statü nedeniyle kabul edildiğini gösteren ifade",
+    "Karşı görüşlerin ele alınıp alınmadığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yapay zekâ çağının karanlık yüzü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "turkiyegz başlığındaki \"karanlık yüzü\" olumsuz çerçeve kuruyor; ama bu olumsuz kelime ile orantısız ağırlıklandırma arasında kanıtlanmış bir bağ yok.",
+   "alternative_explanation": "Kelimenin kendisi (düşük kaliteli propaganda) zaten olumsuz bir olguyu adlandırıyor; olumsuz dil konunun doğal sonucu.",
+   "missing_context": [
+    "Olumlu karşılaştırma verisi",
+    "Olumsuz vurgunun bir değerlendirmeyi nasıl etkilediği"
+   ]
+  },
+  {
+   "card_id": "illusory-truth-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Oxford University Press, 32 milyar kelimelik",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay çok sayıda kurumda tekrarlanıyor, ama haber doğrulanabilir bir olgu (Oxford'un seçimi); yanlış ya da desteksiz bir önerme tespit edilemiyor.",
+   "alternative_explanation": "Tekrar, aynı ajans/kaynak haberinin yaygın alıntılanmasından kaynaklanıyor; yanlış bilginin tekrarıyla kabulü değil.",
+   "missing_context": [
+    "Yanlış olduğu bağımsız kanıtlanmış bir önerme",
+    "Okurun maruz kalma geçmişi"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD ara seçimleri öncesinde yaygınlaşan içeriklerle gündeme",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ahaber, kavramı yakın zamanlı ara seçim içerikleriyle ilişkilendiriyor; bu bir hatırlama kolaylığı gerekçesi değil, bağlam bilgisi.",
+   "alternative_explanation": "Kavramın gündeme geliş nedeni olarak olgusal bağlam aktarılmış olabilir; bir tahmin ya da risk yargısı yok.",
+   "missing_context": [
+    "Hatırlama kolaylığına dayanan açık bir tahmin",
+    "Sıklık verileriyle çelişki"
+   ]
+  }
+ ]
+}

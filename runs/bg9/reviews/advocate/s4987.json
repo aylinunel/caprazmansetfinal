@@ -1,0 +1,153 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturması kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet ve Karar, gözaltını İstanbul Cumhuriyet Başsavcılığı'na atfediyor; yetkili makam tanımlı. Ancak makamın statüsünün tek başına gerekçe yerine geçtiği ya da karşı bir görüşün bastırıldığı görülmüyor.",
+   "alternative_explanation": "Gözaltı kararını veren kurumu belirtmek, haberin doğrulanabilirliği için gerekli olağan bir kaynak atfıdır.",
+   "missing_context": [
+    "Savcılık açıklamasının tam metni",
+    "Başlıkların suçlamayı sorgusuz kesinlik olarak sunup sunmadığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Ergun rüşvet ve örgüt üyeliği iddiasıyla gözaltına alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Ergun'a 'suç işlemek amacıyla kurulan örgüte üye olma' ve 'rüşvet' suçlamaları yöneltildi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Son Dakika 'iddiasıyla', Sözcü ise 'suçlamaları yöneltildi' kalıbını kullanıyor; aynı gözaltı iki farklı kesinlik düzeyiyle sunuluyor. Metin, bu farkı bir yargı veya tercihe bağlamıyor.",
+   "alternative_explanation": "İki ifade de savcılık açıklamasının hukuki dilini farklı biçimlerde özetliyor olabilir; fark editoryal alışkanlıktan gelebilir.",
+   "missing_context": [
+    "Sunum farkının okuyucu yargısındaki etkisi",
+    "Savcılık açıklamasındaki asıl ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'de sermaye piyasalarını sarsan fon soruşturmasında kritik bir gelişme yaşandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar, olayı 'sermaye piyasalarını sarsan' ve 'kritik bir gelişme' diyerek çarpıcı bir çerçeveye oturtuyor; fakat bu vurgunun bir yargıyı bozduğuna dair metinde açık bağlantı yok.",
+   "alternative_explanation": "Borsa İstanbul Genel Müdürü'nün gözaltı haberi gerçekten yüksek haber değeri taşıdığı için dramatik anlatım editoryal değerlendirme olabilir.",
+   "missing_context": [
+    "Karar'ın 'sarsan' nitelemesine dayanak (piyasa tepkisi, rakamlar)",
+    "Daha az çarpıcı verinin dışarıda bırakılıp bırakılmadığı"
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ergun'a 'suç işlemek amacıyla kurulan örgüte üye olma' ve 'rüşvet' suçlamaları yöneltildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber metinlerinde önceden belirtilmiş bir inanç ya da hipotez ve buna uygun seçici delil kullanımı yok; yalnızca gözaltı ve suçlamalar sıralanıyor.",
+   "alternative_explanation": "Başlıklar tekdüze biçimde resmi gelişmeyi aktarıyor; bu, önyargı değil, haber kalıbı.",
+   "missing_context": [
+    "Yayıncının önceden savunduğu bir tez",
+    "Karşıt delilin ele alınışı"
+   ]
+  }
+ ]
+}
