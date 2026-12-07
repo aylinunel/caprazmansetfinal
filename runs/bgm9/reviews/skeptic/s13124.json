@@ -1,0 +1,230 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: 1 kişi yaşamını yitirdi, 3 kişinin durumu ağır",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: Yaralılar var — İstanbul Küçükçekmece'de 5 katlı binanın bodrum katında yangın çıktı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Birgün ve cumhuriyet başlığında ölen kişi sayısı ve ağır yaralı sayısı öne çıkıyor, cnnturk/vatan/yenişafak ise 'yaralılar var' vurgusunda kalıyor; aynı yangın için farklı boyut (ölüm sayısı ile yaralılar) öne alınmış. Ancak bu fark yayın saatindeki bilgi durumuyla da açıklanabilir.",
+   "alternative_explanation": "Erken saatlerde ölü sayısı kesinleşmediği için ilk başlıklar 'yaralılar var' diyor; sonraki başlıklar güncellenmiş bilgiyi yansıtıyor. Bu bir vurgu tercihinden çok bilgi akışı.",
+   "missing_context": [
+    "Her başlığın yazıldığı andaki resmî sayılar",
+    "Bakanlık ya da itfaiye açıklamasının saati",
+    "Güncellenmiş sürümlerin korunup korunmadığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de korkutan yangın! Ölü ve yaralılar var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın paniği! Yaralılar var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete 'korkutan yangın', takvim 'yangın paniği' ve diğerleri düz 'yangın' diyor; aynı olay için farklı sözcükler kendi seslerinde kullanılmış. Çağrışım farkı var ama büyük ölçüde register/duygu tonu farkı.",
+   "alternative_explanation": "'Panik' ve 'korkutan' sözcükleri duygusal haber dilinde yerleşik; olgunun bir yeniden tanımı değil.",
+   "missing_context": [
+    "Sözcüklerin okur algısı",
+    "Nötr başlıkla aynı bilgiyi veren bir karşılaştırma",
+    "Hangi başlığın daha sonra güncellendiği"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yangının çıkış nedenine ilişkin inceleme başlatıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler tek bir yangını anlatıyor; ancak bağlamda yinelenen ya da yapısal bir sorun (bina yangın güvenliği gibi) olduğuna dair bir kayıt yok. İlk rapor niteliğindeki bir son dakika haberinde örüntü beklenmez.",
+   "alternative_explanation": "Yangın haberleri ilk bildirimde tek vaka olarak verilir; yapısal bağlam sonradan eklenir. Örüntü olduğuna dair ne bağlam ne de diğer kurumların haberi gösteriyor.",
+   "missing_context": [
+    "Küçükçekmece'de ya da genel olarak bodrum yangınlarının sıklığına dair veri",
+    "Bağlamda listelenen önceki vakalar"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "yangının çıkış nedenine ilişkin inceleme başlatıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Başlık ve girişlerde olay bir eğilim, seri ya da kurumsal sürecin içine yerleştirilmiyor; yalnızca bir yangın ve ona yönelik inceleme anılıyor. 'İnceleme başlatıldı' kurumsal süreci anar ama geniş bir çerçeve kurmaz.",
+   "alternative_explanation": "Bir inceleme başlatıldığının belirtilmesi rutin bir haber ögesi; tematik çerçeve oluşturan bir politika ya da eğilim bağlamı yok.",
+   "missing_context": [
+    "Yangın güvenliği mevzuatı ya da önceki olaylar hakkında ifade"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "evde ısıtıcısını açık bırakarak yangına neden olduğu tespit edilen 50 yaşındaki Günay F. tutuklandı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yangının çıkış nedenine ilişkin inceleme başlatıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Ensonhaber 'ısıtıcısını açık bırakarak yangına neden olduğu tespit edilen' diyor; bu nedensel ifade 'tespit edilen' ile bir tespite atfedilmiş ve tutuklama kararı bulunuyor. Diğer kurumlar nedeni 'inceleme' aşamasında bırakıyor. Yani yalnızca birlikte oluş ya da sıra kanıtı değil, bir tespit anılıyor; üstelik bu haber farklı bir olaya ait görünüyor.",
+   "alternative_explanation": "Nedensel ifade bir resmî tespite dayandırılmış (tespit edilen, tutuklandı); haber kurumunun kendi çıkarımı değil.",
+   "missing_context": [
+    "Tespiti yapan makamın adı",
+    "Ensonhaber'in ait olduğu yangının Küçükçekmece olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: 1 kişi yaşamını yitirdi, 3 kişinin durumu ağır",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda '8 kişiden 1'i' gibi oranlar yer alıyor; payda (hastaneye kaldırılan 8 kişi) belli. Ancak bunun daha geniş bir iddiayı dar bir paydayla sunduğu gösterilemiyor; iddia zaten hastaneye kaldırılanlarla sınırlı.",
+   "alternative_explanation": "'8 kişiden 1'i' ifadesi hastaneye kaldırılan grupla açıkça sınırlı; ayrıca ensonhaber'in '6 kişiden' ifadesi başka bir olaya ait.",
+   "missing_context": [
+    "Binada bulunan toplam kişi sayısı",
+    "Başka bir karşılaştırma popülasyonu"
+   ]
+  }
+ ]
+}

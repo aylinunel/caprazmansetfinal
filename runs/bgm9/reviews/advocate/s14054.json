@@ -1,0 +1,245 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturmasında yeni gelişme: 4 şüpheliye tutuklama talebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 4 tutuklama talebi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "BirGün aynı soruşturmayı 'fon vurgunu' diye adlandırırken Habertürk ve diğerleri 'fon soruşturması' diyor; 'vurgun' suç kesinliği çağrışımı taşırken 'soruşturma' nötr bir süreç adıdır.",
+   "alternative_explanation": "BirGün'ün editoryal dili ya da iddianamedeki kamusal söylemin yansıması olabilir; çağrışım farkı yine de metinde görünüyor.",
+   "missing_context": [
+    "'Vurgun' sözcüğünün kaynağı (kurum mu alıntı mı)"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında sıcak gelişme: Dört kişi daha tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında gözaltına alınan 4 şüpheli tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit başlığı kendi sesiyle 'sıcak gelişme' diyerek olguya heyecan yükleyen bir nitelik ekliyor; A Haber aynı tutuklama olgusunu bu ifade olmadan veriyor.",
+   "alternative_explanation": "'Sıcak gelişme' haber dilinde yerleşmiş bir kalıp olup niyet göstermiyor.",
+   "missing_context": [
+    "Kurumun başlıklarındaki alışılmış üslup"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gelişme: 6 şüpheli adliyeye sevk edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 şüpheli adli kontrol şartıyla serbest bırakıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 4 tutuklama talebi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk tutuklama talebini, DHA serbest kalan şüphelileri öne çıkarıyor; ancak bu farklar çoğunlukla sürecin farklı aşamalarından (sevk, talep, karar) doğuyor.",
+   "alternative_explanation": "Haberin gelişimi sırasında farklı saatlerde farklı bilgi mevcut olduğundan vurgu farkı olgusal aşama farkını yansıtıyor.",
+   "missing_context": [
+    "Aynı aşamaya ait başlıklar arasındaki vurgu karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığınca sermaye piyasalarında gerçekleştirilen işlemlere ilişkin yürütülen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor, ancak başlıklar 'şüpheli' sıfatını kullanıyor ve adı geçen bir aktöre kesin sorumluluk yüklemiyor.",
+   "alternative_explanation": "Başlıklarda 'şüpheli' ve 'talep' sözcükleri sorumluluğun henüz belirlenmediğini koruyor.",
+   "missing_context": [
+    "Başlıkta adı geçen bir aktöre atfedilen suç"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da fon soruşturmasında gözaltına alınan 6 şüpheliden 4'ü tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "gözaltına alınan 7 şüpheliden 6'sı emniyetteki işlemlerinin ardından İstanbul Adliyesi'ne sevk edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika 'gözaltına alınan 6 şüpheliden 4'ü' derken Cumhuriyet gözaltı sayısını 7 olarak veriyor; payda gözaltı sayısı yerine sevk edilenlere daraltılmış görünüyor.",
+   "alternative_explanation": "Altı şüpheli adliyeye sevk edilenleri ifade eden doğru bir alt küme olabilir; hiçbir başlık genel bir yargıya genişlemiyor.",
+   "missing_context": [
+    "Yedinci şüphelinin durumu",
+    "Başlığın sevk edilenlerle sınırlı bir iddia mı yoksa tüm gözaltılar için bir iddia mı olduğu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gelişme: 6 şüpheli adliyeye sevk edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni dalga: 4 şüpheliye tutuklama kararı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star ve Milli Gazete olayı 'yeni gelişme' ve 'yeni dalga' ifadeleriyle sürmekte olan bir soruşturma serisinin halkası olarak konumlandırıyor; Akit/Turkiyegz'in 'daha' sözcüğü de birikimli seriyi gösteriyor.",
+   "alternative_explanation": "'Yeni gelişme' kalıbı çoğunlukla bir haber formülüdür; geniş bir eğilim çerçevesi sunmuyor olabilir.",
+   "missing_context": [
+    "Başlık dışında önceki vakalara veya rakamlara atıf içeren lede"
+   ]
+  }
+ ]
+}

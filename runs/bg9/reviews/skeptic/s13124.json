@@ -1,0 +1,205 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: 1 kişi yaşamını yitirdi, 3 kişinin durumu ağır",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Beş katlı binada yangın: Bir kişi öldü, yedi yaralı var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ölüm ve yaralı bilgisi öne çıkarılıyor; fakat bu ağır bir olayın doğrudan olgusu, olumsuz kanıtın olumlu karşılığına göre orantısız ağırlıklandırılması değil. Karşılaştırılabilir bir olumlu bilgi (ör. kurtarılanlar) metinde yok ve değerlendirme ya da karar da yok.",
+   "alternative_explanation": "Yangın, ölüm ve yaralanma gibi doğası gereği olumsuz bir olaydır; ölü sayısının başlıkta yer alması haber değeri gereğidir, bir yanlılık göstergesi değil.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilgi (kurtarılan sayısı vb.)",
+    "Bir değerlendirme ya da karar cümlesi",
+    "Başlıkların okur etkisine dair veri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de korkutan yangın! Ölü ve yaralılar var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da 5 katlı binada yangın: 12 yaşındaki çocuk hayatını kaybetti — Gaziosmanpaşa ilçesinde 5 katlı binada çıkan yangında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete 'korkutan yangın' ve takvim/sözcü 'panik' ifadeleriyle duygusal ögeyi öne çıkarıyor; ensonhaber ise 12 yaşındaki futbolcu çocuğun ölümünü öne çıkarıyor. Bu ayrıntılar yargıya bağlanmış değil; ayrıca ensonhaber başka bir ilçedeki (Gaziosmanpaşa) olaya ait görünüyor.",
+   "alternative_explanation": "Vurgulu başlıklar olaya duygusal ton katan haber yazım alışkanlığıdır; ensonhaber farklı bir olayı anlattığından fark aynı olgunun farklı vurgusu değil, olay karışıklığıdır.",
+   "missing_context": [
+    "Ensonhaber metninin hangi yangına ait olduğu",
+    "Duygusal ögelerin bir yargıya etkisi",
+    "Vurgusuz başlıklarla karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir risk ya da sıklık yargısı kurulmuyor; yangının kolay hatırlanan başka örneklere dayandırıldığı da görülmüyor. Metinler olay anını bildiriyor.",
+   "alternative_explanation": "Son dakika yangın haberleri olgusal bildirimdir, geçmiş örneklerle tahmin yürütülmüyor.",
+   "missing_context": [
+    "Önceki yangınlara atıf",
+    "Risk ya da sıklık tahmini içeren cümle"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Küçükçekmece'de 5 katlı binada yangın çıktı, ölü ve yaralı iddiası var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Küçükçekmece'de 5 katlı binada yangın: Yaralılar var — İstanbul Küçükçekmece'de 5 katlı binanın bodrum katında yangın çıktı.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika 'ölü ve yaralı iddiası var', cnnturk ve trthaber ise yalnızca 'yaralılar var' diyor; bunlar zamanla değişen bilgi düzeyini yansıtıyor, aynı olgunun eşdeğer iki sunumu değil. Haberturk ve cumhuriyet daha sonra kesin sayıları (1 ölü, 7 yaralı) veriyor.",
+   "alternative_explanation": "Başlık farkları gelişen bir olayın farklı anlarındaki bilgi durumundan ileri geliyor; erken haberde ölü sayısı doğrulanmamıştı.",
+   "missing_context": [
+    "Başlıkların yayın saatlerinin ve o andaki resmî açıklamanın karşılaştırması",
+    "Başlığa bağlanan bir yargı"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ercan Avşar, Dükkanda yangın var diye geldik. diye konuştu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kişinin, kendi iç durumunu başkalarının fark edeceğine inandığına dair ifade yok; tek doğrudan alıntı (Ercan Avşar) bir görgü tanığının olay anlatımı.",
+   "alternative_explanation": "Alıntı, olay yerindeki bir kişinin neden orada bulunduğunu açıklaması; bir iletişim yanılgısı değil.",
+   "missing_context": [
+    "Bir kişinin iç durumunun anlaşılacağına dair inancını belirten ifade"
+   ]
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Belirli bir eyleme bağlı ödül ya da ceza tanımlanmıyor; yalnızca ensonhaber'de bir kişinin tutuklandığı bildiriliyor, bu bir teşvik değil olay sonrası hukuki işlem.",
+   "alternative_explanation": "Tutuklama olayın sonucu olarak bildiriliyor; davranış değiştirme amaçlı bir ödül-ceza mekanizması anlatılmıyor.",
+   "missing_context": [
+    "Bir ödül ya da ceza vaadi",
+    "Davranış değişikliği iddiası"
+   ]
+  }
+ ]
+}

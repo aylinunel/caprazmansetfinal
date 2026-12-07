@@ -1,0 +1,209 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kredi kartlarında asgari ödeme oranları yeniden belirlendi: Yüzde 40'tan yüzde 30'a düşürüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "kredi kartlarında asgari ödeme tutarına yüzde 30 limitini de ekledi.",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim ve karar 'yüzde 40'tan 30'a düşürüldü' diye indirim çerçevesi kurarken ntv 'yüzde 30 limitini de ekledi' diye yeni bir kademe eklenmiş gibi anlatıyor. Aynı düzenleme iki farklı referans noktasıyla sunuluyor, ama bunun bir kullanıcı kararına bağlandığı yok.",
+   "alternative_explanation": "Fark çerçeveden çok olgu belirsizliğinden gelebilir: karar farklı kademeleri içeriyor olabilir ve kurumlar özeti farklı yorumlamış olabilir. Hangi tarafın doğru olduğu BDDK metninden bellidir.",
+   "missing_context": [
+    "BDDK kararının özgün metni (hangi kademe ne oldu)",
+    "Okurun kartla ilgili tercihine bağlanan bir ifade",
+    "Eşdeğerliği doğrulayan resmî tablo"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonlarca kredi kartı sahibini ilgilendiren karar!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kritik bir karara imza attı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ahaber 'milyonlarca', 'kritik karar' gibi çarpıcı sözcüklerle öne çıkarıyor, ama bu vurguyu bir yargıya ya da seçime bağlayan bir ifade yok; metin yalnızca asgari ödeme oranı değişikliğini anlatıyor.",
+   "alternative_explanation": "Etkilenen kişi sayısı büyük olduğundan 'milyonlarca' ifadesi gerçekçi bir betimleme olabilir; vurgu haber başlığı üslubudur.",
+   "missing_context": [
+    "'Milyonlarca' sayısının dayanağı",
+    "Vurgunun okurun kararını etkilediğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "loss-aversion",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kayıp ile eşdeğer kazancın karşılaştırılması ya da kayba orantısız ağırlık verildiğine dair bir ifade yok; metin asgari ödeme oranı kademelerini veriyor.",
+   "alternative_explanation": "Başlıklar bir düzenleme duyurusudur; tüketicinin kayıp-kazanç tartımı yapıldığı anlatılmıyor.",
+   "missing_context": [
+    "Tüketici davranışı ya da kararı",
+    "Kazanç-kayıp karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "mental-accounting",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Böylece 150 bin TL dönem borcu bulunan ve limiti bu aralıkta olan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar'daki '150 bin TL dönem borcu' örneği bir ödeme hesabı gösteriyor, fakat parayı kaynağına ya da amacına göre kategorilere ayırıp farklı değerlendirme yapıldığı gösterilmiyor.",
+   "alternative_explanation": "Örnek hesaplama okura asgari tutarı somutlaştırmak için verilmiş; bir zihinsel muhasebe örneği değil.",
+   "missing_context": [
+    "Bir kişinin ödemeyi kategorilere ayırdığı ifade",
+    "Eşdeğer kaynakların farklı değerlendirildiği örnek"
+   ]
+  },
+  {
+   "card_id": "cashless-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kredi kartı bir ödeme aracı olarak geçiyor ama nakit ile karşılaştırma ya da harcama düzeyinde bir değişim iddiası yok; konu yalnızca kartın asgari ödeme oranı.",
+   "alternative_explanation": "Metin bir düzenleme haberidir, tüketici harcama davranışı üzerine bir iddia içermiyor.",
+   "missing_context": [
+    "Nakit ve kartla harcama karşılaştırması",
+    "Bütçe sınırına ilişkin bir ifade"
+   ]
+  },
+  {
+   "card_id": "bounded-rationality",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Tatmin edici seçimde durma ya da zaman, bilgi sınırlarına bağlı bir karar süreci anlatılmıyor; metin bir kurum kararını bildiriyor.",
+   "alternative_explanation": "Konu bir düzenleyici kararın aktarımıdır, bireysel karar verme süreci değil.",
+   "missing_context": [
+    "Karar vericinin kriteri ve sınırlandırmaları"
+   ]
+  }
+ ]
+}

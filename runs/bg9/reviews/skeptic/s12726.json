@@ -1,0 +1,199 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin kolay hatırlanan örneğe, yakın zamanlı bir olaya ya da maruz kalmaya dayanarak bir risk ya da sıklık yargısı kurmuyor; başlıklar bir depremi ölçülmüş büyüklük ve yerle bildiriyor.",
+   "alternative_explanation": "Deprem haberleri ölçüm verisine (USGS, INDECI) dayanıyor; yargı kurulmuyor.",
+   "missing_context": [
+    "Bir tahmin ya da risk değerlendirmesi",
+    "Geçmiş depremlere atıf"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde şiddetli deprem! Yaralılar var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem! Başkent Lima'da panik",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem: Can veya mal kaybı bildirilmedi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 'şiddetli' ve 'yaralılar var', turkiyegz 'Lima'da panik' ile duygusal ve çarpıcı öğeleri öne alırken yenişafak ve evrensel 'can veya mal kaybı bildirilmedi' diyor; öne çıkan ayrıntıların bir yargıya ya da çıkarıma yol açtığı gösterilmiyor.",
+   "alternative_explanation": "Farklı başlıklar olayın farklı saatlerdeki bilgisini yansıtıyor: erken haberlerde kayıp bildirilmemişken akşam haberlerinde 15 yaralı bildiriliyor. Bu çarpıcılık değil bilgi güncellenmesi.",
+   "missing_context": [
+    "Başlıkların okur yargısına etkisi",
+    "Gerçek hasar verisiyle başlık vurgusunun karşılaştırması",
+    "Hangi kurumların güncellemeyi geç aldığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem: 15 kişi yaralandı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem: Can veya mal kaybı bildirilmedi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz bilgi (yaralılar, hasar) ile 'kayıp bildirilmedi' gibi olumlu bilgi, farklı zamanlarda dengeli biçimde yer alıyor. Olumsuz kanıta orantısız ağırlık verildiğini ya da bunun bir karara yol açtığını gösteren bir ifade yok.",
+   "alternative_explanation": "Ölçülmüş bir doğal afette hasar bilgisi haber değeridir; sonradan gelen yaralı sayısı yeni bilgi olarak doğru biçimde aktarılmış.",
+   "missing_context": [
+    "Olumlu ve olumsuz bilgi dengesinin ayrıntılı karşılaştırması",
+    "Bir değerlendirme ya da karar cümlesi"
+   ]
+  },
+  {
+   "card_id": "parasocial-trust-in-ai",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde konuşan bir yapay zekâ ya da kişiler arası bağ ve güven ifadesi yok; konu bir deprem haberi.",
+   "alternative_explanation": "Bir yapay zekâ içeren kaynak ya da kullanıcı davranışı bulunmadığından kart bu olaya uygulanamaz.",
+   "missing_context": [
+    "Yapay zekâya atıf",
+    "Bir kullanıcının güven beyanı"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kişinin kendi iç durumunun başkalarınca anlaşıldığına inandığına dair ifade yok; metinler dış olgu olan deprem verisini aktarıyor.",
+   "alternative_explanation": "Konu bir doğal afetin ölçümü; iletişim yanılgısı içeren bir anlatım bulunmuyor.",
+   "missing_context": [
+    "Bir kişinin iç durumunu ifade eden cümle"
+   ]
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bir James Bond kolay seçilmiyor! Robert",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta lede'indeki 'James Bond kolay seçilmiyor' cümlesi bir ödül ya da cezayla ilgisiz, büyük olasılıkla sayfadan karışmış alakasız metin. Belirli bir eyleme bağlı ödül ya da ceza yok.",
+   "alternative_explanation": "Cümle deprem haberine bitişik bir başka içerik parçası; teşvik mekanizması içermiyor.",
+   "missing_context": [
+    "Bir ödül ya da ceza vaadi",
+    "Posta lede'inin kesin içeriği"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda kolay hatırlanan bir örnek ya da yakın tarihli deprem bir risk tahminine gerekçe yapılmıyor; Peru depremi kendi verileriyle (büyüklük, derinlik, hasar) bildiriliyor.",
+   "alternative_explanation": "Haber akışında depremler arası mesafe ve olayın kendisi; çıkarım yok.",
+   "missing_context": [
+    "Bir risk tahmini ya da genelleme içeren metin"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem! Başkent Lima'da panik",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde şiddetli deprem! Yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Türkiye Gazetesi 'panik', Haber7 'şiddetli' gibi çarpıcı ifadeleri başa alıyor; ancak bu çarpıcı öğeler bir yargıya, tahmine ya da çelişen veriyi yok sayan bir çıkarıma bağlanmıyor.",
+   "alternative_explanation": "Haber7'nin yaralı bilgisi sonradan gelen gerçek bir güncelleme; 'şiddetli' sıfatı 6,7 büyüklüğe dayanıyor.",
+   "missing_context": [
+    "Vurgunun hangi yargıyı etkilediğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem: Can veya mal kaybı bildirilmedi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Yaralılar var",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak olumlu bilgiyi ('can veya mal kaybı bildirilmedi'), Haber7 ise olumsuz bilgiyi ('Yaralılar var') başlığa taşıyor; fakat bu fark saatler arasındaki bilgi güncellemesini yansıtıyor, orantısız ağırlık verildiğini göstermiyor.",
+   "alternative_explanation": "Yeni Şafak 07:16'da, Haber7 21:15'te yayımlanmış; ikinci başlık yeni gelen yaralı verisini yansıtıyor.",
+   "missing_context": [
+    "Her başlığın yayımlandığı andaki resmi hasar bilgisi"
+   ]
+  },
+  {
+   "card_id": "parasocial-trust-in-ai",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde konuşmaya dayalı bir yapay zeka ya da kullanıcı ile arasındaki bir bağ söz konusu değil.",
+   "alternative_explanation": "Konu deprem haberi; ilgisiz.",
+   "missing_context": []
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir kişinin iç durumunun başkalarınca anlaşılabileceğine dair bir inanç aktarılmıyor.",
+   "alternative_explanation": "Haberler olay bilgisinden ibaret.",
+   "missing_context": []
+  },
+  {
+   "card_id": "incentivization",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde bir eyleme bağlı ödül ya da ceza anlatılmıyor.",
+   "alternative_explanation": "Konu doğal afet bildirimi.",
+   "missing_context": []
+  }
+ ]
+}

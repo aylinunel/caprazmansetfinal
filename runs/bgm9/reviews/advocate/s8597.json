@@ -1,0 +1,266 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki işçi katliamında can kaybı 18'e yükseldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki HABAŞ faciasında can kaybı 18'e çıktı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında acı bekleyiş",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sol ve Evrensel 'katliam', Bloomberg HT ve Karar 'facia', Türkiye Gazetesi 'acı bekleyiş' diyerek kendi sesleriyle değerlendirici sözcük kullanıyor; Takvim, BirGün ve Hürriyet aynı sayıyı 'patlama' ve 'can kaybı' ile veriyor.",
+   "alternative_explanation": "'Facia' ve 'acı' Türkçe haber dilinde yerleşik; ancak 'katliam' belirgin biçimde ağır bir değerlendirmedir.",
+   "missing_context": [
+    "Her kurumun yayın ilkeleri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ Yönetim Kurulu Başkanı dahil 11 kişiye gözaltı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İşçilerin hikayeleri yürek burktu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "HABAŞ'ta kayıp işçinin kimliği belirlendi, can kaybı 18'e yükseldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı patlamada T24 gözaltı ve yönetim kurulu başkanını, Posta işçilerin kişisel hikayelerini, Habertürk kayıp işçinin kimliğini öne alırken çoğu kurum yalnızca ölü sayısını veriyor.",
+   "alternative_explanation": "Başlıklar farklı saatlerde farklı gelişmelere (gözaltı, kimlik tespiti) denk gelmiş olabilir.",
+   "missing_context": [
+    "Her başlığın yayın saatine göre güncel bilgi"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İşçilerin hikayeleri yürek burktu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta işçilerin hikayelerine yöneliyor, ancak çoğul bir anlatım; bağlamda iş güvenliği ya da yinelenen kazalar gibi yapısal bir işaret de yok. Tek vaka tüm hikaye olarak sunulmuyor.",
+   "alternative_explanation": "Hikaye odaklı anlatım acil bir haberde insani boyutu vurgulamak için olabilir.",
+   "missing_context": [
+    "İş güvenliği istatistikleri veya önceki kazalar"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "4 savcı görevlendirilirken",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki işçi katliamında can kaybı 18'e yükseldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "HABAŞ katliamında can kaybı 18'e yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Soruşturma sürerken (4 savcı görevlendirildi, gözaltılar var) Sol ve Evrensel başlıklarında 'HABAŞ'taki işçi katliamı' ifadesi kullanılıyor; bu sözcük fiilin kasıtlı öldürme çağrışımıyla failini şirkete bağlıyor ve yanında 'iddia' ya da 'savcılığa göre' gibi bir kayıt yok.",
+   "alternative_explanation": "'Katliam' bir kuruluşun siyasi söylem tercihi (işçi ölümleri yorumu) olabilir; hukuki sorumluluk iddiası kastedilmemiş olabilir.",
+   "missing_context": [
+    "Soruşturmanın sonucu",
+    "Başlıktaki sözcüğün anlam alanı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ katliamında can kaybı 18'e yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki faciada can kaybı 18'e yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında can kaybı 10'a yükseldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı olay Evrensel'de 'katliam', Karar'da 'facia', Haberler'de 'fabrika patlaması' diye adlandırılıyor; sözcükler register farkından öte, kast, kader ve tarafsız tanım gibi farklı çağrışımlar taşıyor.",
+   "alternative_explanation": "Kurumların üslup kılavuzları farklı olabilir.",
+   "missing_context": [
+    "Kurum üslup kılavuzları"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Patlamanın ardından başlatılan adli soruşturma sürerken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar soruşturma ve yayın yasağını andığı için kurumsal süreci aktarıyor; ancak olayı daha geniş bir iş güvenliği eğilimi ya da önceki vakalar içine yerleştirmiyor.",
+   "alternative_explanation": "Soruşturma süreci bilgisi olay haberinin doğal bir parçası.",
+   "missing_context": [
+    "İş kazası istatistikleri ya da önceki vakalar"
+   ]
+  }
+ ]
+}

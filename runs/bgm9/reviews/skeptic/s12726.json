@@ -1,0 +1,217 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yerin 108 km derinliğindeki sarsıntı başkent Lima'da da hissedildi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Deprem nedeniyle 4 konut oturulamaz hale gelirken, 127 konutta ve çeşitli kamu binalarında hasar oluştu.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem! Başkent Lima'da panik",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim ve akit derinliğe, yenişafak ve evrensel 'kayıp yok' bilgisine, cumhuriyet konut hasarına, turkiyegz Lima'daki paniğe odaklanıyor; farklı boyutlar öne çıkıyor. Ancak bir kısmı aynı olayın farklı zamanlarındaki bilgi durumunu yansıtıyor.",
+   "alternative_explanation": "Farklı başlıklar olayın farklı aşamalarında yazılmış; bilgi güncellendikçe vurgu doğal olarak değişiyor. Ayrıca bir kısmı USGS, bir kısmı INDECI verisine dayanıyor.",
+   "missing_context": [
+    "Başlık yayın saatleri ile resmî bilgi akışı",
+    "Aynı kaynaktan farklı vurgularla yayımlanan başlıklar"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde şiddetli deprem! Yaralılar var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Peru'da 6,7 büyüklüğünde deprem! Başkent Lima'da panik",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 'şiddetli deprem' ve turkiyegz 'Lima'da panik' tehdit sözcükleri kullanıyor; ancak büyüklük (6,7) ve yaralı sayısı (15) aynı metinlerde verilmiş. 'Panik' ifadesinin ölçeğe oranı belirsiz, çünkü haberde panik olduğuna dair kaynak yok.",
+   "alternative_explanation": "6,7 büyüklüğünde bir deprem gerçekten şiddetli kabul edilir; 15 yaralı da gerçek bir zarar bildiriyor. Dil, olgularla büyük ölçüde örtüşüyor.",
+   "missing_context": [
+    "Lima'da paniğin kaynağı",
+    "Depremin yerel şiddet ölçeği (MMI)",
+    "Resmî hasar özeti"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD Jeolojik Araştırmalar Merkezi'nin (USGS) verilerine göre Peru'da 6,7 büyüklüğünde deprem meydana geldi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Başlık ve girişler olayı bir eğilim ya da kurumsal süreç içine yerleştirmiyor; USGS ve INDECI atıfları kaynak göstermedir. Geniş bir tematik çerçeve görünmüyor.",
+   "alternative_explanation": "Bildirim kaynakları (USGS, INDECI) bir bağlam değil, doğrulama kaynağı.",
+   "missing_context": [
+    "Bölgedeki deprem sıklığı ya da önceki olaylar"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İki seçenekli ya da tek yollu bir sunum yok; metinler deprem verisini aktarıyor.",
+   "alternative_explanation": "Haber ölçüm ve hasar bilgisidir, seçenek sunmaz.",
+   "missing_context": [
+    "İki seçenek sunan bir cümle"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Deprem nedeniyle 4 konut oturulamaz hale gelirken, 127 konutta ve çeşitli kamu binalarında hasar oluştu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Deprem nedeniyle 4 konut oturulamaz hale gelirken' nedensel bir ifade; ancak hasar ve deprem arasındaki bağ ilgili resmî sayılara dayanıyor ve olağan bir doğrudan sebep-sonuç ilişkisi. Yalnızca birlikte oluş ya da zaman sırası kanıtı değil.",
+   "alternative_explanation": "Depremin konut hasarına neden olması fiziksel ve doğrudan; haber bir yetkili bildirimini aktarıyor.",
+   "missing_context": [
+    "Hasar bildiriminin kaynağı (INDECI vb.)"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "context",
+     "quote": "Olay: Peru'da 6,7 büyüklüğünde deprem",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Antalya açıklarında 3.6 büyüklüğünde deprem",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Peru depremi tek bir olay olarak ele alınıyor ancak bağlamda yinelenen ya da yapısal bir sorun yok. Kümedeki Antalya, ABD ve Menemen başlıkları farklı depremler; bunlar Peru'nun örüntüsünü göstermez.",
+   "alternative_explanation": "Son dakika deprem haberi ilk rapor niteliğinde; örüntü ya da yapısal sebep henüz alakalı değil.",
+   "missing_context": [
+    "Peru'da deprem sıklığına dair veri",
+    "Kümedeki diğer depremlerin Peru haberiyle bağı"
+   ]
+  }
+ ]
+}

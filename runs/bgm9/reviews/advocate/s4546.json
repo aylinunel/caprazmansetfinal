@@ -1,0 +1,251 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine operasyon: 68 şüpheli hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine operasyon: 68 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişiler TGRT'de 'şüpheli', Yeni Şafak'ta 'kişi' olarak adlandırılıyor; 'şüpheli' hukuki bir terim ve yargı ima etmiyor; etiketin meşruiyet değerlendirmesi taşıyıp taşımadığı belirsiz.",
+   "alternative_explanation": "'Şüpheli' soruşturma aşamasında yerleşik hukuki bir terimdir.",
+   "missing_context": []
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yolsuzluk operasyonu: Çok sayıda isim için gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yönelik usulsüzlük soruşturması: 68 şüpheli hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine \"rüşvet\" soruşturması: 68 gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma Star'da 'yolsuzluk operasyonu', Takvim'de 'usulsüzlük soruşturması', TRT Haber'de 'rüşvet soruşturması' (tırnak içinde) diye adlandırılıyor; ağırlık dereceleri farklı sözcükler.",
+   "alternative_explanation": "Sözcük farkları farklı iddiaların (ihaleye fesat, irtikap, ruhsat) ayrı ayrı vurgulanmasından da gelebilir.",
+   "missing_context": [
+    "Başsavcılığın resmi açıklamasındaki suç nitelemesi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine de operasyon: 56 gözaltı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yeni Parti'ye katılım açıklamasına saatler kala",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "10Haber 'de' ekiyle olayı bir operasyon dizisine bağlıyor, Karar ise siyasi bir gelişme (Yeni Parti'ye katılım) bağlamına yerleştiriyor; olay daha geniş bir süreç içinde sunuluyor.",
+   "alternative_explanation": "Bu bağlamlar gerçek olaylara dayanıyor olabilir; tematik çerçeve tek başına kusur değil.",
+   "missing_context": [
+    "Önceki operasyonların listesi",
+    "Siyasi zamanlamayla ilişki iddiasının dayanağı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne dev operasyon!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yolsuzluk operasyonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne operasyon: 68 gözaltı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit 'dev operasyon', Akşam 'yolsuzluk operasyonu' diyerek kendi sesleriyle değerlendirici ifade kullanıyor; Habertürk aynı olguyu 'operasyon: 68 gözaltı' diyerek bu ifadeler olmadan veriyor.",
+   "alternative_explanation": "'Yolsuzluk' soruşturmanın konusunu özetleyen bir etiket olabilir ama henüz kanıtlanmış bir sonuç değil.",
+   "missing_context": [
+    "Soruşturmanın sonucu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan yardımcıları ve meclis üyelerinin de olduğu 68 kişi için gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Çok sayıda gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi’ne operasyon: 37 kişi gözaltında",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı operasyonda A Haber kimlerin hedef alındığını (başkan yardımcıları, meclis üyeleri), Sözcü genel büyüklüğü ('çok sayıda'), Agos fiilen gözaltına alınan sayıyı (37) öne alıyor; olgunun farklı boyutları vurgulanmış.",
+   "alternative_explanation": "Başlıklar farklı saatlerde farklı bilgi düzeyiyle yazılmış olabilir.",
+   "missing_context": [
+    "Başlık saatlerine göre resmi gözaltı sayısı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da girişte iki seçeneğe indirgeme yok.",
+   "alternative_explanation": "Haberler bir soruşturma ve gözaltı kararını bildiriyor.",
+   "missing_context": []
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine operasyon: 68 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yolsuzluk operasyonu! 58 şüpheli gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak 'gözaltı kararı' (68), Akşam ise 'gözaltına alındı' (58) diyerek farklı aşamaları veriyor; başlıklar eşdeğer iki sunum değil, verilen olgu (karar ile fiilî gözaltı) farklı. Sunum farkının yargıya bağlandığı metinde görülmüyor.",
+   "alternative_explanation": "Fark, operasyonun saatlere göre gelişmesinden (karar sonra gözaltı) doğuyor olabilir.",
+   "missing_context": [
+    "Her başlığın yayın saatine göre resmî rakam",
+    "Çerçevenin okur yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne dev operasyon!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2024-2026 yıllarına ait 42 ihale mercek altında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'dev', Sabah '42 ihale mercek altında' gibi çarpıcı unsurları öne çıkarıyor; ancak bu öne çıkarma bir çıkarıma, olasılık yargısına ya da çelişen kanıtın yok sayılmasına bağlanmıyor.",
+   "alternative_explanation": "'Dev operasyon' ve ihale sayısı soruşturmanın kapsamını betimliyor olabilir.",
+   "missing_context": [
+    "Çarpıcı ifadelerin okuyucu yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "belediye başkanları ile 110 belediye meclis üyesinin bugün saat 14.00'te Yeni Parti'ye katılacaklarını",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar operasyonu, belediye başkanlarının Yeni Parti'ye katılacağı güne denk getiriyor; gruplar (Yeni Parti ve belediye yönetimi) belirtiliyor ama yargılamada ya da haber dilinde bir grup lehine/aleyhine farklı standart uygulandığı söylenmiyor.",
+   "alternative_explanation": "Parti katılım haberi, operasyonun zamanlamasını açıklayan siyasi arka plan bilgisi olabilir.",
+   "missing_context": [
+    "Benzer operasyonların başka partilere uygulanıp uygulanmadığı"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne operasyon: 68 gözaltı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yönelik operasyonda 68 kişiden 57'si gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk ve Yeni Asya 'gözaltı' sayısını ilk gelen 68 kararı rakamıyla veriyor; Sondakika, Evrensel, Aksam gibi sonraki başlıklar 57, 62, 58 gibi daha düşük fiilî rakamlar bildiriyor. 68 bir referans olarak kalıyor olabilir ama metinde sonraki tahminin bu rakama bağlandığı ya da düzeltmenin gerekçesiz reddedildiği açık değil.",
+   "alternative_explanation": "68 gerçekten verilen gözaltı kararı sayısı olduğundan başlıkta kalması hata olmayabilir; düşük sayılar farklı aşamaları yansıtıyor.",
+   "missing_context": [
+    "Başlıkların yayın saatleri",
+    "Resmî gözaltı sayıları"
+   ]
+  },
+  {
+   "card_id": "illusory-correlation",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti'ye katılım açıklamasına saatler kala Bakırköy Belediyesi'ne operasyon",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar başlığı operasyonla partiye katılım açıklamasını zaman yakınlığıyla yan yana koyuyor; ancak iki değişken arasında açık bir ilişki ileri sürülmüyor, yalnızca yakınlık veriliyor.",
+   "alternative_explanation": "Zamanlama bir rastlantı ya da haber değeri taşıyan bir bağlam bilgisi olabilir.",
+   "missing_context": [
+    "Operasyonun siyasi arka planına dair belge",
+    "Benzer zamanlamaların başka örnekleri"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Can kaybı 18'e yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar ölü sayısını öne çıkarıyor, ama bu patlamanın bildirilen ana sonucu; olumlu bir karşılaştırma verisine göre orantısız ağırlık verildiğini gösteren bir işaret yok.",
+   "alternative_explanation": "Can kaybının güncellenen sayısı haberin temel bilgisi; başlıkta yer alması orantılı.",
+   "missing_context": [
+    "Olumlu gelişmelerle (kurtarma, yaralıların durumu) karşılaştırmalı ağırlık"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dakika haberi: İzmir'deki HABAŞ Demir Çelik fabrikasında patlama! Can kaybı 17'ye yükseldi! Enkaz altında 4 kişi var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah başlığı tek cümlede iki ünlemle ölü sayısını ve enkaz altındakileri öne çıkarıyor; ancak bu çarpıcılık bir yargı ya da karşı kanıtı yok sayan bir çıkarımla ilişkilendirilmiyor.",
+   "alternative_explanation": "Gelişen bir felaket haberinde anlık verinin öne çıkarılması olağan; bilgi sayıdan ibaret.",
+   "missing_context": [
+    "Vurgunun bir kararı etkilediğine dair veri"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "patlamada 17 kişi hayatını kaybetmişti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "can kaybı 18'e yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet önceki ölü sayısını (17) anıp güncel sayıyla (18) birlikte veriyor; önceki sayı referans olabilir ama bu bir tahmin ya da yargıyı çarpıtan bağlantı değil, saf güncelleme.",
+   "alternative_explanation": "Sayıların artması yeni cesedin bulunmasıyla açıklanıyor; çıpa etkisi gerekmiyor.",
+   "missing_context": [
+    "Başka kurumların eski sayıyı kullanmaya devam etmesinin nedeni"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ'ta kayıp işçinin kimliği belirlendi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İşçilerin hikayeleri yürek burktu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk kayıp işçinin kimliğini, Posta işçilerin kişisel hikayelerini öne alıyor; ancak bir yardım ya da kaynak tahsisi kararı ve karar vericisi anlatılmıyor.",
+   "alternative_explanation": "Kimlik bildirimi ve hikayeler haberin kurgulanmış doğal içeriği; empati yönlendirmesi kanıtlanmış değil.",
+   "missing_context": [
+    "Bir yardım ya da bağış kararı",
+    "Birey ile toplu karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde kolay hatırlanan başka bir iş kazası bir risk tahminine gerekçe yapılmıyor; haberler bu olayın verilerini aktarıyor.",
+   "alternative_explanation": "Olay haberi; genelleme yapılmıyor.",
+   "missing_context": [
+    "Önceki iş kazalarına atıf"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde bir kişinin iç durumunu başkalarının anlayacağına dair inanç yok.",
+   "alternative_explanation": "Haberler bilgi aktarımından ibaret.",
+   "missing_context": []
+  }
+ ]
+}

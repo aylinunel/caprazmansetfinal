@@ -1,0 +1,249 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Paraguay'da bankacılık krizi hükümeti devirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "krizin ardından istifa ettiğini açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "NTV 'bankacılık krizi hükümeti devirdi' diyerek açık bir nedensel ifade kuruyor; lede'deki dayanak ise yalnızca 'krizin ardından' zaman sırası. Aynı olayda Yeni Şafak ve Sabah, aradaki azil sürecini ve parti desteğini yazarak nedensel yolu gösteriyor.",
+   "alternative_explanation": "Kriz ile istifa arasında gerçek bir nedensel yol olabilir (azil süreci üzerinden); NTV bu ara adımı kısaltmış olabilir.",
+   "missing_context": [
+    "NTV'nin tam metni",
+    "Azil dosyasının içeriği"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon krizi istifa getirdi: Devlet Başkanı Santiago Pena, görevinden istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "çıkar çatışması iddiaları üzerine azil süreci başlatılan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma ve azil süreci sürerken bazı başlıklar krizi öznel yapıyor ('fon skandalı devlet başkanını devirdi'), ama sorumluluk adı geçen bir kişiye açıkça yüklenmiyor; Karar lede'de 'iddiaları' kaydını da düşüyor.",
+   "alternative_explanation": "Başlıklar sorumluluğu değil, sebep-sonuç sırasını özetliyor olabilir.",
+   "missing_context": [
+    "Azil dosyasının sonucu",
+    "Ueno Bank soruşturmasının durumu"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Paraguay'da bankacılık krizi hükümeti devirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da özel banka battı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Ueno Bank skandalı Paraguay'ı sarstı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "NTV 'devirdi', Mynet 'battı', Star 'sarstı' sözcükleriyle kriz ve devrilme/batma/sarsılma metaforları kullanıyor; 'devirdi' krize fail rolü atıyor.",
+   "alternative_explanation": "'Devirmek', 'sarsmak' haber dilinde yerleşik; bilinçli metafor olmayabilir.",
+   "missing_context": [
+    "Kurumların üslup tercihleri"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "355 milyon dolarlık fon krizi ülkeyi sarstı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Partisi de desteğini çekti: Paraguay Devlet Başkanı istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Azledilen Paraguay Devlet Başkanı Pena gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olayda Milli Gazete mali tutarı, Yeni Şafak partisinin desteği çekmesini, 10Haber ise azil sonrası gözaltını öne alıyor; olgunun farklı boyutları ön plana çıkarılmış. Sonraki başlıklar 'istifa' yerine 'azledilen' diyor.",
+   "alternative_explanation": "Başlıklar olayın farklı gün ve safhalarına denk gelmiş olabilir.",
+   "missing_context": [
+    "Olay zaman çizelgesi"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Ueno Bank skandalı Paraguay'ı sarstı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da fon skandalı devlet başkanını devirdi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay Devlet Başkanı istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Star ve Karar kendi sesleriyle 'skandal', 'sarstı', 'devirdi' gibi değerlendirici sözcükler kullanıyor; Habertürk aynı olguyu 'Paraguay Devlet Başkanı istifa etti' diyerek bu sözler olmadan veriyor.",
+   "alternative_explanation": "'Skandal' sözcüğü bir iddia dosyasına işaret ediyor olabilir.",
+   "missing_context": [
+    "Skandalın hukuki sonucu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Haziran 2012'de eski Devlet Başkanı Fernando Lugo'nun görevden uzaklaştırılmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "10Haber azili, Lugo'nun 2012'de görevden alınmasıyla birlikte 'ikinci devlet başkanı' serisi içine yerleştiriyor; olay daha geniş bir kurumsal ve tarihsel bağlamda sunuluyor.",
+   "alternative_explanation": "Tarihsel bağlam doğru ve bilgilendirici; tematik çerçeve kusur değil.",
+   "missing_context": [
+    "Ueno Bank krizinin ekonomik geçmişi"
+   ]
+  }
+ ]
+}

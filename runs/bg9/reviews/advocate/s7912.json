@@ -1,0 +1,187 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Van kazası haberlerinde olumsuz bilginin olumlu bilgiye göre orantısız ağırlık aldığını gösteren karşılaştırma yok; olumlu karşılaştırılabilir bir bilgi de verilmiyor.",
+   "alternative_explanation": "Ölümlü bir kazada olumsuz sonuçların bildirilmesi konunun doğal içeriğidir.",
+   "missing_context": [
+    "Olumlu karşılaştırılabilir bilgi",
+    "Ağırlıklandırmanın bir kararı etkilediğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bölgede ortaya çıkan görüntü kazanın şiddetini yakından gösterdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT lede'i görüntünün çarpıcılığını kazanın şiddetini anlatmanın gerekçesi olarak kullanıyor; vurgu ile hüküm arasında bağ kuruluyor, ancak bunun yanıltıcı olduğu gösterilmiyor.",
+   "alternative_explanation": "Görüntülerin kazanın boyutunu aktarması haberciliğin olağan işlevidir; ölü ve yaralı sayıları zaten ayrıca verilmiş.",
+   "missing_context": [
+    "Görüntünün sayısal bilgilerle çelişip çelişmediği",
+    "Okuyucu yargısına etkisini gösteren karşılaştırmalı veri"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 7 ölü, 7 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk ve Haberler 7 ölü / 7 yaralı verirken diğerleri 9 ölü / 5 yaralı veriyor; bu bir rakam tutarsızlığıdır ama eski rakama bağlı bir yargı veya düzeltme reddi gösterilmiyor.",
+   "alternative_explanation": "Farklı kurumlar farklı kaynakları veya yayın anlarını kullanmış olabilir; rakam farkı güncelleme gecikmesidir.",
+   "missing_context": [
+    "7/7 rakamının kaynağı",
+    "Kurumların rakamı güncelleyip güncellemediği"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da katliam gibi kaza! Tır ile minibüs çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı 9 ölü / 5 yaralı olgusu A Haber'de 'katliam gibi kaza' çerçevesiyle, Hürriyet'te nötr sözcüklerle veriliyor; eşdeğer olgu ve farklı çerçeve gözleniyor, fakat sunumun bir yargıya bağlandığı yok.",
+   "alternative_explanation": "Çerçeve farkı kurumların üslup ve okur kitlesi farkından doğmuş olabilir; karar veya tercih etkisi ölçülmüyor.",
+   "missing_context": [
+    "Sunum farkının okuyucu yargısına etkisi"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Van haberlerinde adı verilen tek bir mağdur öne çıkarılmıyor ve bir yardım veya kaynak tahsisi kararı yok; Balıkesir haberindeki adı geçen kişi farklı bir olaya ait.",
+   "alternative_explanation": "Kurbanlar sayıyla ve uyrukla (İran vatandaşları) anılıyor; bireysel bir hikâye yok.",
+   "missing_context": [
+    "Bir tahsis kararı ve karar verici"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin kolay hatırlanan örneği bir olasılık veya risk yargısının gerekçesi olarak kullanmıyor.",
+   "alternative_explanation": "Metinler tekil bir kazanın bilgisini aktarıyor.",
+   "missing_context": [
+    "Başka kazalara dayanan bir genelleme"
+   ]
+  }
+ ]
+}

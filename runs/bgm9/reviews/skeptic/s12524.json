@@ -1,0 +1,225 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milyonlarca kredi kartı sahibini ilgilendiren karar!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar kararın kendisini (BDDK oranları değiştirdi) ana yan tümcede veriyor; 'milyonlarca kişiyi ilgilendiriyor' ifadesi etkiye işaret etse de olayın yerine geçmiyor, olay başlıkta açıkça yer alıyor ve bir projeksiyon sunulmuyor.",
+   "alternative_explanation": "Ahaber'in 'ilgilendiren karar' ifadesi karara dikkat çeken bir giriş; karar hâlâ başlıkta bildirilmiş.",
+   "missing_context": [
+    "Beklenen etkiyi öne alan, olayı geri plana iten bir başlık"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kredi kartlarında asgari ödeme oranları yeniden belirlendi: Yüzde 40'tan yüzde 30'a düşürüldü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "kredi kartlarında asgari ödeme tutarına yüzde 30 limitini de ekledi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Konut kredilerinde de düzenleme yapıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı BDDK kararı için takvim indirimi ('yüzde 40'tan 30'a düşürüldü'), ntv yeni kademe eklenmesini, yenişafak ise konut kredisi düzenlemesini başlığa taşıyor. Farklı boyutlar (indirim, ek kademe, konut kredisi) öne çıkarılıyor.",
+   "alternative_explanation": "Karar birden fazla unsur içerdiğinden (kart kademeleri, konut kredisi) farklı boyutların öne çıkması doğal olabilir; ayrıca bazı kurumlar farklı bilgi sürümleri kullanıyor olabilir.",
+   "missing_context": [
+    "BDDK duyurusunun tam metni",
+    "Başlıkların güncellenme geçmişi"
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Limiti 200 bin liranın üzerinde olan kartlarda ise oran yüzde 40 olarak sabit kaldı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Kredi kartı düzenlemesi: 200 bin liranın asgari ödeme oranı yüzde 30'a indi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Oranlar (yüzde 20, 30, 40) limit bandlarına göre verilmiş; pay ve payda belli. Diken'in '200 bin liranın asgari ödeme oranı yüzde 30'a indi' başlığı dar ve belirsiz bir ifade, ama daha geniş bir iddianın dar bir paydaya dayandırıldığı gösterilmiyor.",
+   "alternative_explanation": "Oran bandları kararın doğal yapısı; kısa başlık tam kapsamı veremediği için bazı bantlar eksik kalıyor.",
+   "missing_context": [
+    "Her limit bandındaki kart sayısı",
+    "Başlığın hangi bandı kastettiği"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kritik bir karara imza attı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Milyonlarca kredi kartı sahibini ilgilendiren karar!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ahaber 'kritik bir karara imza attı' ve 'milyonlarca' diyor; diğer kurumlar aynı kararı bu sözcükler olmadan bildiriyor. Değerlendirici sözcük var ama olguları ne kadar aştığı belirsiz.",
+   "alternative_explanation": "'Kritik' ve 'milyonlarca' ifadeleri etkilenen geniş kitleye dayanıyor olabilir; abartı değil betimleme olabilir.",
+   "missing_context": [
+    "Etkilenen kart sayısının resmî verisi",
+    "Aynı kararın nötr bir kurum başlığıyla birebir karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Daha önce uygulanan yüzde 20 ve yüzde 40 oranlarına ek olarak",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Konut kredilerinde de düzenleme yapıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Onedio kararı 'daha önce uygulanan yüzde 20 ve yüzde 40 oranlarına ek olarak' diye önceki düzenleme zinciri içine, yenişafak ise konut kredisi düzenlemesiyle birlikte yerleştiriyor; yani bir süreç bağlamı kuruluyor. Ancak bu çerçeve kusur değil; yalnızca seçilen bağlam.",
+   "alternative_explanation": "Bağlam eklenmesi bilgilendirici olabilir; yenişafak konut kredisi düzenlemesini aynı BDDK kararının parçası olduğu için ekliyor olabilir.",
+   "missing_context": [
+    "Hangi bağlamın okuru nasıl yönlendirdiği",
+    "BDDK kararının parçaları"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "19 Kasım 2026 tarihli ve 11605 sayılı Bankacılık Düzenleme ve Denetleme Kurulu kararına göre",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerde 'yüzünden', 'sonucunda' gibi nedensel bir iddia yok; 'BDDK kararıyla ... değişti' kararın kendisinin doğrudan etkisini anlatıyor ve kararın tarihi ile sayısı belirtilmiş.",
+   "alternative_explanation": "'BDDK kararıyla' bir resmî karara atıf; tespit edilmiş idari karar olduğundan nedensellik iddiası değil, kaynak göstermedir.",
+   "missing_context": [
+    "Nedensel yan tümce içeren bir başlık"
+   ]
+  }
+ ]
+}

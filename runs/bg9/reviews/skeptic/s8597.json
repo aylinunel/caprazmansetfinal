@@ -1,0 +1,213 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dakika haberi: İzmir'deki HABAŞ Demir Çelik fabrikasında patlama! Can kaybı 17'ye yükseldi! Enkaz altında 4 kişi var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki faciada can kaybı 18'e yükseldi! İşçilerin hikayeleri yürek burktu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ölü sayısı ve enkaz bilgisi başlıklarda öne çıkıyor, ancak bu 18 kişinin öldüğü ağır bir iş kazasının doğrudan olgusu; olumlu bir karşılaştırma verisine karşı orantısız ağırlık verildiği ve bunun bir karar ya da değerlendirmeyi çarpıttığı gösterilmiyor.",
+   "alternative_explanation": "Can kaybının güncellenmesi haber değeri taşıyan, orantılı bir bildirim; olumsuz içerik olayın doğası gereği.",
+   "missing_context": [
+    "Karşılaştırılabilir olumlu bilgi (kurtarılanlar, taburcu olanlar)",
+    "Bir değerlendirmeye bağlanan bir ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'deki faciada can kaybı 18'e yükseldi! İşçilerin hikayeleri yürek burktu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında acı bekleyiş",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta 'işçilerin hikayeleri yürek burktu', turkiyegz 'acı bekleyiş' ile duygusal ögeleri öne çıkarıyor. Bu ögelerin bir yargı ya da karar üzerinde haksız etki kurduğuna dair kanıt yok; ayrıca ölü sayısı açıkça veriliyor.",
+   "alternative_explanation": "Duygusal anlatım yas haberlerinde yaygındır; sayılar ve soruşturma bilgisi de aynı kurumların başlıklarında yer alıyor, yani karşıt kanıt görmezden gelinmiyor.",
+   "missing_context": [
+    "Duygusal anlatımın okur yargısına etkisi",
+    "Vurgusuz haberlerle karşılaştırmalı davranış verisi"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında can kaybı 10'a yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında ölen işçilerin sayısı 18'e yükseldi; HABAŞ Yönetim Kurulu Başkanı dahil 11 kişiye gözaltı!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ölü sayısı 10'dan 17'ye, 18'e çıkıyor; ilk rakamlar sonraki rakamların referansı gibi görünse de hiçbir metin sonraki sayıyı ilk sayıya dayandırmıyor. Bu sayısal güncelleme, bir tahmin değil gelişen bir gerçek bilgi.",
+   "alternative_explanation": "Rakam artışı, enkaz altından yeni cenazelere ulaşılması ve yaralıların ölmesiyle gerçek verinin değişmesinden kaynaklanıyor; bir çapa etkisi değil.",
+   "missing_context": [
+    "Bir tahmin ya da karara bağlanan ilk rakam",
+    "Gözden geçirmenin eski değer civarında kaldığına dair ifade"
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'deki faciada can kaybı 18'e yükseldi! İşçilerin hikayeleri yürek burktu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Posta 'işçilerin hikayeleri' diyerek bireysel anlatılara işaret ediyor ve mynet işçi Güner Gökçe'yi adıyla anıyor; ancak bir yardım ya da kaynak dağıtımı kararı ve karar vericisi tanımlanmıyor, tanımlanabilir kişi ile grubun karşılaştırılması da yok.",
+   "alternative_explanation": "Kayıp işçinin kimliğinin açıklanması ailelere ve kamuya bilgi vermek içindir; bir dağıtım önceliğini değiştirmiyor.",
+   "missing_context": [
+    "Bir yardım ya da bağış kampanyası",
+    "Tanımlanabilir kişi ile grup arasında karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kolay hatırlanan örnek, yakın zamanlı olay ya da maruz kalma bir tahmin ya da risk yargısına gerekçe yapılmıyor; metinler gerçek bir olayın güncellenen bilançosunu verir.",
+   "alternative_explanation": "Haber olayın kendisidir; genelleme ya da sıklık yargısı kurulmuyor.",
+   "missing_context": [
+    "Önceki iş kazalarına atıf",
+    "Risk tahmini içeren cümle"
+   ]
+  },
+  {
+   "card_id": "illusion-of-transparency",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Durumu ağır olan bir vatandaşımız daha maalesef hayatını kaybetmiştir.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sağlık Bakanı'nın 'durumu ağır olan bir vatandaşımız daha maalesef hayatını kaybetmiştir' sözü bir bilgi aktarımı; konuşanın iç durumunun dinleyenlerce anlaşılacağı inancını ifade eden bir cümle yok.",
+   "alternative_explanation": "Açıklama bir resmî bilgilendirme; iletişim yanılgısı değil.",
+   "missing_context": [
+    "Bir kişinin iç durumunun anlaşılacağına dair ifade"
+   ]
+  }
+ ]
+}

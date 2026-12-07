@@ -1,0 +1,283 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki işçi katliamında can kaybı 18'e yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki HABAŞ faciasında can kaybı 18'e çıktı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında can kaybı 10'a yükseldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sol 'işçi katliamı', evrensel 'katliam' ve bloomberght ile karar 'facia' sözcüklerini kendi sesleriyle kullanıyor; AA'ya yakın nötr başlıklar aynı olguyu 'fabrika patlaması' diyerek aktarıyor. Değerlendirici sözcük, olguların (18 ölü) ötesinde bir nitelik atfediyor.",
+   "alternative_explanation": "'Facia' ve 'katliam' sözcükleri 18 işçinin ölümü gibi ağır bir olayda yaygın kullanılabilir; sol ve evrensel çizgisinde editoryal ton ile uyumludur. 'Facia' ise geniş kabul gören bir betimleme.",
+   "missing_context": [
+    "Gözaltı ve soruşturma sonucu (ihmal tespit edilirse sözcük yerinde sayılabilir)",
+    "Kurumların başlık politikası",
+    "Haber ile köşe yazısı ayrımı"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki işçi katliamında can kaybı 18'e yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında ölen işçilerin sayısı 18'e yükseldi; HABAŞ Yönetim Kurulu Başkanı dahil 11 kişiye gözaltı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki faciada can kaybı 18'e yükseldi! İşçilerin hikayeleri yürek burktu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olay için sol ve evrensel işçilerin ölümüne ('katliam'), t24 ve bbcturkce gözaltına ve yönetim kurulu başkanına, posta işçilerin hikâyelerine vurgu yapıyor. Aynı veri farklı boyutlarla sunuluyor: kayıp, sorumluluk, kişisel hikâye.",
+   "alternative_explanation": "Gözaltı kararı ancak sonraki saatlerde çıkmış olabilir; bazı başlıklar farklı bilgi aşamasını yansıtıyor. Aynı kurumun hem sayı hem gözaltı bilgisi vermesi de normal.",
+   "missing_context": [
+    "Başlıkların yayın sıraları ile gelişen bilgi",
+    "Gözaltı kararının haberi ne zaman duyuruldu"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İzmir'deki faciada can kaybı 18'e yükseldi! İşçilerin hikayeleri yürek burktu",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "Olay: İzmir'deki fabrika patlamasında can kaybı 10'a yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bazı metinler işçilerin hikâyelerine ve tek bir kayıp işçiye odaklanıyor (posta, mynet), fakat başlık ve girişler soruşturma ve gözaltıyla kurumsal süreci de anıyor. Bağlamda iş kazalarının yapısal bir sorun olduğuna dair kayıt ya da önceki vakalar yok.",
+   "alternative_explanation": "Bireysel hikâyeler ayrı bir haber unsuru; aynı kurumların başka başlıkları şirket yönetimine yönelik soruşturmaya da yer veriyor, yani yalnızca tek vaka anlatılmıyor.",
+   "missing_context": [
+    "İş kazalarının sıklığına ilişkin veri",
+    "Bağlamda listelenmiş önceki vakalar"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki işçi katliamında can kaybı 18'e yükseldi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında ölen işçilerin sayısı 18'e yükseldi; HABAŞ Yönetim Kurulu Başkanı dahil 11 kişiye gözaltı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Olayla ilgili şirketin Yönetim Kurulu Başkanı'nın da aralarında bulunduğu 11 kişi hakkında gözaltı kararı verilmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sorumluluk soruşturması sürüyor (adli soruşturma, gözaltı); sol 'işçi katliamı' diyerek kendi sesiyle eylemi fail çağrışımı taşıyan bir sözcükle adlandırıyor. T24 ise 'HABAŞ Yönetim Kurulu Başkanı dahil 11 kişiye gözaltı' diyerek ihtiyatlı bir aktarım yapıyor ve gözaltı olgusunu bildiriyor.",
+   "alternative_explanation": "Gözaltı olgusu başlıkta bir iddia değil resmî bir işlem olarak yer alıyor; 'katliam' ifadesi ise bir sorumlu atamadan çok olayın ağırlığını betimleyen bir sözcük olabilir.",
+   "missing_context": [
+    "Soruşturmanın sonucu",
+    "'Katliam' başlığının bir atıf içerip içermediği",
+    "Şirket yönetiminin sorumluluğuna dair resmî açıklama"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "HABAŞ'taki işçi katliamında can kaybı 18'e yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki HABAŞ faciasında can kaybı 18'e çıktı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İzmir'deki fabrika patlamasında can kaybı 10'a yükseldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı patlama için sol 'işçi katliamı', bloomberght 'facia', çoğu kurum 'fabrika patlaması' diyor. Sözcükler yalnızca kayıt farkı değil, çağrışım açısından da (kasıt, felaket, kaza) ayrışıyor.",
+   "alternative_explanation": "Sözcüklerin bir kısmı ölçek bildiren yerleşik haber dili (facia); farklı kurumların editoryal çizgileri de farkı açıklayabilir.",
+   "missing_context": [
+    "Başlıkların okur algısı",
+    "Soruşturma sonucu ile adlandırmanın uyumu"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Patlamanın ardından başlatılan adli soruşturma sürerken, olayla ilgili yayın yasağı kararı da alındı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Olayla ilgili şirketin Yönetim Kurulu Başkanı'nın da aralarında bulunduğu 11 kişi hakkında gözaltı kararı verilmişti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar adli soruşturma ve yayın yasağı, sol ise şirket yönetim kurulu ve gözaltı kararıyla olayı kurumsal ve hukuki sürece yerleştiriyor. Bu çerçeve bir kusur değil; hangi bağlamın seçildiğiyle ilgili.",
+   "alternative_explanation": "Gözaltı ve soruşturma bilgisi olayın doğrudan parçası olduğundan bağlam kuruluyor değil, olay bildiriliyor olabilir.",
+   "missing_context": [
+    "İş güvenliği mevzuatı ya da önceki olaylar",
+    "Başlıkta bağlamın yerinin ne kadar olduğu"
+   ]
+  }
+ ]
+}
