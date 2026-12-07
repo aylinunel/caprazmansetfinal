@@ -1,0 +1,221 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suçlamalar vahim! Mustafa Sarıgül'ün dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yalnızca sondakika başlığında 'Suçlamalar vahim!' ünlemi öne çıkan bir ifade; ancak bu ifade bir yargı ya da tercihle bağlanmıyor, metinde herhangi bir karar veya değerlendirme aktarılmıyor.",
+   "alternative_explanation": "Başlık, yetkisizlik kararının haber değerini vurgulayan olağan bir son dakika üslubu olabilir; diğer 24 kurum aynı olguyu sade biçimde veriyor, yani çarpıcı ayrıntı okurun yargısını yönlendirdiği gösterilmiş değil.",
+   "missing_context": [
+    "Okur ya da kurum yargısının bu başlıktan etkilendiğine dair gözlem",
+    "Aynı kurumun benzer dosyalardaki başlık alışkanlığı"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gerekçe 'yetkisizlik'; Mustafa Sarıgül hakkındaki 'suç örgütü kurma, çocuğun cinsel istismarı, kara para aklama ve nitelikli cinsel saldırı' dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "T24 başlığı dört suçlamayı sıralıyor; bu, olumsuz içeriğin ağırlıklandırıldığını değil, soruşturma konusu suçların aktarıldığını gösteriyor. Karşılaştırılabilir olumlu bir kanıt zaten haberde yok.",
+   "alternative_explanation": "Haberin konusu doğrudan suç soruşturması olduğundan olumsuz içerik içeriğin kendisidir; orantısız ağırlık değil, konunun doğal sonucu.",
+   "missing_context": [
+    "Olumlu ya da dengeleyici bir kanıtın bulunup bulunmadığı",
+    "Savunma açıklaması"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül ile ilgili yeni gelişme! Dosya Ankara'ya gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet başlığındaki 'yeni gelişme!' ifadesi duygusal bir ton taşısa da hiçbir metinde bir duygunun risk/yarar tahminiyle ya da karar ölçütüyle bağlandığı görülmüyor.",
+   "alternative_explanation": "Ünlem ve 'yeni gelişme' kalıbı tıklama odaklı standart haber dilidir; yazarın hissine dayanan bir kararı belgelemez.",
+   "missing_context": [
+    "Yazarın ya da okurun açık biçimde belirttiği bir duygu",
+    "Duygu değişince değişen bir tahmin"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül hakkındaki 'cinsel istismar' dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dosyası Ankara'ya gönderildi — Mustafa Sarıgül hakkında yürütülen soruşturmada yetkisizlik kararı verilmesinin ardından dosya, Ankara Cumhuriyet Başsavcılığına gönderildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Diken 'cinsel istismar' dosyası derken ensonhaber yalnızca soruşturma dosyasından söz ediyor; sözcük vurgusu farklı, ama olgu eşdeğerliği değil, aynı olayın farklı ayrıntı seçimi söz konusu. Tercihi bu farka bağlayan bir ifade yok.",
+   "alternative_explanation": "Farklı uzunluk ve ayrıntı kararı editoryal hacim farkından kaynaklanabilir; çerçeve etkisi için okur tercihi gerekir.",
+   "missing_context": [
+    "Çerçeve farkının bir yargıyı değiştirdiğine dair veri",
+    "Başlıkların aynı alıcıya sunulup sunulmadığı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün tahkikat dosyası Ankara Cumhuriyet Başsavcılığı'na gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklarda kolay hatırlanan örneğe ya da yakın geçmişe dayanan bir tahmin ya da genelleme yok; metinler yalnızca dosyanın gönderildiğini bildiriyor.",
+   "alternative_explanation": "Tekrarlanan başlıklar aynı resmi açıklamanın yayılmasıdır; erişilebilirlik temelli bir çıkarım değildir.",
+   "missing_context": [
+    "Bir tahmin ya da risk yargısı",
+    "Önceki benzer soruşturmalara atıf"
+   ]
+  },
+  {
+   "card_id": "illusory-truth-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gerekçe 'yetkisizlik'; Mustafa Sarıgül hakkındaki 'suç örgütü kurma, çocuğun cinsel istismarı, kara para aklama ve nitelikli cinsel saldırı' dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün soruşturma dosyası Ankara Cumhuriyet Başsavcılığına gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Suçlamaların yanlış ya da dayanaksız olduğu hiçbir yerde ortaya konmuyor; metinde bunlar soruşturma konusu suçlar olarak anılıyor. 25 kurumun aynı başlığı tekrarlaması aynı resmi duyurunun aktarımıdır, kabulü artıran bir yargı değil.",
+   "alternative_explanation": "Tekrar, tek bir savcılık açıklamasının çoğul kanallardan yayılmasıdır; doğrulama bilgisi yeni de olabilir.",
+   "missing_context": [
+    "İddiaların doğruluğuna dair bağımsız bilgi",
+    "Okurların önceki maruziyeti"
+   ]
+  }
+ ]
+}

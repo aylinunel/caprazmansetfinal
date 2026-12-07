@@ -1,0 +1,212 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da katliam gibi kaza! Tır ile minibüs çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık 'katliam gibi' diyerek olumsuz tonu artırıyor; ama olay 9 ölümlü bir kaza ve metinde karşılaştırılabilir bir olumlu veriye daha az ağırlık verildiği gösterilmiyor.",
+   "alternative_explanation": "Dokuz kişinin öldüğü bir kazada ağır dil, olayın büyüklüğüne tepki olarak açıklanabilir; yanlılık kanıtı değildir.",
+   "missing_context": [
+    "Aynı kurumun benzer kazalardaki tonu.",
+    "Olumlu veri (örneğin yaralıların durumu) hangi başlıklarda yok."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bölgede ortaya çıkan görüntü kazanın şiddetini yakından gösterdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT lede'i görüntünün çarpıcılığına işaret ediyor; bu çarpıcılık bir olasılık ya da değer yargısına bağlanmıyor ve karşı kanıtın yok sayıldığı görülmüyor.",
+   "alternative_explanation": "Görüntülerin şiddeti olay hakkında bilgilendirici bir not; muhakeme hatası değil.",
+   "missing_context": [
+    "Görüntülerin başlığı etkileyip etkilemediği.",
+    "Okurun risk algısına etkisi."
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 7 ölü, 7 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberturk/Haberler 7 ölü-7 yaralı, diğerleri 9 ölü-5 yaralı yazıyor; iki rakam seti var (koşul 0), ama hiçbir metin sonraki bir yargıyı bu rakamlara bağlamıyor.",
+   "alternative_explanation": "7/7 rakamı, bilançonun ilk açıklaması ve sonradan güncellenmiş 9/5 olabilir; çıpa değil, ilk haber ile düzeltme farkıdır.",
+   "missing_context": [
+    "Rakamların hangi resmî açıklamadan geldiği.",
+    "Hangi bilançonun doğru olduğu."
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 7 ölü, 7 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "7 ölü/7 yaralı ile 9 ölü/5 yaralı eşdeğer tanımlar değil, farklı rakamlardır; koşul 0 çürütülüyor.",
+   "alternative_explanation": "Fark sunum çerçevesinden değil bilançonun güncellenmesinden ya da hatalı aktarımdan kaynaklanıyor.",
+   "missing_context": [
+    "Resmî açıklamanın saati ve metni.",
+    "Yaralı sayısının sonradan ölüme dönüşüp dönüşmediği."
+   ]
+  },
+  {
+   "card_id": "identifiable-victim-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "hayatını kaybeden 9 İran vatandaşının cenazeleri, tamamlanan resmî işlemlerin ardından ülkelerine gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Van kazasında mağdurlar kimliği belirtilmeyen bir grup olarak (9 İran vatandaşı) anılıyor; bir yardım/kaynak dağıtım kararı ya da kimliklendirilmiş tek mağdur-karşılaştırması yok. Balıkesir'deki 19 yaşındaki Yavuz Aydoğan ise başka bir olaya ait.",
+   "alternative_explanation": "Mağdurların kimliğinin verilmemesi, resmî işlemlerin sürmesiyle açıklanabilir; yardım kararı bağlamı yok.",
+   "missing_context": [
+    "Bir yardım ya da öncelik kararı.",
+    "Mağdurların kimlik bilgilerinin açıklanıp açıklanmadığı."
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da korkunç kaza! Tır ile minibüs çarpıştı: 9 kişi hayatını kaybetti, 5 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde canlı örnek ya da yakın zamanlı olaylara dayanan bir olasılık/risk tahmini yok; başlıklar yalnızca olayı bildiriyor.",
+   "alternative_explanation": "Olay haberi, bir olasılık yargısı sunmaz; yakın zamanlı örnekler de gerekçe olarak anılmıyor.",
+   "missing_context": [
+    "Benzer kazalara dair sıklık verisi.",
+    "Başlıkların risk çıkarımı yapıp yapmadığı."
+   ]
+  }
+ ]
+}

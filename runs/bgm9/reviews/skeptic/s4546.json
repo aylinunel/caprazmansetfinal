@@ -1,0 +1,251 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yolsuzluk operasyonu: Çok sayıda isim için gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine \"rüşvet\" soruşturması: 68 gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı soruşturma için 'yolsuzluk operasyonu', 'usulsüzlük soruşturması' ve trthaber'in 'rüşvet' soruşturması ifadeleri kullanılıyor; bunlar aktörün unvanı ya da lakabı değil, soruşturmanın niteliğine dair adlandırma. Aktör için (belediye, başkan, şüpheli) farklı unvan ve meşruiyet yargısı gösterilmiyor.",
+   "alternative_explanation": "Suç türü sözcükleri (yolsuzluk, usulsüzlük, rüşvet) aynı soruşturmanın farklı hukuki başlıklarını yansıtıyor olabilir; savcılık açıklamasında 'ihaleye fesat karıştırma' ve 'irtikap' geçiyor.",
+   "missing_context": [
+    "Aynı aktör için farklı unvan kullanımı",
+    "Her sözcüğün savcılık açıklamasındaki karşılığı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yolsuzluk operasyonu: Çok sayıda isim için gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yönelik usulsüzlük soruşturması: 68 şüpheli hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine \"rüşvet\" soruşturması: 68 gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma için star ve aksam 'yolsuzluk', takvim 'usulsüzlük', trthaber 'rüşvet' sözcüklerini kendi sesleriyle seçiyor. Bu sözcüklerin hukuki ağırlığı ve çağrışımı (yolsuzluk ve rüşvet daha ağır suçlama, usulsüzlük daha hafif) farklı.",
+   "alternative_explanation": "Savcılık açıklamasındaki 'ihaleye fesat karıştırma' ve 'irtikap' ifadelerinin farklı özetleri olabilir; kurumlar farklı kaynak parçalarını başlığa taşımış olabilir.",
+   "missing_context": [
+    "Savcılığın özgün açıklaması",
+    "Sözcük farkının okur algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da Bakırköy, Çatalca, Küçükçekmece ve Büyükçekmece belediye başkanları ile 110 belediye meclis üyesinin bugün saat 14.00'te Yeni Parti'ye katılacaklarını açıklamaları beklenirken",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2024-2026 yıllarına ait 42 ihale mercek altında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar olayı Yeni Parti'ye katılım sürecine, sabah ise 2024-2026 arası ihale dizisine bağlıyor; bu bir bağlam ve süreç çerçevesi. Çerçevenin kendisi kusur değil, ama hangi bağlamın seçildiği okumayı etkileyebilir.",
+   "alternative_explanation": "Parti katılımı gerçekten aynı gün gerçekleşecek bir olay; ihale dönemi ise savcılık açıklamasından geliyor. Bağlam olgusal görünüyor.",
+   "missing_context": [
+    "Parti katılımı ile operasyonun ilişkisi",
+    "Başlığın bağlama ayırdığı yer"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dakika! Bakırköy Belediyesi'ne dev operasyon!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne operasyon. 68 şüpheli için gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akit 'dev operasyon!' ifadesiyle kendi sesinde değerlendirici bir sıfat kullanıyor; ntv ve diğerleri aynı olguyu (68 kişi için gözaltı kararı) bu sıfat olmadan aktarıyor. Sıfat tek bir kurumda ve yalnızca başlıkta, olguların büyüklüğünü aşıp aşmadığı 68 kişi sayısına bakılınca belirsiz.",
+   "alternative_explanation": "68 kişilik bir gözaltı kararı gerçekten geniş bir operasyon sayılabilir; 'dev' bu ölçeğin yaygın bir betimlemesi olabilir. Diğer kurumlarda benzer değerlendirici sözcük bulunmuyor.",
+   "missing_context": [
+    "Operasyonun önceki benzerlerine göre büyüklüğü",
+    "Akit'in lede metni (yalnızca başlık mevcut)"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti'ye katılım açıklamasına saatler kala Bakırköy Belediyesi'ne operasyon: 68 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "2024-2026 yıllarına ait 42 ihale mercek altında",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne ihale operasyonu: Başkan yardımcıları ve meclis üyelerinin de olduğu 68 kişi için gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Karar parti katılımı zamanlamasını, sabah ihale sayısını (42 ihale), ahaber başkan yardımcıları ve meclis üyelerini, diğerleri yalnızca 68 sayısını öne çıkarıyor. Aynı operasyonun farklı boyutları (zamanlama, ihale kapsamı, kimlerin hedef olduğu, sayı) vurgulanıyor.",
+   "alternative_explanation": "Bu boyutların hepsi savcılık açıklamasında ya da aynı gün gelişmelerde mevcut olabilir; farklı kurumlar farklı ayrıntıları başlığa taşımış olabilir.",
+   "missing_context": [
+    "Savcılığın tam açıklaması",
+    "Başlıkların güncellenme geçmişi"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İki seçenekli ya da 'tek yol' sunumu yok; başlıklar gözaltı kararı ve sayılarını bildiriyor.",
+   "alternative_explanation": "Haber seçenek sunmayan bir operasyon aktarımıdır.",
+   "missing_context": [
+    "İki seçenek sunan bir cümle"
+   ]
+  }
+ ]
+}

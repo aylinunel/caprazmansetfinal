@@ -1,0 +1,211 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Paraguay Devlet Başkanı Pena bankacılık krizinin ardından istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da bankacılık krizi hükümeti devirdi: Devlet Başkanı istifa etti",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı istifa için bloomberght ve evrensel 'bankacılık krizinin ardından', ntv ise 'hükümeti devirdi' diyor; trthaber/sabah 'azil sürecinin ardından' çerçevesini kullanıyor. Olgu aynı, referans noktası (banka krizi mi, azil mi) farklı. Ancak bu farkın bir kararı ya da öneriyi etkilediğine dair ifade yok.",
+   "alternative_explanation": "Olay çok katmanlı: hem Ueno Bank çöküşü hem azil girişimi hem de partinin desteği var. Kurumlar farklı katmanları öne alıyor; bu çelişen eşdeğer anlatım değil, tamamlayıcı bilgi.",
+   "missing_context": [
+    "Başlıkların okur yargısına etkisi",
+    "Hangi katmanın (banka mı, azil mi) asıl neden olduğu",
+    "Eşdeğerlik doğrulaması"
+   ]
+  },
+  {
+   "card_id": "outcome-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Santiago Peña, milyonlarca insanın parasına erişememesine yol açan bir bankacılık krizi nedeniyle görevden uzaklaştırıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "BBC Türkçe 'bankacılık krizi nedeniyle görevden uzaklaştırıldı' diyor; bu bir kararın sonucuna bakarak değerlendirilmesi değil, bir azilin gerekçesinin aktarımı. Karar kalitesinin yalnızca sonuçla yargılandığı ifadesi yok.",
+   "alternative_explanation": "Metinler Pena'nın bir kararını değil, bir kriz sonrası görevden alınma sürecini anlatıyor; aksiyon ve sonuç ayrımı yapılmıyor.",
+   "missing_context": [
+    "Pena'nın aldığı bir karar ve o anda eldeki bilgi",
+    "Bir değerlendiricinin kararın kalitesine ilişkin yargısı"
+   ]
+  },
+  {
+   "card_id": "fundamental-attribution-error",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Emeklilik fonlarından yüz milyonlarca doların bankaya aktarılması ve çıkar çatışması iddiaları üzerine azil süreci başlatılan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar'ın metni 'çıkar çatışması iddiaları' diyerek Pena'nın davranışını 'iddia' olarak aktarıyor; kişisel bir özelliğe ('yozlaşmış' gibi) bağlayan bir ifade yok. Durumsal etkenler (banka çöküşü, parti desteğinin çekilmesi) de yer alıyor.",
+   "alternative_explanation": "Metinler hem sistemik (banka krizi) hem kişisel (azil gerekçeleri) unsurları anıyor; karakter atfı yok.",
+   "missing_context": [
+    "Pena'nın kişiliğine ilişkin ifade",
+    "Durumsal etkenlerin bilerek göz ardı edildiğine dair kanıt"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "355 milyon dolarlık emeklilik fonu krizi Pena’yı koltuğundan etti: Paraguay Devlet Başkanı istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'daki bankacılık skandalı, Devlet Başkanı Santiago Pena'nın görevden alınmasına neden oldu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet '355 milyon dolarlık' rakamını, milli gazete benzer şekilde 355 milyon dolarlık fon krizini öne çıkarıyor; bu çarpıcı rakam nedensel anlatıyı belirginleştiriyor. Ancak rakamın bir yargıya haksız etkisi olduğu veya karşıt kanıtın görmezden gelindiği gösterilmiyor.",
+   "alternative_explanation": "Rakam, olayın ölçeğini bildiren olgusal bir bilgi olabilir; birden çok kurum aynı rakamı kullanıyor.",
+   "missing_context": [
+    "355 milyon dolar rakamının doğruluğu",
+    "Azil gerekçesi olan diğer unsurların başlıkta yer alması"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir alandaki olumlu izlenimin başka bir alana yayıldığına dair bir ifade yok; metinlerde Pena hakkında olumlu bir değerlendirme bile bulunmuyor.",
+   "alternative_explanation": "Haberler istifa, azil ve gözaltını olgusal biçimde aktarıyor; değerlendirme yapmıyor.",
+   "missing_context": [
+    "Olumlu bir izlenimi gösteren ifade"
+   ]
+  },
+  {
+   "card_id": "overjustification-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir etkinlik için konulan dış ödül ve sonrasında içsel motivasyonun düşmesine ait hiçbir bilgi yok.",
+   "alternative_explanation": "Konu siyasi bir görevden ayrılma; motivasyon psikolojisini içermiyor.",
+   "missing_context": [
+    "Dış ödül ve davranış değişimi"
+   ]
+  }
+ ]
+}

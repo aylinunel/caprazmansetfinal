@@ -1,0 +1,212 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 4 tutuklama talebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında gözaltına alınan 4 şüpheli tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Tutuklama talebi' ile 'tutuklandı' yargı sürecinin iki ayrı aşamasıdır; eşdeğer tanımlar değil, bu yüzden aynı olgunun iki çerçevesi koşulu sağlanmıyor.",
+   "alternative_explanation": "Başlıklar gece talebi, sabah kararı bildiriyor; fark sürecin ilerlemesinden geliyor.",
+   "missing_context": [
+    "Hakimlik kararının saati.",
+    "Sunumun bir yargıyı değiştirdiğine dair veri."
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "gözaltına alınan 7 şüpheliden 6'sı emniyetteki işlemlerinin ardından İstanbul Adliyesi'ne sevk edildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde 7 gözaltı ve 6 sevk gibi ilk rakamlar var (koşul 0); sonraki 4 tutuklama bu rakamlarla gerekçelendirilmiyor, yani sonraki hüküm çıpaya bağlanmıyor.",
+   "alternative_explanation": "Rakamlar zincirleme sürecin ardışık adımlarıdır (gözaltı, sevk, talep, karar); bir tahmin ya da yargı çıpası değildir.",
+   "missing_context": [
+    "Kimsenin ilk rakamdan etkilenip yargı verdiğine dair açıklama."
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA | Fon soruşturmasında 4 yeni tutuklama kararı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Mynet'in 'SON DAKİKA' ve ünlemi taze bilgiyi öne çıkarıyor, ancak bu öne çıkış bir yargıyı ya da seçimi gerekçelendirmiyor ve karşı kanıt yok sayılmıyor.",
+   "alternative_explanation": "Son dakika etiketi, yayın akışının standart bir uyarı biçimidir.",
+   "missing_context": [
+    "Vurgunun okur davranışına etkisi.",
+    "Mynet'in diğer haberlerdeki etiket kullanımı."
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni dalga: 4 şüpheliye tutuklama kararı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinde önceden beyan edilmiş bir görüş ve ona uygun kanıtın seçici işlenmesi görülmüyor; yalnızca resmî gelişme aktarılıyor.",
+   "alternative_explanation": "Başlık, süregelen soruşturmanın yeni adımını bildiriyor; bir ön inancı doğrulama arayışı kanıtı yok.",
+   "missing_context": [
+    "Kurumun önceki soruşturma haberlerindeki tutumu.",
+    "Karşı kanıt (adli kontrol, salıverilme) başlıklarda yer alıyor mu."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen fon soruşturması kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başsavcılık soruşturmayı yürüten makam olarak anılıyor (koşul 0); ancak statü bir iddianın gerekçesi yapılmıyor, karşı görüş yok sayılmıyor.",
+   "alternative_explanation": "Soruşturma bilgisi başsavcılıktan alınıyorsa bu kaynak doğrudan ilgilidir; statüye boyun eğme değil olgu aktarımıdır.",
+   "missing_context": [
+    "Savcılık açıklamasının doğrudan metni.",
+    "Savunma tarafının görüşü."
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturmasında yeni gelişme: 4 şüpheliye tutuklama talebi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olumsuz yüklü bir tanım ('vurgun') var ama olumlu veriyle karşılaştırma yok; adli kontrol ve salıverilme bilgisi de metinlerde yer alıyor, yani olumsuz bilgiye orantısız ağırlık gösterilemiyor.",
+   "alternative_explanation": "Tutuklama haberi doğası gereği olumsuz bir olaydır; olumlu karşı veri bu tür bir haberde beklenmez.",
+   "missing_context": [
+    "Başlıklarda adli kontrol/salıverilme bilgisinin yer alma oranı.",
+    "Okur algısı."
+   ]
+  }
+ ]
+}

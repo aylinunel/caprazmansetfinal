@@ -1,0 +1,209 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yolsuzluk operasyonu: Çok sayıda isim için gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne yönelik usulsüzlük soruşturması: 68 şüpheli hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne operasyon. 68 şüpheli için gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star ve aksam 'yolsuzluk operasyonu', takvim 'usulsüzlük soruşturması', ntv ise düz 'operasyon' diyor; ayrıca bazı başlıklar 'gözaltı kararı' (68), bazıları 'gözaltına alındı' (58) bildiriyor. Bu farklar eşdeğer olgunun farklı sunumu değil: biri karar, diğeri uygulanmış gözaltı sayısı, yani olgu farklı.",
+   "alternative_explanation": "Başlık farklılıkları olayın gelişen aşamalarına ait: önce 68 kişi için karar, sonra 37, 56, 57, 58, 62 kişinin yakalanması. Bu çerçeve farkından çok bilgi güncellemesi.",
+   "missing_context": [
+    "Gözaltı kararı ve uygulanan gözaltı sayısının resmî kaydı",
+    "Başlığa bağlanan bir yargı ya da tercih"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Son dakika! Bakırköy Belediyesi'ne dev operasyon!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2024-2026 yıllarına ait 42 ihale mercek altında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'dev operasyon', sabah '42 ihale mercek altında' ifadeleriyle çarpıcı öğeleri öne çıkarıyor; ancak bunların bir hükme ya da karşıt kanıtı yok sayan bir sonuca bağlandığı görülmüyor. Haberde soruşturmanın iddia aşaması da belirtiliyor.",
+   "alternative_explanation": "'Dev' ve 'mercek altında' haber başlığı için yaygın üslup; sabah'ın '42 ihale' rakamı ise soruşturmanın kapsamına ilişkin bir olgu.",
+   "missing_context": [
+    "Bu vurgunun okur yargısına etkisi",
+    "Vurgusuz başlıkla karşılaştırmalı davranış verisi"
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da Bakırköy, Çatalca, Küçükçekmece ve Büyükçekmece belediye başkanları ile 110 belediye meclis üyesinin bugün saat 14.00'te Yeni Parti'ye katılacaklarını açıklamaları beklenirken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar, belediye başkanlarının 'Yeni Parti'ye katılım açıklaması' bağlamını anıyor; gruplar tanımlanmış (belediye başkanları, Yeni Parti) ancak bu üyeliğe bağlı bir güvenilirlik, suçlama ya da fayda farkı açıkça kurulmuyor.",
+   "alternative_explanation": "Parti katılımı haberi operasyonla aynı gün olduğu için metin ikisini birlikte anıyor; bu zaman bağlamı, grup kayırması değil.",
+   "missing_context": [
+    "Benzer vakalara farklı standart uygulandığını gösteren veri",
+    "Karar verici ve grup üyeliği ilişkisi"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesine operasyon: Gözaltı sayısı 62'ye yükseldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bakırköy Belediyesi'ne operasyon. 68 şüpheli için gözaltı kararı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "68 gözaltı kararı sayısı ile 37, 56, 57, 58, 62 gözaltı sayıları farklı başlıklarda birlikte dolaşıyor; ancak hiçbir metin sonraki sayıyı ilk rakama dayandırmıyor. Rakamlar kararın ve uygulamanın farklı aşamalarına ait.",
+   "alternative_explanation": "Gözaltı kararı sayısı sabit (68), gözaltına alınanların sayısı ise operasyon ilerledikçe değişiyor; bir tahmin çapası değil, gerçek bir güncelleme.",
+   "missing_context": [
+    "Bir tahmine ya da kararda çapa olarak kullanılan sayı",
+    "Rakamların değişmesine yönelik gerekçe"
+   ]
+  },
+  {
+   "card_id": "illusory-correlation",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni Parti'ye katılım açıklamasına saatler kala Bakırköy Belediyesi'ne operasyon: 68 kişi hakkında gözaltı kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul'da Bakırköy, Çatalca, Küçükçekmece ve Büyükçekmece belediye başkanları ile 110 belediye meclis üyesinin bugün saat 14.00'te Yeni Parti'ye katılacaklarını açıklamaları beklenirken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar, 'Yeni Parti'ye katılım açıklamasına saatler kala' operasyonu aynı bağlamda anarak parti katılımı ile operasyon arasında bir ilişki ima ediyor; ilişki açıkça iddia edilmiyor ve zaman yakınlığıyla sınırlı. Yanlış bir ilişkinin kanıtı ya da seçilmiş rastlantıdan sonuç çıkarılması da gösterilmiyor.",
+   "alternative_explanation": "İki olay aynı gün gerçekleştiği için haberde birlikte anılması olgusal; muhtemelen okurlara zaman bağlamı vermek için.",
+   "missing_context": [
+    "Operasyon ile parti katılımı arasında bir bağ olup olmadığı",
+    "Karşılaştırmalı veri (benzer operasyonların zamanlaması)"
+   ]
+  }
+ ]
+}

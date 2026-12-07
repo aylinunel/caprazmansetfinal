@@ -1,0 +1,278 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Paraguay'da bankacılık krizi hükümeti devirdi: Devlet Başkanı istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "355 milyon dolarlık emeklilik fonu krizi Pena’yı koltuğundan etti: Paraguay Devlet Başkanı istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da fon skandalı devlet başkanını devirdi: Santiago Pena istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "NTV 'bankacılık krizi hükümeti devirdi', cumhuriyet 'fon krizi Pena'yı koltuğundan etti', karar 'fon skandalı devlet başkanını devirdi' diyerek kendi sesleriyle tek nedensel bağ kuruyor. Oysa diğer metinler istifaya giden süreçte azil girişimi ve parti desteğinin çekilmesini de anıyor; yani nedenler tek değil, ve süreç sonradan istifanın reddedilip azille sonuçlanmasıyla daha da karmaşıklaşıyor.",
+   "alternative_explanation": "Banka çöküşü, azil ve parti desteğinin çekilmesi arka arkaya gelen gerçek gelişmeler; kurumlar bunları kısaca nedensel bir başlığa sıkıştırmış olabilir. Muhalefetin azil dosyası da bankaya atıf yapıyor, yani bağ tamamen temelsiz değil.",
+   "missing_context": [
+    "Azil dosyasının gerekçesi",
+    "Parti desteğinin çekilme nedeni",
+    "Banka çöküşü ile istifa arasındaki doğrudan bağı gösteren resmî bir bulgu"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "355 milyon dolarlık emeklilik fonu krizi Pena’yı koltuğundan etti: Paraguay Devlet Başkanı istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "\"Görevi kötüye kullanmak suçundan\" azledilen Paraguay Devlet Başkanı Pena gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Emeklilik fonlarından yüz milyonlarca doların bankaya aktarılması ve çıkar çatışması iddiaları üzerine azil süreci başlatılan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet 'Pena'yı koltuğundan etti' diyerek kriz ile Pena'nın düşüşü arasında bir eylem bağı kuruyor; sorumluluk (görevi kötüye kullanma) azil sürecinde iddia aşamasında. AA ise suçlamayı tırnak içinde ve Senato'ya atfederek aktarıyor; bu, kurumun kendi sesinde bir sorumluluk ataması değil.",
+   "alternative_explanation": "Azil süreci Senato oylamasıyla sonuçlandığı için sorumluluk kısmen resmî bir karara bağlanmış; yine de ceza yargılaması sürüyor olabilir. Cumhuriyet'in ifadesi 'krizin Pena'yı etkilemesi' anlamında da okunabilir.",
+   "missing_context": [
+    "Pena hakkında yargılamanın durumu",
+    "'İddia' ifadesinin başlıkta yer alıp almadığı"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Paraguay'da bankacılık krizi hükümeti devirdi: Devlet Başkanı istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da fon skandalı devlet başkanını devirdi: Santiago Pena istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da özel banka battı, Devlet Başkanı Pena görevinden istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "NTV 'hükümeti devirdi', karar 'devlet başkanını devirdi' ve mynet 'özel banka battı' ifadeleriyle olayı yıkım, devrilme ve batma imgesiyle anlatıyor. 'Devirmek' sözcüğünde krizin bir özne gibi hareket edip hükümeti yıkma imgesi var; bu fiilen bir rol ve sonuç atıyor.",
+   "alternative_explanation": "'Devirmek' ve 'batmak' Türkçe haber dilinde yerleşik deyimler; ağır bir mali kriz ve istifa için doğal kısaltma olabilir. Metaforun gerçekten tam bir mantık kurup kurmadığı tartışmalı.",
+   "missing_context": [
+    "Başlıkların okur algısı",
+    "Metaforun deyim mi yoksa yeni mi olduğu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon krizi istifa getirdi: Devlet Başkanı Santiago Pena, görevinden istifa etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay Devlet Başkanı Santiago Pena, partisinin destek verdiği azil sürecinin ardından görevinden istifa ettiğini bildirdi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Paraguay'da bankacılık krizi: İstifa eden Devlet Başkanı Santiago Pena gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı olay için birgün ve cumhuriyet fon krizine, trthaber ve sabah azil sürecine ve partinin desteğine, tgrt ise gözaltına vurgu yapıyor; farklı boyutlar (kriz, siyasi süreç, hukuki sonuç) öne çıkarılıyor. Ancak gözaltı haberi daha sonraki bir gelişme.",
+   "alternative_explanation": "Farklı başlıklar olayın farklı aşamalarını anlatıyor: önce istifa, sonra Senato azli ve gözaltı. Bu bir vurgu tercihinden çok bilgi akışı olabilir.",
+   "missing_context": [
+    "Başlıkların yayın saatlerine göre bilgi durumu",
+    "Olayın gelişimine ilişkin zaman çizelgesi"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Paraguay'da fon skandalı devlet başkanını devirdi: Santiago Pena istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "355 milyon dolarlık emeklilik fonu krizi Pena’yı koltuğundan etti: Paraguay Devlet Başkanı istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Banka skandalı: Paraguay devlet başkanı istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Karar 'skandalı', cumhuriyet 'krizi Pena'yı koltuğundan etti', diken 'Banka skandalı' diyor; AA ve habertürk gibi kurumlar istifayı 'görevinden istifa etti' diyerek nötr aktarıyor. 'Skandal' sözcüğü değerlendirici olabilir ancak olay gerçekten büyük bir banka çöküşü ve azil.",
+   "alternative_explanation": "'Skandal' sözcüğü yerleşik haber dili olabilir ve tasfiye edilen bir banka, kayıp emeklilik fonu iddiaları gibi gerçek olgulara dayanıyor.",
+   "missing_context": [
+    "Skandal sözcüğünün olgularla orantılı olup olmadığı",
+    "Nötr başlıkla aynı bilgiyi veren bir kıyas"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Pena, Haziran 2012'de eski Devlet Başkanı Fernando Lugo'nun görevden uzaklaştırılmasının ardından, ülkenin yakın demokratik tarihinde azil süreci sonucunda görevini kaybeden ikinci devlet başkanı oldu.",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "Olay: Paraguay'da bankacılık krizi: İstifa eden Devlet Başkanı Santiago Pena gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "10haber olayı 2012'de Lugo'nun azlinden sonra ülkenin ikinci azil vakası olarak tarihsel bir seri içine yerleştiriyor. Bu bir bağlam çerçevesi; kusur değil, yalnızca hangi bağlamın seçildiğiyle ilgili.",
+   "alternative_explanation": "Tarihsel karşılaştırma bilgilendirici olabilir; diğer kurumlar da banka krizi bağlamı kuruyor.",
+   "missing_context": [
+    "Karşılaştırmanın doğruluğu",
+    "Okurun bağlamdan çıkardığı sonuç"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da katliam gibi kaza! Tır ile minibüs çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da korkunç kaza! Tır ile minibüs çarpıştı: 9 kişi hayatını kaybetti, 5 kişi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Ahaber, Akit ve Karar 'katliam gibi', Mynet 'korkunç', Posta 'facia gibi' sıfatlarını kendi seslerinde kullanıyor; aynı rakamlar (9 ölü, 5 yaralı) Hürriyet ve TRT Haber'de bu sözler olmadan veriliyor. 'Katliam' bir trafik kazası için olgunun ötesinde güçlü bir değer yargısı.",
+   "alternative_explanation": "'Feci/korkunç kaza' sık kullanılan haber kalıpları; olayın ağırlığı sözcüğü kısmen açıklar. 'Katliam gibi' ise benzetme olarak daha belirgin bir değerlendirme.",
+   "missing_context": [
+    "Kurumların önceki trafik kazalarında kullandığı dil.",
+    "Başlığın ajans metninden mi geldiği."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da katliam gibi kaza! Tır ile minibüs çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da facia gibi kaza! Tır minibüsle çarpıştı: Ölü ve yaralılar var",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kaza için bazı kurumlar 'katliam gibi kaza', 'facia gibi kaza', Yeni Şafak 'can pazarı' derken, Hürriyet ve TRT Haber yalnızca 'tır minibüsle çarpıştı' diyor; fark bir kayıt düzeyi değil, çağrışım farkı (kaza ile katliam bir kasıt çağrışımı taşır).",
+   "alternative_explanation": "Ölümlü kazaların sansasyonel başlıkla verilmesi alışılmış bir haber geleneği olabilir; fark okur çekme üslubundan gelebilir.",
+   "missing_context": [
+    "Kaza nedeninin henüz belirlenmemiş olması.",
+    "Kurumların üslup kılavuzları."
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da can pazarı: Tır ile minibüs çarpıştı, çok sayıda ölü ve yaralı var",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da katliam gibi kaza!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak 'can pazarı', üç kurum 'katliam gibi' diyerek kazayı mecazla anlatıyor (koşul 0); ancak 'can pazarı' kalıplaşmış bir deyim, 'katliam gibi' de benzetme; failin ya da bir eylem yolunun belirtildiği bir rol ataması metinde görünmüyor.",
+   "alternative_explanation": "'Can pazarı' kazalarda çok kullanılan kalıplaşmış bir ifadedir; 'katliam gibi' de yoğunluk anlatımı olarak kullanılabilir.",
+   "missing_context": [
+    "İfadenin deyim sözlüğündeki durumu.",
+    "Okurun mecazı fail/mağdur çerçevesi olarak yorumlayıp yorumlamadığı."
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da tır ile minibüsün çarpışması sonucu 9 kişi öldü, 5 kişi yaralandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bağlam ve diğer kurumların haberleri yapısal bir sorunu (yol güvenliği, tekrarlayan kazalar) göstermiyor; yalnızca tek bir kaza anlatılıyor.",
+   "alternative_explanation": "Anlık bir kaza haberi, yapısal analiz içermek zorunda değildir; tek vaka haberi türün gereğidir.",
+   "missing_context": [
+    "Van-Özalp yolundaki önceki kazalar.",
+    "Yol güvenliği ya da ağır vasıta denetimine dair veriler."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da TIR minibüsle çarpıştı: 9 ölü! Cenazeler İran'a gönderildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 9 ölü, 5 yaralı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 sonraki günde cenazelerin İran'a gönderildiğini (mağdurların uyruğu) öne çıkarıyor, diğerleri bilançoyu; fakat bu farklı anlara ve gelişmelere ait, aynı olgunun alternatif vurgusu değil.",
+   "alternative_explanation": "Haber7 haberi kazanın ertesi günü yayımlanmış bir devam haberi.",
+   "missing_context": [
+    "Haber7'nin kaza günündeki başlığı.",
+    "Aynı kurumun tek bir olay üzerindeki tüm başlıkları."
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Van'da tır minibüsle çarpıştı: 7 ölü, 7 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ya da lede iki seçeneği tek seçenek olarak sunmuyor; kaza bilançosu haberinde seçenek kurgusu yok.",
+   "alternative_explanation": "Konu bir kaza bilançosudur; seçenek çerçevesi beklenmez.",
+   "missing_context": [
+    "Yorum ya da köşe yazılarında ikili kurgu olup olmadığı."
+   ]
+  }
+ ]
+}

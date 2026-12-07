@@ -1,0 +1,229 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suçlamalar vahim! Mustafa Sarıgül'ün dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün soruşturma dosyası Ankara Cumhuriyet Başsavcılığına gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sondakika kendi sesiyle 'Suçlamalar vahim!' diyerek değerlendirici bir sıfat ve ünlem ekliyor; bu ifade kimseye atfedilmiyor. Aynı olgu soruşturma dosyası başlığıyla bu sözcük olmadan veriliyor.",
+   "alternative_explanation": "'Vahim' kelimesi suçlamaların ciddiyetine dair yapısal bir vurgu olabilir; yine de atıfsız ve değerlendiricidir. Tek kurumla sınırlı.",
+   "missing_context": [
+    "Başlığın bir kaynağa atfedilip atfedilmediği",
+    "Aynı kurumun gövde metni"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül hakkındaki 'cinsel istismar' dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün soruşturma dosyası Ankara Cumhuriyet Başsavcılığına gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Diken ve t24 başlığında suçlama içeriği (cinsel istismar, suç örgütü) öne çıkıyor, çoğu kurumda ise yalnızca dosyanın Ankara'ya gönderilmesi var. Bu fark ayrıntı seçimi mi yoksa boyut farkı mı belirsiz.",
+   "alternative_explanation": "Fark, farklı boyutlardan çok başlık uzunluğu ve ayrıntı derecesinden kaynaklanıyor olabilir; aynı kararın iki yüzü değil, aynı cümlenin kısa ve uzun hali.",
+   "missing_context": [
+    "Başlıkların tam metni ve görsel yerleşimi",
+    "Aynı kurumun başka başlıkları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün tahkikat dosyası Ankara Cumhuriyet Başsavcılığı'na gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün soruşturma dosyası Ankara Cumhuriyet Başsavcılığına gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Tahkikat dosyası' ile 'soruşturma dosyası' aynı nesne için kullanılıyor; fark hukuki üslup düzeyinde, çağrışım düzeyinde değil. 'Dosya' sözcüğü çoğu başlıkta ortak.",
+   "alternative_explanation": "Hukuk dilinde 'tahkikat' eski bir terim olup kaynak farklılığıdır; yan anlam farkı gösterilmedi.",
+   "missing_context": [
+    "Kurumların kendi üslup kılavuzu",
+    "Okur algısı"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Suçlamalar vahim! Mustafa Sarıgül'ün dosyası Ankara'ya gönderildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dosyası Ankara'ya gönderildi — Mustafa Sarıgül hakkında yürütülen soruşturmada yetkisizlik kararı verilmesinin ardından dosya, Ankara Cumhuriyet Başsavcılığına gönderildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika yalnızca başlıkla yayın yapıyor; aynı başlık ve lede içinde birden çok sunum tercihi birlikte görülmüyor. Ensonhaber ise nötr.",
+   "alternative_explanation": "Tek bir değerlendirici ifade 'spin' için yetmez; ayrıca ikinci bir seçilmiş rakam ya da etiket yok.",
+   "missing_context": [
+    "Sondakika'nın gövde metni",
+    "Aynı kurumun benzer haberlerdeki tutumu"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün dosyası Ankara'ya gönderildi — Mustafa Sarıgül hakkında yürütülen soruşturmada yetkisizlik kararı verilmesinin ardından dosya, Ankara Cumhuriyet Başsavcılığına gönderildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum yalnızca iki seçenek sunup başkasını dışlamıyor; metinler dosyanın devredildiğini bildiriyor.",
+   "alternative_explanation": "Yetkisizlik kararı tek bir idari işlemdir, ya/ya da kurgusu yoktur.",
+   "missing_context": [
+    "Başlık dışında tartışma boyutu var mı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yurt içinde ve yurt dışında kurulan şirketler aracılığıyla kaynağı belirsiz yüksek miktarda paranın aklandığı iddialarına ilişkin Ömer Sarıgül'ün de aralarında bulunduğu 27 şüphelinin tutuklandığı soruşturma",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül'ün soruşturma dosyası Ankara Cumhuriyet Başsavcılığına gönderildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak lede'i dosyayı yurt içi ve yurt dışı şirketler üzerinden para aklama soruşturması ve 27 tutuklu şüpheli bağlamına yerleştiriyor; bu geniş bir soruşturma çerçevesi sunuyor. Ancak bu bir eğilim ya da seri değil, aynı davanın arka planı.",
+   "alternative_explanation": "Arka plan cümlesi okura olayın bağlamını vermek için eklenen olağan bir haber ayrıntısı olabilir.",
+   "missing_context": [
+    "Başlığın tam metni",
+    "Diğer soruşturmalarla bağlantı"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturmasında yeni gelişme: 4 şüpheliye tutuklama talebi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında 4 şüpheliye tutuklama talebi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 4 tutuklama talebi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı soruşturma için BirGün 'fon vurgunu', Haber7/T24/Memurlar 'sermaye piyasası soruşturması', diğerleri 'fon soruşturması' diyor; 'vurgun' ahlaki bir hüküm taşırken 'sermaye piyasası' idari ve nötr (koşul 2).",
+   "alternative_explanation": "'Fon vurgunu' kamuoyunda soruşturmanın yerleşmiş adı olabilir; Birgün bunu kısaltma olarak kullanıyor olabilir.",
+   "missing_context": [
+    "Soruşturmanın resmî adı.",
+    "BirGün'ün önceki haberlerinde bu terimin kullanımı."
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon vurgunu soruşturmasında yeni gelişme: 4 şüpheliye tutuklama talebi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında sıcak gelişme: Dört kişi daha tutuklandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sermaye piyasası soruşturmasında 4 şüpheliye tutuklama talebi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "BirGün kendi sesiyle 'vurgun', Akit 'sıcak gelişme' diyor; her ikisi de olgunun (tutuklama talebi/tutuklama) ötesinde değer yükü ekliyor. T24 ve Haber7 aynı olguyu bu kelimeler olmadan veriyor.",
+   "alternative_explanation": "'Fon vurgunu' soruşturmanın kamuoyunda kullanılan etiketi, 'sıcak gelişme' ise haber dilinde sık geçen bir kalıp olabilir; ağırlıkları farklıdır.",
+   "missing_context": [
+    "Kurumların aynı soruşturmaya önceki başlıkları.",
+    "'Vurgun' kelimesinin resmî metinlerde geçip geçmediği."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni gözaltılar",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında 4 şüpheliye tutuklama talebi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar adliyeye sevk, tutuklama talebi, tutuklama kararı ve yeni gözaltı gibi sürecin farklı aşamalarını bildiriyor; bunlar aynı olgunun farklı boyutları değil, farklı anlar ve olgulardır.",
+   "alternative_explanation": "Gece 23:00 civarı talep, sabah karar ve öğlen yeni gözaltı haberleri ardışık gelişmelerdir.",
+   "missing_context": [
+    "Başlıkların yazıldığı saatlerdeki bilgi.",
+    "Aynı kurumun tüm başlıkları."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında gözaltına alınan 4 şüpheli tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor (koşul 0), fakat başlıklar kimseyi isimle sorumlu göstermiyor; 'şüpheli' sıfatı yargı sürecini yansıtıyor ve etken özne olarak bir aktöre suç atfı yok.",
+   "alternative_explanation": "'Şüpheli' ifadesi suçluluk kesinleşmediğini belirten korumacı bir terimdir.",
+   "missing_context": [
+    "Şüphelilerin kimlikleri ve suçlamanın içeriği.",
+    "Başlıkların ayrıntılı lede'leri."
+   ]
+  },
+  {
+   "card_id": "selective-statistics",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "gözaltına alınan 7 şüpheliden 4'ü tutuklama talebiyle sulh ceza hakimliğine sevk edildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "gözaltına alınan 6 şüpheliden 4'ü tutuklandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Pay (4) ve payda (7 veya 6) metinden okunuyor (koşul 0) ama iddia daha geniş bir popülasyona genelleştirilmiyor; 7 ve 6 farkı bir kişinin süreci devam ettiği için ortaya çıkıyor, karşılaştırılabilir popülasyon sunulmuyor.",
+   "alternative_explanation": "Payda farkı, 7 gözaltından 6'sının sevk edilmesi ve birinin emniyette kalmasıyla açıklanıyor; seçici sunum değil sürecin aşamasıdır.",
+   "missing_context": [
+    "7 kişilik grubun tamamının akıbeti.",
+    "Kıyas edilebilecek başka soruşturma verisi."
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturmasında yeni dalga: 4 şüpheliye tutuklama kararı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye'nin gündeminden düşmeyen fon soruşturmasında adliyeye sevk edilen 6 kişiden 4'ü tutuklandı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete ('yeni dalga') ve Mynet ('gündeminden düşmeyen soruşturma') olayı daha geniş bir dizi ve soruşturma sürecinin içine yerleştiriyor (koşul 1). Bu başlı başına kusur değil; seçilen bağlamı gösteriyor.",
+   "alternative_explanation": "'Yeni dalga' ve 'yeni gelişme' ifadeleri, süregelen soruşturmanın aşamasını bildiren olgusal bir ifade olabilir.",
+   "missing_context": [
+    "Önceki dalgaların sayısı ve içeriği.",
+    "Bağlam seçiminin okur yorumuna etkisi."
+   ]
+  }
+ ]
+}

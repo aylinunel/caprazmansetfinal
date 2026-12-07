@@ -1,0 +1,249 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "SON DAKİKA I Antalya'da istifa depremi: Başkan Vekili Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Antalya Büyükşehir Belediye Başkanvekili Büşra Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sabah kendi sesiyle 'istifa depremi', Ahaber 'siyaset gündemini sarsan' diyor; Haberler ve T24 aynı istifayı bu abartılı sözcükler olmadan veriyor.",
+   "alternative_explanation": "Sıfatlar haber sitelerinin 'son dakika' tonu olabilir; ancak olgu tek bir istifadır.",
+   "missing_context": [
+    "Kurumların kendi başlık alışkanlıkları"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya'da CHP'den iki istifa: Fahri Duran ve Büşra Özdemir partiden ayrıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Gözler AK Parti toplantısında: Rozeti Başkan Erdoğan takacak iddiası",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Tutuklanan Antalya Büyükşehir Belediye Başkanı Muhittin Böcek’in yerine başkan vekili olarak seçilen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Hürriyet iki istifayı (sayı), Ahaber Erdoğan'ın rozet takacağı iddiasını (varış noktası), Mynet ise Böcek'in tutukluluğu ve başkan vekili seçilme geçmişini (bağlam) öne çıkarıyor.",
+   "alternative_explanation": "Farklı vurgular, Duran'ın istifasının ve toplantı haberlerinin farklı saatlerde ortaya çıkmasından da kaynaklanmış olabilir.",
+   "missing_context": [
+    "Başlıkların hangi bilgi anına ait olduğu"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "AKP'ye katılacağı iddia edilmişti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "AK Parti'ye katılacağı iddia edilmişti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "CHP'den ayrıldığını duyurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Evrensel ve Sol aynı partiyi 'AKP', Türkiye Gazetesi ve diğerleri 'AK Parti' diye adlandırıyor; Star ise istifa yerine 'ayrıldığını duyurdu' diyor. Parti adlandırması farklı siyasi çağrışım taşıyor.",
+   "alternative_explanation": "'AKP' ve 'AK Parti' kullanımı kurumların yerleşik yazım kuralı olabilir; yine de çağrışım farkı metinde görünüyor.",
+   "missing_context": [
+    "Kurumların parti adı yazım politikaları"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Rota AK Parti mi? Antalya'da Büşra Özdemir CHP'den istifa etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yarın AK Parti’ye geçmesi bekleniyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Takvim ve TGRT başlıkları, istifa olayının yanında beklenen AK Parti'ye geçişi (henüz gerçekleşmemiş projeksiyon) öne çıkarıyor; ancak istifa olayı başlıkta kendi yerinde de duruyor.",
+   "alternative_explanation": "Olay (istifa) başlıkta ana bilgi olarak yer alıyor; beklenen geçiş yalnızca ek bilgidir. Dolayısıyla sonuç, olayın yerine geçmiyor.",
+   "missing_context": [
+    "Başlıklarda olay ile projeksiyonun hangisinin ana yan tümce olduğu"
+   ]
+  },
+  {
+   "card_id": "metaphorical-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Antalya'da istifa depremi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Rota AK Parti mi?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah 'istifa depremi', Takvim 'rota' benzetmesini kullanıyor; doğal afet ve yönelim imgeleri olayı yorumluyor, ancak bunlar rol atayan veya eylem öneren tutarlı bir metafor sistemi değil.",
+   "alternative_explanation": "'Deprem' siyasi haberlerde yerleşik bir deyim; 'rota' da yön belirtmek için kullanılan sıradan bir söz.",
+   "missing_context": [
+    "Metaforların bir düşman, çare veya savunma rolü ima edip etmediği"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir parti istifasıdır; sorumluluğu belirsiz bir soruşturma veya dava söz konusu değil, başlıklar da bir aktöre kusur yüklemiyor.",
+   "alternative_explanation": "Haber, kişinin kendi kararını bildiriyor; sorumluluk atfı kavramı uygulanmıyor.",
+   "missing_context": [
+    "Sorumluluğu tartışmalı bir süreç"
+   ]
+  }
+ ]
+}
