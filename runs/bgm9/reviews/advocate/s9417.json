@@ -1,0 +1,256 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan Katar Emiri Al Sani'yi kabul etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "resmi törenle karşıladı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Dolmabahçe'de Türkiye-Katar zirvesi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Aynı buluşma için \"kabul etti\", \"görüştü\", \"bir araya geldi\", \"karşıladı\", \"zirve\" kullanılıyor; \"kabul etti\" ve \"zirve\" eşitlik/hiyerarşi ve önem açısından farklı çağrışım taşıyor.",
+   "alternative_explanation": "Protokol dilinde bu fiiller birbirinin yerine kullanılabilir; fark kısmen üslup farkıdır.",
+   "missing_context": [
+    "Çağrışım farkının okuyucuda ayrıştığına dair veri"
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Katar Emiri Al Sani'yi kabul etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kişi Sabah, Akit ve Takvim'de \"Başkan Erdoğan\", diğerlerinde \"Cumhurbaşkanı Erdoğan\" olarak anılıyor; ayrıca \"Emir\"/\"Şeyh Temim\" farkı var. Etiketlerin meşruiyet yargısı taşıdığı açık değil.",
+   "alternative_explanation": "\"Başkan\" kısaltma ya da gündelik hitap olarak da kullanılıyor olabilir; resmî unvanla çelişmez.",
+   "missing_context": [
+    "Etiketlerin değerlendirici yönü"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İki ülke arasında 5 kritik anlaşma",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Görüşme, basına kapalı gerçekleşti.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "karşılıklı savunma anlaşması da yer aldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İşbirliğimiz artarak sürecek",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "mechanism": "Sabah anlaşma sayısını, Posta töreni ve basına kapalılığı, Türkiye Gündem savunma anlaşmasını, Star Erdoğan'ın sözünü öne çıkarıyor; aynı görüşmenin farklı boyutları vurgulanıyor.",
+   "alternative_explanation": "Farklı boyutlar görüşme sırasındaki farklı aşamalara ait olabilir.",
+   "missing_context": [
+    "Başlıkların yayın sırası"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Dolmabahçe'de kritik zirve",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak ve TGRT \"kritik zirve\", Sabah \"5 kritik anlaşma\" ifadesiyle olayı değerlendirici biçimde niteliyor; AA ve Haberler aynı olguyu bu sıfat olmadan veriyor.",
+   "alternative_explanation": "\"Kritik\" sıfatı diplomatik haberde sıkça kullanılan bir önem belirtecidir.",
+   "missing_context": [
+    "Anlaşmaların gerçek ağırlığına dair bağımsız değerlendirme"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "COP31 İklim Zirvesi'nin ardından diplomasi trafiğine hız kesmeden devam eden",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak görüşmeyi COP31 sonrası süregelen diplomasi trafiği içine yerleştiriyor; olay daha geniş bir dizinin parçası olarak sunuluyor.",
+   "alternative_explanation": "Bağlam eklemek kusur değildir; hangi bağlamın seçildiği okumayı etkiler.",
+   "missing_context": [
+    "Alternatif bağlam seçenekleri"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık iki seçeneği tek yol olarak sunmuyor; görüşme bildirimi yapılıyor.",
+   "alternative_explanation": "Haber bir diplomatik buluşmayı bildirir, seçenek tartışması içermez.",
+   "missing_context": [
+    "Alternatif bir politika seçeneği ifadesi"
+   ]
+  }
+ ]
+}

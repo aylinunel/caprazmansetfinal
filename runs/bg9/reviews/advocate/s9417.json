@@ -1,0 +1,161 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Katar Emiri Al Sani'yi kabul etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Erdoğan, Katar Emiri Al Sani ile görüştü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "\"Kabul etti\" hiyerarşik, \"görüştü\" eşitlikçi bir sunum içeriyor; ancak metin iki sunumun eşdeğer olduğunu ve bir yargıya bağlandığını açıkça belirtmiyor.",
+   "alternative_explanation": "\"Kabul etti\" protokol açısından ev sahibi ülke liderinin ziyaret edilen lideri karşılamasını betimleyen yaygın diplomatik dildir.",
+   "missing_context": [
+    "Okuyucu yargısındaki fark"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cumhurbaşkanı Sayın Recep Tayyip Erdoğan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Türkiye Gündem ünvanı \"Sayın\" ile anarak saygı gösteriyor; fakat bir iddia ya da karar bu statüye dayanılarak yargılanmıyor.",
+   "alternative_explanation": "Resmî ünvan ve hitap, haberde kurum üslubudur; otoriteye teslim gerekçesi sunmaz.",
+   "missing_context": [
+    "Statünün bir iddianın yerine kullanıldığına dair ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan ve Katar Emiri Şeyh Temim bin Hamed Al Sani'den kritik görüşme",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Başkan Erdoğan Katar Emiri Al Sani'yi kabul etti: İki ülke arasında 5 kritik anlaşma",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "A Haber \"kritik görüşme\", Sabah \"5 kritik anlaşma\" ifadesiyle önemi vurguluyor; bu vurgunun bir yargıyı bozduğu ise gösterilmiyor.",
+   "alternative_explanation": "Devlet düzeyindeki bir görüşme ve imzalanan anlaşmalar zaten yüksek haber değeri taşır.",
+   "missing_context": [
+    "Vurgunun okuyucu algısına etkisi",
+    "Anlaşmaların asıl önemi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "COP31 İklim Zirvesi'nin ardından diplomasi trafiğine hız kesmeden devam eden",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak önceki bir zirvedeki etkinliği olumlu bir nitelemeyle (\"hız kesmeden\") anıp ardından bu görüşmeyi \"kritik zirve\" diye sunuyor; olumlu izlenimin yeni değerlendirmeye aktarılması mümkün, ancak açık bağlantı kurulmuyor.",
+   "alternative_explanation": "İki olay aynı diplomatik takvimin parçası olduğundan ilişkilendirme alakasız olmayabilir.",
+   "missing_context": [
+    "Alanların ilgisiz olduğunu gösteren kanıt",
+    "Karşılaştırmalı davranış"
+   ]
+  }
+ ]
+}
