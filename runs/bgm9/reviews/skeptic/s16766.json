@@ -1,0 +1,302 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ODTÜ'den İmamoğlu'na usulsüz diploma veren üniversite için karar",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi 'İmamoğlu'na diploma' skandalı sonrası Belçika'daki üniversiteyle iş birliğini sonlandırdı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ODTÜ, Ekrem İmamoğlu'na diploma veren Belçika'daki üniversiteyle ilişkilerini askıya aldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akşam 'usulsüz', Yeni Şafak 'skandalı', Akit 'şaibeli', Karar 'Şaşırtan karar' ve Diken/10Haber 'küstü' sözlerini kendi seslerinde kullanıyor; AA aynı olguyu bu sıfatlar olmadan veriyor. 'Usulsüz/skandal' olgunun ötesinde hüküm içeriyor.",
+   "alternative_explanation": "Diken ve 10Haber 'küstü'yü tırnak içinde, ironik bir deyim olarak kullanıyor; Yeni Şafak 'İmamoğlu'na diploma' ifadesini tırnaklıyor, yani tartışmaya atıf yapıyor olabilir.",
+   "missing_context": [
+    "Diploma tartışmasında resmî bir tespit.",
+    "Başlıkların imzalı yorum olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ODTÜ'den İmamoğlu'na usulsüz diploma veren üniversite için karar",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "ODTÜ, Ekrem İmamoğlu'na diploma veren Belçika'daki üniversiteyle ilişkilerini askıya aldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "tutuklu İBB Başkanı ve cumhurbaşkanı adayı Ekrem İmamoğlu’nun diploma aldığı Belçika’daki Vrije Universiteit Brussel (VUB)",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "VUB için Akşam 'usulsüz diploma veren üniversite', AA 'Belçika'daki üniversite' diyor; 'usulsüz' sıfatı tanımlamanın ötesinde üniversitenin meşruiyetine dair değerlendirme taşıyor (koşul 2). İmamoğlu için de 'tutuklu İBB Başkanı' ve 'cumhurbaşkanı adayı' gibi farklı unvanlar kullanılıyor.",
+   "alternative_explanation": "Üniversitenin farklı adlandırılması (VUB, Brüksel Özgür Üniversitesi, Belçika'daki üniversite) kısaltma ve çeviri tercihlerinden de gelebilir.",
+   "missing_context": [
+    "Akşam başlığının imzalı yorum olup olmadığı.",
+    "Diploma geçerliliğine dair resmî tespit."
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi, İmamoğlu'na diploma veren Belçika'daki üniversiteyle anlaşmasını askıya aldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi 'İmamoğlu'na diploma' skandalı sonrası Belçika'daki üniversiteyle iş birliğini sonlandırdı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "tüm bağlarını kopardı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı Boğaziçi kararı için T24 'askıya aldı', Yeni Şafak 'sonlandırdı', Akit 'tüm bağlarını kopardı' diyor; askıya alma geçici ve geri döndürülebilir, 'sonlandırma' ve 'kopardı' kalıcı kopuş çağrışımı taşıyor (koşul 2).",
+   "alternative_explanation": "Bazı yazarlar 'askıya alma' ile 'kesme'yi eşanlamlı kullanabilir; fark gevşek dil tercihi de olabilir.",
+   "missing_context": [
+    "Boğaziçi duyurusunun resmî sözcükleri.",
+    "Kararın geçici mi kalıcı mı olduğu."
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Önce ODTÜ şimdi de Boğaziçi! İmamoğlu’na diploma veren üniversiteyle iş birliği askıya alındı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi, İmamoğlu'na diploma veren Belçika'daki üniversiteyle anlaşmasını askıya aldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi 'İmamoğlu'na diploma' skandalı sonrası Belçika'daki üniversiteyle iş birliğini sonlandırdı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı Boğaziçi kararında Sondakika art arda kararların ivmesini ('önce ODTÜ şimdi de Boğaziçi'), T24 kurumsal eylemi, Yeni Şafak ise kararı 'diploma skandalı' sonrası olarak çerçeveliyor; aynı saatlerde (17:35-18:17) farklı boyutlar öne çıkıyor.",
+   "alternative_explanation": "Bazı başlıklar önceki ODTÜ kararına atıf yapıyor; bu, haberin gerçek kronolojisinden de doğabilir.",
+   "missing_context": [
+    "Her kurumun ikinci cümle (lede) içeriği.",
+    "Başlıkların yazıldığı andaki bilgi."
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ODTÜ'nün ardından Boğaziçi Üniversitesi'nden de Brüksel'e net tavır! İmamoğlu'na diploma veren okula kapılar kapatıldı!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ülkemizin köklü eğitim kurumlarından Boğaziçi Üniversitesi de Ekrem İmamoğlu'na verdiği şaibeli diplomayla gündeme oturan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi, İmamoğlu'na diploma veren Belçika'daki üniversiteyle anlaşmasını askıya aldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Akit'in başlık ve lede'inde birden çok tercih aynı yöne işaret ediyor: 'net tavır' ve 'kapılar kapatıldı' gibi kararlı anlatım, 'köklü eğitim kurumu' övgüsü ve 'şaibeli diploma' hükmü. T24 aynı olguları bu birleşim olmadan veriyor.",
+   "alternative_explanation": "Akit'in dili yayın çizgisini yansıtıyor olabilir; tek tek kelimeler olguyla uyumlu bir tonlama olarak da okunabilir.",
+   "missing_context": [
+    "Akit'in benzer haberlerdeki dili.",
+    "Diploma konusundaki hukuki durum."
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ODTÜ'den İmamoğlu'na usulsüz diploma veren üniversite için karar",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Belçika basını ise dikkat çeken iddialar ortaya attı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Diplomanın usulsüz olup olmadığı belirsiz (Belçika basını 'iddia' ortaya atıyor, CNN Türk 'tartışılmaya devam ediyor'); Akşam başlığı ise 'usulsüz' ifadesini iddia/atıf işareti olmadan veriyor. Ancak bu sıfatsal bir hüküm, 'özne olarak aktörün suçlandığı' bir dilbilgisi yapısı değil.",
+   "alternative_explanation": "'Usulsüz diploma' ifadesi, tartışmanın bir tarafının nitelemesini özetleyen bir kısaltma olabilir.",
+   "missing_context": [
+    "Diplomanın hukuki geçerliliğine dair soruşturma durumu.",
+    "Akşam başlığının lede'i."
+   ]
+  }
+ ]
+}

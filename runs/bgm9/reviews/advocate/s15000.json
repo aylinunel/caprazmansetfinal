@@ -1,0 +1,206 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen atama kontenjanları belli oldu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Millî Eğitim Akademisinde hazırlık eğitimine alınacak 15 bin öğretmen adayı için başvuru ve kayıt sürecine ilişkin",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sabah, Haber7, CNN Türk ve BirGün aynı duyuruyu 'atama kontenjanı/dağılımı' diye, Habertürk ve Ensonhaber ise 'hazırlık eğitimine alınacak adaylar' diye adlandırıyor; 'atama' kesin iş çağrışımı taşırken 'hazırlık eğitimi' bir ön aşamayı belirtiyor.",
+   "alternative_explanation": "'Atama' sözcüğü kısa başlıkta halk dilindeki yerleşik kısaltma olabilir; çağrışım farkı yine de metinde mevcut.",
+   "missing_context": [
+    "Kontenjanın doğrudan atama mı hazırlık aşaması mı olduğunun resmî açıklaması"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "MEB 15 bin öğretmen adayı için kontenjan dağılımını duyurdu: İşte ilk 5 bölüm",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "15 bin öğretmen adayı için başvurular 9-15 Aralık'ta: İşte kontenjan dağılımları",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Zirvenin sahibi yine değişmedi! MEB, 15 bin öğretmen adayının kontenjan dağılımını açıkladı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kontenjan duyurusunda Mynet ilk beş bölümü, Yeni Şafak başvuru tarihlerini, Türkiye Gazetesi ise sıralamada zirvedeki branşı (Sınıf Öğretmenliği) öne çıkarıyor.",
+   "alternative_explanation": "Farklılıklar kurumların aynı duyurunun farklı bölümlerini seçmesinden kaynaklanıyor olabilir; farklı olgu değil.",
+   "missing_context": [
+    "Resmî duyurunun tam metni"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir kurum iki seçeneği tek seçenekmiş gibi sunmuyor; metinler duyuru ve başvuru bilgisi veriyor.",
+   "alternative_explanation": "Haber olgusal bir kontenjan açıklamasıdır.",
+   "missing_context": []
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2026 MEB-AGS sonuçlarına göre yapılacak başvurular, 9-15 Aralık'ta elektronik ortamda alınacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve lede'ler 'sonuçlarına göre' ifadesiyle bir prosedürü anlatıyor; bir olayın diğerine neden olduğu yönünde ispatsız bir nedensellik iddiası yok.",
+   "alternative_explanation": "'Sonuçlarına göre' ifadesi resmî bir başvuru kuralını aktarıyor, nedensellik iddiası değil.",
+   "missing_context": [
+    "Açık bir nedensellik bağlacı kullanan bir cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Üç yıldır birinci olan Sınıf Öğretmenliği 3 bin 976 kontenjanla ilk sıradaki yerini korurken",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Türkiye Gazetesi lede'i tek bir branşın üç yıllık sürekliliğine değinerek geniş bir örüntüye atıf yapıyor; hiçbir kurum bir vakayı tüm hikâye olarak sunmuyor.",
+   "alternative_explanation": "Haber bir yapısal sorunu tek vaka üzerinden anlatmıyor; kontenjan duyurusunu genel hatlarıyla veriyor.",
+   "missing_context": [
+    "Yinelenen veya yapısal bir sorunun varlığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Olay bir kontenjan duyurusudur; sorumluluğu belirsiz bir soruşturma veya tartışma söz konusu değil ve başlıklar kimseye kusur yüklemiyor.",
+   "alternative_explanation": "Metinler olumlu bir idari duyuruyu aktarıyor; sorumluluk atfı gündemde değil.",
+   "missing_context": [
+    "Sorumluluğu tartışmalı bir süreç"
+   ]
+  }
+ ]
+}

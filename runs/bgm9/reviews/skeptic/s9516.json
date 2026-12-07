@@ -1,0 +1,257 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "fear-appeal",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Washington'da güvenlik alarmı! Beyaz Saray'a yakın bölgede silahlı saldırı: 4 kişi vuruldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Saldırganın, apartman yönetimiyle yaşadığı anlaşmazlığın ardından dehşet saçtığı ve daha sonra intihar ettiği ortaya çıktı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Milli Gazete 'güvenlik alarmı' ve Türkiye Gazetesi 'dehşet saçtığı' sözcüklerini kendi sesiyle kullanıyor; ancak her iki metin de ölçeği (4 kişi vuruldu, bir ölü, saldırganın intiharı) veriyor ve kelime seçimi bu ölçekle orantılı.",
+   "alternative_explanation": "Gerçek bir ölümlü silahlı saldırıda 'alarm' ve 'dehşet' sıradan haber sözlüğüdür; tehdit dili ölçeksiz bir korku üretmiyor.",
+   "missing_context": [
+    "Ölçeğin resmi kaynaktan teyidi",
+    "Başlıkların gövdesindeki risk bilgisi"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD şokta! Beyaz Saray yakınında silahlı saldırı: 1 kişi öldü, 1'i ağır 4 kişi yaralandı! Saldırgan intihar etti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında silahlı saldırı paniği: 4 kişi vuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'ABD şokta!', Karar 'saldırı paniği' diyerek kendi sesiyle değerlendirici ifade kullanıyor; AA, Sol ve Evrensel aynı olguyu bu sözcükler olmadan veriyor.",
+   "alternative_explanation": "Olayın gerçekten sarsıcı olması bu sözcükleri savunulabilir kılar, ama bunlar atıfsız ve değerlendiricidir.",
+   "missing_context": [
+    "Başlığın tırnak ya da atıf içerip içermediği",
+    "Gövde metnin dengesi"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Polis takibi sonrası bir dairede barikat kuran saldırgan, kendini vurarak yaşamına son verdi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Saldırganın, apartman yönetimiyle yaşadığı anlaşmazlığın ardından dehşet saçtığı ve daha sonra intihar ettiği ortaya çıktı.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Vurulan kişilerden en az birinin spor salonunda hayatını kaybettiği bildirildi. Bölge güvenlik çemberine alındı ve çevredeki okullar kapatıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim saldırganın sonunu, Türkiye Gazetesi saldırganın gerekçesini (apartman yönetimiyle anlaşmazlık), Evrensel güvenlik önlemleri ve okulların kapanmasını öne çıkarıyor. Boyutlar farklı görünse de çoğu fark gelişen haberdeki farklı anlara ait.",
+   "alternative_explanation": "Farklılıklar çerçevelemeden çok, olay sürerken kurumların farklı bilgi aşamalarındaki bilgiyi yazmasından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Her başlığın yayın anı ile resmi açıklama zamanı",
+    "Başlıkların tam metni"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında silahlı çatışma: En az 5 kişi vuruldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında sivillere ateş açıldığı bildirildi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ABD'de Beyaz Saray yakınlarında düzenlenen silahlı saldırıda 5 kişi vuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Hürriyet 'silahlı çatışma' derken AA ve diğer kurumlar 'silahlı saldırı' diyor; 'çatışma' karşılıklı ateşi, 'saldırı' tek taraflı eylemi çağrıştırıyor. Posta'nın lede'i 'sivillere ateş açıldığı' diyerek kendi başlığındaki 'çatışma' ile çelişiyor.",
+   "alternative_explanation": "Başlık yazarı 'çatışma' kelimesini özensizce seçmiş olabilir; ancak anlam farkı gerçek.",
+   "missing_context": [
+    "Hürriyet ve Posta'nın başlık değiştirip değiştirmediği",
+    "Olayda karşılıklı ateş olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD, Beyaz Saray yakınında yeni bir silahlı saldırının şokunu yaşıyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit'in 'yeni bir' ifadesi önceki olaylara dolaylı gönderme yapıyor ama bağlam ya da diğer kurumlar sorunun yinelenen/yapısal olduğunu gösteren veri sunmuyor.",
+   "alternative_explanation": "Tek bir spor salonu ve apartman olayı haber değeri taşır; kurumlardan silah şiddetinin yapısal boyutunu aktarmaları da beklenmez.",
+   "missing_context": [
+    "ABD'deki benzer saldırıların sayısı ve bağlamı",
+    "Bağlam alanında önceki vaka listesi"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD, Beyaz Saray yakınında yeni bir silahlı saldırının şokunu yaşıyor.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında silahlı çatışma: En az 5 kişi vuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Akit lede'inde 'yeni bir silahlı saldırı' ifadesi olayı bir seri içine yerleştiriyor, ama bu seri rakam, tarih ya da politika süreci olmadan yalnızca imada kalıyor.",
+   "alternative_explanation": "'Yeni' sözcüğü ayrıca güncellik bildirmek için kullanılmış olabilir; geniş bir bağlam sunma amacı gösterilmedi.",
+   "missing_context": [
+    "Seriyi tanımlayan önceki olaylar",
+    "Akit'in gövde metni"
+   ]
+  }
+ ]
+}

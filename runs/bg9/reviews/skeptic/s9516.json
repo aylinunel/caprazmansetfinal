@@ -1,0 +1,222 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD şokta! Beyaz Saray yakınında silahlı saldırı: 1 kişi öldü, 1'i ağır 4 kişi yaralandı! Saldırgan intihar etti",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit başlığı 'ABD şokta!' ve ünlemlerle öne çıkan bir ifade kullanıyor; ancak başlık bu çarpıcılığı bir yargıya veya tercihe bağlamıyor, tek yaptığı olayı aktarmak.",
+   "alternative_explanation": "Ölümlü bir silahlı saldırı doğası gereği çarpıcıdır; vurgu olayın ağırlığından geliyor olabilir, vurguya dayalı bir akıl yürütme yok.",
+   "missing_context": [
+    "Başlığın bir değerlendirme ya da karar öne sürüp sürmediği",
+    "Aynı kurumun benzer olaylardaki başlık düzeni"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vurulan kişilerden en az birinin spor salonunda hayatını kaybettiği bildirildi. Bölge güvenlik çemberine alındı ve çevredeki okullar kapatıldı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Metinlerdeki ölüm, yaralanma ve okulların kapatılması olayın gerçek içeriğidir; bunların olumlu kanıtla karşılaştırılarak orantısız ağırlık aldığına dair bir gözlem yok.",
+   "alternative_explanation": "Olay bir saldırı olduğundan olumsuz ayrıntıların ağırlığı, orantısız bir değerlendirme değil, doğru bir aktarım olabilir.",
+   "missing_context": [
+    "Olumlu ya da dengeleyici bir gelişme (ör. saldırganın etkisiz hale gelmesi) kanıtı",
+    "Kurumların seçimine ilişkin tekrarlayan örüntü"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD, Beyaz Saray yakınında yeni bir silahlı saldırının şokunu yaşıyor.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit'in 'yeni bir silahlı saldırı' ifadesi önceki olayları ima ediyor ama bir risk tahmini, olasılık ya da genelleme için gerekçe olarak kullanılmıyor.",
+   "alternative_explanation": "'Yeni' sözcüğü yalnızca olayın güncelliğini bildirebilir; hatırlama kolaylığına dayalı bir çıkarım ortaya konmuş değil.",
+   "missing_context": [
+    "Önceki saldırılara açık atıf ve bunlardan çıkarılan sonuç",
+    "Sıklık verileri"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında silahlı saldırı paniği: 4 kişi vuruldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında silahlı saldırı: 5 yaralı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar '4 kişi vuruldu', DHA '5 yaralı', AA '5 kişi vuruldu' diyor; bunlar eşdeğer betimlemeler değil, farklı sayılar ve farklı olgular (vurulan, yaralı, ölü). Gelişen haberde sayılar güncelleniyor.",
+   "alternative_explanation": "Farklılık çerçeveden değil, olay sürerken kaynakların farklı anlarda farklı bilgi alması ve resmi sayıların değişmesinden kaynaklanıyor.",
+   "missing_context": [
+    "Sayıların hangi zamanda ve hangi resmi kaynaktan geldiği",
+    "Okur tercihi veya yargısına dair bir gözlem"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Beyaz Saray yakınlarında silahlı saldırı paniği: 4 kişi vuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Saldırı paniği' sözcüğü duygusal bir ton taşıyor, ama hiçbir metin bir duyguyu risk/yarar tahminine veya karar ölçütüne bağlamıyor.",
+   "alternative_explanation": "Başlıktaki 'panik' sahadaki gerçek tepkiyi anlatan betimleyici bir kelime olabilir; duygunun kanıtın yerini aldığı gösterilmiyor.",
+   "missing_context": [
+    "Yazarın duygusunu bir karara bağlayan ifade",
+    "Duygu değişince değişen bir yargı"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ABD'de Beyaz Saray yakınlarında düzenlenen silahlı saldırıda 5 kişi vuruldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Washington'da güvenlik alarmı! Beyaz Saray'a yakın bölgede silahlı saldırı: 4 kişi vuruldu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA'nın erken '5 kişi vuruldu' rakamı ile Milli Gazete'nin '4 kişi vuruldu' rakamı bir referans noktası oluşturabilir, ancak hiçbir metin sonraki tahmini bu rakama açıkça bağlamıyor; kurumlar yalnızca farklı sayılar bildiriyor.",
+   "alternative_explanation": "Sayıların aynı kalması, aynı resmi açıklamanın (polis, FBI) alıntılanması olabilir; çapalama değil kaynak ortaklığı.",
+   "missing_context": [
+    "Bir kurumun rakamı neden değiştirmediğine dair açıklama",
+    "Resmi güncellemelerin zamanı"
+   ]
+  }
+ ]
+}

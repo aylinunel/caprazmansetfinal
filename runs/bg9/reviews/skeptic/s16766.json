@@ -1,0 +1,226 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Boğaziçi Üniversitesi, İmamoğlu'na diploma veren Belçika'daki üniversiteyle anlaşmasını askıya aldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Belçika'daki üniversiteyle iş birliğini sonlandırdı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "T24 'askıya aldı', Yeni Şafak 'sonlandırdı' diyor; askıya alma ile sonlandırma hukuken eşdeğer değil, dolayısıyla 'aynı olgunun farklı çerçevesi' koşulu karşılanmıyor.",
+   "alternative_explanation": "Fark ya Yeni Şafak'ın olguyu gevşek aktarmasından ya da kurumun açıklamasının farklı yorumlanmasından kaynaklanıyor; çerçeve etkisi gösterilmiyor.",
+   "missing_context": [
+    "Boğaziçi Medya Merkezi'nin duyuru metni.",
+    "Okur yargısının başlığa göre değiştiğine dair veri."
+   ]
+  },
+  {
+   "card_id": "confirmation-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ülkemizin köklü eğitim kurumlarından Boğaziçi Üniversitesi de Ekrem İmamoğlu'na verdiği şaibeli diplomayla gündeme oturan",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit lede'i diplomayı 'şaibeli' olarak niteliyor (bir ön kanı var, koşul 0); fakat aynı metin karşı kanıtı seçici biçimde elediğini ya da kanıt kalitesi ölçütlerini ihlal ettiğini göstermiyor.",
+   "alternative_explanation": "'Şaibeli' ifadesi aktarılan tartışmanın tonunu yansıtıyor olabilir; asimetrik kanıt işleme için elde veri yok.",
+   "missing_context": [
+    "Diploma geçerliliğine ilişkin resmî karar.",
+    "Akit'in kanıt değerlendirme sürecine dair bilgi."
+   ]
+  },
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türk öğrenciler, dil yeterliliği ve kredi transferi şartlarında yaşadıkları zorlukları dile getirdi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Türkiye Gazetesi'nin lede'inde Türk öğrenciler ile İmamoğlu arasında bir 'çifte standart' iddiası aktarılıyor, fakat bu öğrencilerin iddiası; kurumun kendi muhakemesi olarak grup üyeliğine bağlı bir standart farkı gösterilmiyor.",
+   "alternative_explanation": "Metin öğrencilerin tepkisini aktaran haber dili; kurumun grup kayırması değil, bir kaynağın şikâyetidir.",
+   "missing_context": [
+    "Öğrencilerin iddiasının doğrulanması.",
+    "Başlıktaki 'çifte standart' ifadesinin kime ait olduğu."
+   ]
+  },
+  {
+   "card_id": "bandwagon-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Önce ODTÜ şimdi de Boğaziçi!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "ODTÜ, Boğaziçi ve şimdi de Galatasaray...",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sondakika ve Cumhuriyet üniversitelerin art arda aldığı kararları sıralıyor (koşul 0); ancak hiçbir metin Boğaziçi ya da Galatasaray'ın kararını ODTÜ'nün kararının popülerliği ile gerekçelendirmiyor.",
+   "alternative_explanation": "Sıralama, olayların kronolojisini anlatan bir haber unsuru; üniversitelerin kararları kendi gerekçeleriyle (akademik özgürlük, etik) alınmış olabilir.",
+   "missing_context": [
+    "Boğaziçi ve Galatasaray'ın kendi gerekçe metinleri.",
+    "Kararlar arasında nedensel bağ olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kararın gerekçesi olarak VUB'nin uygulamalarının akademik özgürlük, bilimsel etik ve karşılıklı saygı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ODTÜ'nün gerekçesi, VUB'nin uygulamalarına dair olumsuz bir yargı taşıyor; bir alandaki olumlu izlenimin başka bir alana yayıldığına dair bir ifade yok.",
+   "alternative_explanation": "Gerekçe doğrudan kurumun akademik uygulamalarına dayanıyor; bir alan-yayılımı iddiası yok.",
+   "missing_context": [
+    "Pozitif bir izlenimin hangi alanda olduğu.",
+    "Alanlar arasında ilişki olup olmadığı."
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "ODTÜ Rektörlüğü, Belçika üniversitesinin son dönemde benimsediği uygulamaların",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "ODTÜ Rektörlüğü karar veren makam olarak anılıyor (koşul 0); fakat bir iddia statü nedeniyle kabul edilmiyor, gerekçe (akademik özgürlük, etik) ayrıca aktarılıyor.",
+   "alternative_explanation": "Rektörlük, üniversitenin iş birliklerini askıya alma yetkisine sahip kurumdur; bu yetki ilgili ve meşru bir kaynak göstermedir.",
+   "missing_context": [
+    "Rektörlük açıklamasının tam metni.",
+    "Açıklamaya karşı görüşler."
+   ]
+  }
+ ]
+}
