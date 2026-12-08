@@ -11,10 +11,10 @@ import gzip
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from .store import Store, article_id, local_day, local_minute
+from .store import Store, article_id, local_day
 
 REQUIRED = ("source", "url", "title", "published_at")
 # Auto-updating service pages (prayer times, league tables, weather, TV guides, stock quotes): their sitemaps re-date
@@ -55,13 +55,17 @@ def cnnturk_time(raw: dict, rel: Path) -> str:
     return t
 
 
+def _rank(rec: dict) -> tuple:
+    return (-date.fromisoformat(rec["day"]).toordinal(), len(rec["summary"]), bool(rec["title"]))
+
+
 def ingest(store: Store, root: Path, since: str | None = None, until: str | None = None) -> dict:
     stats: Counter = Counter()
-    # First copy wins: routes can disagree on the time zone by a few hours, and a shift near midnight would otherwise
-    # store one story under two days. A copy more than a day earlier wins instead: sitemaps re-list old pages with a
-    # new date, and the collector's recent/ folder sorts before its older runs. A stored record keeps its day.
+    # Same choice as the collector's merged datasets (its build_until.py): the copy with the earliest day wins, since
+    # sitemaps re-list old pages with a new date; within a day the longer lede, then a titled copy; on a tie the first
+    # read. A stored record keeps its day.
     home = store.homes()
-    seen: dict[str, tuple[str, dict]] = {}
+    seen: dict[str, dict] = {}
     for path in collector_files(root):
         rel = path.relative_to(root)
         for line in _lines(path):
@@ -79,7 +83,7 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
                 continue
             raw["published_at"] = cnnturk_time(raw, rel)
             try:
-                day, minute = local_day(raw["published_at"]), local_minute(raw["published_at"])
+                day = local_day(raw["published_at"])
             except ValueError:
                 stats["bad_time"] += 1
                 continue
@@ -99,16 +103,11 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
             }
             if rid in seen:
                 stats["duplicate"] += 1
-                t, kept = seen[rid]
-                if datetime.fromisoformat(minute) < datetime.fromisoformat(t) - timedelta(days=1) and rid not in home:
-                    rec["summary"] = rec["summary"] or kept["summary"]
-                    seen[rid] = (minute, rec)
-                else:  # a later copy may only fill a missing lede
-                    kept["summary"] = kept["summary"] or rec["summary"]
-                continue
-            seen[rid] = (minute, rec)
+                if _rank(rec) <= _rank(seen[rid]):
+                    continue
+            seen[rid] = rec
     by_day: dict[str, dict[str, dict]] = defaultdict(dict)
-    for _, rec in seen.values():
+    for rec in seen.values():
         by_day[rec["day"]][rec["id"]] = rec
     for day, recs in sorted(by_day.items()):
         added, total = store.merge_day(day, recs.values())

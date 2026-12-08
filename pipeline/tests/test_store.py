@@ -82,7 +82,7 @@ class StoreTest(unittest.TestCase):
                              ["https://cnnturk.com/hava-durumu/istanbulda-kar-uyarisi-2462345", "https://takvim.com/burclar/2026/12/10/koc",
                               "https://ys.com/gundem/haber-2?x=/fikstur", "https://ys.com/gundem/hava-durumu-uyarisi-1"])
 
-    def test_a_later_copy_fills_a_missing_lede_and_nothing_else(self):
+    def test_the_copy_with_the_longer_lede_wins_and_a_stored_record_stays(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp, "store"))
             row = '{"source":"ntv","url":"https://ntv.com.tr/x","title":"%s","published_at":"2026-09-01T10:00:00+03:00","summary":"%s"}'
@@ -91,7 +91,7 @@ class StoreTest(unittest.TestCase):
                 Path(src, "articles.jsonl").write_text("\n".join(lines))
                 ingest(store, src)
             [r] = store.read_day("2026-09-01")
-            self.assertEqual((r["title"], r["summary"]), ("Harita", "Spot."))  # first copy kept, its gap filled once
+            self.assertEqual((r["title"], r["summary"]), ("Akış", "Spot."))  # fuller copy of run a; run b changes nothing
 
 
 class CrossDayTest(unittest.TestCase):
