@@ -16,8 +16,8 @@ import biasguard.news  # noqa: E402
 CTX = "Olay: x\nKurumlar ve verilen yerleşimler: a: sol (40)\nOlayı vermeyen etkin kurumlar: "
 
 
-def _pack(path: Path, n: int) -> None:
-    path.write_bytes(gzip.compress(json.dumps({"i": list(range(n))}).encode()))
+def _pack(path: Path, ids: list) -> None:
+    path.write_bytes(gzip.compress(json.dumps({"i": ids}).encode()))
 
 
 class SameCaseTest(unittest.TestCase):
@@ -29,30 +29,30 @@ class SameCaseTest(unittest.TestCase):
 
 
 class NoLossTest(unittest.TestCase):
-    def test_a_month_with_fewer_articles_stops_the_run(self):
+    def test_a_missing_article_stops_the_run_but_a_move_between_months_does_not(self):
         with tempfile.TemporaryDirectory() as d:
             live, build = Path(d) / "live", Path(d) / "build"
             live.mkdir(), build.mkdir()
-            _pack(live / "a-2026-10.bin", 5), _pack(live / "a-2026-11.bin", 5)
-            _pack(build / "a-2026-10.bin", 5), _pack(build / "a-2026-11.bin", 6), _pack(build / "a-2026-12.bin", 1)
-            check_no_loss(live, build)  # growth and a new month pass
-            _pack(build / "a-2026-10.bin", 4)
-            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 4 articles"):
+            _pack(live / "a-2026-10.bin", [1, 2, 3]), _pack(live / "a-2026-11.bin", [4, 5])
+            _pack(build / "a-2026-10.bin", [1, 2]), _pack(build / "a-2026-11.bin", [3, 4, 5, 6]), _pack(build / "a-2026-12.bin", [7])
+            check_no_loss(live, build)  # 3 moved to November; growth and a new month pass
+            _pack(build / "a-2026-11.bin", [4, 5, 6])
+            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 1 live articles are missing"):
                 check_no_loss(live, build)
             (build / "a-2026-10.bin").unlink()
-            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 0 articles"):
+            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 3 live articles are missing"):
                 check_no_loss(live, build)
 
     def test_dropped_service_pages_are_not_a_loss(self):
         with tempfile.TemporaryDirectory() as d:
             live, build = Path(d) / "live", Path(d) / "build"
             live.mkdir(), build.mkdir()
-            _pack(live / "a-2026-10.bin", 5), _pack(build / "a-2026-10.bin", 3)
+            _pack(live / "a-2026-10.bin", [1, 2, 3, 4, 5]), _pack(build / "a-2026-10.bin", [1, 4, 5])
             (live / "u-2026-10.bin").write_bytes(gzip.compress(json.dumps(
                 {"u": ["haber/1", "namaz-vakitleri/istanbul", "x/hava-durumu", "haber/2", "haber/3"]}).encode()))
-            check_no_loss(live, build)  # 5 live minus 2 service pages = 3
-            _pack(build / "a-2026-10.bin", 2)
-            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 2 articles, the live site has 3"):
+            check_no_loss(live, build)  # 2 and 3 are service pages
+            _pack(build / "a-2026-10.bin", [1, 4])
+            with self.assertRaisesRegex(SystemExit, "a-2026-10.bin: 1 live articles are missing"):
                 check_no_loss(live, build)
 
 

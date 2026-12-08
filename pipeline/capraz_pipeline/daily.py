@@ -55,13 +55,16 @@ def fetch_collector(work: Path) -> Path:
 
 
 def check_no_loss(live: Path, build: Path) -> None:
-    """Stop if any month has fewer articles than the live site: a broken collector snapshot must not reach the repo."""
+    """Stop if an article on the live site is missing from the build: a broken collector snapshot must not reach the repo.
+    Checked by id across all months, so a story that moves across a month border (another copy won) is not a loss."""
+    built = set().union(*(_load(f)["i"] for f in build.glob("a-*.bin")))
     for f in sorted(live.glob("a-*.bin")):
         u = live / ("u" + f.name[1:])  # service pages the reader now drops (ingest.service_page) are not a loss
-        gone = sum(1 for x in _load(u)["u"] if service_page("/" + x.split("?")[0])) if u.exists() else 0
-        old, new = len(_load(f)["i"]) - gone, len(_load(build / f.name)["i"]) if (build / f.name).exists() else 0
-        if new < old:
-            raise SystemExit(f"{f.name}: {new} articles, the live site has {old}; nothing was changed")
+        urls = _load(u)["u"] if u.exists() else []
+        gone = [i for k, i in enumerate(_load(f)["i"])
+                if i not in built and not (k < len(urls) and service_page("/" + urls[k].split("?")[0]))]
+        if gone:
+            raise SystemExit(f"{f.name}: {len(gone)} live articles are missing from the build; nothing was changed")
 
 
 def same_case(old: dict, new: dict) -> bool:
