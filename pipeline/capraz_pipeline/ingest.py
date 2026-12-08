@@ -38,10 +38,21 @@ def _lines(path: Path):
 
 
 def collector_files(root: Path) -> list[Path]:
-    # The collector's merged until-*/ files come first: they carry corrected times (CNN Türk's RSS labels Türkiye time
-    # as GMT; the raw exports before its 21 Nov fix are 3 h late), and the first copy read wins.
-    return sorted((p for p in root.rglob("*") if p.is_file() and p.name.endswith((".jsonl", ".jsonl.gz"))),
-                  key=lambda p: (not any(part.startswith("until-") for part in p.relative_to(root).parts), p))
+    # The collector's merged until-*/ folders only repeat the raw exports with CNN Türk's times fixed (cnnturk_time).
+    return sorted(p for p in root.rglob("*") if p.is_file() and p.name.endswith((".jsonl", ".jsonl.gz"))
+                  and not any(part.startswith("until-") for part in p.relative_to(root).parts))
+
+
+def cnnturk_time(raw: dict, rel: Path) -> str:
+    """CNN Türk's RSS labelled Türkiye time as GMT until the collector's fix (run 44941214451, 21 Nov 2026 19:23 UTC):
+    exports written before it are 3 h late. Same rule the collector used to build its until-*/ folders."""
+    t = str(raw["published_at"])
+    parts = rel.parts[:-1]  # folders only; the root may be the collector checkout or its data/ folder
+    stale = any(a == "recent" and b[:13] < "20261121T1923" for a, b in zip(parts, parts[1:])) or any(
+        d.startswith("run-") and d[4:].isdigit() and int(d[4:]) < 44941214451 for d in parts)
+    if stale and raw.get("source") == "cnnturk" and raw.get("method") == "rss" and t.endswith("+00:00"):
+        return (datetime.fromisoformat(t) - timedelta(hours=3)).isoformat()
+    return t
 
 
 def ingest(store: Store, root: Path, since: str | None = None, until: str | None = None) -> dict:
@@ -52,6 +63,7 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
     home = store.homes()
     seen: dict[str, tuple[str, dict]] = {}
     for path in collector_files(root):
+        rel = path.relative_to(root)
         for line in _lines(path):
             stats["read"] += 1
             try:
@@ -65,6 +77,7 @@ def ingest(store: Store, root: Path, since: str | None = None, until: str | None
             if service_page("/" + str(raw["url"]).split("://", 1)[1].partition("/")[2].split("?")[0]):
                 stats["non_news"] += 1
                 continue
+            raw["published_at"] = cnnturk_time(raw, rel)
             try:
                 day, minute = local_day(raw["published_at"]), local_minute(raw["published_at"])
             except ValueError:

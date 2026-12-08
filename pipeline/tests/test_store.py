@@ -52,15 +52,20 @@ class StoreTest(unittest.TestCase):
             ingest(store, Path(tmp, "src"))
             self.assertEqual(store.read_day("2026-11-20")[0]["published_at"], "2026-11-20T19:24:00+00:00")
 
-    def test_the_merged_until_file_is_read_before_the_raw_runs(self):
+    def test_cnnturk_rss_times_before_the_collector_fix_are_shifted_and_until_folders_skipped(self):
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp, "store"))
-            row = '{"source":"cnnturk","url":"https://cnnturk.com/x","title":"Deprem","published_at":"%s"}'
-            for name, t in (("recent", "2026-11-10T19:24:00+00:00"), ("until-2026-12-04", "2026-11-10T16:24:00+00:00")):
-                Path(tmp, "src", name).mkdir(parents=True)
-                Path(tmp, "src", name, "articles.jsonl").write_text(row % t)
+            row = '{"source":"%s","url":"https://x.com/%s","title":"Deprem","method":"%s","published_at":"2026-11-10T19:24:00+00:00"}'
+            files = {"recent/20261121T1900-1": [("cnnturk", "a", "rss"), ("cnnturk", "b", "sitemap"), ("ntv", "c", "rss")],
+                     "recent/20261121T1923-2": [("cnnturk", "d", "rss")],
+                     "run-44941214450": [("cnnturk", "e", "rss")], "run-44941214451": [("cnnturk", "f", "rss")],
+                     "until-2026-12-04": [("cnnturk", "g", "rss")]}
+            for name, rows in files.items():
+                Path(tmp, "src", "data", name).mkdir(parents=True)
+                Path(tmp, "src", "data", name, "articles.jsonl").write_text("\n".join(row % r for r in rows))
             ingest(store, Path(tmp, "src"))
-            self.assertEqual(store.read_day("2026-11-10")[0]["published_at"], "2026-11-10T16:24:00+00:00")
+            got = {r["url"][-1]: r["published_at"][11:16] for r in store.read_day("2026-11-10")}
+            self.assertEqual(got, {"a": "16:24", "b": "19:24", "c": "19:24", "d": "19:24", "e": "16:24", "f": "19:24"})
 
     def test_service_pages_are_dropped(self):
         with tempfile.TemporaryDirectory() as tmp:
