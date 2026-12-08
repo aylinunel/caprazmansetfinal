@@ -7893,7 +7893,12 @@ function methodSecs() {
     "Kısmi toplanan 37 kurum için 1 Eylül–4 Aralık 2026 dönemi 5 Aralık'ta ek bir taramayla tamamlanmıştır. Bu tarama yalnızca haber " +
     "bölümlerini kapsamış ve kurum başına günde en çok 30 haber kaydetmiştir. 14 kurumda (10haber, ANKA, Cumhuriyet, Diken, Habertürk, " +
     "Milli Gazete, Mynet, NTV, Sabah, Sözcü, Star, Takvim, Yeni Şafak, Yeni Yaşam) bu sınıra her gün ulaşılmıştır; bu kurumların günlük " +
-    "başlık sayıları gerçek yayın hacminin altında kalabilir, kurumlar arası hacim karşılaştırmaları bu yüzden temkinle okunmalıdır.</p>" +
+    "başlık sayıları gerçek yayın hacminin altında kalabilir, kurumlar arası hacim karşılaştırmaları bu yüzden temkinle okunmalıdır. " +
+    /* turkish-news-scraper#18 (merged 8 Dec 2026); CNN Türk rule in pipeline/capraz_pipeline/ingest.py cnnturk_time */
+    "8 Aralık 2026'dan itibaren toplayıcı daha çok sayfayı paralel tarar, daha önce okuduğu sayfaları atlar ve servis sayfalarını " +
+    "(hava durumu, namaz vakitleri, borsa vb.) baştan dışlar; bu tarihten sonra kurum başına günlük başlık sayılarının artması toplamadaki " +
+    "bu değişikliğin sonucu olabilir. CNN Türk'ün RSS akışı 21 Kasım 2026'ya kadar Türkiye saatini GMT olarak etiketlemiştir; bu " +
+    "tarihten önceki kayıtların yayın saatleri 3 saat geri alınarak düzeltilmiştir.</p>" +
     '<figure class="fig" style="margin-top:20px">' + diaPipeline() + '<figcaption class="fig-take">Şekil 1. Veri hattı. Her kutudaki sayı o aşamadan sonra kalan birim sayısıdır.</figcaption></figure>' +
     "<h3>2.3 Kapsama</h3><p>" + (D.FD || []).length + " kurumdan " + D.meta.sources.length + " tanesinden veri alınabilmiştir. " +
     (V2.missing || []).length + " kurumun arşivine ulaşılamamıştır (sunucunun istekleri reddetmesi ya da bulunabilir bir arşiv site " +
