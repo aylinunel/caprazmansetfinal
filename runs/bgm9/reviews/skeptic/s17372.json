@@ -1,0 +1,233 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "9 kişi gözaltına alındı, 2 kişi aranıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "11 kişi hakkında gözaltı kararı verildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 13 gözaltı daha",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı operasyon için Sondakika yakalanan ve aranan sayıyı, Sözcü/Cumhuriyet karar sayısını, Habertürk 13 gözaltı sayısını öne çıkarıyor.",
+   "alternative_explanation": "Sayı farkları vurgu değil gerçek veri farkı olabilir.",
+   "missing_context": [
+    "Resmi savcılık sayıları"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 şüpheli gözaltında, 2 isim firari!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "2 şüphelinin yurt dışında olduğu belirtildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "9 şüpheli yakalandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Milli Gazete 'firari' derken Sol/BirGün 'yurt dışında olduğu belirtildi', Türkiye Gazetesi 'yakalandı' diyor; kaçak çağrışımı farklı.",
+   "alternative_explanation": "'Firari' hukuki terim olabilir; ancak başlıkta kurumun kendi sesinde.",
+   "missing_context": [
+    "Firari ilanına dair resmi karar"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kaynağı belirsiz para aklandığı iddialarına ilişkin soruşturma kapsamında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürüyor ama başlıklar 'soruşturması' ve 'şüpheli' kelimeleriyle kalıyor, 'iddia' işaretleyicisi de bazı kurumlarda mevcut; kesin sorumluluk atfeden özne-fiil kurgusu yok.",
+   "alternative_explanation": "'Sarıgül soruşturması' bir olay adı, suçlama değil.",
+   "missing_context": [
+    "Sorumluluk atfeden başlık"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 11 gözaltı daha",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Seçilmiş göstergeler sunulduğuna dair bir işaret var (farklı sayılar) ama sınırlayıcı rakamların başlık/lede'den çıkarıldığı bağlamdan gösterilemiyor; çoğu kurum hem 11 hem 9 veriyor.",
+   "alternative_explanation": "Başlıktaki sayı seçimi yer kısıtından.",
+   "missing_context": [
+    "Başlıkta olmayan sınırlayıcı sayı örneği"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga operasyon: 9 şüpheli gözaltında",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "TGRT başlığı gözaltını 'yeni dalga' diyerek soruşturma serisinin devamı olarak konumlandırıyor.",
+   "alternative_explanation": "Seri vurgusu bağlam sunuyor; kusur değil.",
+   "missing_context": [
+    "Önceki dalgaların sayısı"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturması: 11 kişi hakkında daha gözaltı kararı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İki seçenek sunan ifade yok.",
+   "alternative_explanation": "Metin olgusal.",
+   "missing_context": [
+    "Seçenek sunan cümle"
+   ]
+  }
+ ]
+}

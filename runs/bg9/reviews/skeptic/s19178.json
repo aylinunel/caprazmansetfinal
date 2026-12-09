@@ -1,0 +1,221 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Göçükte mahsur kalan işçilerin tamamı kurtarıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "14 işçi yaralandı, bazılarının durumu ağır",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah 'tamamı kurtarıldı' diye başlık atarken BirGün 'bazılarının durumu ağır' diyor; ancak iki başlık eşdeğer olgu aktarmıyor: biri kurtarma sonucunu, diğeri yaralı sayısını ve ağırlığını veriyor. Eşdeğerlik koşulu sağlanmıyor.",
+   "alternative_explanation": "Farklı başlıklar olayın farklı saatlerdeki bilgi durumunu yansıtıyor olabilir (46 tahliye, 13-16 yaralı, 1 işçiye ulaşılamıyor).",
+   "missing_context": [
+    "Başlıkların yayın saatine göre resmi açıklama sürümü",
+    "Bir okuyucu yargısına/tercihine bağlayan veri"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "14 işçi yaralandı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "16 madenci yaralı kurtarıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yaralı sayısı 13, 14, 16 olarak farklı kaynaklardan (sendika, bakanlar) dolaşıyor ve ilk sayı bir referans olabilir; ama hiçbir metin sonraki bir yargıyı ilk sayıya bağladığını söylemiyor.",
+   "alternative_explanation": "Sayı farkları kaynak ve zaman farkından (Sağlık Bakanı 16, İçişleri 14, sendika 13) geliyor; gerçek güncelleme olabilir.",
+   "missing_context": [
+    "Sayıların hangi saatte kimden alındığı",
+    "Bir yargıyı ilk sayıya bağlayan ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'da maden ocağında patlama! Yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ünlem ve 'Son dakika' vurgusu belirgin, ancak bu vurgunun bir yargıyı çarpıttığına dair açık bağ ya da karşı kanıtın göz ardı edildiğine dair ifade yok.",
+   "alternative_explanation": "Son dakika maden kazası haberinde dikkat çekici biçim, haber değeri gereği olağandır.",
+   "missing_context": [
+    "Vurgunun bir kararı etkilediğini gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'da maden ocağında patlama! Bakan Çiftçi açıkladı: 46 işçi kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Bağımsız Maden İş, 13 madencinin yaralı olarak hastaneye kaldırıldığını",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bakan açıklaması başlıkta öne çıkarılıyor (Ahaber), sendika açıklaması ise Cumhuriyet ve Anka'da; yetkili kaynak anılıyor ama metin onu gerekçe gösterip başka iddiayı küçümsemiyor.",
+   "alternative_explanation": "Resmi açıklamayı başlığa taşımak, afet haberlerinde doğrulanmış tek veri kaynağı olduğu için standart pratiktir.",
+   "missing_context": [
+    "Sendika açıklamasının neden dışlandığına dair kanıt",
+    "Kurumların her iki kaynağı da verip vermediği"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bağımsız Maden İş, 13 madencinin yaralı olarak hastaneye kaldırıldığını, en az 1 madenciye ise ulaşılmaya çalışıldığını",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Göçükte mahsur kalan işçilerin tamamı kurtarıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet ve Anka bir madenciye hâlâ ulaşılamadığını ön plana alırken Sabah 'tamamı kurtarıldı' diyor; iki kutup var, ama hangisinin orantısız olduğu metinden belli değil, ikisi de farklı kaynaklara dayanıyor.",
+   "alternative_explanation": "Sendika verisi ile Bakan verisi farklı bilgi anlarını yansıtıyor; olumsuz veri sonradan doğrulanmış da olabilir.",
+   "missing_context": [
+    "Gerçek durumun resmi kaydı (1 işçinin akıbeti)",
+    "Okuyucu değerlendirmesine etki"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'da maden ocağında patlama",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Geçmiş maden kazalarını (ör. örnek olay) hatırlatıp tahmin üreten bir cümle bu metinde yok.",
+   "alternative_explanation": "Haber tamamen güncel gelişmeyi aktarıyor.",
+   "missing_context": [
+    "Geçmiş kazalarla karşılaştırma yapan bir cümle"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'ın Amasra ilçesinde maden ocağında parlama sonucu göçük meydana geldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Bartın'da maden ocağında patlama: 14 işçi kurtarıldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "AA 'parlama sonucu göçük' derken Sözcü, BirGün ve çoğu kurum 'patlama' diyor; Ensonhaber ise 'metan parlaması' kullanıyor. Aynı olay için iki sözcük farklı şiddet çağrışımı taşıyor.",
+   "alternative_explanation": "Parlama/patlama farkı teknik terminoloji (grizu) tercihi de olabilir; başlıklarda kasıt belli değil.",
+   "missing_context": [
+    "Resmi açıklamadaki teknik terim"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Göçükte mahsur kalan işçilerin tamamı kurtarıldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "14 işçi yaralandı, bazılarının durumu ağır",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "13 işçi yaralandı, 1 madenciye ulaşılmaya çalışılıyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Sabah kurtarma sonucunu, BirGün yaralıların ağırlığını, Anka ise ulaşılamayan işçiyi öne çıkarıyor; aynı olayın üç ayrı boyutu.",
+   "alternative_explanation": "Başlıklar farklı anlık bilgileri yansıtıyor olabilir.",
+   "missing_context": [
+    "Yayın saatindeki resmi sayılar"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'da Hema'nın maden ocağında işçiler ocaktayken patlama meydana geldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma henüz başlamış, ancak başlıklar şirket adını yer bildirimi olarak anıyor; kusur ya da sorumluluk atfeden bir özne-fiil yapısı yok.",
+   "alternative_explanation": "Şirket adı kimlik/yer bilgisi olarak kullanılıyor.",
+   "missing_context": [
+    "Sorumluluk atfeden bir başlık"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'da maden ocağında patlama! Yaralılar var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "'Son dakika' ve ünlem biçimsel; değerlendirici bir sıfat (skandal, felaket) kullanılmıyor. 'Çok şükür' ifadesi bakana ait alıntı olduğundan kurumun tekniği sayılmaz.",
+   "alternative_explanation": "Ünlem bu kategorideki haber üslubunun standart parçası.",
+   "missing_context": [
+    "Kurumun kendi sesindeki değerlendirici sözcük"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Bartın'da maden ocağında patlama",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İkili seçenek sunan ifade yok.",
+   "alternative_explanation": "Metinler olgusal aktarım.",
+   "missing_context": [
+    "Seçenek sunan bir cümle"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kazanın araştırılması için Maden ve Petrol İşleri Genel Müdürlüğünce oluşturulan bir heyet görevlendirildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TRT Haber lede'inde olayı kurumsal inceleme sürecine bağlıyor; ancak bu geniş bir eğilim/seri bağlamı değil, olayın doğrudan devamı.",
+   "alternative_explanation": "İnceleme heyeti anlatımı, bağlam kurmak yerine gelişmeyi aktarıyor olabilir.",
+   "missing_context": [
+    "Önceki maden kazalarına atıf var mı?"
+   ]
+  }
+ ]
+}

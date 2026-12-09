@@ -1,0 +1,218 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kura TSİ 20.00'de başlayacak.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "A Milli Takım ikinci torbada! EURO 2028 Elemeleri'nde Türkiye'nin muhtemel rakipleri",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kura heyecanı başlıyor!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı kura haberini Yeni Şafak saat ve takvim, Haber7 torba konumu, Akit ise 'heyecan' üzerinden öne çıkarıyor; başlıklar farklı yönleri vurguluyor.",
+   "alternative_explanation": "Farklılıklar rakip lehine/aleyhine ya da maliyet/fayda ayrımı değil, aynı bilginin farklı ayrıntıları; çoğu başlık yalnızca 'rakipler yarın belli olacak' diyor.",
+   "missing_context": [
+    "Bu vurgu farkının okuyucu algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "EURO 2028 elemelerinde Türkiye'nin muhtemel rakipleri netleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "rakipleri yarın belirlenecek",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Netleşti', 'belli oluyor', 'belirlenecek' gibi fiiller aynı olguyu anlatıyor; farklar sıklıkla zaman kipine ve üsluba ait.",
+   "alternative_explanation": "Sözcük farkı çağrışım değil kayıt/üslup farkı; Sözcü ve Sabah 'muhtemel rakipleri belli oldu' demesine rağmen kura yapılmamıştı, bu bir doğruluk sorunu olabilir ama çağrışım farkı değil.",
+   "missing_context": [
+    "Kuranın gerçekleşme saati ile başlık saatlerinin karşılaştırması"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Elemelerdeki 12 grup birincisi ve en iyi 8 grup ikincisi, doğrudan",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "54 ülkenin 12 grupta mücadele edeceği elemelerde 20 takım doğrudan finallere",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Hürriyet ve Mynet, kura haberini 54 ülke, 12 grup ve doğrudan finale çıkma kuralları gibi turnuva yapısı içine yerleştiriyor.",
+   "alternative_explanation": "Bu bağlam kusur değil; okura kura sonucunun anlamını açıklayan olgusal bilgi.",
+   "missing_context": [
+    "Diğer kurumların bu çerçeveyi neden vermediği"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye, kura çekimine ikinci torbadan katılacak.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık ikili ya da ya-ya-da kurgusu sunmuyor.",
+   "alternative_explanation": "Metin kura takvimini aktarıyor, seçenek sunmuyor.",
+   "missing_context": [
+    "Seçenek sunan bir ifade"
+   ]
+  },
+  {
+   "card_id": "causal-overclaim",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kura TSİ 20.00'de başlayacak.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Nedensellik bildiren bir ifade (yüzünden, sonucunda vb.) bulunmuyor.",
+   "alternative_explanation": "Başlıklar zaman sırasına dair yalın duyurular.",
+   "missing_context": [
+    "Nedensel iddia içeren bir cümle"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın yönetimindeki A Milli Futbol Takımı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek kişi/olay üzerinden yapısal bir sorun anlatmıyor; yapısal sorun iddiası da yok.",
+   "alternative_explanation": "Konu kura duyurusu; yapısal bir mesele değil.",
+   "missing_context": [
+    "Yapısal bir sorun olduğunu gösteren bağlam"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Erzurum'da okullar tatil edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Vali Gül açıkladı: İstanbul'da okullar yarın tatil değil!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk'ün Erzurum başlığı ve Sakarya, Hürriyet'teki 11 il tatili gibi başka yerel kararlar var; ama İstanbul sorusuna odaklı kurumların bunları dışladığı bir sonuca/yanlışa bağlanmıyor.",
+   "alternative_explanation": "Kurumlar okuyucu sorusuna (İstanbul) cevap verdi; farklı il haberleri ayrı olay.",
+   "missing_context": [
+    "Dikkat/girdi kayıtları",
+    "Kurumların başka il haberlerini yayımlayıp yayımlamadığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vali Gül açıkladı: İstanbul'da okullar yarın tatil değil!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İstanbul Valisi Davut Gül, 7 Aralık Pazartesi günü İstanbul'da eğitim ve öğretime devam edileceğini",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 'tatil değil', Mynet 'eğitim öğretime devam edilecek' diyor; aynı karar olumsuz/olumlu biçimde ifade ediliyor. Ama metin bir tercih ya da yargıyı bu sunuma bağlamıyor.",
+   "alternative_explanation": "Fark tamamen dilbilgisel; karar aynı.",
+   "missing_context": [
+    "Okuyucu tepkisi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da kar alarmı! Okullar tatil olacak mı?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Kar alarmı' vurgusu öne çıkıyor, fakat metinde bu belirginliğin bir yargıyı çarpıttığı gösterilmiyor; üstelik Vali'nin açıklaması kar beklenmediğini söyleyerek vurguyla çelişiyor.",
+   "alternative_explanation": "'Alarm' hava servisi uyarı dili olabilir.",
+   "missing_context": [
+    "Vurgunun okuyucu kararına etkisi"
+   ]
+  },
+  {
+   "card_id": "normalcy-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kentte yarın hayatı olumsuz etkileyecek bir kar yağışı beklenmediğini belirterek",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "AKOM'un sarı kodlu uyarısının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sarı kod uyarısı bir sinyal, ancak Vali'nin değerlendirmesi 'normal koşullar sürecek' varsayımına değil meteorolojik verilere dayanıyor; kişisel deneyimsizlik ya da hazırlıksızlık belirtilmemiş.",
+   "alternative_explanation": "Karar, kar tahminlerine ve izlenen verilere dayalı bir yönetsel değerlendirme.",
+   "missing_context": [
+    "Sonraki hava gelişmesi",
+    "Valiliğin hazırlık önlemleri"
+   ]
+  },
+  {
+   "card_id": "messenger-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vali Gül'den kar tatili açıklaması",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar Vali'yi haberin merkezine koyuyor; ancak bir iddianın mesajcıya göre farklı değerlendirildiği ya da kabul/ret edildiği gösterilmiyor.",
+   "alternative_explanation": "Okulların kapanması kararını valilik verdiği için mesajcı doğal olarak Vali.",
+   "missing_context": [
+    "Aynı iddianın başka kaynaktan farklı karşılandığını gösteren veri"
+   ]
+  },
+  {
+   "card_id": "ambiguity-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Okulların tatil olup olmayacağı yarın belli olacak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar belirsizdi ve yarın belli olacağı belirtiliyor; ama belirsizliğin bir seçimi etkilediği gösterilmiyor.",
+   "alternative_explanation": "Belirsizlik karar sürecinin doğal bir aşaması (tahminler güncellenecek).",
+   "missing_context": [
+    "Belirsizlik nedeniyle yapılan bir tercih"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli yüzücü Emre Sakçı dünya şampiyonu!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "İstiklal Marşımızı orada okumak",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Milli', 'bizim' ve 'İstiklal Marşımız' ifadeleri ortak aidiyeti anıyor; ancak bir yargı ya da kredibilite farkı bu aidiyete bağlanmıyor, karşılaştırılabilir başka bir durum ele alınmıyor.",
+   "alternative_explanation": "Ulusal sporcu haberlerinde 'milli' sıfatı tanımlayıcı bir unvandır.",
+   "missing_context": [
+    "Yabancı sporculara farklı ölçüt uygulandığını gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstiklal Marşımızı orada okumak, Türk bayrağını elime almak muhteşem bir duyguydu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Duygu sporcuya ait ve duygusal tepki bir risk/fayda tahminine ya da karara bağlanmıyor.",
+   "alternative_explanation": "Röportaj alıntısı kişisel deneyimi aktarıyor, bir karar gerekçesi değil.",
+   "missing_context": [
+    "Duyguyu karara bağlayan ifade"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Tarihi başarıya imza atan milli yüzücü",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Tarihi başarı' yüzme alanındaki bir sonucu niteliyor; başka bir alandaki (karakter, siyaset) yargıya aktarıldığı bir cümle yok.",
+   "alternative_explanation": "Övgü, doğrudan ölçülebilir bir derece/ilk altın madalya olgusuna dayanıyor.",
+   "missing_context": [
+    "Başka alanda yargıya aktarım"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Emre Sakçı, Dünya Kısa Kulvar Yüzme Şampiyonası'nda finale kaldı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Milli yüzücü Emre Sakçı dünya şampiyonu!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Finale kaldı' ile 'dünya şampiyonu' aynı olgunun iki sözcük seçimi değil, yarışın iki farklı aşaması; farklı yayın saatlerinden geliyor. Eşdeğerlik yok ve bir yargıya bağlanmamış.",
+   "alternative_explanation": "AA/T24 başlıkları yarı final aşamasını, sonraki başlıklar final sonucunu yansıtıyor; Ahaber'in sonradan 'finale yükseldi' başlığı ise bayat kalmış olabilir.",
+   "missing_context": [
+    "Yayın saatleri ile yarışın zaman çizelgesi"
+   ]
+  },
+  {
+   "card_id": "recency-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Emre Sakçı'dan tarihi başarı: Dünya Şampiyonası'nda ikinci kez kürsüde",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Finale çıkıştan şampiyonluğa uzanan bir zaman sırası var, ama hiçbir metin sonraki bilginin önceki bilgiden daha çok ağırlık aldığını belirtmiyor.",
+   "alternative_explanation": "Haber akışı doğal olarak son sonuca (şampiyonluk) kayar; bu yargı hatası değil.",
+   "missing_context": [
+    "Daha önceki sonuçlara verilen ağırlık"
+   ]
+  },
+  {
+   "card_id": "primacy-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli sporcu Emre Sakçı, Çin'deki Dünya Kısa Kulvar Yüzme Şampiyonası'nda finale kaldı — Milli sporcu Emre Sakçı, Çin'de düzenlenen Dünya Kısa Kulvar Yüzme Şampiyonası'nda 50 metre kurbağalamada finale kaldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA'nın ilk haberi finale kaldığını bildirdi; sıralama var ama kimsenin ilk bilgiyi daha iyi hatırladığı ya da ona fazla ağırlık verdiği belirtilmiyor.",
+   "alternative_explanation": "İlk haber doğru olgusal durumu o anda aktarmıştır.",
+   "missing_context": [
+    "Hatırlama/ağırlık verisi"
+   ]
+  }
+ ]
+}

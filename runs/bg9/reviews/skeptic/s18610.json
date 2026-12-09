@@ -1,0 +1,215 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kura heyecanı başlıyor! A Milli Takımımızın rakipleri yarın akşam belli oluyor!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye'nin EURO 2028 Elemeleri'ndeki rakipleri yarın belli oluyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit başlığı kurayı 'heyecan' sözcüğüyle, TRT Haber ise nötr biçimde veriyor; olgu (rakipler yarın belli olacak) aynı. Ancak bu sunum farkına bağlanmış bir yargı, tercih ya da öneri metinde yok.",
+   "alternative_explanation": "Başlıklardaki ton farkı kurum üslubundan ve tıklama alışkanlığından kaynaklanıyor olabilir; bir çerçeve etkisi iddiası için okuyucu yargısını gösteren veri gerekir.",
+   "missing_context": [
+    "Okuyucu tepkisini ya da karar değişimini gösteren veri",
+    "Akit'in standart başlık üslubu"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kura heyecanı başlıyor! A Milli Takımımızın rakipleri yarın akşam belli oluyor!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Heyecan' vurgusu belirgin ama metin bu vurguyu bir yargıya ya da seçime bağlamıyor; belirginlik tek başına hata kanıtı değil.",
+   "alternative_explanation": "Spor haberlerinde heyecan sözcüğü olağan bir tür kalıbıdır; karşı kanıt görmezden gelinmiş değil.",
+   "missing_context": [
+    "Vurgunun bir kararı etkilediğini gösteren karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "EURO 2028 elemelerinde Türkiye'nin muhtemel rakipleri netleşti",
+     "kind": "statement"
+    },
+    {
+     "source": "context",
+     "quote": "Olayı vermeyen etkin kurumlar: ahaber, milliyet",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sözcü yalnızca başlık veriyor, lede yok; ancak başlık-yalnız yayın bir dikkat eşitsizliği değil, kısa biçim tercihi olabilir. Bir sonuca bağlanmış dikkat kaydı yok.",
+   "alternative_explanation": "Başlık-yalnız kayıt ajans akışı ya da kısa uyarı biçiminden gelebilir; eksiklik tek metinden çıkarılamaz.",
+   "missing_context": [
+    "Editoryal dikkat/girdi kayıtları",
+    "Ahaber ve Milliyet'in neden yayın yapmadığı"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye, kura çekimine ikinci torbadan katılacak.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İkinci torba bilgisi bir referans noktası olabilir, ama metin sonraki bir tahmin ya da kararı bu noktaya bağlamıyor.",
+   "alternative_explanation": "Torba bilgisi kura kuralı gereği olgusal bir bilgidir, bir çıpa değil.",
+   "missing_context": [
+    "Torba sıralamasına dayalı bir tahmin ya da yorum"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'nin EURO 2028 Elemeleri'ndeki rakipleri yarın belli oluyor",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin hatırlama kolaylığı ya da canlı örnekten bir tahmin türetmiyor; haberler yalnızca takvim bilgisi aktarıyor.",
+   "alternative_explanation": "Haber tamamen kura takvimine dair duyuru niteliğinde.",
+   "missing_context": [
+    "Geçmiş kura sonuçlarına dayalı bir öngörü cümlesi"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sergen Yalçın yönetimindeki A Milli Futbol Takımı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Teknik direktör adı anılıyor ama bir alandaki olumlu izlenimin başka alandaki yargıya aktarıldığı bir ifade yok.",
+   "alternative_explanation": "Ad yalnızca kimlik bildirimi olarak kullanılıyor.",
+   "missing_context": [
+    "Takımın performansına dair değerlendirme cümlesi"
+   ]
+  }
+ ]
+}

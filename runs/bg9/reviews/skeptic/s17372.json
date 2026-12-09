@@ -1,0 +1,220 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 13 yeni gözaltı kararı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "11 kişi hakkında gözaltı kararı verildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "11 ve 13 gibi sayılar farklı başlıklarda geçiyor; biri referans noktası olabilir, ama hiçbir metin sonraki bir yargıyı bu sayıya bağladığını söylemiyor.",
+   "alternative_explanation": "Sayı farkı (11/13/9) kaynak ve güncelleme farkından ya da gözaltı kararı ile gözaltına alınan sayısının ayrı verilmesinden kaynaklanıyor.",
+   "missing_context": [
+    "Resmi savcılık açıklaması",
+    "Sayıları ilk veren kaynak"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon! 9 kişi gözaltına alındı, 2 kişi aranıyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 13 gözaltı daha",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar 'gözaltı kararı' ile 'gözaltına alındı' sayılarını farklı veriyor (13, 11, 9); olgular eşdeğer değil, ayrıca sunuma bağlı bir yargı ya da tercih gösterilmemiş.",
+   "alternative_explanation": "Farklı sayılar farklı olgulara (karar sayısı, yakalanan sayısı) karşılık geliyor.",
+   "missing_context": [
+    "Resmi sayıların dökümü"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında sıcak gelişme: Çok sayıda kişi gözaltına alındı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit 'sıcak gelişme' ve 'çok sayıda' diye vurgu yapıyor; bu vurgunun bir yargıya ya da karşı kanıtın yok sayılmasına bağlandığına dair açık ifade yok.",
+   "alternative_explanation": "Soruşturma haberlerinde 'son dakika' benzeri vurgu olağan bir tür kalıbı.",
+   "missing_context": [
+    "Vurgunun etkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "leveling-and-sharpening",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 13 yeni gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül ailesine yönelik yürütülen kara para aklama soruşturmasında 11 şüpheli daha gözaltına alındı.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak lede'i 11 şüphelinin gözaltına alındığını yazarken diğer kurumlar 11 karar, 9 gözaltı, 2 kişinin yurt dışında olduğunu veriyor; metin içinde karşılaştırma bazı var ve Yeni Şafak olguyu büyütmüş görünüyor. Yine de maddi etkisi ve bir sonuca yol açıp açmadığı gösterilmemiş.",
+   "alternative_explanation": "Yeni Şafak daha sonraki bir güncellemeyi (ör. 2 kişinin teslim olması) yansıtıyor olabilir.",
+   "missing_context": [
+    "Yeni Şafak'ın güncelleme zamanı",
+    "Resmi sayı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Kolay hatırlanan örnekten çıkarım yapan bir ifade yok; 'yeni dalga' haberin seri olduğunu bildiriyor.",
+   "alternative_explanation": "'Yeni dalga' soruşturmanın aşamalarını izleyen olgusal bir ifade.",
+   "missing_context": [
+    "Önceki dalgalara dair karşılaştırma"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kamuoyunda Sarıgül soruşturması olarak bilinen",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Bir bilginin kaynağının yanlış atfedildiği (ör. Mahiroğlu soruşturmasının Sarıgül ile karıştırılması) metinde gösterilmiyor; Sabah satırı farklı bir soruşturmadan söz ediyor.",
+   "alternative_explanation": "Kaynak belirsizliği yok; farklı soruşturmalar ayrı olaylar.",
+   "missing_context": [
+    "Atıf hatasını gösteren resmi kayıt"
+   ]
+  }
+ ]
+}

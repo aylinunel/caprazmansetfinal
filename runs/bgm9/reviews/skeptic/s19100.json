@@ -1,0 +1,274 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "labeling",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Katil Netanyahu devri sona erdi..",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Siyonist Binyamin Netanyahu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "mevcut Başbakan Binyamin Netanyahu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail'in geçici Başbakanı Binyamin Netanyahu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Aynı kişiye Star 'katil', Akit 'Siyonist', Mynet 'mevcut Başbakan', Cumhuriyet 'geçici Başbakan' diyor; ilk ikisi tanımlamanın ötesinde yargı taşıyor.",
+   "alternative_explanation": "Akit/Star/Sabah çizgisinde bu sözcükler editoryal siyasal söylemin parçası olabilir; yine de başlıkta kurumun kendi sesindeler.",
+   "missing_context": [
+    "Diğer kurumların etiketsiz kullanımının oranı"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Katil Netanyahu devri sona erdi.. İsrail'de Eisenkot hükümeti kurdu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İsrail'de Eisenkot hükümeti kurdu",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Star başlığındaki 'Katil' sözcüğü kurumun kendi sesinde değerlendirici; aynı olgu NTV/Anka'da bu sözcük olmadan aktarılıyor.",
+   "alternative_explanation": "Olgu (hükümetin kurulduğu açıklaması) değişmiyor; fark yalnız sözcük seçimi.",
+   "missing_context": [
+    "Sözcüğün hukuki dayanağı"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Netanyahu dönemi resmen bitti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Netanyahu dönemi sona eriyor",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Netanyahu dönemi kapanıyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı gelişme için 'resmen bitti', 'sona erdi', 'sona eriyor', 'kapanıyor' kullanılıyor; tamamlanmışlık ve kesinlik çağrışımı değişiyor. TGRT lede'i ise güvenoyu beklendiğini söylüyor.",
+   "alternative_explanation": "Fiil çekimi farkı kısmen zaman ve süreç bilgisine ait.",
+   "missing_context": [
+    "Güvenoyu sonucu"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sıra şimdi Meclis'te",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Netanyahu'dan ilk yanıt",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Süre Dolmadan Görüşmelerini Tamamladı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı gelişmeyi Haberler/Sondakika sonraki adıma (Meclis), Cumhuriyet Netanyahu'nun tepkisine, Onedio süre baskısına vurgu yaparak veriyor.",
+   "alternative_explanation": "Başlıklar farklı yayın saatlerinde farklı yeni bilgiyi öne almış olabilir.",
+   "missing_context": [
+    "Yayın saati ile gelişmenin sırası"
+   ]
+  },
+  {
+   "card_id": "consequence-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İsrail'de Netanyahu dönemi bitiyor! Eisenkot hükümeti kurdu",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "TGRT başlığı sonucu önce yazıyor, ama olayın kendisi (hükümetin kurulduğu bildirimi) aynı başlığın ikinci yarısında yer alıyor; koşul 1'deki 'olay yalnız lede'de' ifadesi sağlanmıyor.",
+   "alternative_explanation": "Başlık iki cümleli ve olayı içeriyor.",
+   "missing_context": [
+    "Başlıkta olayın yer almadığı bir örnek"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yeni gelişmeyle birlikte katil Netanyahu dönemi resmen sona erdi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah lede'inde hem değerlendirici etiket ('katil') hem kesinlik vurgusu ('resmen') var; ancak ikinci seçimin yön taşıyıp taşımadığı belirsiz, diğer kurumlar aynı olguyu bu birleşimsiz veriyor.",
+   "alternative_explanation": "Kesinlik vurgusu ('resmen') olgusal haber üslubu da olabilir.",
+   "missing_context": [
+    "Sabah'ın benzer olaylardaki kalıbı"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel müdürü fon soruşturmasında gözaltına alındı: Borsa İstanbul'un başına 'vekaleten' Atila Türeli getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Atila Türeli Kimdir, Kaç Yaşında, Nereli?",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet gözaltını, AA atamanın kendisini, Habertürk/Onedio ise kişiyi (kimdir, yaşı) öne çıkarıyor.",
+   "alternative_explanation": "Farklı yayın saatlerinde farklı bilgi mevcut olabilir.",
+   "missing_context": [
+    "Yayın saatleri"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında gözaltına alınan Borsa İstanbul Genel Müdürü Korkmaz Enes Ergun'un yerine Genel Müdür Yardımcısı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "NTV atamayı fon soruşturması içinde konumlandırıyor; olay soruşturmanın kurumsal sonucu olarak sunuluyor.",
+   "alternative_explanation": "Bağlam doğrulanabilir bir olgu, kusur değil.",
+   "missing_context": [
+    "Soruşturmanın aşaması"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul'da Enes Ergun'un yerine Atila Türeli geldi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Atila Türeli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Genel Müdürlüğe Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sözcü 'yerine geldi', Star 'Genel Müdürü oldu', Karar 'getirildi' diyor; 'oldu' atamanın vekaletliğini siliyor, 'yerine geldi' halefiyet çağrışımı taşıyor.",
+   "alternative_explanation": "Kısa başlık biçiminden doğan sadeleştirme olabilir.",
+   "missing_context": [
+    "Başlık dışındaki lede metni"
+   ]
+  },
+  {
+   "card_id": "spin",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kurumun yönetiminde kritik bir değişiklik yapıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "“suç örgütü üyeliği” ve “rüşvet” suçlamalarıyla gözaltına alınmasının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      2
+     ]
+    }
+   ],
+   "mechanism": "Karar lede'inde 'kritik bir değişiklik' değerlendirmesi ile suçlamaların seçilmesi aynı yönde; fakat suçlamalar soruşturmaya atfedilen olgu ve ikinci seçim kurumun kendi tercihi mi belirsiz.",
+   "alternative_explanation": "Suçlama bilgisi ilgili olgusal bağlam olabilir.",
+   "missing_context": [
+    "Suçlamaların resmi metni"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İkili seçenek sunan ifade yok.",
+   "alternative_explanation": "Metin olgusal atama haberi.",
+   "missing_context": [
+    "Seçenek sunan ifade"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Atila Türeli Kimdir, Kaç Yaşında, Nereli?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberturk/Onedio tek kişiye odaklanıyor, fakat yapısal/yinelenen bir sorun olduğunu gösteren bağlam sunulmuyor.",
+   "alternative_explanation": "Bir atama haberinin profili doğal bir takip.",
+   "missing_context": [
+    "Yapısal sorun bağlamı"
+   ]
+  }
+ ]
+}

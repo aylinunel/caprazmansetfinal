@@ -1,0 +1,203 @@
+{
+ "role": "skeptic",
+ "assessments": [
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türk spor tarihine geçti! Emre Sakçı, dünya şampiyonu oldu",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Türkiye'ye organizasyon tarihindeki ilk altın madalyayı kazandırdı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    }
+   ],
+   "mechanism": "Akşam 'Türk spor tarihine geçti!' derken Karar aynı ifadeyi 'organizasyon tarihindeki ilk altın' gibi doğrulanabilir bir olguya bağlıyor; NTV bu ifade olmadan aynı olguyu veriyor.",
+   "alternative_explanation": "'Tarihi' sözcüğü bu bağlamda ilk altın madalya olgusuyla desteklenmiş olabilir, yani olgunun ötesine geçmiyor olabilir.",
+   "missing_context": [
+    "Başarının gerçekten ilk olduğunun doğrulanması"
+   ]
+  },
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sakçı, finalde 25.14'lük dereceyle altın madalya elde etti",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "İstiklal Marşımızı okumak müthiş bir duyguydu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya rekorundan dünya şampiyonluğuna: Emre Sakçı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Takvim derece ve bakan tebriğini, Hürriyet sporcunun duygusunu, BirGün kariyer yolculuğunu (dünya rekoru) öne çıkarıyor.",
+   "alternative_explanation": "Aynı başarı için sayı, kişi ve süreç vurgusu olağan çeşitlilik.",
+   "missing_context": [
+    "Başlıkların okuyucu algısına etkisi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli yüzücü Emre Sakçı dünya şampiyonu oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Emre Sakçı, Dünya Kısa Kulvar Şampiyonası'nda 50 metre kurbağalamada altın kazandı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "contradicted",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "'Dünya şampiyonu' ve 'altın kazandı' aynı olguyu aynı olumlu çağrışımla anlatıyor; fark yalnızca terimin biçimsel tercihi.",
+   "alternative_explanation": "Eşanlamlı iki ifade; çağrışım farkı yok.",
+   "missing_context": [
+    "Çağrışım farkını gösteren bir örnek"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Türkiye'ye organizasyon tarihindeki ilk altın madalyayı kazandırdı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Dünya rekorundan dünya şampiyonluğuna: Emre Sakçı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Karar ve BirGün sonucu turnuva tarihi ve sporcunun rekor-şampiyonluk seyri içine yerleştiriyor.",
+   "alternative_explanation": "Bu bağlam doğrulanabilir bir olgu; yanıltıcı değil.",
+   "missing_context": [
+    "Rekor bilgisinin doğrulanması"
+   ]
+  },
+  {
+   "card_id": "episodic-framing",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli yüzücü Emre Sakçı kimdir? Kariyeri, madalyaları ve kırdığı dünya rekoru",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber tek sporcuya odaklanıyor, ancak konu yapısal bir sorun değil bir spor sonucu; yinelenen/yapısal sorun koşulu sağlanmıyor.",
+   "alternative_explanation": "Spor sonucu haberi doğası gereği kişi odaklı.",
+   "missing_context": [
+    "Yapısal bir sorun varsa bağlam"
+   ]
+  }
+ ]
+}
