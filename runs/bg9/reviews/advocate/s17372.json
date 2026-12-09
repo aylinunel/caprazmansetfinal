@@ -1,0 +1,202 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sayılar (11 gözaltı kararı, 9 gözaltı, 13 karar) birbirinden farklı bildiriliyor ancak hiçbir metin sonraki bir tahmini ilk rakama bağlamıyor.",
+   "alternative_explanation": "Rakam farkları Habertürk ve Yeni Şafak'ın farklı kaynak/operasyon sayımından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Rakamların resmi kaynağı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 11 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturması! 9 kişi daha gözaltına alındı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Aynı operasyon Sözcü'de '11 kişi hakkında gözaltı kararı' (karar), Hürriyet ve Posta'da '9 kişi daha gözaltına alındı' (uygulama) olarak sunuluyor; iki ifade aynı gerçeğin farklı referans noktalarını gösteriyor, ancak bir yargı veya öneriyi bu farka bağlayan ifade yok.",
+   "alternative_explanation": "Başlık farkı, lede'lerin her ikisini de verdiği iki sayının hangisinin seçildiğinden ibaret; kasıtlı çerçeve değil.",
+   "missing_context": [
+    "Okurun yargısına etkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında sıcak gelişme: Çok sayıda kişi gözaltına alındı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga! Çok sayıda gözaltı var",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Akit ve Star, kesin sayı yerine 'sıcak gelişme' ve 'çok sayıda' gibi çarpıcı ama belirsiz ifadeleri öne çıkarıyor; ancak bu vurgunun bir yargıya bağlandığı veya karşı kanıtı bastırdığı gösterilmiyor.",
+   "alternative_explanation": "Belirsiz sayı ifadesi başlık kısaltma pratiği olabilir; lede'de sayılar veriliyor.",
+   "missing_context": [
+    "Star'ın tam metni"
+   ]
+  },
+  {
+   "card_id": "leveling-and-sharpening",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül ailesine yönelik yürütülen kara para aklama soruşturmasında 11 şüpheli daha gözaltına alındı.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Haklarında gözaltı kararı verilen 11 şüpheliden 9'u yakalanırken",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Yeni Şafak lede'i '11 şüpheli daha gözaltına alındı' diyerek kararı gözaltı sayısına çeviriyor; TGRT, Evrensel ve diğerleri 11 karardan 9'unun yakalandığını belirtiyor. Bu, mevcut bir temel karşılaştırmayla ('9 gözaltı') keskinleştirilmiş bir aktarım olabilir; ancak maddi ve sonuca etkili olduğu gösterilmiyor.",
+   "alternative_explanation": "Yeni Şafak daha erken bir bülteni yansıtıyor olabilir; 2 kişinin yakalanması sonradan duyurulmuş olabilir.",
+   "missing_context": [
+    "Yeni Şafak'ın kaynağı ve yayın saati",
+    "Karar ve gözaltı sayılarının resmi dökümü"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin bir yargıyı hatırlama kolaylığına veya canlı örneğe dayandırmıyor.",
+   "alternative_explanation": "Gelişme bildirimi olgusal.",
+   "missing_context": [
+    "Yok"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Cafer Mahiroğlu soruşturmasında yeni gelişme: 1 şüpheli gözaltına alındı!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sabah'ın başlığı farklı bir soruşturmaya (Cafer Mahiroğlu) ait ve Sarıgül dosyasıyla birlikte gruplanmış; ancak hiçbir metin hatırlanan bir öğenin kaynağını karıştırdığını ortaya koymuyor.",
+   "alternative_explanation": "Sabah satırı olay eşleştirmesinde gruplama hatası olabilir; kaynak karışıklığı değil.",
+   "missing_context": [
+    "Sabah öğesinin neden bu olaya eşlendiği"
+   ]
+  }
+ ]
+}

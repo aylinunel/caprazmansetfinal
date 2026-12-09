@@ -1,0 +1,200 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "in-group-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli yüzücü Emre Sakçı dünya şampiyonu!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler ortak 'milli' çerçevesi kullanıyor ('Milli yüzücü', 'Türkiye'nin') ancak ait olunan gruba göre kredibilite, suçlama veya ayrımcı bir ölçüt farkı gösterilmiyor; gruba aidiyet tek başına yeterli değil.",
+   "alternative_explanation": "'Milli yüzücü' sporcunun resmi statüsünü belirten standart adlandırmadır.",
+   "missing_context": [
+    "Yabancı rakiplere yönelik farklı bir ölçüt var mı"
+   ]
+  },
+  {
+   "card_id": "affect-heuristic",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstiklal Marşımızı orada okumak, Türk bayrağını elime almak muhteşem bir duyguydu.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet'te sporcunun duygusu ('muhteşem bir duyguydu') aktarılıyor; ancak bu duygu bir risk/fayda tahmini veya karar ölçütünün yerini almıyor, yalnızca sporcunun ifadesi.",
+   "alternative_explanation": "Röportaj, ölçütle ilgisiz duygu aktarımı; yargıya dönüşmüyor.",
+   "missing_context": [
+    "Duygunun bir karara dönüştüğüne dair kanıt"
+   ]
+  },
+  {
+   "card_id": "halo-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Gençlik ve Spor Bakanı Osman Aşkın Bak, şampiyon yüzücüyü tebrik etti.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim'de sporcunun başarısı bakanın tebriğiyle birlikte veriliyor; bir alandaki olumlu izlenimin ayrı bir yargıya aktarıldığına dair ifade yok.",
+   "alternative_explanation": "Bakan tebriği haber değeri taşıyan resmi tepkidir.",
+   "missing_context": [
+    "Başka alanlarda sporcuyla ilgili bir yargı olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Emre Sakçı, Çin'deki Dünya Kısa Kulvar Yüzme Şampiyonası'nda finale kaldı",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "AA ve Ensonhaber 'finale kaldı' başlığını verirken diğerleri 'dünya şampiyonu' diyor; bunlar eşdeğer sunuş değil, yarışın farklı aşamaları.",
+   "alternative_explanation": "Fark, olayın zamanlamasından kaynaklanıyor.",
+   "missing_context": [
+    "Başlıkların yayın saatleri"
+   ]
+  },
+  {
+   "card_id": "recency-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Milli yüzücü Emre Sakçı'dan bir başarı daha! Dünya Şampiyonası'nda finale yükseldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Ahaber'in 09:36 başlığı şampiyonluk haberleri yayımlandıktan sonra eski aşamaya ('finale yükseldi') dönüyor; bir sıra mevcut ancak daha sonraki bilginin daha fazla ağırlık aldığı gösterilmiyor.",
+   "alternative_explanation": "Ahaber başlığı eski bir bülteni yinelemiş veya ayrı bir yarışı kastediyor olabilir.",
+   "missing_context": [
+    "Ahaber'in lede'i",
+    "Yayın zamanlama bilgisi"
+   ]
+  },
+  {
+   "card_id": "primacy-effect",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sıralı bilgi ögeleri arasında önceki bilginin daha iyi hatırlandığına dair bir ifade yok.",
+   "alternative_explanation": "Haber akışı zamana bağlı güncelleme.",
+   "missing_context": [
+    "Yok"
+   ]
+  }
+ ]
+}

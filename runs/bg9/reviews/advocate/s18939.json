@@ -1,0 +1,229 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Erzurum'da okullar tatil edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sakarya'da okullar tatil mi? Açıklama geldi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Habertürk ve Vatan kar tatili haberini İstanbul yerine Erzurum ve Sakarya için veriyor; yani kurumlar arası eşzamanlı karşılaştırma, aynı hava olayına dikkatin eşit olmadığını gösteriyor. Ancak bu eşitsizlik belirli bir sonuca bağlanmıyor.",
+   "alternative_explanation": "Yerel haber seçimi, kurumun izleyici kitlesi veya yerel kaynak erişimiyle açıklanabilir.",
+   "missing_context": [
+    "Dikkat/girdi kayıtları",
+    "Habertürk'ün İstanbul için ayrı haberi olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da okullar yarın tatil değil!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "eğitim ve öğretime devam edileceğini",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haber7 aynı kararı olumsuz ifadeyle ('tatil değil!'), Mynet ve Star ise 'eğitime devam edilecek' diyerek olumlu ifadeyle veriyor; olgular eşdeğer, sunuş farklı. Ancak bir yargı veya tercihin bu farka bağlandığı metinde yok.",
+   "alternative_explanation": "Aynı kararın farklı sözcüklerle verilmesi başlık yazım tercihi.",
+   "missing_context": [
+    "Okur tepkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da kar alarmı! Yarın okullar tatil olacak mı?",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hürriyet ve CNN Türk 'kar alarmı' gibi çarpıcı bir ifadeyi öne çıkarıyor, oysa Vali kentte hayatı olumsuz etkileyecek kar beklenmediğini belirtiyor; vurgu ile karşı kanıt arasında gerilim var ama metin bir yargının bu vurguya dayandığını açıkça göstermiyor.",
+   "alternative_explanation": "Başlık dili okur ilgisini çekme amaçlı olabilir; Hürriyet'in lede'i kuvvetli yağış uyarısını aktarıyor.",
+   "missing_context": [
+    "Başlığın okur kararına etkisi"
+   ]
+  },
+  {
+   "card_id": "normalcy-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul Valisi Davut Gül, kentte yarın hayatı olumsuz etkileyecek kar yağışı beklenmediğinden eğitim ve öğretime devam edileceğini bildirdi.",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "AKOM'un sarı kodlu uyarısının ardından",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "AKOM'un sarı kodlu uyarısı özel bir uyarı olarak anılıyor ve Vali karar günü olumsuz etki beklenmediğini söyleyerek tatili reddediyor; ancak bu bir normal koşulların süreceği varsayımı mı yoksa güncel meteorolojik değerlendirme mi olduğu metinden ayrılamıyor, hazırlıksızlık da gösterilmiyor.",
+   "alternative_explanation": "Vali 'meteorolojik verilere' dayanıyor (Haber7, Aydınlık); bu gerekçeli bir risk değerlendirmesi, normalcy bias değil.",
+   "missing_context": [
+    "Gerçekleşen kar yağışı miktarı",
+    "Vali kararının sonuçları"
+   ]
+  },
+  {
+   "card_id": "messenger-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Vali Gül'den açıklama geldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlıklar iddiayı Vali Gül'e bağlıyor (aynı mesaj kaynağı), ancak aynı iddianın mesajcı değişince farklı değerlendirildiğine dair karşılaştırma yok.",
+   "alternative_explanation": "Okulların tatil kararı yasal olarak valinin yetkisinde; kaynağın vurgulanması içerikle uyumlu.",
+   "missing_context": [
+    "Aynı bilginin başka kaynaktan nasıl karşılandığı"
+   ]
+  },
+  {
+   "card_id": "ambiguity-effect",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yarın ne olacağıyla ilgili de meteorolojik tahminleri alacağız.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "BirGün'de Vali kararı belirsiz meteorolojik tahminler gelene kadar erteliyor; bu, bilgi toplamak için erteleme ve ambiguity effect'in bir karşı örneği, bilinen/bilinmeyen olasılıklı seçenek karşılaştırması yok.",
+   "alternative_explanation": "Karar ertelemesi riskli kar tahminleri karşısında bilgi bekleme gerekçesine dayanıyor.",
+   "missing_context": [
+    "Alternatif eylem seçenekleri"
+   ]
+  }
+ ]
+}

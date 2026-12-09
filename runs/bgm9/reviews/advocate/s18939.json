@@ -1,0 +1,258 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da kar alarmı!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Erzurum'da okullar tatil edildi",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Vali Gül açıkladı: İstanbul'da okullar yarın tatil değil!",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı gün Hürriyet ve CNN Türk hava tehlikesini ('kar alarmı'), Haber7 kararı ('tatil değil!'), Habertürk ve Vatan ise başka il kararlarını, Karar 'Sibirya soğuklarını' öne çıkarıyor.",
+   "alternative_explanation": "Başlıklar farklı saatlerde yayımlanmış; kararın verilmesinden önce ve sonra başlık odağı değişiyor.",
+   "missing_context": [
+    "Başlık yayın saatleriyle karar zamanı eşleştirmesi"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "okulların açık olacağını",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "tatil değil!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "kar yağışı alarmına geçildi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı kararı Haber7 'tatil değil!', Aydınlık 'okulların açık olacağı', Star ve Mynet 'eğitime devam' diye anlatırken; kar için CNN Türk 'alarm', diğerleri 'kar yağışı' diyor. Çağrışımlar farklı.",
+   "alternative_explanation": "Eş anlamlı ifadeler başlık kısaltması nedeniyle değişiyor olabilir.",
+   "missing_context": [
+    "Okur algısı"
+   ]
+  },
+  {
+   "card_id": "fear-appeal",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "megakent İstanbul'da kar yağışı alarmına geçildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "yüksek kesimlerde karla karışık yağmur ve yer yer kar yağışı görüleceğini",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "CNN Türk 'kar alarmı' / 'alarmına geçildi' tehdit sözcüğünü kendi sesiyle kullanıyor, aynı lede'de beklenen etkiyi 'yüksek kesimlerde karla karışık yağmur ve yer yer kar' olarak tanımlıyor; alarm sözcüğü bu ölçekle orantısız görünüyor.",
+   "alternative_explanation": "'Alarm' meteorolojik uyarı sisteminin (sarı kod) bir karşılığı olarak kullanılmış olabilir.",
+   "missing_context": [
+    "Uyarının gerçek şiddeti",
+    "CNN Türk'ün tam metni"
+   ]
+  },
+  {
+   "card_id": "loaded-language",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kar yağışına geri sayım",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sibirya soğuklarının etkisi altına giren",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "Sabah 'geri sayım' ve Karar 'Sibirya soğukları' gibi dramatik ifadeler kullanıyor; ancak bunlar 'skandal/şok' türü açık değer yargısı değil, betimleyici abartı. Aynı olgular NTV ve Sözcü'de bu sözcükler olmadan veriliyor.",
+   "alternative_explanation": "Kış haberlerinde 'Sibirya soğukları' yerleşik metafordur.",
+   "missing_context": [
+    "Kriter belirsizliği"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İstanbul'da okullar tatil olacak mı?",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "tatil seçeneğinin gündeme gelebileceğini",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Birçok başlık sonucu 'tatil mi değil mi' ikilisine indirgiyor; Cumhuriyet lede'i ise trafiğe bağlı koşullu tatil seçeneğinden, Sakarya ve diğer illerde kısmi (taşımalı eğitim) ara verilmesinden söz ediyor. İkili çerçeve başlık biçimidir, ancak gerçek üçüncü seçenek bağlamda var.",
+   "alternative_explanation": "Evet/hayır başlığı okurun aradığı sorudur; zorlayıcı bir ya/ya da argümanı değil.",
+   "missing_context": [
+    "Kısmi tatil seçeneğinin İstanbul için gündemde olup olmadığı"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "İçişleri Bakanı Mustafa Çiftçi, olumsuz hava koşulları nedeniyle 11 ilin tamamında, 19 ilin çeşitli ilçelerinde eğitime 1 gün ara",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Hürriyet lede'i İstanbul kararını ülke geneli uyarılarla (6 il turuncu, 43 il sarı) ve 11 il/19 ilçede eğitime ara verilmesiyle geniş bir bağlama yerleştiriyor.",
+   "alternative_explanation": "Bu bilgi aynı gün içi bilgi derlemesi; uzun dönemli bir seri değil.",
+   "missing_context": [
+    "Önceki kış tatil kararları"
+   ]
+  }
+ ]
+}

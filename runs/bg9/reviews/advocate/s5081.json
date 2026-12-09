@@ -1,0 +1,193 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürü Atila Türeli oldu",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Star başlığı 'Genel Müdürü Atila Türeli oldu' diyerek vekaleti atlıyor, AA, TGRT ve Akit ise 'vekaleten getirildi' diyor; aynı atamanın kalıcılık çağrışımı farklı sunuluyor, ancak bir yargı veya tercihin bu farka bağlandığı metinde yok (Star lede'inde vekalet belirtiliyor).",
+   "alternative_explanation": "Star başlık kısaltması olabilir; lede'de 'vekaleten' açıkça yer alıyor.",
+   "missing_context": [
+    "Star'ın başlık seçim gerekçesi"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "kurumun yönetiminde kritik bir değişiklik yapıldı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Karar, değişikliği 'kritik' diye öne çıkarıyor ve 'suç örgütü üyeliği' ile 'rüşvet' suçlamalarını belirgin tutuyor; ancak bu vurgunun bir yargıya bağlandığı veya karşı kanıtın yok sayıldığı gösterilmiyor.",
+   "alternative_explanation": "Soruşturma bağlamı atamanın nedenini açıklayan olgusal bilgi.",
+   "missing_context": [
+    "Karar'ın aynı ayrıntıyı başka haberlerde nasıl ele aldığı"
+   ]
+  },
+  {
+   "card_id": "attentional-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Fon soruşturması kapsamında gözaltına alınan Borsa İstanbul Genel Müdürü Korkmaz Enes Ergun'un yerine Genel Müdür Yardımcısı Atila Türeli vekaleten görevlendirildi.",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Borsa İstanbul AŞ Genel Müdürlüğü görevine vekaleten Atila Türeli getirildi",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Eşzamanlı yayımlanan metinlerde NTV, Cumhuriyet, Karar, Milli Gazete ve Evrensel fon soruşturması ve gözaltını ana bağlam olarak verirken AA, TGRT, Akit, BirGün ve Sabah bu ilgili bilgiyi vermeden yalnızca ataması bildiriyor; bu, aynı olaydaki ilgili malzemeye eşit olmayan dikkat gösterdiğini gösteriyor. Ancak bu eşitsizliğin belirli bir sonuca veya hataya bağlandığı belgelenmiyor.",
+   "alternative_explanation": "Kısa kurumsal duyuru metinleri (AA) yalnızca atamayı bildiren resmi açıklamayı kopyalamış olabilir.",
+   "missing_context": [
+    "Resmi KAP/Borsa İstanbul açıklamasının metni",
+    "Dikkat/girdi kayıtları"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel Müdür Yardımcısı Atilla Türeli, Yönetim Kurulu kararıyla vekaleten genel müdür olarak getirildi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Cumhuriyet atamayı Yönetim Kurulu kararına dayandırıyor; yetkili makam tanımlı, ancak bir iddianın makam nedeniyle kabul edildiği veya karşıt kanıtın göz ardı edildiği gösterilmiyor.",
+   "alternative_explanation": "Atamada kurul kararının belirtilmesi hukuki gereklilik ve olgusal bilgi.",
+   "missing_context": [
+    "Atamanın kurum içi dayanağı"
+   ]
+  },
+  {
+   "card_id": "source-confusion",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Genel Müdür Yardımcısı Atilla Türeli",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Atila Türeli",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Cumhuriyet 'Atilla' yazımını, çoğu kurum 'Atila' yazımını kullanıyor; bu bir yazım farkı olup hatırlanan bir öğenin kaynağını karıştırmak değil.",
+   "alternative_explanation": "Ad yazımı farkı basit bir yazım hatası/varyantı.",
+   "missing_context": [
+    "Kişinin resmi adı"
+   ]
+  }
+ ]
+}

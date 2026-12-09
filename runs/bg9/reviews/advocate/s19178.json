@@ -1,0 +1,199 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "framing-effect",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Göçükteki işçiler kurtarıldı",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Yaralı sayısı 16'ya yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Haberler/Sondakika 'işçiler kurtarıldı' olumlu çerçevesini, Sol ise 'yaralı sayısı 16'ya yükseldi' olumsuz çerçevesini seçiyor; ancak sayılar 13/14/16 arasında değiştiği için iki ifade açıkça eşdeğer olgular olarak kurulmuyor ve hiçbir metin bir yargıyı bu sunuş farkına bağlamıyor.",
+   "alternative_explanation": "Fark, olay günü sayıların güncellenmesinden (13, 14, 16 yaralı; 46 tahliye) ve kurumların farklı resmi açıklamaları kaynak almasından kaynaklanıyor olabilir.",
+   "missing_context": [
+    "Başlıkların aynı anki rakamlara göre eşleştirilmesi",
+    "Okur tepkisini gösteren veri"
+   ]
+  },
+  {
+   "card_id": "anchoring-bias",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "İlk rakam (AA'nın erken haberi, 13 yaralı) sonraki bir tahmine çapa olarak bağlanmıyor; sayılar yeni açıklamalarla değişiyor (14, 16).",
+   "alternative_explanation": "Rakam farkları güncellemeden kaynaklanıyor.",
+   "missing_context": [
+    "Bir tahminin ilk değere bağlandığına dair ifade"
+   ]
+  },
+  {
+   "card_id": "salience-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Kurtulan işçi yaşadıklarını anlattı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Takvim başlığı canlı tanık anlatısını ('Kurtulan işçi yaşadıklarını anlattı') öne çıkarıyor; ancak bu çarpıcı ayrıntının bir yargıya veya karara bağlandığı veya karşı kanıtın yok sayıldığı metinde gösterilmiyor.",
+   "alternative_explanation": "Tanık anlatısı afet haberlerinde olağan bir haber değeri ögesidir.",
+   "missing_context": [
+    "Vurgunun bir yargıyı etkilediğine dair kanıt",
+    "Takvim'in başlık dışı içeriği"
+   ]
+  },
+  {
+   "card_id": "authority-bias",
+   "verdict": "not_supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sağlık Bakanı Kemal Memişoğlu, \"Yaralanan 16 vatandaşımızın tedavileri hastanelerimizde sürmektedir.\" dedi.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0
+     ]
+    }
+   ],
+   "mechanism": "Yeni Şafak ve Mynet bakanların açıklamalarını aktarıyor, yani yetkili kaynak tanımlanıyor; ancak bir iddianın yalnızca makam nedeniyle kabul edildiği veya karşıt kanıtın göz ardı edildiği gösterilmiyor.",
+   "alternative_explanation": "Bakan açıklamasına dayanmak afet haberinde sağlık ve tahliye bilgisi için doğru ve gerekli kaynak kullanımıdır.",
+   "missing_context": [
+    "Sendika açıklamasının (13 yaralı) bakan rakamlarıyla çelişip çelişmediği ve ihmal edilip edilmediği"
+   ]
+  },
+  {
+   "card_id": "negativity-bias",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Yaralı sayısı 16'ya yükseldi",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": [
+      0
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Sol başlığı olumsuz gelişmeyi (artan yaralı sayısı) öne çıkarıyor; Sabah ise tüm işçilerin kurtarıldığını öne çıkarıyor. Olumsuz kanıta orantısız ağırlık verildiği veya bir kararı etkilediği metinden gösterilemiyor.",
+   "alternative_explanation": "Yaralı sayısının yükselmesi gerçek bir gelişme; olumsuz başlık orantılı olabilir.",
+   "missing_context": [
+    "Olumlu ve olumsuz bilgilerin karşılaştırmalı dağılımı"
+   ]
+  },
+  {
+   "card_id": "availability-heuristic",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir metin bir tahmini veya risk yargısını hatırlama kolaylığına dayandırmıyor; haber olay ve açıklamaları aktarıyor.",
+   "alternative_explanation": "Afet haberi olgusal bildirimdir.",
+   "missing_context": [
+    "2022 Amasra kazasına atıf olup olmadığı"
+   ]
+  }
+ ]
+}

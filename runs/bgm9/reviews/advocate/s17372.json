@@ -1,0 +1,236 @@
+{
+ "role": "advocate",
+ "assessments": [
+  {
+   "card_id": "emphasis-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında 11 kişi hakkında gözaltı kararı",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni operasyon dalgası: 11 şüpheli gözaltında, 2 isim firari!",
+     "kind": "behavioral"
+    },
+    {
+     "source": "text",
+     "quote": "9 kişi gözaltına alındı, 2 kişi aranıyor",
+     "kind": "behavioral"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı operasyonu Sözcü karar sayısına (11), Hürriyet ve Posta yakalananlara (9 daha), Milli Gazete firari kalanlara (2 isim firari), Sondakika ve Haberler aranan kişilere, Akit ise genel 'sıcak gelişme' boyutuna odaklıyor.",
+   "alternative_explanation": "Sayılar tek bir bülten içinde birlikte veriliyor; başlıklardaki seçim lede'in ilk cümlesinden kısaltma kaynaklı olabilir.",
+   "missing_context": [
+    "Başlık seçim kriterleri"
+   ]
+  },
+  {
+   "card_id": "word-choice",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "2 isim firari!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "2 şüphelinin yurt dışında olduğu belirtildi",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "9 şüpheli yakalandı",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "condition_index": 2,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "mechanism": "Aynı iki kişi Milli Gazete'de 'firari', Sol'da 'yurt dışında olduğu belirtildi', Sondakika'da 'aranıyor' diye adlandırılıyor; 9 kişi için de 'yakalandı' (Türkiye Gazetesi) ile 'gözaltına alındı' (Evrensel) kullanılıyor. 'Firari' kaçış ve suç çağrışımı taşıyor.",
+   "alternative_explanation": "'Firari' hukuken yakalama kararı olan kişi için teknik bir terim olabilir; ancak metinde bunun resmi açıklama olduğu belirtilmiyor.",
+   "missing_context": [
+    "Haklarında yakalama kararı bulunup bulunmadığı"
+   ]
+  },
+  {
+   "card_id": "responsibility-framing",
+   "verdict": "uncertain",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "11 şüpheli gözaltında, 2 isim firari!",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Mustafa Sarıgül soruşturmasında yeni dalga!",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Soruşturma sürerken Milli Gazete başlığı iki kişiyi atıf işaretsiz 'firari' diye nitelendiriyor ve Ahaber başlıkta tek bir kişi adını (Mustafa Sarıgül) soruşturmanın adı yapıyor; iddia/savcılığa göre gibi bir işaret yok, ancak doğrudan suç atfı yapıldığı net değil.",
+   "alternative_explanation": "Soruşturmanın kamuoyunda 'Sarıgül soruşturması' diye anılması adlandırma kolaylığıdır; 'firari' bir yakalama kararının teknik karşılığı olabilir.",
+   "missing_context": [
+    "Milli Gazete'nin lede'i",
+    "Firari nitelemesinin resmi dayanağı"
+   ]
+  },
+  {
+   "card_id": "cherry-picking",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 2,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Başlık ve lede'ler belirli bir genel sonuç öne sürmüyor; sağlanan bağlamda sonucu sınırlayan aynı kaynaktan başka rakamlar da yok.",
+   "alternative_explanation": "Bildirilen gözaltı rakamları olgusal; genel bir hüküm yok.",
+   "missing_context": [
+    "Operasyonun resmi basın açıklaması"
+   ]
+  },
+  {
+   "card_id": "thematic-framing",
+   "verdict": "supported",
+   "evidence": [
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında yeni dalga operasyon",
+     "kind": "statement"
+    },
+    {
+     "source": "text",
+     "quote": "Sarıgül soruşturmasında farklı tarihlerde alınan gözaltı ve tutuklama kararlarına ilişkin bilgiler.",
+     "kind": "statement"
+    }
+   ],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    },
+    {
+     "condition_index": 1,
+     "status": "satisfied",
+     "evidence_indices": [
+      0,
+      1
+     ]
+    }
+   ],
+   "mechanism": "TGRT, Sözcü ve Türkiye Gazetesi 'yeni dalga' ifadesiyle, Mynet ise 'farklı tarihlerde alınan gözaltı ve tutuklama kararları' ifadesiyle haberi bir operasyon serisi bağlamına yerleştiriyor.",
+   "alternative_explanation": "'Yeni dalga' haber diline yerleşmiş standart ifadedir ve yalnızca devam eden soruşturmayı belirtiyor olabilir.",
+   "missing_context": [
+    "Önceki dalgaların tarih ve sayıları"
+   ]
+  },
+  {
+   "card_id": "false-dilemma",
+   "verdict": "not_supported",
+   "evidence": [],
+   "necessary_conditions": [
+    {
+     "condition_index": 0,
+     "status": "contradicted",
+     "evidence_indices": []
+    },
+    {
+     "condition_index": 1,
+     "status": "unknown",
+     "evidence_indices": []
+    }
+   ],
+   "mechanism": "Hiçbir başlık iki seçeneği tek seçenek olarak sunmuyor.",
+   "alternative_explanation": "Operasyon haberi.",
+   "missing_context": [
+    "Yok"
+   ]
+  }
+ ]
+}
