@@ -10,9 +10,9 @@ STAGES = {"stage-A-slant", "stage-B-events", "stage-C-wording", "stage-D-framing
           "stage-F-statistics", "stage-G-robustness", "stage-H-dataset"}
 THEMES = {"persuasion-taxonomy", "framing-theory", "tr-media-context", "llm-review"}
 VERIFIED = {"doi", "arxiv", "title", "unchecked"}
-# Cards with no verified literature anchor yet. Neither the SemEval-2023 taxonomy nor the framing
-# literature has a matching technique; remove a card from here once an anchor is added to the bib.
-KNOWN_GAPS = {"selective-statistics"}
+# Cards with no verified literature anchor yet; remove a card from here once an anchor is added to the bib.
+# Empty since selective-statistics got its (partial) anchor, Gigerenzer et al. 2007 and Moynihan et al. 2000.
+KNOWN_GAPS: set[str] = set()
 # usedby targets that are design documents outside the repo, not files.
 DOC_TARGETS = {"turkish-dataset-design"}
 

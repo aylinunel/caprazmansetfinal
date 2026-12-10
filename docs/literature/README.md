@@ -1,6 +1,6 @@
 # Literature
 
-`references.bib` holds the works the analysis pipeline, the BiasGuard cards and the Turkish dataset design rely on: 84 entries, updated 2026-12-10.
+`references.bib` holds the works the analysis pipeline, the BiasGuard cards and the Turkish dataset design rely on: 89 entries, updated 2026-12-10.
 It starts from the 45-entry literature review of the same day and keeps all of it, with corrections.
 It adds the persuasion-technique taxonomy and its datasets, framing theory, and the statistics the pipeline computes.
 `tests_repo/test_literature.py` checks the file on every test run.
@@ -59,9 +59,19 @@ SemEval subtask 2's frames come from the Media Frames Corpus (Card et al. 2015),
 | word-choice | candidate | hamborg-2019-wcl50, hamborg-2020-wcl-srw, spinde-2021-babe, spinde-2021-bias-words |
 | causal-overclaim | candidate | piskorski-2023-semeval-task3 (Causal Oversimplification) |
 | spin | candidate | piskorski-2023-semeval-task3 (Exaggeration-Minimisation, partial match) |
-| selective-statistics | candidate | **none yet.** No SemEval technique or framing work matches it; the test lists it as a known gap. |
+| selective-statistics | candidate | gigerenzer-2007-health-statistics (primary), moynihan-2000-medications-news (supporting); context: sacco-2000-crime-statistics, best-2012-damned-lies, kouts-klemm-2026-data-literacy. **Partial match** (see below). |
 
-To close the gap, add a verified source with `usedby = {selective-statistics}` and remove the card from `KNOWN_GAPS` in the test.
+### How the selective-statistics anchor was chosen (2026-12-10)
+
+No media-bias or persuasion taxonomy defines the card's technique. Neither SemEval-2023, Spinde et al. 2023 nor Menzner & Leidner 2026 has a statistics type; Menzner & Leidner mention "statistics that do not add up" only as a clue for omission.
+The search therefore moved to research on numbers in the news. In OpenAlex, eight candidates were graded.
+A council of three stances, all from one model, then weighed them. Its confidence was 0.7.
+
+- **Gigerenzer et al. 2007** is the primary anchor. It shows that nontransparent number formats change what a figure means: relative risk without the absolute base, and survival rates instead of mortality. Such framing may be unintentional or deliberate, and journalists are among those who misread it. The card's narrow-denominator definition is one case of this, so the match is partial.
+- **Moynihan et al. 2000** shows the pattern is a property of news text: 83% of the US stories that quantified a drug's benefit gave the relative figure only.
+- Both were checked against their abstracts (PubMed 26161749 and 10833211). The publishers blocked the full texts, so a domain reviewer should confirm the fit before the card goes live.
+
+`KNOWN_GAPS` in the test is now empty. Any new card without a source fails the test.
 
 ## What changed from the 2026-12-10 review
 

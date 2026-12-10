@@ -184,7 +184,10 @@ function yzMethodHtml() {
         "mecazi çerçeveleme Gamson ve Modigliani’nin (1989) çerçeveleme araçlarına; vurgu çerçevelemesi Medya Çerçeveleri Derlemi’nin politika boyutlarına (Card vd., 2015) karşılık gelir. " +
         "Duygu yüklü dil, etiketleme, kanıtsız nedensellik ve genel eğilim kartları, SemEval-2023 Görev 3 ikna teknikleri sınıflamasındaki Loaded Language, Name Calling–Labeling, " +
         "Causal Oversimplification ve Exaggeration–Minimisation tekniklerine karşılık gelir (Piskorski vd., 2023); bu sınıflama Propaganda Teknikleri Derlemi’nden türemiştir (Da San Martino vd., 2019). " +
-        "Sözcük seçimi kartı, aynı aktörün kurumlarca farklı adlandırılmasını inceleyen çalışmaya dayanır (Hamborg vd., 2019). Seçici istatistik kartının bu literatürde karşılığı yoktur. " +
+        "Sözcük seçimi kartı, aynı aktörün kurumlarca farklı adlandırılmasını inceleyen çalışmaya dayanır (Hamborg vd., 2019). " +
+        "Seçici istatistik kartı, karşılaştırma tabanının seçiminin bir sayının anlamını değiştirdiğini gösteren çalışmalara karşılık gelir: sağlık istatistikleri çoğu zaman şeffaf olmayan biçimde sunulur " +
+        "(ör. mutlak taban olmadan verilen göreli risk), bu sunum bilinçsiz de bilinçli de olabilir ve gazeteciler de bu sayıları yanlış okur (Gigerenzer vd., 2007); ilaç yararını sayıyla veren haberlerin çoğu " +
+        "yalnızca göreli oranı verir (Moynihan vd., 2000). Kartın dar payda tanımı bunun bir alt türüdür; eşleşme kısmidir. " +
         "Eşleşmeler elle yapılmıştır, bire bir değildir ve sınanmamıştır.</p><ul>" +
         "<li><b>AI incelemesinde yayında:</b> " + (c.ai.length ? names(c.ai) : "henüz yok") + ".</li>" +
         "<li><b>Kural tabanlı puanlayıcıyla ölçülen:</b> " + (c.scorer.length ? names(c.scorer) : "yok") + ".</li>" +
