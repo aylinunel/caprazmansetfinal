@@ -19,7 +19,9 @@ import argparse
 import gzip
 import hashlib
 import json
+import os
 import re
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -36,6 +38,21 @@ BREAKER = 5  # consecutive failed batches before the dispatcher stops (see AGENT
 
 def _load(path: Path) -> Any:
     return json.loads(gzip.decompress(path.read_bytes()))
+
+
+def write_atomic(path: Path, data: bytes) -> None:
+    """Write through a temp file in the same folder, then os.replace: a crash never leaves a truncated file."""
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "wb") as fh:
+            fh.write(data)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.chmod(tmp, path.stat().st_mode & 0o777 if path.exists() else 0o644)
+        os.replace(tmp, path)
+    except BaseException:
+        os.unlink(tmp)
+        raise
 
 
 def event_inputs(build: Path, top: int) -> list[dict[str, Any]]:
@@ -428,7 +445,7 @@ def main() -> None:
         from capraz_pipeline.narratives import merge
         merge(core)
         core["BGS"] = json.loads((Path(__file__).resolve().parents[1] / "docs" / "biasguard-simulation" / "summary.json").read_text())
-        core_path.write_bytes(gzip.compress(json.dumps(core, ensure_ascii=False, separators=(",", ":")).encode()))
+        write_atomic(core_path, gzip.compress(json.dumps(core, ensure_ascii=False, separators=(",", ":")).encode()))
         print(core_path)
     else:
         res = apply(a.run, a.card_status, a.pack, catalog=a.catalog)

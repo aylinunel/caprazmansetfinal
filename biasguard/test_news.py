@@ -3,12 +3,14 @@
     python -m unittest biasguard.test_news -v
 """
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from biasguard.engine import BiasGuard
-from biasguard.news import FileReviewer, apply, merge_explain, validate_explain
+from biasguard.news import FileReviewer, apply, merge_explain, validate_explain, write_atomic
 
 TEXT = "[A · 09:00] Bakan: kriz yok — Açıklama tekrarlandı\n[B · 09:05] Krizi herkes görüyor, bakan inkâr etti"
 CONTEXT = "Olay: Bakan açıklaması\nKurumlar: A, B"
@@ -294,6 +296,28 @@ class PromptTests(unittest.TestCase):
         payload = prompt.split("<input>\n", 1)[1].rsplit("\n</input>", 1)[0]
         self.assertEqual(json.loads(payload)["text"], attack)
 
+
+
+class WriteAtomicTest(unittest.TestCase):
+    def test_replaces_the_file_and_keeps_its_mode(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "core.bin"
+            p.write_bytes(b"old")
+            p.chmod(0o644)
+            write_atomic(p, b"new")
+            self.assertEqual(p.read_bytes(), b"new")
+            self.assertEqual(p.stat().st_mode & 0o777, 0o644)
+            self.assertEqual(os.listdir(d), ["core.bin"])
+
+    def test_a_crash_mid_write_leaves_the_old_file_whole(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "core.bin"
+            p.write_bytes(b"old complete pack")
+            with mock.patch("biasguard.news.os.replace", side_effect=OSError("disk full")):
+                with self.assertRaises(OSError):
+                    write_atomic(p, b"new")
+            self.assertEqual(p.read_bytes(), b"old complete pack")
+            self.assertEqual(os.listdir(d), ["core.bin"])
 
 if __name__ == "__main__":
     unittest.main()
