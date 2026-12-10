@@ -1,4 +1,4 @@
-/* 8.2 Örüntüler analysis: one outlet profile across every measure (Genel bakış), and the AI imzalı findings woven into
+/* 8.2 Örüntüler analysis: one outlet profile across every measure (Genel bakış), and the AI hipotezi findings woven into
    the existing pages: concepts, wording vs loaded language and technique x bloc (Nasıl anlatıyor), AI responsibility vs
    blame coding (Kimi sorumlu tutuyor), where findings cluster (Kim neyi haber yapıyor). Numbers come from D.AIX
    (pipeline/capraz_pipeline/aix.py), findings from D.BGM / D.BG. Charts: D3 (vendor/d3.min.js, loaded on first use).
@@ -103,7 +103,7 @@ function aiLum(c) { return d3.hsl(c).l; }
 
 /* ---- the outlet profile (D.AIX.profile): measure metadata and formatting ---- */
 var PRO_PCT = { cover: 1, first: 1, blame: 1, ai_media: 1, ai_wording: 1, ai_behav: 1 };
-var PRO_KIND = { "kayıt": "Kayıt", kural: "Kural", "anlatı": "Anlatı kodu", ai: "AI imzalı" };
+var PRO_KIND = { "kayıt": "Kayıt", kural: "Kural", "anlatı": "Anlatı kodu", ai: "AI hipotezi" };
 function proFmt(k, v) { return v == null ? "—" : PRO_PCT[k] ? orP(v) : dec(v, 1); }
 function proM(k) { return D.AIX.profile.measures.filter(function (m) { return m.k === k; })[0]; }
 function proCell(a, b) {
@@ -297,7 +297,7 @@ var AI_DRAW = {
 };
 
 /* ================================================== Örüntüler › Genel bakış: one profile, every measure */
-OR_PAGES.genel = ["Genel bakış", "Sitenin bütün ölçüleri, kural tabanlı olanlar ve AI imzalı olanlar, her kurum için yan yana: hangileri birlikte hareket ediyor, bir kurum hangisinde nerede duruyor?"];
+OR_PAGES.genel = ["Genel bakış", "Sitenin bütün ölçüleri, kural tabanlı olanlar ve AI hipotezlerine dayananlar, her kurum için yan yana: hangileri birlikte hareket ediyor, bir kurum hangisinde nerede duruyor?"];
 SUB["/oruntu"].unshift(["/oruntu", "genel", "Genel bakış"]);
 
 function orFindGenelMatrix() {
@@ -307,7 +307,7 @@ function orFindGenelMatrix() {
   if (!PRO_SEL.a) { PRO_SEL.a = P.measures[0].k; PRO_SEL.b = P.measures[1].k; }
   var viz = '<div class="ai-mxwrap"><div>' + aiBox("matrix", "Kurum ölçüleri arasındaki sıra korelasyonları") +
     '<p class="or-hint">Dolu kare: anlamlı ilişki; koyuluk ilişkinin gücü, işaret yönü (+ birlikte artıyor, − biri artarken öteki azalıyor). Kesik çizgili kare: anlamlı değil. ' +
-    '<span class="ai-key"><i class="k-kural"></i>kural</span><span class="ai-key"><i class="k-ai"></i>AI imzalı</span><span class="ai-key"><i class="k-kayit"></i>kayıt</span></p></div>' +
+    '<span class="ai-key"><i class="k-kural"></i>kural</span><span class="ai-key"><i class="k-ai"></i>AI hipotezi</span><span class="ai-key"><i class="k-kayit"></i>kayıt</span></p></div>' +
     "<div>" + aiBox("pair", "Seçili iki ölçünün kurumlara göre saçılımı") + aiLegend() + "</div></div>";
   return { id: "genel-iliski", nopin: true, nocount: true,
     claim: k0 ? P.measures.length + " ölçü arasındaki " + tested.length + " ilişkiden " + sig.length + " tanesi şansla açıklanamayacak kadar güçlü; en güçlüsü: " + esc(proPlain(k0)) + ". " + yzBadge()
@@ -315,7 +315,7 @@ function orFindGenelMatrix() {
     viz: viz,
     read: "Sol: her kare iki ölçünün " + P.outlets.length + " kurum üzerindeki sıra korelasyonu. Bir kareye " + orTap() + ": sağdaki grafik o iki ölçüyü kurum kurum gösterir; her nokta bir kurum, rengi kayıttaki yerleşimi.",
     means: (key.length ? "Öne çıkan bağlar: " + key.slice(0, 4).map(proSentence).join("; ") + ". " : "") +
-      "Kural tabanlı ve AI imzalı ölçüler aynı haritada okununca bir kurumun dili, hızı ve AI’nin onda ne gördüğü birbirinden ayrı soru olmaktan çıkar. " +
+      "Kural tabanlı ölçüler ve AI hipotezlerine dayanan ölçüler aynı haritada okununca bir kurumun dili, hızı ve AI’nin onda ne gördüğü birbirinden ayrı soru olmaktan çıkar. " +
       (function () { var c = proCell("loaded", "ai_wording"); return c && c.rho != null ? "AI’nin sözcük alıntıları kural tabanlı yüklü dil puanıyla " +
         (proSig(c) ? "ilişkili (ρ " + dec(c.rho, 2) + ")" : "anlamlı biçimde ilişkili değil (ρ " + dec(c.rho, 2) + ")") + ": iki yöntem aynı şeyi ölçmüyor. " : ""; })() +
       "Korelasyon neden-sonuç göstermez; çok olay veren kurumlar birçok ölçüde öne çıkabilir.",
@@ -335,7 +335,7 @@ function orFindGenelStrips() {
     claim: "Her kurumun " + P.measures.length + " ölçüdeki yeri tek bakışta: bir kurum seçin, bütün şeritlerde yanar. " + yzBadge(),
     viz: '<div class="or-ctl ai-pickrow"><label class="or-cl" for="ai-pick">Kurum</label><select id="ai-pick">' + opts + "</select>" +
       '<span class="or-hint">ya da bir noktaya ' + orTap() + "</span></div>" + aiBox("strips", "Her ölçüde kurumların dağılımı, seçili kurum vurgulu"),
-    read: "Her satır bir ölçü, her nokta bir kurum; sağa gittikçe değer yüksek. Sağdaki sayı seçili kurumun sırası (1 = en yüksek). Satırın altındaki etiket ölçünün kaynağı: kural, kayıt, anlatı kodu ya da AI imzalı.",
+    read: "Her satır bir ölçü, her nokta bir kurum; sağa gittikçe değer yüksek. Sağdaki sayı seçili kurumun sırası (1 = en yüksek). Satırın altındaki etiket ölçünün kaynağı: kural, kayıt, anlatı kodu ya da AI hipotezi.",
     means: "Aynı kurum bir ölçüde başta, ötekinde sonda olabilir: hızlı veren bir kurum sakin bir dil kullanabilir, AI ise onu sık alıntılayabilir. Şeritler bu profilin tek bir “yanlılık puanına” indirgenmemesi için yan yana durur. " +
       "Ölçüler farklı ölçeklerde; her şerit kendi en düşük ve en yüksek değeri arasında çizilir.",
     table: vzTable(["Kurum", "Blok"].concat(P.measures.map(function (m) { return m.label; })), P.outlets.map(function (o) {

@@ -5222,8 +5222,10 @@ function pgBG7() {
     [S.uncertain, "bağlam gerekli / ayrışma"], [S.quotesVerified, "doğrulanmış alıntı"]
   ].map(function (x) { return '<div class="mh-stat" style="background:var(--surface)"><div class="v" style="color:var(--ink)">' + x[0] +
     '</div><div class="l" style="color:var(--muted)">' + esc(x[1]) + "</div></div>"; }).join("") + "</div>";
-  if (S.aiConfident != null) h += '<p class="xsmall" style="margin-top:10px">İnceleme durumu: ' + S.aiConfident + " bulgu AI onaylı, " + S.needsHuman +
-    " bulgu insan kontrolü bekliyor" + (S.auditSample ? "; AI onaylı bulgulardan " + S.auditSample + " tanesi rastgele denetim örneğinde" : "") + ".</p>";
+  // Every AI finding is a hypothesis: "Hipotez" = no reviewer rejected it; none has been confirmed by a person.
+  if (S.aiConfident != null) h += '<p class="xsmall" style="margin-top:10px">İnceleme durumu: ' + S.aiConfident + " hipotezi iki inceleme de reddetmedi, " + S.needsHuman +
+    " hipotez insan kontrolü bekliyor" + (S.hiddenRejected ? "; bir incelemenin reddettiği " + S.hiddenRejected + " hipotez yayımlanmadı" : "") +
+    (S.auditSample ? "; " + S.auditSample + " hipotez rastgele denetim örneğinde" : "") + ". Hiçbiri insan tarafından doğrulanmadı.</p>";
   if (REV7OWNER) h += '<p style="margin-top:10px"><button class="chip" data-revexport="1">İncelemeleri indir</button> ' +
     '<span class="xsmall">Onay, düzeltme ve retleri bir dosya olarak indirir; bu dosya öğrenme döngüsünün verisidir.</span></p>';
   if (S.breakerTripped) h += '<div class="note warn" style="margin-top:12px">Art arda 5 inceleme grubu başarısız olduğu için çalışma durduruldu; kalan olaylar “çalıştırılmadı” olarak işaretlendi.</div>';

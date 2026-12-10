@@ -494,11 +494,11 @@ function anPage(q) {
 }
 
 /* Review status of an AI finding. The reviewer is named AI (artificial intelligence, and the initials of
-   Abdi İpekçi). "AI onaylı" is a rule, not a score: see biasguard/routing.py. A human review counts only on
+   Abdi İpekçi). The "Hipotez" label (tier ai_confident) is a rule, not a score: see biasguard/routing.py. A human review counts only on
    the data pack and event text it was made on. */
-var REVIEW_LABEL = { dogrulandi: "İnsan doğruladı", duzeltildi: "İnsan düzeltti", ai_onayli: "AI onaylı",
+var REVIEW_LABEL = { dogrulandi: "İnsan doğruladı", duzeltildi: "İnsan düzeltti", ai_onayli: "Hipotez",
   insan_bekliyor: "İnsan kontrolü bekliyor", reddedildi: "Reddedildi" };
-var REVIEW_TIP = { ai_onayli: "AI bu örüntüyü olası buldu: sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Kesin değil; henüz insan kontrolünden geçmedi.",
+var REVIEW_TIP = { ai_onayli: "Bu bir hipotez, doğrulanmış bir bulgu değil: AI bu örüntüyü öne sürdü ve sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Henüz insan kontrolünden geçmedi.",
   insan_bekliyor: "AI bu bulguda kararsız kaldı; bir insanın bakması bekleniyor.",
   dogrulandi: "Bir insan bu bulguyu inceledi ve doğruladı.", duzeltildi: "Bir insan bu bulguyu inceledi ve düzeltti.",
   reddedildi: "Bir insan bu bulguyu reddetti; kamu sayfalarında görünmez." };
@@ -515,7 +515,7 @@ function reviewState(finding, review, packVersion, textHash) {
 }
 function reviewOrder(state) { return ["dogrulandi", "duzeltildi", "ai_onayli", "insan_bekliyor", "reddedildi"].indexOf(state); }
 function reviewCountsLine(counts) {
-  return [["dogrulandi", "insan doğruladı"], ["duzeltildi", "insan düzeltti"], ["ai_onayli", "AI onaylı"], ["insan_bekliyor", "insan kontrolü bekliyor"]]
+  return [["dogrulandi", "insan doğruladı"], ["duzeltildi", "insan düzeltti"], ["ai_onayli", "hipotez"], ["insan_bekliyor", "insan kontrolü bekliyor"]]
     .filter(function (x) { return counts[x[0]]; })
     .map(function (x) { return counts[x[0]] + " bulgu " + x[1]; }).join(" · ");
 }

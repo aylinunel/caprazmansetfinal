@@ -378,10 +378,10 @@ test("review from another pack is ignored and the tier is shown", () => {
 test("review on changed event text is ignored", () => {
   assert.equal(L.reviewState(RV_N, rv("verified", { text: "h0" }), "p1", "h1").state, "insan_bekliyor");
 });
-test("unreviewed ai_confident shows AI onaylı with the fixed tooltip", () => {
+test("unreviewed ai_confident shows Hipotez with the fixed tooltip", () => {
   const s = L.reviewState(RV_F, null, "p1", "h1");
-  assert.equal(s.label, "AI onaylı");
-  assert.equal(s.tip, "AI bu örüntüyü olası buldu: sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Kesin değil; henüz insan kontrolünden geçmedi.");
+  assert.equal(s.label, "Hipotez");
+  assert.equal(s.tip, "Bu bir hipotez, doğrulanmış bir bulgu değil: AI bu örüntüyü öne sürdü ve sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Henüz insan kontrolünden geçmedi.");
 });
 test("unreviewed needs_human shows İnsan kontrolü bekliyor", () => {
   assert.equal(L.reviewState(RV_N, null, "p1", "h1").label, "İnsan kontrolü bekliyor");
@@ -403,7 +403,7 @@ test("reviewOrder sorts human-checked first, waiting last", () => {
   assert.deepEqual(states.slice().sort((a, b) => L.reviewOrder(a) - L.reviewOrder(b)), ["dogrulandi", "duzeltildi", "ai_onayli", "insan_bekliyor"]);
 });
 test("reviewCounts line lists only non-zero groups", () => {
-  assert.equal(L.reviewCountsLine({ ai_onayli: 2, insan_bekliyor: 1 }), "2 bulgu AI onaylı · 1 bulgu insan kontrolü bekliyor");
+  assert.equal(L.reviewCountsLine({ ai_onayli: 2, insan_bekliyor: 1 }), "2 bulgu hipotez · 1 bulgu insan kontrolü bekliyor");
   assert.equal(L.reviewCountsLine({ insan_bekliyor: 3 }), "3 bulgu insan kontrolü bekliyor");
   assert.equal(L.reviewCountsLine({}), "");
 });
