@@ -271,6 +271,20 @@ class MediaPassTests(unittest.TestCase):
         self.assertEqual(out["pending"]["cards"], [{"id": "labeling", "name": "Labeling"}])
         self.assertEqual(out["pending"]["events"][0]["supported"][0]["id"], "labeling")
 
+    def test_findings_of_retired_candidate_cards_are_dropped_not_pending(self):
+        card = {**BiasGuard().cards[0], "id": "labeling", "name": "Labeling", "entry_type": "media_practice",
+                "review_policy": "media_pattern_review"}
+        with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as proposed:
+            run = self._run(d, card)
+            (run / "catalog.json").write_text(json.dumps([card]))
+            # "labeling" is neither live nor still a lab candidate: it was retired
+            with mock.patch("biasguard.news.load_media_cards", return_value=[]), \
+                 mock.patch("biasguard.news.PROPOSED_DIR", Path(proposed)):
+                out = apply(run, catalog="media")
+        self.assertEqual(out["events"][0]["supported"], [])
+        self.assertEqual((out["pending"]["cards"], out["pending"]["events"]), ([], []))
+        self.assertEqual(out["summary"]["retiredCards"], ["labeling"])
+
     def test_default_catalog_is_behavioural(self):
         with tempfile.TemporaryDirectory() as d:
             run = Path(d)

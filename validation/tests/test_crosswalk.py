@@ -23,13 +23,15 @@ class CrosswalkTest(unittest.TestCase):
         c = coverage()
         self.assertEqual(c["relationship"]["candidate_same_id"], 112)
         self.assertEqual(c["relationship"]["unsupported_in_current_taxonomy"], 9)   # need full articles, images or layout
-        self.assertEqual(c["relationship"]["equivalent_within_task"], 17)           # media cards, lab candidates
-        self.assertEqual(c["resolvable"], 18)
+        self.assertEqual(c["relationship"]["equivalent_within_task"], 17)           # media cards: 12 candidates, 5 retired
+        self.assertEqual(c["review_status"]["rejected"], 5)
+        self.assertEqual(c["resolvable"], 13)
 
     def test_every_detector_id_is_a_real_card(self):
         from validation.biaslab.configs import catalog
         cards = {c["id"] for c in catalog("candidate")}
-        self.assertTrue(all(e.detector_id in cards for e in load().values() if e.detector_id))
+        self.assertTrue(all(e.detector_id in cards for e in load().values()
+                            if e.detector_id and e.review_status != "rejected"))
         production = {c["id"] for c in load_cards()}
         self.assertTrue(all(e.detector_id in production for e in load().values()
                             if e.detector_id and e.relationship == "candidate_same_id"))
@@ -47,6 +49,10 @@ class CrosswalkTest(unittest.TestCase):
     def test_headline_media_technique_resolves_to_its_candidate_card(self):
         self.assertEqual(resolve("selective_statistics"), "selective-statistics")
         self.assertEqual(load()["spin"].policy, "effect_context_only")
+
+    def test_retired_media_card_no_longer_resolves(self):
+        self.assertIsNone(resolve("false_dilemma"))
+        self.assertEqual(load()["false_dilemma"].review_status, "rejected")
 
     def test_selective_statistics_lists_required_evidence(self):
         self.assertEqual(len(load()["selective_statistics"].required_evidence), 3)

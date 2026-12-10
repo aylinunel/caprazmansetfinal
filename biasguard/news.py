@@ -31,6 +31,8 @@ from .providers import PROMPTS_VERSION, ProviderCallError, _selector_system_prom
 from .routing import in_audit_sample, review_queue, tier
 from .schemas import build_reviewer_schema
 
+# Lab candidates for the media catalogue; a run card that is not here and not live was retired.
+PROPOSED_DIR = Path(__file__).resolve().parents[1] / "validation" / "biaslab" / "proposed_cards"
 MAX_CANDIDATES = 6  # one reviewer batch per role; the 2026-10-28 run lost a case to finish_reason=length
 LEDE_CHARS = 280
 BREAKER = 5  # consecutive failed batches before the dispatcher stops (see AGENT_REVIEW.md)
@@ -240,9 +242,13 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     # <run>/catalog.json: findings are scored against it, but only live cards (media_cards.json) are published;
     # the rest go to result["pending"] for Yönetim.
     pending_ids: set[str] = set()
+    retired_ids: set[str] = set()
     if cards is None and catalog == "media" and (run / "catalog.json").exists():
         cards = validate_cards(json.loads((run / "catalog.json").read_text(encoding="utf-8")))
         pending_ids = {c["id"] for c in cards} - {c["id"] for c in load_media_cards()}
+        # a card that is neither live nor still a lab candidate was retired: its findings are dropped, not pending
+        if PROPOSED_DIR.is_dir():
+            retired_ids = pending_ids - {p.stem for p in PROPOSED_DIR.glob("*.json")}
     bg = BiasGuard(cards=cards if cards is not None else catalog_cards(catalog))
     results = []
     # Card statuses come from human feedback (validation/feedback); only entries marked applied count.
@@ -305,7 +311,8 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
         })
     pending = []
     for x in results if pending_ids else []:
-        held = {k: [f for f in x.get(k, []) if f["id"] in pending_ids] for k in ("supported", "uncertain", "effects")}
+        held = {k: [f for f in x.get(k, []) if f["id"] in pending_ids - retired_ids]
+                for k in ("supported", "uncertain", "effects")}
         if any(held.values()):
             pending.append({"event": x["event"], "title": x["title"], **held})
         for k in held:
@@ -334,6 +341,7 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
         "catalog": len(live_cards), "maxCandidates": MAX_CANDIDATES,
         # the media catalogue is short and changes as cards are promoted, so the site reads its ids from here
         **({"cardIds": sorted(c["id"] for c in live_cards)} if catalog == "media" else {}),
+        **({"retiredCards": sorted(retired_ids)} if retired_ids else {}),
         # Review status (biasguard/routing.py): a rule, not a probability.
         "aiConfident": sum(f["tier"] == "ai_confident" for f in shown),
         "needsHuman": sum(f["tier"] == "needs_human" for f in shown),
@@ -347,7 +355,7 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     return {"pack": pack_version, "catalog": catalog, "summary": summary, "events": results,
             "reviewQueue": review_queue(done, reviewed_counts or {}),
             **({"pending": {"cards": [{"id": c["id"], "name": c["name"]} for c in sorted(bg.cards, key=lambda c: c["id"])
-                                      if c["id"] in pending_ids], "events": pending}} if pending_ids else {})}
+                                      if c["id"] in pending_ids - retired_ids], "events": pending}} if pending_ids else {})}
 
 
 def write_results(out: Path, res: dict[str, Any]) -> None:
