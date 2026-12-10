@@ -45,8 +45,16 @@ class PromoteTest(unittest.TestCase):
         self.assertFalse(ok)
         self.assertIn("did not complete", why[0])
 
-    def test_unassessed_cases_block_promotion(self):
+    def test_unassessed_positive_cases_block_promotion(self):
         self.assertFalse(promotable({**CLEAN, "positive": ["supported", "unassessed"]}, True)[0])
+
+    def test_a_control_where_the_card_was_not_picked_counts_as_silent_not_incomplete(self):
+        # the selector rightly skipped the card on a control: that is the answer a control wants
+        self.assertEqual(promotable({**CLEAN, "boundary_control": ["unassessed"], "quoted_control": ["unassessed"]}, True),
+                         (True, []))
+
+    def test_errors_on_controls_still_block_promotion(self):
+        self.assertFalse(promotable({**CLEAN, "boundary_control": ["ineligible"]}, True)[0])
 
     def test_no_cases_at_all_blocks_promotion(self):
         self.assertEqual(promotable({}, True), (False, ["no lab cases were scored for this card"]))

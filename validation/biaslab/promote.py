@@ -1,7 +1,7 @@
 """Move a media card from lab candidate to the production media catalogue.
 
 Three conditions, all required: the owner approved the card, the candidate detector got every lab
-case for it right (all cases completed, no forbidden answer on a control, at least one positive found),
+case for it right (all cases completed, a control where the card was not picked counting as silent, no forbidden answer on a control, at least one positive found),
 and the candidate catalogue is still the one that lab run tested (card hash in its manifest).
 """
 from __future__ import annotations
@@ -38,7 +38,10 @@ def promotable(outcomes: dict[str, list[str]], approved: bool) -> tuple[bool, li
     statuses = [s for ss in outcomes.values() for s in ss]
     if not statuses:
         return False, reasons + ["no lab cases were scored for this card"]
-    incomplete = sum(s in _INCOMPLETE for s in statuses)
+    # On a control, "unassessed" means the selector did not pick the card: silence, which is the right answer
+    # there, so it is not counted as incomplete. On a positive case it still is.
+    incomplete = sum(s in _INCOMPLETE and not (kind != "positive" and s == "unassessed")
+                     for kind, ss in outcomes.items() for s in ss)
     if incomplete:
         reasons.append(f"{incomplete} of {len(statuses)} lab cases did not complete")
     for kind, ss in outcomes.items():
