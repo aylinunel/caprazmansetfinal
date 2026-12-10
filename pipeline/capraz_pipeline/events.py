@@ -73,8 +73,11 @@ def keywords(titles: list[str], df: Counter, n_docs: int, k: int = 4) -> list[st
     return [w for w, _ in sorted(tf.items(), key=lambda x: (-x[1] * math.log(n_docs / (1 + df[x[0]])), x[0]))[:k]]
 
 
-def stable_ids(groups: list[list[str]], previous: dict[str, list[str]], taken: set[str]) -> list[str]:
-    """Give each new group the previous id it continues (Jaccard >= 0.5), else a fresh 's<n>' id."""
+def stable_ids(groups: list[list[str]], previous: dict[str, list[str]], taken: set[str], high: int = 0) -> list[str]:
+    """Give each new group the previous id it continues (Jaccard >= 0.5), else a fresh 's<n>' id.
+
+    high is the largest 's<n>' ever issued: fresh ids start above it, so an id that dropped out
+    for a build is never reused for a different story."""
     inv: dict[str, str] = {m: pid for pid, ms in previous.items() for m in ms}
     cand = []
     for gi, g in enumerate(groups):
@@ -88,7 +91,7 @@ def stable_ids(groups: list[list[str]], previous: dict[str, list[str]], taken: s
         if ids[gi] is None and pid not in used:
             ids[gi] = pid
             used.add(pid)
-    nxt = 1 + max([int(x[1:]) for x in used | set(previous) if re.fullmatch(r"s\d+", x)] or [0])
+    nxt = 1 + max([int(x[1:]) for x in used | set(previous) if re.fullmatch(r"s\d+", x)] + [high])
     for gi in range(len(groups)):
         if ids[gi] is None:
             ids[gi] = f"s{nxt}"
@@ -98,12 +101,12 @@ def stable_ids(groups: list[list[str]], previous: dict[str, list[str]], taken: s
 
 def build_events(arts: dict[str, dict], groups: list[list[str]], hand: list[dict],
                  previous: dict[str, list[str]], lean: dict[str, float], active: dict[str, int],
-                 active_set: set[str], df: Counter, n_docs: int) -> list[dict]:
+                 active_set: set[str], df: Counter, n_docs: int, high: int = 0) -> list[dict]:
     """arts: id -> {i (public id), s, t, d, v, ...}. groups: automatic events as article-id lists."""
     out = []
     hand_ids = {h["refId"] for h in hand}
     groups = sorted(groups, key=lambda g: min(arts[m]["d"] for m in g))
-    for gid, g in zip(stable_ids(groups, previous, hand_ids), groups):
+    for gid, g in zip(stable_ids(groups, previous, hand_ids, high), groups):
         g = sorted(g, key=lambda m: arts[m]["d"])
         out.append(event_record(gid, g, arts, lean, active, active_set, df, n_docs, auto=True))
     for h in hand:

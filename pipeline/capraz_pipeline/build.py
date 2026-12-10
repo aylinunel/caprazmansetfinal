@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import gzip
 import json
+import re
 import time
 from collections import Counter, defaultdict
 from datetime import date, datetime, timezone
@@ -140,14 +141,18 @@ def build(root: Path, ref: Path, out: Path, since: str | None = None, until: str
         report["cluster"] = cluster.pair_scores(groups, [t["members"] for t in refev["topics"]], labelled - locked)
     act_set, act = an.active_outlets(arts, lean, len(days))
     prev_path = out / "events-members.json"
-    previous_pub = json.loads(prev_path.read_text()) if prev_path.exists() else {
-        k: ["h" + m[:11] for m in v] for k, v in editorial["_eventMembers"].items()}
+    prev_core = json.loads(gzip.decompress((out / "core.bin").read_bytes())) if (out / "core.bin").exists() else {}
+    previous_pub = json.loads(prev_path.read_text()) if prev_path.exists() else (
+        {e["i"]: e["a"] for e in prev_core["E"]} if prev_core.get("E") else {
+            k: ["h" + m[:11] for m in v] for k, v in editorial["_eventMembers"].items()})
+    id_high = prev_core.get("meta", {}).get("eventIdHigh", 0)
     df = Counter(w for a in arts for w in set(WORD.findall(tr_words(a["t"]))) if w not in STOP)
     pub = lambda ms: ["h" + m[:11] for m in ms]
     hand = [{**h, "members": [by_store[m]["i"] for m in h["members"] if m in by_store],
              "rep": {by_store[k]["i"]: by_store[v]["i"] for k, v in h.get("rep", {}).items()
                      if k in by_store and v in by_store}} for h in refev["hand"]]
-    E = ev.build_events(by_i, [pub(g) for g in groups], hand, previous_pub, lean, act, act_set, df, len(arts))
+    E = ev.build_events(by_i, [pub(g) for g in groups], hand, previous_pub, lean, act, act_set, df, len(arts),
+                         id_high)
 
     # event topics (hand events keep supplied topics)
     tr_docs = [" ".join(by_store[m]["t"] for m in t["members"] if m in by_store) for t in refev["topics"]]
@@ -209,6 +214,8 @@ def build(root: Path, ref: Path, out: Path, since: str | None = None, until: str
                    "feedsOk": len(sources), "clustersRejected": rejected,
                    **ingest_totals(root)},
         "perDay": an.per_day(arts), "sources": sources,
+        # Largest 's<n>' event id ever issued; the next build never issues one at or below it.
+        "eventIdHigh": max([id_high] + [int(e["i"][1:]) for e in E if re.fullmatch(r"s\d+", e["i"])]),
         "v2": {"target": {"start": days[0], "end": days[-1]}, "active": act, "activeSet": sorted(act_set),
                "missing": sorted(f["s"] for f in editorial["_feeds"] if f["s"] not in set(sources)),
                "hand": len(E) - len(auto), "stories": len(E), "clustered": sum(len(e["a"]) for e in E),
