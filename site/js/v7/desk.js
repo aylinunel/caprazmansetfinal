@@ -10,8 +10,8 @@ var DESK_NARR_REASONS = [["unsupported", "Başlık bu kodu desteklemiyor"], ["wr
 var DESK_MIN = 20;   /* reviews per concept before its keep-rate counts (validation/reference/gates.json min_reviews_to_judge is 15; 20 is the report's stage-1 target) */
 
 function deskName(id, fallback) {
-  var m = MEDIA_CONCEPTS.filter(function (c) { return c[0] === id; })[0], b = biasBrief(id, BREG, bg7k);
-  return m ? m[1] : b ? b.name : fallback || id;
+  var m = MEDIA_CONCEPTS.filter(function (c) { return c.id === id; })[0], b = biasBrief(id, BREG, bg7k);
+  return m ? m.tr : b ? b.name : fallback || id;
 }
 function deskOutlets(f) {
   var seen = []; (f.evidence || []).forEach(function (e) { (e.o || []).forEach(function (o) { if (seen.indexOf(o) < 0) seen.push(o); }); });
@@ -43,7 +43,7 @@ function deskReviews(items) {
 }
 function deskCardOptions() {
   var inv = {}; Object.keys(BG7ALIAS).forEach(function (k) { inv[BG7ALIAS[k]] = k; });
-  var ids = (D.BR || []).map(function (b) { return inv[b.k] || b.k; }).concat(MEDIA_CONCEPTS.map(function (c) { return c[0]; }));
+  var ids = (D.BR || []).map(function (b) { return inv[b.k] || b.k; }).concat(MEDIA_CONCEPTS.map(function (c) { return c.id; }));
   return ids.filter(function (id, i) { return ids.indexOf(id) === i; }).map(function (id) { return [id, deskName(id)]; })
     .sort(function (a, b) { return trCmp(a[1], b[1]); });
 }
