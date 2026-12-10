@@ -41,6 +41,11 @@ test("ilanSearch", () => {
   assert.equal(L.ilanSearch(items, { from: "2026-02-01" }).length, 1);
   assert.equal(L.ilanSearch(items, { family: "f" }).length, 1);
 });
+test("safeDecode: a malformed escape falls back to the raw text instead of throwing", () => {
+  assert.equal(L.safeDecode("seçim%20sonucu"), "seçim sonucu");
+  assert.equal(L.safeDecode("100%"), "100%");
+  assert.equal(L.safeDecode("%E0%A4%A"), "%E0%A4%A");
+});
 test("redirectRoute", () => {
   assert.equal(L.redirectRoute("/yanlilik", { t: "kutuphane" }), "/yontem?s=kavramlar");
   assert.equal(L.redirectRoute("/yanlilik", {}), "/oruntu?q=dil");

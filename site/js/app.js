@@ -4971,7 +4971,7 @@ function route() {
     path = raw.slice(0, qi);
     raw.slice(qi + 1).split("&").forEach(function (pair) {
       var kv = pair.split("=");
-      if (kv[0]) params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
+      if (kv[0]) params[safeDecode(kv[0])] = safeDecode(kv[1] || "");
     });
   }
   /* a placeholder opened directly (middle-click, new tab, copied link): wait for the URLs, then go to the story */
