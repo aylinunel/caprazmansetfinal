@@ -530,15 +530,16 @@ function reviewsExport(reviews, packVersion) {
 }
 
 /* Medyanın oyunları: media techniques, shown apart from behavioural biases. A finding here describes what
-   the text does; it says nothing about why. h = assessable from headline and lede; f = needs full articles,
+   the text does; it says nothing about why. h = assessable from headline and lede; r = assessable, but its AI card
+   was retired (2026-12-10: no event where both reviewers supported it); f = needs full articles,
    images or page layout, so it is not measured with this data. */
 var MEDIA_GROUP = "Medyanın oyunları", BEHAVIOURAL_GROUP = "Davranışsal yanlılıklar";
 var MEDIA_CONCEPTS = [
-  ["ad-hominem", "Kişiye saldırı", "h"], ["causal-overclaim", "Kanıtsız nedensellik", "h"], ["cherry-picking", "Seçmeci kanıt kullanımı", "h"],
+  ["ad-hominem", "Kişiye saldırı", "r"], ["causal-overclaim", "Kanıtsız nedensellik", "h"], ["cherry-picking", "Seçmeci kanıt kullanımı", "r"],
   ["consequence-framing", "Sonuç çerçevelemesi", "h"], ["emphasis-framing", "Vurgu çerçevelemesi", "h"], ["episodic-framing", "Olay odaklı çerçeveleme", "h"],
-  ["false-dilemma", "Yanlış ikilem", "h"], ["fear-appeal", "Korkuya başvurma", "h"], ["labeling", "Etiketleme", "h"],
+  ["false-dilemma", "Yanlış ikilem", "r"], ["fear-appeal", "Korkuya başvurma", "r"], ["labeling", "Etiketleme", "h"],
   ["loaded-language", "Duygu yüklü dil", "h"], ["metaphorical-framing", "Mecazi çerçeveleme", "h"], ["responsibility-framing", "Sorumluluk atfı çerçevelemesi", "h"],
-  ["selective-statistics", "Seçici istatistik", "h"], ["spin", "Genel eğilim", "h"], ["strawman", "Korkuluk safsatası", "h"],
+  ["selective-statistics", "Seçici istatistik", "h"], ["spin", "Genel eğilim", "h"], ["strawman", "Korkuluk safsatası", "r"],
   ["thematic-framing", "Bağlamsal çerçeveleme", "h"], ["word-choice", "Sözcük seçimi", "h"],
   ["source-selection", "Kaynak seçimi", "f"], ["one-sided-sourcing", "Tek taraflı kaynak kullanımı", "f"],
   ["commission-and-omission-of-information", "Bilgi ekleme ve çıkarma", "f"], ["contextual-omission", "Bağlamın çıkarılması", "f"],
@@ -557,8 +558,10 @@ function findingGroups(bg, bgm) {
 function mediaCoverage(scorerKeys, mediaCardIds) {
   var headline = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "h"; });
   var live = function (c) { return mediaCardIds.indexOf(c.id) >= 0; };
-  return { scorer: headline.filter(function (c) { return scorerKeys.indexOf(c.id) >= 0; }),
+  var retired = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "r"; });
+  return { scorer: headline.concat(retired).filter(function (c) { return scorerKeys.indexOf(c.id) >= 0; }),
     ai: headline.filter(live), notLive: headline.filter(function (c) { return !live(c); }).map(function (c) { return c.tr; }),
+    retired: retired.map(function (c) { return c.tr; }),
     notMeasurable: MEDIA_CONCEPTS.filter(function (c) { return c.tier === "f"; }).map(function (c) { return c.tr; }) };
 }
 /* Rule-based scorer hits on media techniques, counted over an event's headlines. Never added to AI findings. */

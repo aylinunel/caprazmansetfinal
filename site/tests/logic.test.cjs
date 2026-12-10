@@ -434,11 +434,12 @@ test("group with a completed review and no findings is omitted", () => {
 test("event with no behavioural review has no groups at all", () => {
   assert.deepEqual(L.findingGroups(null, null), []);
 });
-test("mediaCoverage sorts 26 concepts into live, not live and not measurable", () => {
+test("mediaCoverage sorts 26 concepts into live, not live, retired and not measurable", () => {
   const c = L.mediaCoverage(["fear-appeal", "anchoring-bias"], ["labeling"]);
   assert.equal(L.MEDIA_CONCEPTS.length, 26);
   assert.equal(c.notMeasurable.length, 9);
-  assert.equal(c.ai.length + c.notLive.length, 17);
+  assert.equal(c.ai.length + c.notLive.length, 12);
+  assert.deepEqual(c.retired, ["Kişiye saldırı", "Seçmeci kanıt kullanımı", "Yanlış ikilem", "Korkuya başvurma", "Korkuluk safsatası"]);
   assert.deepEqual(c.ai.map((x) => x.id), ["labeling"]);
   assert.deepEqual(c.scorer.map((x) => x.id), ["fear-appeal"]);
   assert.ok(c.notMeasurable.includes("Kaynak seçimi"));

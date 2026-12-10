@@ -181,6 +181,7 @@ function yzMethodHtml() {
         "<li><b>AI incelemesinde yayında:</b> " + (c.ai.length ? names(c.ai) : "henüz yok") + ".</li>" +
         "<li><b>Kural tabanlı puanlayıcıyla ölçülen:</b> " + (c.scorer.length ? names(c.scorer) : "yok") + ".</li>" +
         "<li><b>Henüz yayında değil</b> (kartı yazıldı; sahibin onayını ve sınamayı bekliyor): " + names(c.notLive) + ".</li>" +
+        "<li><b>AI kartı kaldırıldı</b> (8.2 incelemesinde hiçbir olayda iki inceleyici birden desteklemedi): " + names(c.retired) + ".</li>" +
         "<li><b>Bu veriyle ölçülemiyor</b> (tam metin, görsel ya da sayfa düzeni gerekir): " + names(c.notMeasurable) + ".</li></ul>";
     })() +
     "<h3>Bulguların gösterimi (8.2)</h3><p>8.2’den itibaren kamu sayfalarındaki bütün AI bulguları <b>hipotez</b> olarak gösterilir ve “AI hipotezi” etiketini taşır; “AI onaylı” ya da “insan kontrolü bekliyor” ayrımı yapılmaz. Bilişsel önyargı kartlarında iki AI incelemesinden biri “desteklenmiyor” dediyse hipotez yayımlanmaz; yayımlananlar iki incelemenin de reddetmediği hipotezlerdir. Her bulgu üç kısa metin taşır: <b>Ne fark etti</b> (başlıklarda ne görüldü), <b>Ne anlama geliyor</b> (okur için ne demek) ve <b>Neden kesin değil</b>. Hiçbir bulgu insan tarafından doğrulanmış değildir; site sahibinin reddettiği bulgu sayfalardan kalkar. Bulgular eksik olabilir: bir olayda bulgu görünmemesi, o olayda örüntü olmadığı anlamına gelmez.</p>" +
