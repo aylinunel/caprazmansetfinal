@@ -6249,7 +6249,7 @@ var NARRVIEW = "flow";
 var NDIMS = [["frame","Çerçeve"],["hero","Kahraman"],["blame","Sorumlu tutulan"],
   ["cause","Sunulan neden"],["cons","Öne çıkan sonuç"],["aff","Etkilenen kesim"],
   ["sol","Meşrulaştırılan çözüm"],["moral","Ahlaki çerçeve"],["start","Hikâyenin başlangıcı"]];
-var UNSET = function (v) { return !v || /belirtilmiyor|yok|—/i.test(v); };
+var UNSET = anEmpty;  /* "unset" narrative value: empty, Belirtilmiyor, —; one rule, in logic.js */
 
 /** Which dimensions do the outlets actually disagree on? */
 function divergentDims(rows) {
@@ -6821,7 +6821,6 @@ function registerCheck() {
 var BREG = {}; (D.BR || []).forEach(function (b) { BREG[b.k] = b; });
 var TIERL = { detected: "kural saptıyor", codable: "insan kodlaması gerekir",
   reference: "okur davranışı — habere işlenemez" };
-var UNSET = function (v) { return !v || /belirtilmiyor|yok|^—$/i.test(String(v).trim()); };
 
 function strengthBlock(level, why) {
   var n = level === "güçlü" ? 3 : level === "orta" ? 2 : 1;
@@ -9469,7 +9468,7 @@ function route() {
     path = raw.slice(0, qi);
     raw.slice(qi + 1).split("&").forEach(function (pair) {
       var kv = pair.split("=");
-      if (kv[0]) params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
+      if (kv[0]) params[safeDecode(kv[0])] = safeDecode(kv[1] || "");
     });
   }
   /* a placeholder opened directly (middle-click, new tab, copied link): wait for the URLs, then go to the story */
@@ -9720,8 +9719,10 @@ function pgBG7() {
     [S.uncertain, "bağlam gerekli / ayrışma"], [S.quotesVerified, "doğrulanmış alıntı"]
   ].map(function (x) { return '<div class="mh-stat" style="background:var(--surface)"><div class="v" style="color:var(--ink)">' + x[0] +
     '</div><div class="l" style="color:var(--muted)">' + esc(x[1]) + "</div></div>"; }).join("") + "</div>";
-  if (S.aiConfident != null) h += '<p class="xsmall" style="margin-top:10px">İnceleme durumu: ' + S.aiConfident + " bulgu AI onaylı, " + S.needsHuman +
-    " bulgu insan kontrolü bekliyor" + (S.auditSample ? "; AI onaylı bulgulardan " + S.auditSample + " tanesi rastgele denetim örneğinde" : "") + ".</p>";
+  // Every AI finding is a hypothesis: "Hipotez" = no reviewer rejected it; none has been confirmed by a person.
+  if (S.aiConfident != null) h += '<p class="xsmall" style="margin-top:10px">İnceleme durumu: ' + S.aiConfident + " hipotezi iki inceleme de reddetmedi, " + S.needsHuman +
+    " hipotez insan kontrolü bekliyor" + (S.hiddenRejected ? "; bir incelemenin reddettiği " + S.hiddenRejected + " hipotez yayımlanmadı" : "") +
+    (S.auditSample ? "; " + S.auditSample + " hipotez rastgele denetim örneğinde" : "") + ". Hiçbiri insan tarafından doğrulanmadı.</p>";
   if (REV7OWNER) h += '<p style="margin-top:10px"><button class="chip" data-revexport="1">İncelemeleri indir</button> ' +
     '<span class="xsmall">Onay, düzeltme ve retleri bir dosya olarak indirir; bu dosya öğrenme döngüsünün verisidir.</span></p>';
   if (S.breakerTripped) h += '<div class="note warn" style="margin-top:12px">Art arda 5 inceleme grubu başarısız olduğu için çalışma durduruldu; kalan olaylar “çalıştırılmadı” olarak işaretlendi.</div>';
@@ -10019,7 +10020,7 @@ function blameByBloc(N, keys, bloc) {
 }
 
 /* ---- Anlatı haritası season aggregates. Empty = "başlıkta yok" (same test as the site's UNSET). */
-function anEmpty(v) { v = String(v == null ? "" : v).trim(); return !v || /belirtilmiyor|yok|^—$/i.test(v); }
+function anEmpty(v) { v = String(v == null ? "" : v).trim(); return !v || /^(belirtilmiyor|başlıkta yok|yok|—)$/i.test(v); }
 function anVal(r, d) { return anEmpty(r[d]) ? "" : String(r[d]).trim(); }
 
 /* Per outlet habits over many events, each against an event-matched expectation: in every event the outlet coded,
@@ -10227,6 +10228,8 @@ function whatDiffers(e, narr) {
 }
 var KURUM_TABS = { liste: 1, karsilastir: 1, partiler: 1, kayit: 1 };
 
+/* decodeURIComponent that never throws: a malformed escape ("#/ara?q=100%") stays as typed. */
+function safeDecode(s) { try { return decodeURIComponent(s); } catch (e) { return s; } }
 function redirectRoute(path, params) {
   params = params || {};
   if (path.indexOf("/bulgular") === 0) return "/oruntu?q=secim";
@@ -10433,11 +10436,11 @@ function anPage(q) {
 }
 
 /* Review status of an AI finding. The reviewer is named AI (artificial intelligence, and the initials of
-   Abdi İpekçi). "AI onaylı" is a rule, not a score: see biasguard/routing.py. A human review counts only on
+   Abdi İpekçi). The "Hipotez" label (tier ai_confident) is a rule, not a score: see biasguard/routing.py. A human review counts only on
    the data pack and event text it was made on. */
-var REVIEW_LABEL = { dogrulandi: "İnsan doğruladı", duzeltildi: "İnsan düzeltti", ai_onayli: "AI onaylı",
+var REVIEW_LABEL = { dogrulandi: "İnsan doğruladı", duzeltildi: "İnsan düzeltti", ai_onayli: "Hipotez",
   insan_bekliyor: "İnsan kontrolü bekliyor", reddedildi: "Reddedildi" };
-var REVIEW_TIP = { ai_onayli: "AI bu örüntüyü olası buldu: sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Kesin değil; henüz insan kontrolünden geçmedi.",
+var REVIEW_TIP = { ai_onayli: "Bu bir hipotez, doğrulanmış bir bulgu değil: AI bu örüntüyü öne sürdü ve sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Henüz insan kontrolünden geçmedi.",
   insan_bekliyor: "AI bu bulguda kararsız kaldı; bir insanın bakması bekleniyor.",
   dogrulandi: "Bir insan bu bulguyu inceledi ve doğruladı.", duzeltildi: "Bir insan bu bulguyu inceledi ve düzeltti.",
   reddedildi: "Bir insan bu bulguyu reddetti; kamu sayfalarında görünmez." };
@@ -10454,7 +10457,7 @@ function reviewState(finding, review, packVersion, textHash) {
 }
 function reviewOrder(state) { return ["dogrulandi", "duzeltildi", "ai_onayli", "insan_bekliyor", "reddedildi"].indexOf(state); }
 function reviewCountsLine(counts) {
-  return [["dogrulandi", "insan doğruladı"], ["duzeltildi", "insan düzeltti"], ["ai_onayli", "AI onaylı"], ["insan_bekliyor", "insan kontrolü bekliyor"]]
+  return [["dogrulandi", "insan doğruladı"], ["duzeltildi", "insan düzeltti"], ["ai_onayli", "hipotez"], ["insan_bekliyor", "insan kontrolü bekliyor"]]
     .filter(function (x) { return counts[x[0]]; })
     .map(function (x) { return counts[x[0]] + " bulgu " + x[1]; }).join(" · ");
 }
@@ -10657,7 +10660,7 @@ function narrQualityLine(nq) {
 if (typeof module !== "undefined" && module.exports) {
   module.exports = { narrQualityLine: narrQualityLine, blindKey: blindKey, blindDone: blindDone, blindOpen: blindOpen, blindProgress: blindProgress, blindHidden: blindHidden, blindItemHtml: blindItemHtml, BLIND_FIELDS: BLIND_FIELDS,
     deskDoc: deskDoc, deskQueue: deskQueue, deskStats: deskStats, DESK_REASONS: DESK_REASONS, DESK_VERDICTS: DESK_VERDICTS, profileSig: profileSig, profileKey: profileKey, profileDistance: profileDistance, MEDIA_CONCEPTS: MEDIA_CONCEPTS, findingGroups: findingGroups, mediaCoverage: mediaCoverage, mediaRuleCounts: mediaRuleCounts, reviewValid: reviewValid, reviewState: reviewState, reviewOrder: reviewOrder, reviewCountsLine: reviewCountsLine, reviewsExport: reviewsExport, biasBrief: biasBrief, anPage: anPage, anEmpty: anEmpty, narrHabits: narrHabits, narrFindings: narrFindings, narrTimeline: narrTimeline, narrMatrix: narrMatrix, trFold: trFold, weekEvents: weekEvents, pickWeek: pickWeek, narrGroups: narrGroups, orderOutlets: orderOutlets,
-    dimShares: dimShares, blameByBloc: blameByBloc, yzText: yzText, ilanSearch: ilanSearch, redirectRoute: redirectRoute, NAV_SUB: NAV_SUB, yontemAnchor: yontemAnchor, weeklySplits: weeklySplits, outletKisaca: outletKisaca, recentSplits: recentSplits, whatDiffers: whatDiffers, GLOSSARY: GLOSSARY, glossTerms: glossTerms, pNums: pNums, pSplitPoints: pSplitPoints,
+    dimShares: dimShares, blameByBloc: blameByBloc, yzText: yzText, ilanSearch: ilanSearch, redirectRoute: redirectRoute, safeDecode: safeDecode, NAV_SUB: NAV_SUB, yontemAnchor: yontemAnchor, weeklySplits: weeklySplits, outletKisaca: outletKisaca, recentSplits: recentSplits, whatDiffers: whatDiffers, GLOSSARY: GLOSSARY, glossTerms: glossTerms, pNums: pNums, pSplitPoints: pSplitPoints,
     axisDist: axisDist, partyRank: partyRank, nearestParty: nearestParty, compileAliases: compileAliases, matchParties: matchParties, mentionStats: mentionStats, mentionShares: mentionShares, toneCell: toneCell, PARTI_ALIAS: PARTI_ALIAS,
     LENS_MEASURES: LENS_MEASURES, lensSentence: lensSentence, lensDistanceText: lensDistanceText };
 }
@@ -10689,7 +10692,7 @@ document.addEventListener("click", function (ev) {
   b.setAttribute("aria-expanded", on); if (t) t.hidden = !on;
 }, true);
 
-function yzBadge() { return '<span class="yz-badge" title="Yapay zekâ ile üretildi; insan tarafından doğrulanmadı · Yöntem › YZ">AI imzalı</span>'; }
+function yzBadge() { return '<span class="yz-badge" title="Yapay zekânın öne sürdüğü bir hipotez; insan tarafından doğrulanmadı · Yöntem › YZ">AI hipotezi</span>'; }
 
 function yzBlock(innerHtml, title) {
   return '<section class="yz">' + (title ? "<h3>" + esc(title) + " " + yzBadge() + "</h3>" : "") + innerHtml + "</section>";
@@ -13900,7 +13903,7 @@ function yzMethodHtml() {
         "<li><b>Henüz yayında değil</b> (kartı yazıldı; sahibin onayını ve sınamayı bekliyor): " + names(c.notLive) + ".</li>" +
         "<li><b>Bu veriyle ölçülemiyor</b> (tam metin, görsel ya da sayfa düzeni gerekir): " + names(c.notMeasurable) + ".</li></ul>";
     })() +
-    "<h3>Bulguların gösterimi (8.2)</h3><p>8.2’den itibaren kamu sayfalarında bütün AI bulguları aynı biçimde gösterilir; “AI onaylı” ya da “insan kontrolü bekliyor” ayrımı yapılmaz. Her bulgu üç kısa metin taşır: <b>Ne fark etti</b> (başlıklarda ne görüldü), <b>Ne anlama geliyor</b> (okur için ne demek) ve <b>Neden kesin değil</b>. Hiçbir bulgu insan tarafından doğrulanmış değildir; site sahibinin reddettiği bulgu sayfalardan kalkar. Bulgular eksik olabilir: bir olayda bulgu görünmemesi, o olayda örüntü olmadığı anlamına gelmez.</p>" +
+    "<h3>Bulguların gösterimi (8.2)</h3><p>8.2’den itibaren kamu sayfalarındaki bütün AI bulguları <b>hipotez</b> olarak gösterilir ve “AI hipotezi” etiketini taşır; “AI onaylı” ya da “insan kontrolü bekliyor” ayrımı yapılmaz. Bilişsel önyargı kartlarında iki AI incelemesinden biri “desteklenmiyor” dediyse hipotez yayımlanmaz; yayımlananlar iki incelemenin de reddetmediği hipotezlerdir. Her bulgu üç kısa metin taşır: <b>Ne fark etti</b> (başlıklarda ne görüldü), <b>Ne anlama geliyor</b> (okur için ne demek) ve <b>Neden kesin değil</b>. Hiçbir bulgu insan tarafından doğrulanmış değildir; site sahibinin reddettiği bulgu sayfalardan kalkar. Bulgular eksik olabilir: bir olayda bulgu görünmemesi, o olayda örüntü olmadığı anlamına gelmez.</p>" +
     "<h3>Editör incelemesi</h3><p>Site sahibi, Yönetim › Bilişsel inceleme ekranında her yapay zekâ sonucunu reddedebilir ya da kısa bir düzeltme notu yazabilir. Sonuç, reddedilene ya da düzeltilene kadar “YZ” etiketiyle yayında kalır; reddedilen sonuç sayfalardan ve sayımlardan çıkar, düzeltilen sonucun yanında düzeltme notu görünür. Yapay zekâ çıktısının hiçbiri baştan insan tarafından onaylanmaz.</p>" +
     "<h3>Sınırlılıklar</h3><p>Aynı temel modelin iki inceleyicisi istatistiksel olarak bağımsız değildir. Alıntı denetimi alıntının yerini kanıtlar, kavramın anlamca doğru olduğunu kanıtlamaz. Katalog karar süreçleri için yazılmıştır; haber başlıklarına uygulanması bu sürümün bir varsayımıdır. " +
     (M ? "Aracın kendi sınamasında " + M.cases + " senaryonun " + M.primaryCompleted + "’ü tamamlanmış, tamamlananlarda beklenen " + M.recall.of + " etiketin " + M.recall.captured + "’ü yakalanmıştır; etiketler insan doğrulamasından geçmemiştir." : "") + "</p>";
@@ -14148,7 +14151,7 @@ function pgYenilikler() {
 SECTIONS.push({ p: "/yenilikler", label: "8.1’de yeni", fn: pgYenilikler });
 DETAIL["/yenilikler"] = { fn: pgYenilikler, of: "/yenilikler" };
 
-/* 8.2 Örüntüler analysis: one outlet profile across every measure (Genel bakış), and the AI imzalı findings woven into
+/* 8.2 Örüntüler analysis: one outlet profile across every measure (Genel bakış), and the AI hipotezi findings woven into
    the existing pages: concepts, wording vs loaded language and technique x bloc (Nasıl anlatıyor), AI responsibility vs
    blame coding (Kimi sorumlu tutuyor), where findings cluster (Kim neyi haber yapıyor). Numbers come from D.AIX
    (pipeline/capraz_pipeline/aix.py), findings from D.BGM / D.BG. Charts: D3 (vendor/d3.min.js, loaded on first use).
@@ -14253,7 +14256,7 @@ function aiLum(c) { return d3.hsl(c).l; }
 
 /* ---- the outlet profile (D.AIX.profile): measure metadata and formatting ---- */
 var PRO_PCT = { cover: 1, first: 1, blame: 1, ai_media: 1, ai_wording: 1, ai_behav: 1 };
-var PRO_KIND = { "kayıt": "Kayıt", kural: "Kural", "anlatı": "Anlatı kodu", ai: "AI imzalı" };
+var PRO_KIND = { "kayıt": "Kayıt", kural: "Kural", "anlatı": "Anlatı kodu", ai: "AI hipotezi" };
 function proFmt(k, v) { return v == null ? "—" : PRO_PCT[k] ? orP(v) : dec(v, 1); }
 function proM(k) { return D.AIX.profile.measures.filter(function (m) { return m.k === k; })[0]; }
 function proCell(a, b) {
@@ -14447,7 +14450,7 @@ var AI_DRAW = {
 };
 
 /* ================================================== Örüntüler › Genel bakış: one profile, every measure */
-OR_PAGES.genel = ["Genel bakış", "Sitenin bütün ölçüleri, kural tabanlı olanlar ve AI imzalı olanlar, her kurum için yan yana: hangileri birlikte hareket ediyor, bir kurum hangisinde nerede duruyor?"];
+OR_PAGES.genel = ["Genel bakış", "Sitenin bütün ölçüleri, kural tabanlı olanlar ve AI hipotezlerine dayananlar, her kurum için yan yana: hangileri birlikte hareket ediyor, bir kurum hangisinde nerede duruyor?"];
 SUB["/oruntu"].unshift(["/oruntu", "genel", "Genel bakış"]);
 
 function orFindGenelMatrix() {
@@ -14457,7 +14460,7 @@ function orFindGenelMatrix() {
   if (!PRO_SEL.a) { PRO_SEL.a = P.measures[0].k; PRO_SEL.b = P.measures[1].k; }
   var viz = '<div class="ai-mxwrap"><div>' + aiBox("matrix", "Kurum ölçüleri arasındaki sıra korelasyonları") +
     '<p class="or-hint">Dolu kare: anlamlı ilişki; koyuluk ilişkinin gücü, işaret yönü (+ birlikte artıyor, − biri artarken öteki azalıyor). Kesik çizgili kare: anlamlı değil. ' +
-    '<span class="ai-key"><i class="k-kural"></i>kural</span><span class="ai-key"><i class="k-ai"></i>AI imzalı</span><span class="ai-key"><i class="k-kayit"></i>kayıt</span></p></div>' +
+    '<span class="ai-key"><i class="k-kural"></i>kural</span><span class="ai-key"><i class="k-ai"></i>AI hipotezi</span><span class="ai-key"><i class="k-kayit"></i>kayıt</span></p></div>' +
     "<div>" + aiBox("pair", "Seçili iki ölçünün kurumlara göre saçılımı") + aiLegend() + "</div></div>";
   return { id: "genel-iliski", nopin: true, nocount: true,
     claim: k0 ? P.measures.length + " ölçü arasındaki " + tested.length + " ilişkiden " + sig.length + " tanesi şansla açıklanamayacak kadar güçlü; en güçlüsü: " + esc(proPlain(k0)) + ". " + yzBadge()
@@ -14465,7 +14468,7 @@ function orFindGenelMatrix() {
     viz: viz,
     read: "Sol: her kare iki ölçünün " + P.outlets.length + " kurum üzerindeki sıra korelasyonu. Bir kareye " + orTap() + ": sağdaki grafik o iki ölçüyü kurum kurum gösterir; her nokta bir kurum, rengi kayıttaki yerleşimi.",
     means: (key.length ? "Öne çıkan bağlar: " + key.slice(0, 4).map(proSentence).join("; ") + ". " : "") +
-      "Kural tabanlı ve AI imzalı ölçüler aynı haritada okununca bir kurumun dili, hızı ve AI’nin onda ne gördüğü birbirinden ayrı soru olmaktan çıkar. " +
+      "Kural tabanlı ölçüler ve AI hipotezlerine dayanan ölçüler aynı haritada okununca bir kurumun dili, hızı ve AI’nin onda ne gördüğü birbirinden ayrı soru olmaktan çıkar. " +
       (function () { var c = proCell("loaded", "ai_wording"); return c && c.rho != null ? "AI’nin sözcük alıntıları kural tabanlı yüklü dil puanıyla " +
         (proSig(c) ? "ilişkili (ρ " + dec(c.rho, 2) + ")" : "anlamlı biçimde ilişkili değil (ρ " + dec(c.rho, 2) + ")") + ": iki yöntem aynı şeyi ölçmüyor. " : ""; })() +
       "Korelasyon neden-sonuç göstermez; çok olay veren kurumlar birçok ölçüde öne çıkabilir.",
@@ -14485,7 +14488,7 @@ function orFindGenelStrips() {
     claim: "Her kurumun " + P.measures.length + " ölçüdeki yeri tek bakışta: bir kurum seçin, bütün şeritlerde yanar. " + yzBadge(),
     viz: '<div class="or-ctl ai-pickrow"><label class="or-cl" for="ai-pick">Kurum</label><select id="ai-pick">' + opts + "</select>" +
       '<span class="or-hint">ya da bir noktaya ' + orTap() + "</span></div>" + aiBox("strips", "Her ölçüde kurumların dağılımı, seçili kurum vurgulu"),
-    read: "Her satır bir ölçü, her nokta bir kurum; sağa gittikçe değer yüksek. Sağdaki sayı seçili kurumun sırası (1 = en yüksek). Satırın altındaki etiket ölçünün kaynağı: kural, kayıt, anlatı kodu ya da AI imzalı.",
+    read: "Her satır bir ölçü, her nokta bir kurum; sağa gittikçe değer yüksek. Sağdaki sayı seçili kurumun sırası (1 = en yüksek). Satırın altındaki etiket ölçünün kaynağı: kural, kayıt, anlatı kodu ya da AI hipotezi.",
     means: "Aynı kurum bir ölçüde başta, ötekinde sonda olabilir: hızlı veren bir kurum sakin bir dil kullanabilir, AI ise onu sık alıntılayabilir. Şeritler bu profilin tek bir “yanlılık puanına” indirgenmemesi için yan yana durur. " +
       "Ölçüler farklı ölçeklerde; her şerit kendi en düşük ve en yüksek değeri arasında çizilir.",
     table: vzTable(["Kurum", "Blok"].concat(P.measures.map(function (m) { return m.label; })), P.outlets.map(function (o) {
