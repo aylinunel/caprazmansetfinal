@@ -177,7 +177,15 @@ function yzMethodHtml() {
     (function () {
       var c = mediaCoverage(D.meta.packs.keys || [], bgm7Cards()), names = function (xs) { return xs.map(function (x) { return esc(x.tr || x); }).join(", "); };
       return "<h3>Medyanın oyunları</h3><p>Medya teknikleri, davranışsal yanlılıklardan ayrı bir grupta gösterilir. Bu bulgular metnin ne yaptığını tanımlar; niyet hakkında bir şey söylemez. " +
-        "Alıntılanan ya da aktarılan bir söz, onu aktaran kurumun tekniği sayılmaz.</p><ul>" +
+        "Alıntılanan ya da aktarılan bir söz, onu aktaran kurumun tekniği sayılmaz.</p>" +
+        "<p><b>Kuramsal kaynaklar.</b> Kartların tanımları projenin kendi şartnamelerinden gelir; aşağıdaki kaynaklar her kartın karşılık geldiği literatür kavramıdır. " +
+        "Çerçeveleme kartları çerçeveleme kuramına dayanır: çerçevelemek, bir olayın bazı yönlerini seçip öne çıkarmaktır (Entman, 1993; Scheufele, 1999). " +
+        "Olay odaklı ve bağlamsal çerçeveleme Iyengar’ın (1991) epizodik–tematik ayrımına; sorumluluk atfı ve sonuç çerçevelemesi Semetko ve Valkenburg’un (2000) genel çerçevelerine ve de Vreese’nin (2005) sınıflamasına; " +
+        "mecazi çerçeveleme Gamson ve Modigliani’nin (1989) çerçeveleme araçlarına; vurgu çerçevelemesi Medya Çerçeveleri Derlemi’nin politika boyutlarına (Card vd., 2015) karşılık gelir. " +
+        "Duygu yüklü dil, etiketleme, kanıtsız nedensellik ve genel eğilim kartları, SemEval-2023 Görev 3 ikna teknikleri sınıflamasındaki Loaded Language, Name Calling–Labeling, " +
+        "Causal Oversimplification ve Exaggeration–Minimisation tekniklerine karşılık gelir (Piskorski vd., 2023); bu sınıflama Propaganda Teknikleri Derlemi’nden türemiştir (Da San Martino vd., 2019). " +
+        "Sözcük seçimi kartı, aynı aktörün kurumlarca farklı adlandırılmasını inceleyen çalışmaya dayanır (Hamborg vd., 2019). Seçici istatistik kartının bu literatürde karşılığı yoktur. " +
+        "Eşleşmeler elle yapılmıştır, bire bir değildir ve sınanmamıştır.</p><ul>" +
         "<li><b>AI incelemesinde yayında:</b> " + (c.ai.length ? names(c.ai) : "henüz yok") + ".</li>" +
         "<li><b>Kural tabanlı puanlayıcıyla ölçülen:</b> " + (c.scorer.length ? names(c.scorer) : "yok") + ".</li>" +
         "<li><b>Henüz yayında değil</b> (kartı yazıldı; sahibin onayını ve sınamayı bekliyor): " + names(c.notLive) + ".</li>" +
