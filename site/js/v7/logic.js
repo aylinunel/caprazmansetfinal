@@ -78,7 +78,7 @@ function blameByBloc(N, keys, bloc) {
 }
 
 /* ---- Anlatı haritası season aggregates. Empty = "başlıkta yok" (same test as the site's UNSET). */
-function anEmpty(v) { v = String(v == null ? "" : v).trim(); return !v || /belirtilmiyor|yok|^—$/i.test(v); }
+function anEmpty(v) { v = String(v == null ? "" : v).trim(); return !v || /^(belirtilmiyor|başlıkta yok|yok|—)$/i.test(v); }
 function anVal(r, d) { return anEmpty(r[d]) ? "" : String(r[d]).trim(); }
 
 /* Per outlet habits over many events, each against an event-matched expectation: in every event the outlet coded,

@@ -1752,7 +1752,7 @@ var NARRVIEW = "flow";
 var NDIMS = [["frame","Çerçeve"],["hero","Kahraman"],["blame","Sorumlu tutulan"],
   ["cause","Sunulan neden"],["cons","Öne çıkan sonuç"],["aff","Etkilenen kesim"],
   ["sol","Meşrulaştırılan çözüm"],["moral","Ahlaki çerçeve"],["start","Hikâyenin başlangıcı"]];
-var UNSET = function (v) { return !v || /belirtilmiyor|yok|—/i.test(v); };
+var UNSET = anEmpty;  /* "unset" narrative value: empty, Belirtilmiyor, —; one rule, in logic.js */
 
 /** Which dimensions do the outlets actually disagree on? */
 function divergentDims(rows) {
@@ -2324,7 +2324,6 @@ function registerCheck() {
 var BREG = {}; (D.BR || []).forEach(function (b) { BREG[b.k] = b; });
 var TIERL = { detected: "kural saptıyor", codable: "insan kodlaması gerekir",
   reference: "okur davranışı — habere işlenemez" };
-var UNSET = function (v) { return !v || /belirtilmiyor|yok|^—$/i.test(String(v).trim()); };
 
 function strengthBlock(level, why) {
   var n = level === "güçlü" ? 3 : level === "orta" ? 2 : 1;

@@ -301,6 +301,9 @@ test("mentionStats, mentionShares and n<10 suppression", () => {
 test("anEmpty", () => {
   for (const v of ["", null, "—", "Belirtilmiyor", "Başlıkta yok", "  "]) assert.equal(L.anEmpty(v), true, String(v));
   assert.equal(L.anEmpty("Şüpheliler"), false);
+  /* real narrative values that merely contain "yok" are values, not "unset" */
+  for (const v of ["Kadroda yok", "Uzun yokluk", "4 hafta yokluk", "Olumsuz durum yok", "— alıntı"]) assert.equal(L.anEmpty(v), false, v);
+  assert.equal(L.anEmpty(" yok "), true);
 });
 test("narrHabits: skip and repeat against the other outlets in the same events", () => {
   /* outlet a leaves blame empty in all 4 events, b/c never do; a always picks frame X, b picks X once */
