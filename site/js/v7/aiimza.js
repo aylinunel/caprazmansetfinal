@@ -322,7 +322,7 @@ function orFindGenelMatrix() {
     table: vzTable(["Ölçü A", "Ölçü B", "Kurum", "ρ", "p", "q", "Anlamlı"], tested.slice().sort(function (a, b) { return Math.abs(b.rho) - Math.abs(a.rho); }).map(function (c) {
       return [proM(c.a).label, proM(c.b).label, c.n, dec(c.rho, 2), dec(c.p, 3), dec(c.q, 3), proSig(c) ? "evet" : "hayır"]; })),
     how: orHow(["Birim: AI incelemesinde en az " + D.AIX.minEvents + " olayı olan " + P.outlets.length + " kurum. Her ölçü kurum başına tek bir sayıdır; tanımlar alttaki şeritlerde.",
-      "ρ: Spearman sıra korelasyonu (iki ölçünün de bulunduğu kurumlar). p: 2.000 karıştırmalı permütasyon testi. q: " + tested.length + " karşılaştırma için Benjamini-Hochberg düzeltmesi; q < 0,05 ‘anlamlı’ sayılır.",
+      "ρ: Spearman sıra korelasyonu (Spearman, 1904; iki ölçünün de bulunduğu kurumlar). p: 2.000 karıştırmalı permütasyon testi (Phipson ve Smyth, 2010). q: " + tested.length + " karşılaştırma için Benjamini-Hochberg düzeltmesi (Benjamini ve Hochberg, 1995); q < 0,05 ‘anlamlı’ sayılır.",
       "Yerleşim yalnızca kayıt defterinde yeri olan kurumlarda vardır (doğrulanmamış); bu yüzden yerleşimli ilişkiler daha az kuruma dayanır."], "yz") };
 }
 function orFindGenelStrips() {
@@ -407,7 +407,7 @@ function orFindYZWording() {
       return [srcName(r.s), SIDE[r.bloc] || "yerleşimsiz", r.n, r.k, orP(r.rate), orP(r.lo) + " – " + orP(r.hi), dec(r.v, 1)]; })),
     how: orHow(["Sözcük teknikleri: duygu yüklü dil, sözcük seçimi, etiketleme. Bir kurum, bu tekniklerden birinin kanıtında başlığı alıntılandıysa o olayda ‘alıntılandı’ sayılır.",
       "Yüklü dil puanı: sitenin kural tabanlı puanlayıcısı, kurumun aynı olaylardaki ilk başlıkları üzerinden ortalama.",
-      "ρ: Spearman sıra korelasyonu (" + A.outlets.length + " kurum). AUC: alıntılanmış rastgele bir başlığın puanının alıntılanmamış bir başlığınkinden yüksek olma olasılığı; %95 aralık " + dec(h.aucLo, 2) + " – " + dec(h.aucHi, 2) + " (bootstrap, " + orN(h.cited + h.notCited) + " başlık)."], "yz") };
+      "ρ: Spearman sıra korelasyonu (Spearman, 1904; " + A.outlets.length + " kurum). AUC (Hanley ve McNeil, 1982): alıntılanmış rastgele bir başlığın puanının alıntılanmamış bir başlığınkinden yüksek olma olasılığı; %95 aralık " + dec(h.aucLo, 2) + " – " + dec(h.aucHi, 2) + " (bootstrap, Efron ve Tibshirani, 1993; " + orN(h.cited + h.notCited) + " başlık)."], "yz") };
 }
 function orFindYZHeat() {
   var rows = D.AIX && D.AIX.heat; if (!rows || !rows.length) return null;
@@ -442,7 +442,7 @@ function orFindYZBlame() {
     table: vzTable(["", "AI buldu", "AI bulmadı"], [["Anlatı: sorumlu var", b.both, b.rule], ["Anlatı: sorumlu yok", b.ai, b.neither]]),
     how: orHow(["Birim: hem anlatı haritasında kodlanmış hem medya incelemesi tamamlanmış " + orN(b.events) + " olaydaki kurum satırları (" + orN(n) + ").",
       "Anlatı tarafı: ‘sorumlu tutulan’ boyutu boş değil ve ‘belirtilmiyor’ değil. AI tarafı: kurumun başlığı, sorumluluk atfı çerçevelemesi bulgusunun kanıtında alıntılanmış.",
-      "κ: Cohen kappa; 0 şans düzeyinde uyum, 1 tam uyum."], "anlati") };
+      "κ: Cohen kappa (Cohen, 1960); 0 şans düzeyinde uyum, 1 tam uyum."], "anlati") };
 }
 function orFindYZWhere() {
   var W = D.AIX && D.AIX.where; if (!W || !W.topic.length) return null;
