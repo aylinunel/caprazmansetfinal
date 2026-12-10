@@ -278,6 +278,29 @@ class MediaPassTests(unittest.TestCase):
             out = apply(run)
         self.assertEqual((out["catalog"], out["summary"]["catalog"]), ("behavioural", 116))
 
+    def test_behavioural_findings_a_reviewer_rejected_are_not_published(self):
+        card = _card("requires_behavioral_evidence")
+
+        def run_with(skeptic_verdict, d):
+            run = Path(d)
+            (run / "inputs.jsonl").write_text(json.dumps(
+                {"event": "e0", "title": "t", "outlets": 2, "text": TEXT, "context": CONTEXT}) + "\n")
+            for role, verdict in (("advocate", "uncertain"), ("skeptic", skeptic_verdict)):
+                r = _review(card, role, "behavioral")
+                r["assessments"][0]["verdict"] = verdict
+                (run / "reviews" / role).mkdir(parents=True)
+                (run / "reviews" / role / "e0.json").write_text(json.dumps(r))
+            return apply(run, cards=[card])
+
+        with tempfile.TemporaryDirectory() as d:
+            kept = run_with("uncertain", d)
+        with tempfile.TemporaryDirectory() as d:
+            held = run_with("not_supported", d)
+        self.assertEqual([f["id"] for f in kept["events"][0]["uncertain"]], [card["id"]])
+        self.assertEqual((kept["summary"]["uncertain"], kept["summary"]["hiddenRejected"]), (1, 0))
+        self.assertEqual(held["events"][0]["uncertain"], [])
+        self.assertEqual((held["summary"]["uncertain"], held["summary"]["hiddenRejected"]), (0, 1))
+
     def test_empty_media_catalogue_refuses_to_apply(self):
         with tempfile.TemporaryDirectory() as d:
             run = Path(d)

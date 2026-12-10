@@ -250,7 +250,10 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     if card_status_path and Path(card_status_path).exists():
         statuses = {cid: c["status"] for cid, c in json.loads(Path(card_status_path).read_text())["cards"].items()
                     if c.get("applied")}
-    hidden_by_gate = 0
+    hidden_by_gate = hidden_rejected = 0
+    # Owner rule (2026-12-10): a behavioural finding that either reviewer called not_supported is a rejected
+    # hypothesis and is not published; one "uncertain" no longer outweighs a rejection.
+    drop_rejected = catalog == "behavioural"
     tripped = (run / "BREAKER_TRIPPED").exists()  # written by the dispatcher when it stopped early
     for it in _inputs(run):
         ev = it["event"]
@@ -272,11 +275,15 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
         by_role = {o["role"]: {a["card_id"]: a for a in o["assessments"]} for o in r.get("reviewer_outcomes", [])}
 
         def stamped(findings: list[dict]) -> list[dict]:
-            nonlocal hidden_by_gate
+            nonlocal hidden_by_gate, hidden_rejected
             out = []
             for f in findings:
                 if statuses.get(f["id"]) == "hidden":
                     hidden_by_gate += 1
+                    continue
+                if drop_rejected and "not_supported" in (by_role["advocate"][f["id"]]["verdict"],
+                                                         by_role["skeptic"][f["id"]]["verdict"]):
+                    hidden_rejected += 1
                     continue
                 level, reasons, basis = tier(by_role["advocate"][f["id"]], by_role["skeptic"][f["id"]],
                                              statuses.get(f["id"]))
@@ -331,6 +338,7 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
         "aiConfident": sum(f["tier"] == "ai_confident" for f in shown),
         "needsHuman": sum(f["tier"] == "needs_human" for f in shown),
         "auditSample": sum(f["audit"] for f in shown), "hiddenByGate": hidden_by_gate,
+        "hiddenRejected": hidden_rejected,
         "detector": {"card_hash": card_hash(bg.cards), "prompts_version": PROMPTS_VERSION,
                      "max_candidates": MAX_CANDIDATES},
         # outlet -> card id -> events where that outlet's headline was quoted as evidence (AI output, not a verdict)

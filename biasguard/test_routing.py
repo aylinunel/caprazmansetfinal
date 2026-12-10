@@ -104,10 +104,11 @@ class ApplyOnRecordedRunTest(unittest.TestCase):
     def setUpClass(cls):
         cls.out = apply(RUN)
 
-    def test_owner_rule_gives_257_ai_confident_and_182_needs_human(self):
+    def test_findings_a_reviewer_rejected_are_held_back(self):
+        # 439 findings on the 8.1 run; 219 had a not_supported from a reviewer and are no longer published
         s = self.out["summary"]
-        self.assertEqual((s["aiConfident"], s["needsHuman"]), (257, 182))
-        self.assertEqual((s["supported"], s["uncertain"], s["completed"]), (0, 439, 150))
+        self.assertEqual((s["aiConfident"], s["needsHuman"], s["hiddenRejected"]), (220, 0, 219))
+        self.assertEqual((s["supported"], s["uncertain"], s["completed"]), (0, 220, 150))
 
     def test_apply_stamps_every_finding_and_counts_tiers(self):
         fs = findings(self.out)
@@ -116,10 +117,10 @@ class ApplyOnRecordedRunTest(unittest.TestCase):
         s = self.out["summary"]
         self.assertEqual(s["aiConfident"] + s["needsHuman"], len(fs))
 
-    def test_tier_basis_split_is_220_plus_37(self):
-        basis = [f["tier_basis"] for f in findings(self.out) if f["tier"] == "ai_confident"]
-        self.assertEqual(sum(b in ("not_dismissed", "both") for b in basis), 220)
-        self.assertEqual(basis.count("skeptic_partly_confirmed"), 37)
+    def test_every_published_finding_was_left_standing_by_both_reviewers(self):
+        basis = [f["tier_basis"] for f in findings(self.out)]
+        self.assertEqual(len(basis), 220)
+        self.assertTrue(all(b in ("not_dismissed", "both") for b in basis))
 
     def test_only_ai_confident_findings_are_audit_sampled(self):
         fs = findings(self.out)
@@ -153,7 +154,7 @@ class ApplyOnRecordedRunTest(unittest.TestCase):
     def test_status_that_is_not_applied_changes_nothing(self):
         out = self._status("hidden", applied=False)
         self.assertEqual(out["summary"]["hiddenByGate"], 0)
-        self.assertEqual(out["summary"]["aiConfident"], 257)
+        self.assertEqual(out["summary"]["aiConfident"], 220)
 
 
 if __name__ == "__main__":
