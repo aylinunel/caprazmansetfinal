@@ -28,17 +28,20 @@ model in both roles). Each hypothesis carries three short texts composed from th
 | Group | Cards | Raised on the 150 widest events | Published |
 |---|---|---|---|
 | **Davranışsal yanlılıklar** (behavioural biases) | 116 | 387 hypotheses, 0 confirmed by both reviewers | **75** on 61 events |
-| **Medyanın oyunları** (media techniques) | 17 (1 live) | 18 from the live card, 618 from the 16 held back | **18** on 18 events |
+| **Medyanın oyunları** (media techniques) | 12 (1 live), 5 retired | 18 from the live card, 604 from the 11 held back | **18** on 18 events |
 
 - **Behavioural biases.** The cards ask about a person's reasoning, which a headline cannot show, so their
   later conditions stay "unknown" and no hypothesis reaches "supported". This is a limit of the cards, not a
   bug. A hypothesis that either reviewer rejected is no longer published: 312 of the 387 were held back
   (`hiddenRejected` in the run summary). The 75 shown were rejected by neither reviewer.
 - **Media techniques.** These describe what the text does, and the reviewers support them far more often.
-  One card is live (`episodic-framing`). The other 16 have not passed the lab gate, so their hypotheses appear
-  only on Yönetim. The gate has a known flaw: a card that is correctly not picked on a control case counts as
-  "did not complete" (`validation/biaslab/promote.py`), so until that is fixed no further card can go live.
-  The cards: [for review](docs/validation/media-cards-for-review.md).
+  One card is live (`episodic-framing`). The other 11 candidates have not passed the lab gate, so their
+  hypotheses appear only on Yönetim. Five cards were retired on 2026-12-10 because no event had a finding both
+  reviewers supported (ad-hominem, cherry-picking, false-dilemma, fear-appeal, strawman; files kept in
+  `validation/biaslab/retired_cards/`); their findings are no longer shown anywhere. The gate used to refuse
+  cards that were correctly not picked on a control case (it counted that as "did not complete"); this is
+  fixed in `validation/biaslab/promote.py`, so the next lab run can promote cards. The cards:
+  [for review](docs/validation/media-cards-for-review.md).
 
 The site owner can approve, correct or reject any hypothesis and download all reviews as a file.
 `python -m validation.feedback import` turns that file into labels, and `status` computes per-card

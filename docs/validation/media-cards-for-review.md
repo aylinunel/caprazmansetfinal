@@ -1,8 +1,14 @@
 # Medyanın oyunları: cards for your review
 
-These 17 cards are **lab candidates**. None is in the production catalogue. Please read each definition and
-its conditions, then tell me which to approve, edit or drop. A card reaches the site only after (1) you
-approve it here and (2) it passes its lab controls.
+These cards are **lab candidates**. Please read each definition and its conditions, then tell me which to
+approve, edit or drop. A card reaches the site only after (1) you approve it here and (2) it passes its lab
+controls. `episodic-framing` is live.
+
+**Retired on 2026-12-10:** Ad hominem, Cherry picking, False dilemma, Fear appeal and Strawman. On the 8.2
+review of the 150 widest events (`runs/bgm82`) there was no event where both reviewers supported any of them
+(false-dilemma: 132 of 132 verdicts "not supported"; fear-appeal is also counted by the rule-based scorer).
+Their files are in `validation/biaslab/retired_cards/` and their crosswalk entries are marked `rejected`, so
+the lab no longer tests them. Their sections below are kept for the record. 12 candidates remain.
 
 Every card also carries these two non-examples, so they are not repeated below:
 

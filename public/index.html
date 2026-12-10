@@ -10472,15 +10472,16 @@ function reviewsExport(reviews, packVersion) {
 }
 
 /* Medyanın oyunları: media techniques, shown apart from behavioural biases. A finding here describes what
-   the text does; it says nothing about why. h = assessable from headline and lede; f = needs full articles,
+   the text does; it says nothing about why. h = assessable from headline and lede; r = assessable, but its AI card
+   was retired (2026-12-10: no event where both reviewers supported it); f = needs full articles,
    images or page layout, so it is not measured with this data. */
 var MEDIA_GROUP = "Medyanın oyunları", BEHAVIOURAL_GROUP = "Davranışsal yanlılıklar";
 var MEDIA_CONCEPTS = [
-  ["ad-hominem", "Kişiye saldırı", "h"], ["causal-overclaim", "Kanıtsız nedensellik", "h"], ["cherry-picking", "Seçmeci kanıt kullanımı", "h"],
+  ["ad-hominem", "Kişiye saldırı", "r"], ["causal-overclaim", "Kanıtsız nedensellik", "h"], ["cherry-picking", "Seçmeci kanıt kullanımı", "r"],
   ["consequence-framing", "Sonuç çerçevelemesi", "h"], ["emphasis-framing", "Vurgu çerçevelemesi", "h"], ["episodic-framing", "Olay odaklı çerçeveleme", "h"],
-  ["false-dilemma", "Yanlış ikilem", "h"], ["fear-appeal", "Korkuya başvurma", "h"], ["labeling", "Etiketleme", "h"],
+  ["false-dilemma", "Yanlış ikilem", "r"], ["fear-appeal", "Korkuya başvurma", "r"], ["labeling", "Etiketleme", "h"],
   ["loaded-language", "Duygu yüklü dil", "h"], ["metaphorical-framing", "Mecazi çerçeveleme", "h"], ["responsibility-framing", "Sorumluluk atfı çerçevelemesi", "h"],
-  ["selective-statistics", "Seçici istatistik", "h"], ["spin", "Genel eğilim", "h"], ["strawman", "Korkuluk safsatası", "h"],
+  ["selective-statistics", "Seçici istatistik", "h"], ["spin", "Genel eğilim", "h"], ["strawman", "Korkuluk safsatası", "r"],
   ["thematic-framing", "Bağlamsal çerçeveleme", "h"], ["word-choice", "Sözcük seçimi", "h"],
   ["source-selection", "Kaynak seçimi", "f"], ["one-sided-sourcing", "Tek taraflı kaynak kullanımı", "f"],
   ["commission-and-omission-of-information", "Bilgi ekleme ve çıkarma", "f"], ["contextual-omission", "Bağlamın çıkarılması", "f"],
@@ -10499,8 +10500,10 @@ function findingGroups(bg, bgm) {
 function mediaCoverage(scorerKeys, mediaCardIds) {
   var headline = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "h"; });
   var live = function (c) { return mediaCardIds.indexOf(c.id) >= 0; };
-  return { scorer: headline.filter(function (c) { return scorerKeys.indexOf(c.id) >= 0; }),
+  var retired = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "r"; });
+  return { scorer: headline.concat(retired).filter(function (c) { return scorerKeys.indexOf(c.id) >= 0; }),
     ai: headline.filter(live), notLive: headline.filter(function (c) { return !live(c); }).map(function (c) { return c.tr; }),
+    retired: retired.map(function (c) { return c.tr; }),
     notMeasurable: MEDIA_CONCEPTS.filter(function (c) { return c.tier === "f"; }).map(function (c) { return c.tr; }) };
 }
 /* Rule-based scorer hits on media techniques, counted over an event's headlines. Never added to AI findings. */
@@ -13901,6 +13904,7 @@ function yzMethodHtml() {
         "<li><b>AI incelemesinde yayında:</b> " + (c.ai.length ? names(c.ai) : "henüz yok") + ".</li>" +
         "<li><b>Kural tabanlı puanlayıcıyla ölçülen:</b> " + (c.scorer.length ? names(c.scorer) : "yok") + ".</li>" +
         "<li><b>Henüz yayında değil</b> (kartı yazıldı; sahibin onayını ve sınamayı bekliyor): " + names(c.notLive) + ".</li>" +
+        "<li><b>AI kartı kaldırıldı</b> (8.2 incelemesinde hiçbir olayda iki inceleyici birden desteklemedi): " + names(c.retired) + ".</li>" +
         "<li><b>Bu veriyle ölçülemiyor</b> (tam metin, görsel ya da sayfa düzeni gerekir): " + names(c.notMeasurable) + ".</li></ul>";
     })() +
     "<h3>Bulguların gösterimi (8.2)</h3><p>8.2’den itibaren kamu sayfalarındaki bütün AI bulguları <b>hipotez</b> olarak gösterilir ve “AI hipotezi” etiketini taşır; “AI onaylı” ya da “insan kontrolü bekliyor” ayrımı yapılmaz. Bilişsel önyargı kartlarında iki AI incelemesinden biri “desteklenmiyor” dediyse hipotez yayımlanmaz; yayımlananlar iki incelemenin de reddetmediği hipotezlerdir. Her bulgu üç kısa metin taşır: <b>Ne fark etti</b> (başlıklarda ne görüldü), <b>Ne anlama geliyor</b> (okur için ne demek) ve <b>Neden kesin değil</b>. Hiçbir bulgu insan tarafından doğrulanmış değildir; site sahibinin reddettiği bulgu sayfalardan kalkar. Bulgular eksik olabilir: bir olayda bulgu görünmemesi, o olayda örüntü olmadığı anlamına gelmez.</p>" +
@@ -14785,8 +14789,8 @@ var DESK_NARR_REASONS = [["unsupported", "Başlık bu kodu desteklemiyor"], ["wr
 var DESK_MIN = 20;   /* reviews per concept before its keep-rate counts (validation/reference/gates.json min_reviews_to_judge is 15; 20 is the report's stage-1 target) */
 
 function deskName(id, fallback) {
-  var m = MEDIA_CONCEPTS.filter(function (c) { return c[0] === id; })[0], b = biasBrief(id, BREG, bg7k);
-  return m ? m[1] : b ? b.name : fallback || id;
+  var m = MEDIA_CONCEPTS.filter(function (c) { return c.id === id; })[0], b = biasBrief(id, BREG, bg7k);
+  return m ? m.tr : b ? b.name : fallback || id;
 }
 function deskOutlets(f) {
   var seen = []; (f.evidence || []).forEach(function (e) { (e.o || []).forEach(function (o) { if (seen.indexOf(o) < 0) seen.push(o); }); });
@@ -14818,7 +14822,7 @@ function deskReviews(items) {
 }
 function deskCardOptions() {
   var inv = {}; Object.keys(BG7ALIAS).forEach(function (k) { inv[BG7ALIAS[k]] = k; });
-  var ids = (D.BR || []).map(function (b) { return inv[b.k] || b.k; }).concat(MEDIA_CONCEPTS.map(function (c) { return c[0]; }));
+  var ids = (D.BR || []).map(function (b) { return inv[b.k] || b.k; }).concat(MEDIA_CONCEPTS.map(function (c) { return c.id; }));
   return ids.filter(function (id, i) { return ids.indexOf(id) === i; }).map(function (id) { return [id, deskName(id)]; })
     .sort(function (a, b) { return trCmp(a[1], b[1]); });
 }
