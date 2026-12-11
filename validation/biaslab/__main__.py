@@ -32,7 +32,7 @@ def main(argv: list[str] | None = None) -> int:
         from . import promote as pr
         outcomes = pr.card_outcomes(a.run)
         media = {c: o for c, o in outcomes.items() if (pr.PROPOSED_DIR / f"{c}.json").exists()}
-        refused = pr.promote(media, a.approved, a.run.name)
+        refused = pr.promote(media, a.approved, a.run)
         for card in sorted(media):
             print(f"{card}: " + ("refused — " + "; ".join(refused[card]) if card in refused else "promoted"))
         return 0

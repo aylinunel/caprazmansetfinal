@@ -16,7 +16,6 @@ from .configs import PROPOSED_DIR, catalog, manifest
 from .ledger import Ledger
 
 MEDIA_CATALOG = Path(__file__).resolve().parents[2] / "biasguard" / "data" / "media_cards.json"
-LAB_RUNS = Path("runs") / "lab"
 _POSITIVE = {"supported", "contextual_effect"}
 _INCOMPLETE = {"error", "unassessed", "ineligible"}
 
@@ -63,12 +62,10 @@ def tested_hash(run: Path) -> str | None:
     return json.loads(p.read_text(encoding="utf-8")).get("configs", {}).get("candidate", {}).get("card_hash")
 
 
-def promote(outcomes: dict[str, dict[str, list[str]]], approved: Sequence[str], lab_run: str | Path,
+def promote(outcomes: dict[str, dict[str, list[str]]], approved: Sequence[str], lab_run: Path,
             dest: Path = MEDIA_CATALOG) -> dict[str, list[str]]:
-    """Add promotable cards to the media catalogue; return {card: reasons} for those refused.
-
-    lab_run is the run directory, or a run name under runs/lab."""
-    run = Path(lab_run) if Path(lab_run).is_dir() else LAB_RUNS / str(lab_run)
+    """Add promotable cards to the media catalogue; return {card: reasons} for those refused."""
+    run = Path(lab_run)
     tested = tested_hash(run)
     catalog.cache_clear()  # hash the cards as they are now, not as first loaded
     now = manifest("candidate")["card_hash"]

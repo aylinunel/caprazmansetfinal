@@ -10543,7 +10543,7 @@ function mediaCoverage(scorerKeys, mediaCardIds) {
   var headline = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "h"; });
   var live = function (c) { return mediaCardIds.indexOf(c.id) >= 0; };
   var retired = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "r"; });
-  return { scorer: headline.concat(retired).filter(function (c) { return scorerKeys.indexOf(c.id) >= 0; }),
+  return { scorer: MEDIA_CONCEPTS.filter(function (c) { return (c.tier === "h" || c.tier === "r") && scorerKeys.indexOf(c.id) >= 0; }),
     ai: headline.filter(live), notLive: headline.filter(function (c) { return !live(c); }).map(function (c) { return c.tr; }),
     retired: retired.map(function (c) { return c.tr; }),
     notMeasurable: MEDIA_CONCEPTS.filter(function (c) { return c.tier === "f"; }).map(function (c) { return c.tr; }) };

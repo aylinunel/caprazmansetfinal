@@ -287,12 +287,11 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
                 if statuses.get(f["id"]) == "hidden":
                     hidden_by_gate += 1
                     continue
-                if drop_rejected and "not_supported" in (by_role["advocate"][f["id"]]["verdict"],
-                                                         by_role["skeptic"][f["id"]]["verdict"]):
+                adv, skep = by_role["advocate"][f["id"]], by_role["skeptic"][f["id"]]
+                if drop_rejected and "not_supported" in (adv["verdict"], skep["verdict"]):
                     hidden_rejected += 1
                     continue
-                level, reasons, basis = tier(by_role["advocate"][f["id"]], by_role["skeptic"][f["id"]],
-                                             statuses.get(f["id"]))
+                level, reasons, basis = tier(adv, skep, statuses.get(f["id"]))
                 out.append({**slim(f), "tier": level, "tier_reasons": reasons, "tier_basis": basis,
                             "audit": level == "ai_confident" and in_audit_sample(ev, f["id"], pack_version)})
             return out
@@ -309,9 +308,9 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
             "rejectedQuotes": len(r.get("rejected_evidence", [])),
             "quotesVerified": sum(len(a["verified_evidence"]) for o in r.get("reviewer_outcomes", []) for a in o["assessments"]),
         })
-    pending = []
+    pending, held_ids = [], pending_ids - retired_ids  # held_ids: still lab candidates, shown as pending
     for x in results if pending_ids else []:
-        held = {k: [f for f in x.get(k, []) if f["id"] in pending_ids - retired_ids]
+        held = {k: [f for f in x.get(k, []) if f["id"] in held_ids]
                 for k in ("supported", "uncertain", "effects")}
         if any(held.values()):
             pending.append({"event": x["event"], "title": x["title"], **held})
@@ -355,7 +354,7 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     return {"pack": pack_version, "catalog": catalog, "summary": summary, "events": results,
             "reviewQueue": review_queue(done, reviewed_counts or {}),
             **({"pending": {"cards": [{"id": c["id"], "name": c["name"]} for c in sorted(bg.cards, key=lambda c: c["id"])
-                                      if c["id"] in pending_ids - retired_ids], "events": pending}} if pending_ids else {})}
+                                      if c["id"] in held_ids], "events": pending}} if pending_ids else {})}
 
 
 def write_results(out: Path, res: dict[str, Any]) -> None:
