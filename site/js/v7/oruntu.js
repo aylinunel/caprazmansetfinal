@@ -133,7 +133,7 @@ function orFindBlind() {
     means: "Düzeltmesiz sayımda (bir tarafın hiç vermediği olaylar) " + orN(raw) + " olay çıkıyor; düzeltilmiş sayı " + bs.length + ". Aradaki " + orN(Math.max(0, raw - bs.length)) +
       " olay, tarafların kurum sayısının eşit olmamasından geliyor: etkin kurumların " + (act.left || 0) + " tanesi solda, " + (act.right || 0) + " tanesi sağda. " +
       "Kör nokta bir suçlama değildir; bir olayın bir tarafta az görünmesi editoryal tercihten, akış eksikliğinden ya da olayın yerel olmasından doğabilir.",
-    how: orHow(["Kural Ground News formülünün bu kayıt defterine uyarlanmasıdır: her taraf kendi etkin kurum sayısına bölünür ve şansla açıklanabilen durumlar binom testiyle (p &lt; 0,10) çıkarılır.",
+    how: orHow(["Kural Ground News formülünün bu kayıt defterine uyarlanmasıdır: her taraf kendi etkin kurum sayısına bölünür ve şansla açıklanabilen durumlar binom testiyle (Conover, 1999; p &lt; 0,10) çıkarılır.",
       "Birim: resmî ilan olayları hariç " + orN(ev.length) + " olay; ham sayım için en az 4 kurumun verdiği " + orN(big) + " olay.",
       "Etkin kurum: dönemin en az " + WIN.half + " gününü kapsayan kurum."], "olay") };
 }
@@ -463,7 +463,7 @@ function orAnBars(sel) {
         pts: [{ v: 100 * sh[d], lo: 100 * ci[0], hi: 100 * ci[1], c: "var(--ink)" }], go: sel !== "all" && sel !== "hand" && sel !== "ai" ? "#/anlati?w=" + sel : "",
         tip: "<span class='k'>" + esc(NDL[d]) + "</span>" + c + " / " + n + " olayda odak boyutu · " + orP(sh[d]) + "<br>%95 aralık " + orP(ci[0]) + " – " + orP(ci[1]) + (cmp ? "<br>Bütün kodlanan olaylarda " + orP(all[d]) : "") };
     }), { min: 0, max: 100, fmt: function (v) { return "%" + v; }, lw: 170, vw: 60,
-      axis: cmp ? "Siyah çentik bütün kodlanan olaylardaki pay; nokta çentikten uzaksa bu seçim genel resimden ayrışıyor (aralık çentiği kesmiyorsa fark şansla açıklanamayacak kadar büyük)." : "Nokta pay, yatay çizgi %95 güven aralığı. Bir hafta seçince o haftanın payı bütün olaylarla karşılaştırılır." });
+      axis: cmp ? "Siyah çentik bütün kodlanan olaylardaki pay; nokta çentikten uzaksa bu seçim genel resimden ayrışıyor (aralık çentiği kesmiyorsa fark şansla açıklanamayacak kadar büyük)." : "Nokta pay, yatay çizgi %95 güven aralığı (Wilson, 1927). Bir hafta seçince o haftanın payı bütün olaylarla karşılaştırılır." });
 }
 function orFindDims() {
   var ws = v7Weeks().filter(function (w) { return w.keys.length; }), all = orAnKeys("all"), sh = dimShares(D.N, all), n = all.length;
@@ -594,7 +594,7 @@ function orFindBlocLag() {
     vzRows(rows.map(function (r) { return { k: r[0] + "l", label: r[1], val: dur5(B[r[0]].medLag), span: "zero", pts: [{ v: B[r[0]].medLag, c: src(r[0]), big: true }], tip: tip(r[0], r[1]) }; }),
       { min: 0, max: Math.ceil(Math.max.apply(null, rows.map(function (r) { return B[r[0]].medLag; })) / 60) * 60,
         ticks: (function () { var m = Math.ceil(Math.max.apply(null, rows.map(function (r) { return B[r[0]].medLag; })) / 60) * 60, t = []; for (var v = 0; v <= m; v += 60) t.push(v); return t; })(),
-        fmt: function (v) { return v ? v / 60 + " sa" : "0"; }, lw: 130, vw: 64, axis: "Pay satırlarındaki yatay çizgi %95 güven aralığıdır; olay sayısı az olan yönde aralık geniştir." });
+        fmt: function (v) { return v ? v / 60 + " sa" : "0"; }, lw: 130, vw: 64, axis: "Pay satırlarındaki yatay çizgi %95 güven aralığıdır (Wilson, 1927); olay sayısı az olan yönde aralık geniştir." });
   var lr = B["left>right"], rl = B["right>left"];
   return { id: "hiz-blok",
     claim: lr && rl ? "Soldaki bir kurumun ilk verdiği olayların <b>" + orPcS(lr.coveredShare, "i") + "</b> sağdan en az bir kurum da verdi; sağın ilk verdiklerinin <b>" + orPcS(rl.coveredShare, "i") + "</b> soldan biri verdi." : "Blok geçişi verisi yok.",

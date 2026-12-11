@@ -177,13 +177,25 @@ function yzMethodHtml() {
     (function () {
       var c = mediaCoverage(D.meta.packs.keys || [], bgm7Cards()), names = function (xs) { return xs.map(function (x) { return esc(x.tr || x); }).join(", "); };
       return "<h3>Medyanın oyunları</h3><p>Medya teknikleri, davranışsal yanlılıklardan ayrı bir grupta gösterilir. Bu bulgular metnin ne yaptığını tanımlar; niyet hakkında bir şey söylemez. " +
-        "Alıntılanan ya da aktarılan bir söz, onu aktaran kurumun tekniği sayılmaz.</p><ul>" +
+        "Alıntılanan ya da aktarılan bir söz, onu aktaran kurumun tekniği sayılmaz.</p>" +
+        "<p><b>Kuramsal kaynaklar.</b> Kartların tanımları projenin kendi şartnamelerinden gelir; aşağıdaki kaynaklar her kartın karşılık geldiği literatür kavramıdır. " +
+        "Çerçeveleme kartları çerçeveleme kuramına dayanır: çerçevelemek, bir olayın bazı yönlerini seçip öne çıkarmaktır (Entman, 1993; Scheufele, 1999). " +
+        "Olay odaklı ve bağlamsal çerçeveleme Iyengar’ın (1991) epizodik–tematik ayrımına; sorumluluk atfı ve sonuç çerçevelemesi Semetko ve Valkenburg’un (2000) genel çerçevelerine ve de Vreese’nin (2005) sınıflamasına; " +
+        "mecazi çerçeveleme Gamson ve Modigliani’nin (1989) çerçeveleme araçlarına; vurgu çerçevelemesi Medya Çerçeveleri Derlemi’nin politika boyutlarına (Card vd., 2015) karşılık gelir. " +
+        "Duygu yüklü dil, etiketleme, kanıtsız nedensellik ve genel eğilim kartları, SemEval-2023 Görev 3 ikna teknikleri sınıflamasındaki Loaded Language, Name Calling–Labeling, " +
+        "Causal Oversimplification ve Exaggeration–Minimisation tekniklerine karşılık gelir (Piskorski vd., 2023); bu sınıflama Propaganda Teknikleri Derlemi’nden türemiştir (Da San Martino vd., 2019). " +
+        "Sözcük seçimi kartı, aynı aktörün kurumlarca farklı adlandırılmasını inceleyen çalışmaya dayanır (Hamborg vd., 2019). " +
+        "Seçici istatistik kartı, karşılaştırma tabanının seçiminin bir sayının anlamını değiştirdiğini gösteren çalışmalara karşılık gelir: sağlık istatistikleri çoğu zaman şeffaf olmayan biçimde sunulur " +
+        "(ör. mutlak taban olmadan verilen göreli risk), bu sunum bilinçsiz de bilinçli de olabilir ve gazeteciler de bu sayıları yanlış okur (Gigerenzer vd., 2007); ilaç yararını sayıyla veren haberlerin çoğu " +
+        "yalnızca göreli oranı verir (Moynihan vd., 2000). Kartın dar payda tanımı bunun bir alt türüdür; eşleşme kısmidir. " +
+        "Eşleşmeler elle yapılmıştır, bire bir değildir ve sınanmamıştır.</p><ul>" +
         "<li><b>AI incelemesinde yayında:</b> " + (c.ai.length ? names(c.ai) : "henüz yok") + ".</li>" +
         "<li><b>Kural tabanlı puanlayıcıyla ölçülen:</b> " + (c.scorer.length ? names(c.scorer) : "yok") + ".</li>" +
         "<li><b>Henüz yayında değil</b> (kartı yazıldı; sahibin onayını ve sınamayı bekliyor): " + names(c.notLive) + ".</li>" +
+        "<li><b>AI kartı kaldırıldı</b> (8.2 incelemesinde hiçbir olayda iki inceleyici birden desteklemedi): " + names(c.retired) + ".</li>" +
         "<li><b>Bu veriyle ölçülemiyor</b> (tam metin, görsel ya da sayfa düzeni gerekir): " + names(c.notMeasurable) + ".</li></ul>";
     })() +
-    "<h3>Bulguların gösterimi (8.2)</h3><p>8.2’den itibaren kamu sayfalarında bütün AI bulguları aynı biçimde gösterilir; “AI onaylı” ya da “insan kontrolü bekliyor” ayrımı yapılmaz. Her bulgu üç kısa metin taşır: <b>Ne fark etti</b> (başlıklarda ne görüldü), <b>Ne anlama geliyor</b> (okur için ne demek) ve <b>Neden kesin değil</b>. Hiçbir bulgu insan tarafından doğrulanmış değildir; site sahibinin reddettiği bulgu sayfalardan kalkar. Bulgular eksik olabilir: bir olayda bulgu görünmemesi, o olayda örüntü olmadığı anlamına gelmez.</p>" +
+    "<h3>Bulguların gösterimi (8.2)</h3><p>8.2’den itibaren kamu sayfalarındaki bütün AI bulguları <b>hipotez</b> olarak gösterilir ve “AI hipotezi” etiketini taşır; “AI onaylı” ya da “insan kontrolü bekliyor” ayrımı yapılmaz. Bilişsel önyargı kartlarında iki AI incelemesinden biri “desteklenmiyor” dediyse hipotez yayımlanmaz; yayımlananlar iki incelemenin de reddetmediği hipotezlerdir. Her bulgu üç kısa metin taşır: <b>Ne fark etti</b> (başlıklarda ne görüldü), <b>Ne anlama geliyor</b> (okur için ne demek) ve <b>Neden kesin değil</b>. Hiçbir bulgu insan tarafından doğrulanmış değildir; site sahibinin reddettiği bulgu sayfalardan kalkar. Bulgular eksik olabilir: bir olayda bulgu görünmemesi, o olayda örüntü olmadığı anlamına gelmez.</p>" +
     "<h3>Editör incelemesi</h3><p>Site sahibi, Yönetim › Bilişsel inceleme ekranında her yapay zekâ sonucunu reddedebilir ya da kısa bir düzeltme notu yazabilir. Sonuç, reddedilene ya da düzeltilene kadar “YZ” etiketiyle yayında kalır; reddedilen sonuç sayfalardan ve sayımlardan çıkar, düzeltilen sonucun yanında düzeltme notu görünür. Yapay zekâ çıktısının hiçbiri baştan insan tarafından onaylanmaz.</p>" +
     "<h3>Sınırlılıklar</h3><p>Aynı temel modelin iki inceleyicisi istatistiksel olarak bağımsız değildir. Alıntı denetimi alıntının yerini kanıtlar, kavramın anlamca doğru olduğunu kanıtlamaz. Katalog karar süreçleri için yazılmıştır; haber başlıklarına uygulanması bu sürümün bir varsayımıdır. " +
     (M ? "Aracın kendi sınamasında " + M.cases + " senaryonun " + M.primaryCompleted + "’ü tamamlanmış, tamamlananlarda beklenen " + M.recall.of + " etiketin " + M.recall.captured + "’ü yakalanmıştır; etiketler insan doğrulamasından geçmemiştir." : "") + "</p>";

@@ -41,6 +41,11 @@ test("ilanSearch", () => {
   assert.equal(L.ilanSearch(items, { from: "2026-02-01" }).length, 1);
   assert.equal(L.ilanSearch(items, { family: "f" }).length, 1);
 });
+test("safeDecode: a malformed escape falls back to the raw text instead of throwing", () => {
+  assert.equal(L.safeDecode("seçim%20sonucu"), "seçim sonucu");
+  assert.equal(L.safeDecode("100%"), "100%");
+  assert.equal(L.safeDecode("%E0%A4%A"), "%E0%A4%A");
+});
 test("redirectRoute", () => {
   assert.equal(L.redirectRoute("/yanlilik", { t: "kutuphane" }), "/yontem?s=kavramlar");
   assert.equal(L.redirectRoute("/yanlilik", {}), "/oruntu?q=dil");
@@ -301,6 +306,9 @@ test("mentionStats, mentionShares and n<10 suppression", () => {
 test("anEmpty", () => {
   for (const v of ["", null, "—", "Belirtilmiyor", "Başlıkta yok", "  "]) assert.equal(L.anEmpty(v), true, String(v));
   assert.equal(L.anEmpty("Şüpheliler"), false);
+  /* real narrative values that merely contain "yok" are values, not "unset" */
+  for (const v of ["Kadroda yok", "Uzun yokluk", "4 hafta yokluk", "Olumsuz durum yok", "— alıntı"]) assert.equal(L.anEmpty(v), false, v);
+  assert.equal(L.anEmpty(" yok "), true);
 });
 test("narrHabits: skip and repeat against the other outlets in the same events", () => {
   /* outlet a leaves blame empty in all 4 events, b/c never do; a always picks frame X, b picks X once */
@@ -370,10 +378,10 @@ test("review from another pack is ignored and the tier is shown", () => {
 test("review on changed event text is ignored", () => {
   assert.equal(L.reviewState(RV_N, rv("verified", { text: "h0" }), "p1", "h1").state, "insan_bekliyor");
 });
-test("unreviewed ai_confident shows AI onaylı with the fixed tooltip", () => {
+test("unreviewed ai_confident shows Hipotez with the fixed tooltip", () => {
   const s = L.reviewState(RV_F, null, "p1", "h1");
-  assert.equal(s.label, "AI onaylı");
-  assert.equal(s.tip, "AI bu örüntüyü olası buldu: sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Kesin değil; henüz insan kontrolünden geçmedi.");
+  assert.equal(s.label, "Hipotez");
+  assert.equal(s.tip, "Bu bir hipotez, doğrulanmış bir bulgu değil: AI bu örüntüyü öne sürdü ve sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Henüz insan kontrolünden geçmedi.");
 });
 test("unreviewed needs_human shows İnsan kontrolü bekliyor", () => {
   assert.equal(L.reviewState(RV_N, null, "p1", "h1").label, "İnsan kontrolü bekliyor");
@@ -395,7 +403,7 @@ test("reviewOrder sorts human-checked first, waiting last", () => {
   assert.deepEqual(states.slice().sort((a, b) => L.reviewOrder(a) - L.reviewOrder(b)), ["dogrulandi", "duzeltildi", "ai_onayli", "insan_bekliyor"]);
 });
 test("reviewCounts line lists only non-zero groups", () => {
-  assert.equal(L.reviewCountsLine({ ai_onayli: 2, insan_bekliyor: 1 }), "2 bulgu AI onaylı · 1 bulgu insan kontrolü bekliyor");
+  assert.equal(L.reviewCountsLine({ ai_onayli: 2, insan_bekliyor: 1 }), "2 bulgu hipotez · 1 bulgu insan kontrolü bekliyor");
   assert.equal(L.reviewCountsLine({ insan_bekliyor: 3 }), "3 bulgu insan kontrolü bekliyor");
   assert.equal(L.reviewCountsLine({}), "");
 });
@@ -426,11 +434,12 @@ test("group with a completed review and no findings is omitted", () => {
 test("event with no behavioural review has no groups at all", () => {
   assert.deepEqual(L.findingGroups(null, null), []);
 });
-test("mediaCoverage sorts 26 concepts into live, not live and not measurable", () => {
+test("mediaCoverage sorts 26 concepts into live, not live, retired and not measurable", () => {
   const c = L.mediaCoverage(["fear-appeal", "anchoring-bias"], ["labeling"]);
   assert.equal(L.MEDIA_CONCEPTS.length, 26);
   assert.equal(c.notMeasurable.length, 9);
-  assert.equal(c.ai.length + c.notLive.length, 17);
+  assert.equal(c.ai.length + c.notLive.length, 12);
+  assert.deepEqual(c.retired, ["Kişiye saldırı", "Seçmeci kanıt kullanımı", "Yanlış ikilem", "Korkuya başvurma", "Korkuluk safsatası"]);
   assert.deepEqual(c.ai.map((x) => x.id), ["labeling"]);
   assert.deepEqual(c.scorer.map((x) => x.id), ["fear-appeal"]);
   assert.ok(c.notMeasurable.includes("Kaynak seçimi"));

@@ -40,6 +40,11 @@ class EventsTest(unittest.TestCase):
         self.assertEqual(ids[1], "s10")      # new: next free number after s9
         self.assertEqual(ids[2], "s11")      # Jaccard 1/6 < 0.5: not a continuation
 
+    def test_stable_ids_never_go_below_the_high_water_mark(self):
+        # s2 existed two builds ago and dropped out last build: a new story must not take s2.
+        ids = stable_ids([["a"], ["z"]], {"s1": ["a"]}, set(), high=2)
+        self.assertEqual(ids, ["s1", "s3"])
+
 
 if __name__ == "__main__":
     unittest.main()

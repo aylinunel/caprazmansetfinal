@@ -1752,7 +1752,7 @@ var NARRVIEW = "flow";
 var NDIMS = [["frame","Çerçeve"],["hero","Kahraman"],["blame","Sorumlu tutulan"],
   ["cause","Sunulan neden"],["cons","Öne çıkan sonuç"],["aff","Etkilenen kesim"],
   ["sol","Meşrulaştırılan çözüm"],["moral","Ahlaki çerçeve"],["start","Hikâyenin başlangıcı"]];
-var UNSET = function (v) { return !v || /belirtilmiyor|yok|—/i.test(v); };
+var UNSET = anEmpty;  /* "unset" narrative value: empty, Belirtilmiyor, —; one rule, in logic.js */
 
 /** Which dimensions do the outlets actually disagree on? */
 function divergentDims(rows) {
@@ -2324,7 +2324,6 @@ function registerCheck() {
 var BREG = {}; (D.BR || []).forEach(function (b) { BREG[b.k] = b; });
 var TIERL = { detected: "kural saptıyor", codable: "insan kodlaması gerekir",
   reference: "okur davranışı — habere işlenemez" };
-var UNSET = function (v) { return !v || /belirtilmiyor|yok|^—$/i.test(String(v).trim()); };
 
 function strengthBlock(level, why) {
   var n = level === "güçlü" ? 3 : level === "orta" ? 2 : 1;
@@ -3402,7 +3401,7 @@ function methodSecs() {
     "dengesiz olduğundan (" + act.left + " sol, " + act.right + " sağ) kural iki değişiklikle uygulanmıştır. Birincisi, ham paylar yerine " +
     "her tarafın kendi etkin kurumlarının olayı verme oranı kullanılmıştır:</p>" +
     '<div class="eq">p̂<sub>L</sub> = k<sub>L</sub> / n<sub>L</sub>,   p̂<sub>R</sub> = k<sub>R</sub> / n<sub>R</sub>,   pay<sub>L</sub> = p̂<sub>L</sub> / (p̂<sub>L</sub> + p̂<sub>M</sub> + p̂<sub>R</sub>)</div>' +
-    "<p>İkincisi, solun eksikliğinin şansla açıklanabilir olup olmadığı binom modeliyle sınanmıştır: olayın genel verilme oranı p ile, " +
+    "<p>İkincisi, solun eksikliğinin şansla açıklanabilir olup olmadığı binom modeliyle sınanmıştır: olayın genel verilme oranı p ile (Conover, 1999), " +
     "n<sub>L</sub> sol kurumdan k<sub>L</sub> ya da daha azının olayı verme olasılığı %10’un altında olmalıdır.</p>" +
     '<div class="eq">P(X ≤ k<sub>L</sub>),  X ~ Binom(n<sub>L</sub>, p),   p = k / n<sub>etkin</sub>,   P &lt; 0,10</div>' +
     '<figure class="fig" style="margin-top:20px">' + diaBlind(raw, bs.length, bsl) + '<figcaption class="fig-take">Şekil 2. Kör nokta karar akışı. ' +
@@ -3431,7 +3430,7 @@ function methodSecs() {
     "sunulmaz. Bu seçim, yelpazenin bütününü değil, ayrışmanın en belirgin olduğu durumları temsil eder; amaç keşifseldir.</p>";
 
   h += sec(7, "İleri analizler") +
-    "<p>Yalnızca en az 150 olaya giren ya da en az 1.000 haber başlığı olan kurumlar dahil edilmiştir. Bütün ilişki testleri permütasyonla yapılmıştır.</p>" +
+    "<p>Yalnızca en az 150 olaya giren ya da en az 1.000 haber başlığı olan kurumlar dahil edilmiştir. Bütün ilişki testleri permütasyonla yapılmıştır (Phipson ve Smyth, 2010; ayrıntılar “İstatistiksel araçlar” başlığında).</p>" +
     "<h3>7.1 Gündem kümelemesi</h3><p>Kurumlar, verdikleri olay kümeleri üzerinden phi korelasyonuyla karşılaştırılmıştır " +
     "(N olay sayısı; örtüşme katsayısının aksine en çok olay veren kurumu herkese yakın göstermez):</p>" +
     '<div class="eq">φ(A, B) = (|E<sub>A</sub> ∩ E<sub>B</sub>|·N − |E<sub>A</sub>|·|E<sub>B</sub>|) / √(|E<sub>A</sub>|·|E<sub>B</sub>|·(N − |E<sub>A</sub>|)·(N − |E<sub>B</sub>|))</div>' +
@@ -3439,7 +3438,7 @@ function methodSecs() {
     "arasındaki ilişki Mantel testiyle (Mantel, 1967; 9.999 permütasyon) sınanmıştır: r = " + (G.mantel_r != null ? G.mantel_r.toFixed(2) : "—") +
     ", p = " + (G.mantel_p != null ? G.mantel_p.toFixed(2) : "—") + ".</p>" +
     "<h3>7.2 Yazma biçiminin temel bileşenleri</h3><p>Her kurum için, siyasi başlıklarda her çerçeveleme yapısının görülme oranından oluşan bir " +
-    "vektör standartlaştırılmış ve temel bileşenler analizi uygulanmıştır (Jolliffe ve Cadima, 2016). Birinci bileşenin yerleşimle Spearman " +
+    "vektör standartlaştırılmış ve temel bileşenler analizi uygulanmıştır (Jolliffe ve Cadima, 2016). Birinci bileşenin yerleşimle Spearman (1904) " +
     "ilişkisi ρ = " + (P.rho1 != null ? P.rho1.toFixed(2) : "—") + " (permütasyon p = " + (P.p1 != null ? P.p1.toFixed(3) : "—") + ").</p>" +
     "<h3>7.3 Konu modeli</h3><p>Önce Latent Dirichlet Allocation (Blei vd., 2003) denenmiştir. Ortalama sekiz sözcüklük başlıklarda belge başına " +
     "konu karışımı varsayımı işlemediğinden konu tutarlılığı düşük kalmıştır (ortalama NPMI " + (T.lda_npmi != null ? nfmt(T.lda_npmi) : "—") +
@@ -3448,6 +3447,26 @@ function methodSecs() {
     "elle toplanmıştır. Kurumların tema dağılımları Jensen–Shannon ıraksamasıyla (Lin, 1991) karşılaştırılmış, ıraksama ile yerleşim farkı " +
     "yine Mantel testiyle sınanmıştır.</p>" +
     '<div class="eq">JSD(P‖Q) = ½ KL(P‖M) + ½ KL(Q‖M),   M = ½ (P + Q)</div>' +
+    "<h3>7.4 İstatistiksel araçlar</h3><p>Sitedeki sayıların arkasındaki testler ve aralıklar, nerede ve nasıl kullanıldıklarıyla:</p><ul>" +
+    "<li><b>Spearman sıra korelasyonu</b> (Spearman, 1904): iki ölçünün kurumlar arasındaki ilişkisi; yazma biçiminin birinci bileşeni ile yerleşim " +
+    "ve Örüntüler › Genel bakış’taki her ölçü çifti. Değerler sıraya çevrilir, eşit değerler ortalama sırayı alır.</li>" +
+    "<li><b>Permütasyon p-değeri</b> (Phipson ve Smyth, 2010): bir ilişkinin şansla açıklanıp açıklanamayacağı. Değerlerden biri rastgele karıştırılır " +
+    "(Mantel testi ve temel bileşen ilişkisi için 9.999, Genel bakış için 2.000 kez) ve p = (en az gözlenen kadar güçlü sonuç sayısı + 1) / (karıştırma sayısı + 1) olarak " +
+    "hesaplanır; böylece p hiçbir zaman sıfır çıkmaz.</li>" +
+    "<li><b>Benjamini-Hochberg q-değeri</b> (Benjamini ve Hochberg, 1995): aynı anda çok sayıda test yapıldığında yanlış keşif oranını denetler. " +
+    "Genel bakış’taki ölçü çiftlerinde q &lt; 0,05, tek kaynak merceğindeki bütün kurum × ölçü testlerinde q &lt; 0,01 eşiği kullanılır.</li>" +
+    "<li><b>Wilson aralığı</b> (Wilson, 1927): bir payın (k / n) %95 güven aralığı; kör nokta ve anlatı paylarının çizgileri, AI bulgularının kurum ve " +
+    "blok payları ve Yönetim’deki kart istatistikleri. Az olaylı paylarda da 0–1 dışına taşmaz.</li>" +
+    "<li><b>Cohen kappa</b> (Cohen, 1960): AI incelemesinin sorumluluk çerçevelemesi ile Anlatı haritasındaki “sorumlu tutulan” kodunun aynı " +
+    "kurum-olay çiftlerinde şansın ötesinde ne kadar uyuştuğu (Kimi sorumlu tutuyor). 0 şans düzeyinde, 1 tam uyumdur.</li>" +
+    "<li><b>AUC</b> (Hanley ve McNeil, 1982): kural tabanlı yüklü dil puanının, AI’nin alıntıladığı başlıkları alıntılamadıklarından ne kadar ayırdığı; " +
+    "Mann-Whitney U istatistiğinden hesaplanır, 0,50 şans düzeyidir. %95 aralığı 300 bootstrap örneklemesinden gelir (Efron ve Tibshirani, 1993).</li>" +
+    "<li><b>Risk oranı ve güven aralığı</b>: tek kaynak merceğinde bir kurumun bir davranışı (olayı atlama, yüklü başlık, başlığı spottan sert yazma, " +
+    "ilk verme) diğer kurumlardan kaç kat sık yaptığı. Her olay ayrı bir katmandır; oran Mantel-Haenszel ortak risk oranıdır (Mantel ve Haenszel, 1959), " +
+    "%95 aralığı Greenland-Robins varyansıyla (Greenland ve Robins, 1985), p-değeri süreklilik düzeltmeli Cochran-Mantel-Haenszel testiyle " +
+    "(Cochran, 1954; Mantel ve Haenszel, 1959) hesaplanır.</li>" +
+    "<li><b>Binom testi</b> (Conover, 1999): kör nokta kuralında bir bloğun olayı az vermesinin şansla açıklanıp açıklanamayacağı; olayın genel verilme " +
+    "oranı p ile n<sub>L</sub> kurumdan en fazla k<sub>L</sub> tanesinin vermesi olasılığı %10’un altında olmalıdır (bkz. Kapsama asimetrisi ve kör nokta).</li></ul>" +
     "<p>Bütün hesaplar scikit-learn (Pedregosa vd., 2011) ve SciPy (Virtanen vd., 2020) ile yapılmıştır.</p>";
 
   h += sec(8, "Renk kodlaması") +
@@ -3474,22 +3493,44 @@ function methodSecs() {
     "okuma geçmişi, özet bildirimleri) yalnızca tarayıcının yerel deposunda tutulur; sunucuya veri gönderilmez.</p>";
 
   var R = [
+    "Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. <i>Journal of the Royal Statistical Society: Series B (Methodological), 57</i>(1), 289–300. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
     "Blei, D. M., Ng, A. Y., & Jordan, M. I. (2003). Latent Dirichlet allocation. <i>Journal of Machine Learning Research, 3</i>, 993–1022.",
     "Bouma, G. (2009). Normalized (pointwise) mutual information in collocation extraction. <i>Proceedings of GSCL</i>, 31–40.",
-    "Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. <i>Journal of Communication, 43</i>(4), 51–58.",
+    "Card, D., Boydstun, A. E., Gross, J. H., Resnik, P., & Smith, N. A. (2015). The Media Frames Corpus: Annotations of frames across issues. In <i>Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 2: Short Papers)</i> (pp. 438–444). Association for Computational Linguistics. https://doi.org/10.3115/v1/P15-2072",
+    "Cochran, W. G. (1954). Some methods for strengthening the common χ² tests. <i>Biometrics, 10</i>(4), 417–451. https://doi.org/10.2307/3001616",
+    "Cohen, J. (1960). A coefficient of agreement for nominal scales. <i>Educational and Psychological Measurement, 20</i>(1), 37–46. https://doi.org/10.1177/001316446002000104",
+    "Conover, W. J. (1999). <i>Practical nonparametric statistics</i> (3. bs.). Wiley.",
+    "Da San Martino, G., Yu, S., Barrón-Cedeño, A., Petrov, R., & Nakov, P. (2019). Fine-grained analysis of propaganda in news articles. In <i>Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)</i>. Association for Computational Linguistics. https://doi.org/10.18653/v1/D19-1565",
+    "de Vreese, C. H. (2005). News framing: Theory and typology. <i>Information Design Journal + Document Design, 13</i>(1), 51–62. https://doi.org/10.1075/idjdd.13.1.06vre",
+    "Efron, B., & Tibshirani, R. J. (1993). <i>An introduction to the bootstrap</i>. Chapman & Hall. https://doi.org/10.1007/978-1-4899-4541-9",
+    "Entman, R. M. (1993). Framing: Toward clarification of a fractured paradigm. <i>Journal of Communication, 43</i>(4), 51–58. https://doi.org/10.1111/j.1460-2466.1993.tb01304.x",
     "Furrer, R. A., Schloss, K. B., Lupyan, G., Niedenthal, P. M., & Wood, A. (2023). Red and blue states: Dichotomized maps mislead and reduce perceived voting influence. <i>Cognitive Research: Principles and Implications</i>.",
+    "Gamson, W. A., & Modigliani, A. (1989). Media discourse and public opinion on nuclear power: A constructionist approach. <i>American Journal of Sociology, 95</i>(1), 1–37. https://doi.org/10.1086/229213",
+    "Gigerenzer, G., Gaissmaier, W., Kurz-Milcke, E., Schwartz, L. M., & Woloshin, S. (2007). Helping doctors and patients make sense of health statistics. <i>Psychological Science in the Public Interest, 8</i>(2), 53–96. https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+    "Greenland, S., & Robins, J. M. (1985). Estimation of a common effect parameter from sparse follow-up data. <i>Biometrics, 41</i>(1), 55–68. https://doi.org/10.2307/2530643",
     "Ground News. (t.y.). <i>Rating system</i>. https://ground.news/rating-system",
-    "Hamborg, F. (2023). <i>Revealing media bias in news articles: NLP techniques for automated frame analysis</i>. Springer.",
+    "Hamborg, F. (2023). <i>Revealing media bias in news articles: NLP techniques for automated frame analysis</i>. Springer. https://doi.org/10.1007/978-3-031-17693-7",
+    "Hamborg, F., Zhukova, A., & Gipp, B. (2019). Automated identification of media bias by word choice and labeling in news articles. In <i>2019 ACM/IEEE Joint Conference on Digital Libraries (JCDL)</i> (pp. 196–205). IEEE. https://doi.org/10.1109/JCDL.2019.00036",
+    "Hanley, J. A., & McNeil, B. J. (1982). The meaning and use of the area under a receiver operating characteristic (ROC) curve. <i>Radiology, 143</i>(1), 29–36. https://doi.org/10.1148/radiology.143.1.7063747",
+    "Iyengar, S. (1991). <i>Is anyone responsible? How television frames political issues</i>. University of Chicago Press. https://doi.org/10.7208/chicago/9780226388533.001.0001",
     "Jolliffe, I. T., & Cadima, J. (2016). Principal component analysis: A review and recent developments. <i>Philosophical Transactions of the Royal Society A, 374</i>(2065), 20150202.",
     "Krippendorff, K. (2018). <i>Content analysis: An introduction to its methodology</i> (4. bs.). Sage.",
     "Lin, J. (1991). Divergence measures based on the Shannon entropy. <i>IEEE Transactions on Information Theory, 37</i>(1), 145–151.",
     "Lippiatt, G. (2014). Liberal Party colours. <i>Journal of Liberal History, 84</i>, 36–40.",
     "Losada Maestre, R., & Sánchez Medero, R. (2024). Color war: Does color influence the perception of political messages? <i>Psychological Reports, 127</i>(1), 235–255.",
     "Mantel, N. (1967). The detection of disease clustering and a generalized regression approach. <i>Cancer Research, 27</i>(2), 209–220.",
+    "Mantel, N., & Haenszel, W. (1959). Statistical aspects of the analysis of data from retrospective studies of disease. <i>Journal of the National Cancer Institute, 22</i>(4), 719–748. https://doi.org/10.1093/jnci/22.4.719",
+    "Moynihan, R., Bero, L., Ross-Degnan, D., Henry, D., Lee, K., Watkins, J., Mah, C., & Soumerai, S. B. (2000). Coverage by the news media of the benefits and risks of medications. <i>New England Journal of Medicine, 342</i>(22), 1645–1650. https://doi.org/10.1056/NEJM200006013422206",
     "Pedregosa, F., vd. (2011). Scikit-learn: Machine learning in Python. <i>Journal of Machine Learning Research, 12</i>, 2825–2830.",
+    "Phipson, B., & Smyth, G. K. (2010). Permutation p-values should never be zero: Calculating exact p-values when permutations are randomly drawn. <i>Statistical Applications in Genetics and Molecular Biology, 9</i>(1), Article 39. https://doi.org/10.2202/1544-6115.1585",
+    "Piskorski, J., Stefanovitch, N., Da San Martino, G., & Nakov, P. (2023). SemEval-2023 Task 3: Detecting the category, the framing, and the persuasion techniques in online news in a multi-lingual setup. In <i>Proceedings of the 17th International Workshop on Semantic Evaluation (SemEval-2023)</i>. Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.semeval-1.317",
     "Salton, G., & Buckley, C. (1988). Term-weighting approaches in automatic text retrieval. <i>Information Processing & Management, 24</i>(5), 513–523.",
-    "Shanahan, E. A., Jones, M. D., & McBeth, M. K. (2018). How to conduct a Narrative Policy Framework study. <i>The Social Science Journal, 55</i>(3), 332–345.",
+    "Scheufele, D. A. (1999). Framing as a theory of media effects. <i>Journal of Communication, 49</i>(1), 103–122. https://doi.org/10.1111/j.1460-2466.1999.tb02784.x",
+    "Semetko, H. A., & Valkenburg, P. M. (2000). Framing European politics: A content analysis of press and television news. <i>Journal of Communication, 50</i>(2), 93–109. https://doi.org/10.1111/j.1460-2466.2000.tb02843.x",
+    "Shanahan, E. A., Jones, M. D., & McBeth, M. K. (2018). How to conduct a Narrative Policy Framework study. <i>The Social Science Journal, 55</i>(3), 332–345. https://doi.org/10.1016/j.soscij.2017.12.002",
+    "Spearman, C. (1904). The proof and measurement of association between two things. <i>The American Journal of Psychology, 15</i>(1), 72–101. https://doi.org/10.2307/1412159",
     "Virtanen, P., vd. (2020). SciPy 1.0: Fundamental algorithms for scientific computing in Python. <i>Nature Methods, 17</i>, 261–272.",
+    "Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. <i>Journal of the American Statistical Association, 22</i>(158), 209–212. https://doi.org/10.1080/01621459.1927.10502953",
     "Yin, J., & Wang, J. (2014). A Dirichlet multinomial mixture model-based approach for short text clustering. <i>Proceedings of the 20th ACM SIGKDD</i>, 233–242."
   ];
   var parts = h.split("\u0001"), P = { intro: parts[0] };
@@ -4972,7 +5013,7 @@ function route() {
     path = raw.slice(0, qi);
     raw.slice(qi + 1).split("&").forEach(function (pair) {
       var kv = pair.split("=");
-      if (kv[0]) params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
+      if (kv[0]) params[safeDecode(kv[0])] = safeDecode(kv[1] || "");
     });
   }
   /* a placeholder opened directly (middle-click, new tab, copied link): wait for the URLs, then go to the story */
@@ -5223,8 +5264,10 @@ function pgBG7() {
     [S.uncertain, "bağlam gerekli / ayrışma"], [S.quotesVerified, "doğrulanmış alıntı"]
   ].map(function (x) { return '<div class="mh-stat" style="background:var(--surface)"><div class="v" style="color:var(--ink)">' + x[0] +
     '</div><div class="l" style="color:var(--muted)">' + esc(x[1]) + "</div></div>"; }).join("") + "</div>";
-  if (S.aiConfident != null) h += '<p class="xsmall" style="margin-top:10px">İnceleme durumu: ' + S.aiConfident + " bulgu AI onaylı, " + S.needsHuman +
-    " bulgu insan kontrolü bekliyor" + (S.auditSample ? "; AI onaylı bulgulardan " + S.auditSample + " tanesi rastgele denetim örneğinde" : "") + ".</p>";
+  // Every AI finding is a hypothesis: "Hipotez" = no reviewer rejected it; none has been confirmed by a person.
+  if (S.aiConfident != null) h += '<p class="xsmall" style="margin-top:10px">İnceleme durumu: ' + S.aiConfident + " hipotezi iki inceleme de reddetmedi, " + S.needsHuman +
+    " hipotez insan kontrolü bekliyor" + (S.hiddenRejected ? "; bir incelemenin reddettiği " + S.hiddenRejected + " hipotez yayımlanmadı" : "") +
+    (S.auditSample ? "; " + S.auditSample + " hipotez rastgele denetim örneğinde" : "") + ". Hiçbiri insan tarafından doğrulanmadı.</p>";
   if (REV7OWNER) h += '<p style="margin-top:10px"><button class="chip" data-revexport="1">İncelemeleri indir</button> ' +
     '<span class="xsmall">Onay, düzeltme ve retleri bir dosya olarak indirir; bu dosya öğrenme döngüsünün verisidir.</span></p>';
   if (S.breakerTripped) h += '<div class="note warn" style="margin-top:12px">Art arda 5 inceleme grubu başarısız olduğu için çalışma durduruldu; kalan olaylar “çalıştırılmadı” olarak işaretlendi.</div>';

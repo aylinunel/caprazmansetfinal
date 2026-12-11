@@ -67,6 +67,19 @@ class BuildTest(unittest.TestCase):
             build(tmp / "root", ref, out, validate=False)
             core2 = json.loads(gzip.decompress((out / "core.bin").read_bytes()))
             self.assertEqual(sorted(e["i"] for e in core2["E"]), ids1)
+            # Without events-members.json (fresh checkout of the build dir) the previous core.bin
+            # seeds the ids, and the high-water mark keeps new ids above every id ever issued.
+            auto1 = sorted((e["i"] for e in core2["E"] if e.get("auto")), key=lambda i: int(i[1:]))
+            renamed = {i: f"s{100 + k}" for k, i in enumerate(auto1)}
+            for e in core2["E"]:
+                e["i"] = renamed.get(e["i"], e["i"])
+            core2["meta"]["eventIdHigh"] = 500
+            (out / "core.bin").write_bytes(gzip.compress(json.dumps(core2).encode()))
+            (out / "events-members.json").unlink()
+            build(tmp / "root", ref, out, validate=False)
+            core3 = json.loads(gzip.decompress((out / "core.bin").read_bytes()))
+            self.assertEqual(sorted(e["i"] for e in core3["E"]), sorted(renamed.get(i, i) for i in ids1))
+            self.assertEqual(core3["meta"]["eventIdHigh"], 500)
             page = assemble(out, tmp / "site")
             html = page.read_text()
             self.assertIn("function runRules", html)                   # shared scorer inlined

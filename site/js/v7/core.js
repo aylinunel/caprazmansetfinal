@@ -25,7 +25,7 @@ document.addEventListener("click", function (ev) {
   b.setAttribute("aria-expanded", on); if (t) t.hidden = !on;
 }, true);
 
-function yzBadge() { return '<span class="yz-badge" title="Yapay zekâ ile üretildi; insan tarafından doğrulanmadı · Yöntem › YZ">AI imzalı</span>'; }
+function yzBadge() { return '<span class="yz-badge" title="Yapay zekânın öne sürdüğü bir hipotez; insan tarafından doğrulanmadı · Yöntem › YZ">AI hipotezi</span>'; }
 
 function yzBlock(innerHtml, title) {
   return '<section class="yz">' + (title ? "<h3>" + esc(title) + " " + yzBadge() + "</h3>" : "") + innerHtml + "</section>";

@@ -10,14 +10,19 @@ from validation.biaslab.renderer import assert_no_leak, kinds, render, variants
 from validation.biaslab.run import lab_concepts
 from validation.biaslab.sim import realize, scenario
 
-IDS = ("ad_hominem causal_overclaim cherry_picking consequence_framing emphasis_framing episodic_framing "
-       "false_dilemma fear_appeal labeling loaded_language metaphorical_framing responsibility_framing "
-       "selective_statistics spin strawman thematic_framing word_choice").split()
+IDS = ("causal_overclaim consequence_framing emphasis_framing episodic_framing labeling loaded_language "
+       "metaphorical_framing responsibility_framing selective_statistics spin thematic_framing word_choice").split()
+RETIRED = ("ad_hominem", "cherry_picking", "false_dilemma", "fear_appeal", "strawman")   # cut 2026-12-10
 CARDS = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in PROPOSED_DIR.glob("*.json")}
 
 
 class MediaCardsTest(unittest.TestCase):
-    def test_all_seventeen_cards_exist_and_validate(self):
+    def test_twelve_cards_remain_and_the_retired_five_are_kept_aside(self):
+        retired = {p.stem for p in (PROPOSED_DIR.parent / "retired_cards").glob("*.json")}
+        self.assertEqual(retired, {i.replace("_", "-") for i in RETIRED})
+        self.assertFalse(retired & set(CARDS))
+
+    def test_all_twelve_cards_exist_and_validate(self):
         self.assertEqual(set(CARDS), {i.replace("_", "-") for i in IDS})
         validate_cards(list(CARDS.values()))
         self.assertTrue(all(c["id"] == stem and c["entry_type"] == "media_practice" for stem, c in CARDS.items()))
@@ -47,7 +52,7 @@ class MediaCardsTest(unittest.TestCase):
         self.assertEqual({cid for cid, c in CARDS.items() if c["review_policy"] == "effect_context_only"},
                          {"thematic-framing", "spin"})
 
-    def test_crosswalk_resolves_the_seventeen_plus_illusory_truth_on_candidate(self):
+    def test_crosswalk_resolves_the_twelve_plus_illusory_truth_on_candidate(self):
         resolvable = {s for s in crosswalk.load() if target(s, "candidate")}
         self.assertEqual(resolvable, set(IDS) | {"illusory_truth_effect"})
         self.assertEqual({s for s in crosswalk.load() if target(s, "baseline")}, {"illusory_truth_effect"})

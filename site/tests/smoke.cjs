@@ -73,12 +73,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       if (n0 === n1) fails.push(`${tag}: topic chip did not change event count (${n0})`);
     }
     if (route.startsWith("#/olay?e=")) {
-      // 8.2: every AI finding is an evidence card with exactly one "AI imzalı" stamp, and no line reports a zero as a result.
+      // 8.2: every AI finding is an evidence card with exactly one "AI hipotezi" stamp, and no line reports a zero as a result.
       const hasYz = await page.evaluate(() => { const d = document.querySelector('details.v7-deep[data-deep="yz"]'); if (d) d.open = true; return !!d; });
       if (hasYz) await sleep(400);   // the block builds on first open
       const rv = await page.evaluate(() => {
         const fs = [...document.querySelectorAll(".v7-grp .ai-card")];
-        const bad = fs.filter((f) => { const b = [...f.querySelectorAll(".yz-badge")]; return b.length !== 1 || b[0].textContent.trim() !== "AI imzalı" || !b[0].title; }).length;
+        const bad = fs.filter((f) => { const b = [...f.querySelectorAll(".yz-badge")]; return b.length !== 1 || b[0].textContent.trim() !== "AI hipotezi" || !b[0].title; }).length;
         const line = (document.querySelector(".rv-line") || {}).textContent || "";
         return { n: fs.length, bad, zero: /(^|\D)0 bulgu/.test(line), line };
       });
@@ -160,7 +160,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
         if (s.querySelector("h2").textContent.trim() !== "Bu kaynağı tek başına okusaydınız") return "wrong h2";
         if (![...s.querySelectorAll(".lens-sw button")].some((b) => b.textContent.trim() === "Bütün sezon")) return "no Bütün sezon button";
         if (!s.querySelectorAll(".lens-row").length) return "no .lens-row";
-        if (s.querySelectorAll(".lens-ai .yz-badge").length !== 1) return "need exactly one AI imzalı badge in .lens-ai";
+        if (s.querySelectorAll(".lens-ai .yz-badge").length !== 1) return "need exactly one AI hipotezi badge in .lens-ai";
         return "";
       });
       if (bad) fails.push(`${tag}: lens ${bad}`);
@@ -190,7 +190,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       if (bad) fails.push(`${tag}: kurum ${bad}`);
     }
     if (route === "#/yontem" && !(await page.evaluate(() => document.body.textContent.includes("Bu veriyle ölçülemiyor") && document.body.textContent.includes("niyet hakkında bir şey söylemez")))) fails.push(`${tag}: method page lacks the Medyanın oyunları lists`);
-    if (route === "#/yontem" && !(await page.evaluate(() => document.body.textContent.includes("bütün AI bulguları aynı biçimde gösterilir")))) fails.push(`${tag}: method page lacks the 8.2 explanation of how AI findings are shown`);
+    if (route === "#/yontem" && !(await page.evaluate(() => document.body.textContent.includes("bütün AI bulguları hipotez olarak gösterilir")))) fails.push(`${tag}: method page lacks the 8.2 explanation of how AI findings are shown`);
     if (route.startsWith("#/yontem")) {
       const bad = await page.evaluate((r) => {
         const ids = ["veri", "olay", "dil", "anlati", "yz", "yzicerik", "turkiye", "kavramlar", "sinir", "kaynak"];

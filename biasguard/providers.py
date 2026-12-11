@@ -114,10 +114,15 @@ fields, or any synonym in place of assessments. Return JSON only.
     return f"{shared}\n\nROLE\n{role_text}\n\n{output_contract}"
 
 
-def _user_prompt(text: str, context: str, cards: list[dict[str, Any]]) -> str:
-    # JSON serialization keeps user content data-delimited rather than executable prompt instructions.
-    catalog = json.dumps(cards, ensure_ascii=False, separators=(",", ":"))
+def _input_json(text: str, context: str) -> str:
+    # JSON keeps untrusted text data-delimited; escaping < and > stops it from closing the <input> tag.
     payload = json.dumps({"text": text, "context": context}, ensure_ascii=False, separators=(",", ":"))
+    return payload.replace("<", "\\u003c").replace(">", "\\u003e")
+
+
+def _user_prompt(text: str, context: str, cards: list[dict[str, Any]]) -> str:
+    catalog = json.dumps(cards, ensure_ascii=False, separators=(",", ":"))
+    payload = _input_json(text, context)
     return (
         "Operationalized card catalog (the only allowed taxonomy):\n<cards>\n"
         f"{catalog}\n</cards>\n\n"
@@ -371,7 +376,7 @@ class OpenAIReviewer:
             }
             for card in cards
         ]
-        input_payload = json.dumps({"text": text, "context": context}, ensure_ascii=False, separators=(",", ":"))
+        input_payload = _input_json(text, context)
         user_prompt = (
             "Compact operationalized catalog (selection only; not findings):\n<cards>\n"
             f"{json.dumps(compact_cards, ensure_ascii=False, separators=(',', ':'))}\n</cards>\n\n"

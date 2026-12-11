@@ -1,0 +1,1252 @@
+% Çapraz Manşet: literature for the analysis pipeline, the BiasGuard cards and the Turkish dataset.
+% Updated 2026-12-10 from the literature review of the same day (45 entries), corrected, and extended
+% with the persuasion-technique taxonomy, the propaganda-technique datasets, framing theory and the
+% statistics the pipeline computes.
+%
+% Custom fields (BibTeX ignores them; tests_repo/test_literature.py checks them):
+%   keywords  pipeline stage(s) the work supports:
+%             stage-A-slant, stage-B-events, stage-C-wording, stage-D-framing, stage-E-topic-tone,
+%             stage-F-statistics, stage-G-robustness, stage-H-dataset, plus the themes
+%             persuasion-taxonomy, framing-theory, tr-media-context, llm-review
+%   usedby    card ids (biasguard/data/media_cards.json, validation/biaslab/proposed_cards/) and repo
+%             files or design documents that rely on the work
+%   verified  how the record was checked on 2026-12-10: doi / arxiv / title (OpenAlex or arXiv match),
+%             or unchecked (grey literature; not in a bibliographic index)
+%
+% See docs/literature/README.md for the map from sections to pipeline stages.
+
+% =====================================================================================================
+% 1. Persuasion-technique taxonomy (SemEval-2023 Task 3 and its lineage). The Turkish dataset design
+%    annotates in this taxonomy (6 coarse / 23 fine techniques) plus project-only labels.
+% =====================================================================================================
+
+@inproceedings{piskorski-2023-semeval-task3,
+  author    = {Piskorski, Jakub and Stefanovitch, Nicolas and Da San Martino, Giovanni and Nakov, Preslav},
+  title     = {{SemEval}-2023 Task 3: Detecting the Category, the Framing, and the Persuasion Techniques in Online News in a Multi-lingual Setup},
+  booktitle = {Proceedings of the 17th International Workshop on Semantic Evaluation (SemEval-2023)},
+  year      = {2023},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2023.semeval-1.317},
+  url       = {https://aclanthology.org/2023.semeval-1.317},
+  keywords  = {persuasion-taxonomy, framing-theory, stage-C-wording, stage-D-framing, stage-H-dataset},
+  usedby    = {loaded-language, labeling, causal-overclaim, spin, emphasis-framing, turkish-dataset-design, docs/validation/lab-roadmap/J2-open-source-materials.md, site/js/v7/yontem.js},
+  verified  = {doi},
+  note      = {Base taxonomy of the Turkish dataset. Subtask 1 genre, subtask 2 the 14 policy frames, subtask 3 the 23 persuasion techniques in 6 categories. Nine languages, none Turkish. Data: research use only, no redistribution. Card matches: Loaded Language to loaded-language; Name Calling-Labeling to labeling; Causal Oversimplification to causal-overclaim; Exaggeration-Minimisation to spin (partial).}
+}
+
+@inproceedings{piskorski-2023-acl-multifaceted,
+  author    = {Piskorski, Jakub and Stefanovitch, Nicolas and Nikolaidis, Nikolaos and Da San Martino, Giovanni and Nakov, Preslav},
+  title     = {Multilingual Multifaceted Understanding of Online News in Terms of Genre, Framing, and Persuasion Techniques},
+  booktitle = {Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2023},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2023.acl-long.169},
+  url       = {https://aclanthology.org/2023.acl-long.169},
+  keywords  = {persuasion-taxonomy, framing-theory, stage-H-dataset},
+  usedby    = {turkish-dataset-design},
+  verified  = {doi},
+  note      = {Dataset paper behind SemEval-2023 Task 3: annotation process, label statistics, cross-lingual baselines.}
+}
+
+@techreport{piskorski-2023-jrc-guidelines,
+  author      = {Piskorski, Jakub and Stefanovitch, Nicolas and others},
+  title       = {News Categorization, Framing and Persuasion Techniques: Annotation Guidelines},
+  institution = {European Commission, Joint Research Centre},
+  number      = {JRC132862},
+  year        = {2023},
+  url         = {https://knowledge4policy.ec.europa.eu/sites/default/files/JRC132862_technical_report_annotation_guidelines_final_with_affiliations_1.pdf},
+  keywords    = {persuasion-taxonomy, framing-theory, stage-H-dataset},
+  usedby      = {turkish-dataset-design},
+  verified    = {unchecked},
+  note        = {Technical report; not in OpenAlex. Lead authors as on the SemEval-2023 papers; the full author list is on the report's title page and was not checked. Defines the codebook the Turkish annotation guide adapts (one mapping note per label).}
+}
+
+@inproceedings{stefanovitch-2023-holistic-iaa,
+  author    = {Stefanovitch, Nicolas and Piskorski, Jakub},
+  title     = {Holistic Inter-Annotator Agreement and Corpus Coherence Estimation in a Large-scale Multilingual Annotation Campaign},
+  booktitle = {Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2023},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2023.emnlp-main.6},
+  url       = {https://aclanthology.org/2023.emnlp-main.6},
+  keywords  = {persuasion-taxonomy, stage-H-dataset, stage-F-statistics},
+  usedby    = {turkish-dataset-design},
+  verified  = {doi},
+  note      = {Agreement measure for the SemEval-2023 campaign; the dataset design reports agreement at coarse and fine level with it.}
+}
+
+@inproceedings{dasanmartino-2019-ptc,
+  author    = {Da San Martino, Giovanni and Yu, Seunghak and Barr{\'o}n-Cede{\~n}o, Alberto and Petrov, Rostislav and Nakov, Preslav},
+  title     = {Fine-Grained Analysis of Propaganda in News Articles},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)},
+  year      = {2019},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/D19-1565},
+  url       = {https://aclanthology.org/D19-1565},
+  keywords  = {persuasion-taxonomy, stage-C-wording, stage-H-dataset},
+  usedby    = {loaded-language, labeling, turkish-dataset-design, site/js/v7/yontem.js},
+  verified  = {doi},
+  note      = {Propaganda Techniques Corpus (PTC): 18 techniques annotated at span level in English news. Origin of the technique inventory later extended in SemEval-2020/2023. arXiv:1910.02517.}
+}
+
+@inproceedings{dasanmartino-2020-semeval-task11,
+  author    = {Da San Martino, Giovanni and Barr{\'o}n-Cede{\~n}o, Alberto and Wachsmuth, Henning and Petrov, Rostislav and Nakov, Preslav},
+  title     = {{SemEval}-2020 Task 11: Detection of Propaganda Techniques in News Articles},
+  booktitle = {Proceedings of the Fourteenth Workshop on Semantic Evaluation},
+  year      = {2020},
+  publisher = {International Committee for Computational Linguistics},
+  doi       = {10.18653/v1/2020.semeval-1.186},
+  url       = {https://aclanthology.org/2020.semeval-1.186},
+  keywords  = {persuasion-taxonomy, stage-C-wording, stage-H-dataset},
+  usedby    = {turkish-dataset-design},
+  verified  = {doi},
+  note      = {14 techniques; span identification and technique classification. Span-level soft F1 used as the agreement target in the dataset design.}
+}
+
+@inproceedings{dasanmartino-2020-survey,
+  author    = {Da San Martino, Giovanni and Cresci, Stefano and Barr{\'o}n-Cede{\~n}o, Alberto and Yu, Seunghak and Di Pietro, Roberto and Nakov, Preslav},
+  title     = {A Survey on Computational Propaganda Detection},
+  booktitle = {Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI-20)},
+  year      = {2020},
+  doi       = {10.24963/ijcai.2020/672},
+  keywords  = {persuasion-taxonomy, stage-C-wording},
+  usedby    = {docs/literature/README.md},
+  verified  = {doi}
+}
+
+@inproceedings{dimitrov-2021-semeval-task6,
+  author    = {Dimitrov, Dimitar and Bin Ali, Bishr and Shaar, Shaden and Alam, Firoj and Silvestri, Fabrizio and Firooz, Hamed and Nakov, Preslav and Da San Martino, Giovanni},
+  title     = {{SemEval}-2021 Task 6: Detection of Persuasion Techniques in Texts and Images},
+  booktitle = {Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021)},
+  year      = {2021},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2021.semeval-1.7},
+  url       = {https://aclanthology.org/2021.semeval-1.7},
+  keywords  = {persuasion-taxonomy, stage-H-dataset},
+  usedby    = {turkish-dataset-design},
+  verified  = {doi},
+  note      = {Extends the inventory to 22 techniques on memes; step between PTC and the 2023 taxonomy.}
+}
+
+@inproceedings{dimitrov-2024-semeval-task4,
+  author    = {Dimitrov, Dimitar and Alam, Firoj and Hasanain, Maram and Hasnat, Abul and Silvestri, Fabrizio and Nakov, Preslav and Da San Martino, Giovanni},
+  title     = {{SemEval}-2024 Task 4: Multilingual Detection of Persuasion Techniques in Memes},
+  booktitle = {Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024)},
+  year      = {2024},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.semeval-1.275},
+  url       = {https://aclanthology.org/2024.semeval-1.275},
+  keywords  = {persuasion-taxonomy, stage-H-dataset},
+  usedby    = {turkish-dataset-design},
+  verified  = {doi},
+  note      = {Hierarchical technique taxonomy with zero-shot test languages; model for scoring hierarchical labels.}
+}
+
+@inproceedings{piskorski-2024-checkthat-task3,
+  author    = {Piskorski, Jakub and Stefanovitch, Nicolas and Alam, Firoj and Campos, Ricardo and Dimitrov, Dimitar and Jorge, Al{\'i}pio and Pollak, Senja and Ribin, Nikolay and Fijav{\v{z}}, Zoran and Hasanain, Maram and Silvano, Purifica{\c{c}}{\~a}o and Sartori, Elisa and Guimar{\~a}es, Nuno and Zwitter Vitez, Ana and Pacheco, Ana Filipa and Koychev, Ivan and Yu, Nana and Nakov, Preslav and Da San Martino, Giovanni},
+  title     = {Overview of the {CLEF}-2024 {CheckThat!} Lab Task 3 on Persuasion Techniques},
+  booktitle = {Working Notes of CLEF 2024 -- Conference and Labs of the Evaluation Forum},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {3740},
+  year      = {2024},
+  url       = {https://ceur-ws.org/Vol-3740/paper-26.pdf},
+  keywords  = {persuasion-taxonomy, stage-H-dataset},
+  usedby    = {turkish-dataset-design},
+  verified  = {title},
+  note      = {Same taxonomy, span-level, multilingual. No DOI (CEUR). Turkish not among the languages.}
+}
+
+@inproceedings{barron-2024-checkthat-overview,
+  author    = {Barr{\'o}n-Cede{\~n}o, Alberto and Alam, Firoj and Stru{\ss}, Julia Maria and Nakov, Preslav and Chakraborty, Tanmoy and Elsayed, Tamer and Przyby{\l}a, Piotr and Caselli, Tommaso and Da San Martino, Giovanni and Haouari, Fatima and Hasanain, Maram and Li, Chengkai and Piskorski, Jakub and Ruggeri, Federico and Song, Xingyi and Suwaileh, Reem},
+  title     = {Overview of the {CLEF}-2024 {CheckThat!} Lab: Check-Worthiness, Subjectivity, Persuasion, Roles, Authorities, and Adversarial Robustness},
+  booktitle = {Experimental IR Meets Multilinguality, Multimodality, and Interaction (CLEF 2024)},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  year      = {2024},
+  doi       = {10.1007/978-3-031-71908-0_2},
+  keywords  = {persuasion-taxonomy, stage-H-dataset, stage-G-robustness},
+  usedby    = {turkish-dataset-design},
+  verified  = {doi}
+}
+
+@misc{piskorski-2025-semeval-task10,
+  author       = {Piskorski, Jakub and Mahmoud, Tarek and Nikolaidis, Nikolaos and Campos, Ricardo and Jorge, Al{\'i}pio and Dimitrov, Dimitar and Silvano, Purifica{\c{c}}{\~a}o and Yangarber, Roman and Sharma, Shivam and Chakraborty, Tanmoy and Guimar{\~a}es, Nuno and Sartori, Elisa and Stefanovitch, Nicolas and Xie, Zhuohan and Nakov, Preslav and Da San Martino, Giovanni},
+  title        = {{SemEval}-2025 Task 10: Multilingual Characterization and Extraction of Narratives from Online News},
+  howpublished = {Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)},
+  year         = {2025},
+  url          = {http://hdl.handle.net/10138/627405},
+  keywords     = {persuasion-taxonomy, framing-theory, stage-D-framing, stage-H-dataset},
+  usedby       = {responsibility-framing, turkish-dataset-design},
+  verified     = {title},
+  note         = {Entity framing (protagonist, antagonist, innocent roles) and narratives; bg/en/hi/pt/ru, no Turkish. Repository copy; no DOI in OpenAlex (ACL Anthology 2025.semeval-1.331).}
+}
+
+@article{barron-2019-proppy,
+  author   = {Barr{\'o}n-Cede{\~n}o, Alberto and Jaradat, Israa and Da San Martino, Giovanni and Nakov, Preslav},
+  title    = {Proppy: Organizing the News Based on Their Propagandistic Content},
+  journal  = {Information Processing \& Management},
+  year     = {2019},
+  doi      = {10.1016/j.ipm.2019.03.005},
+  keywords = {persuasion-taxonomy, stage-A-slant, stage-H-dataset},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {Article-level propaganda scoring (QProp corpus); a document-level baseline next to span-level techniques.}
+}
+
+@inproceedings{rashkin-2017-truth-shades,
+  author    = {Rashkin, Hannah and Choi, Eunsol and Jang, Jin Yea and Volkova, Svitlana and Choi, Yejin},
+  title     = {Truth of Varying Shades: Analyzing Language in Fake News and Political Fact-Checking},
+  booktitle = {Proceedings of the 2017 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2017},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/D17-1317},
+  url       = {https://aclanthology.org/D17-1317},
+  keywords  = {persuasion-taxonomy, stage-C-wording},
+  usedby    = {loaded-language},
+  verified  = {doi},
+  note      = {Lexical markers (subjectives, superlatives, hedges) of propaganda and hoax text; feature source for rule-based loaded-language scoring.}
+}
+
+@misc{menzner-2026-bias-elements,
+  author        = {Menzner, Tim and Leidner, Jochen L.},
+  title         = {The Table of Media Bias Elements: A Sentence-level Taxonomy of Media Bias Types and Propaganda Techniques},
+  year          = {2026},
+  eprint        = {2601.05358},
+  archivePrefix = {arXiv},
+  doi           = {10.48550/arXiv.2601.05358},
+  url           = {https://arxiv.org/abs/2601.05358},
+  keywords      = {persuasion-taxonomy, stage-C-wording},
+  usedby        = {validation/biaslab/crosswalk.json},
+  verified      = {arxiv},
+  note          = {Preprint. Bridges media-bias types and propaganda techniques at sentence level; candidate cross-check for the card crosswalk.}
+}
+
+% =====================================================================================================
+% 2. Framing theory and computational framing. Grounds the framing media cards and stage D.
+% =====================================================================================================
+
+@article{entman-1993-framing,
+  author   = {Entman, Robert M.},
+  title    = {Framing: Toward Clarification of a Fractured Paradigm},
+  journal  = {Journal of Communication},
+  volume   = {43},
+  number   = {4},
+  pages    = {51--58},
+  year     = {1993},
+  doi      = {10.1111/j.1460-2466.1993.tb01304.x},
+  keywords = {framing-theory, stage-D-framing},
+  usedby   = {emphasis-framing, site/js/app.js, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Selection and salience; the four framing functions (problem definition, causal interpretation, moral evaluation, treatment recommendation).}
+}
+
+@article{gamson-1989-nuclear,
+  author   = {Gamson, William A. and Modigliani, Andre},
+  title    = {Media Discourse and Public Opinion on Nuclear Power: A Constructionist Approach},
+  journal  = {American Journal of Sociology},
+  volume   = {95},
+  number   = {1},
+  pages    = {1--37},
+  year     = {1989},
+  doi      = {10.1086/229213},
+  keywords = {framing-theory, stage-D-framing, stage-C-wording},
+  usedby   = {metaphorical-framing, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Interpretive packages and framing devices (metaphors, exemplars, catchphrases, depictions, visual images).}
+}
+
+@book{iyengar-1991-responsible,
+  author    = {Iyengar, Shanto},
+  title     = {Is Anyone Responsible? How Television Frames Political Issues},
+  publisher = {University of Chicago Press},
+  address   = {Chicago},
+  year      = {1991},
+  doi       = {10.7208/chicago/9780226388533.001.0001},
+  keywords  = {framing-theory, stage-D-framing},
+  usedby    = {episodic-framing, thematic-framing, responsibility-framing, site/js/v7/yontem.js},
+  verified  = {title},
+  note      = {Episodic vs. thematic framing and its effect on attributions of responsibility. Source of the only live media card.}
+}
+
+@article{scheufele-1999-framing-effects,
+  author   = {Scheufele, Dietram A.},
+  title    = {Framing as a Theory of Media Effects},
+  journal  = {Journal of Communication},
+  volume   = {49},
+  number   = {1},
+  pages    = {103--122},
+  year     = {1999},
+  doi      = {10.1111/j.1460-2466.1999.tb02784.x},
+  keywords = {framing-theory, stage-D-framing},
+  usedby   = {emphasis-framing, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Media frames vs. audience frames; separates frame building from frame setting, which is why the site reports text frames only.}
+}
+
+@article{semetko-2000-framing-european,
+  author   = {Semetko, Holli A. and Valkenburg, Patti M.},
+  title    = {Framing {E}uropean Politics: A Content Analysis of Press and Television News},
+  journal  = {Journal of Communication},
+  volume   = {50},
+  number   = {2},
+  pages    = {93--109},
+  year     = {2000},
+  doi      = {10.1111/j.1460-2466.2000.tb02843.x},
+  keywords = {framing-theory, stage-D-framing},
+  usedby   = {consequence-framing, responsibility-framing, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Five generic frames (attribution of responsibility, conflict, human interest, economic consequences, morality) with yes/no indicator questions.}
+}
+
+@article{devreese-2005-typology,
+  author   = {de Vreese, Claes H.},
+  title    = {News Framing: Theory and Typology},
+  journal  = {Information Design Journal + Document Design},
+  volume   = {13},
+  number   = {1},
+  pages    = {51--62},
+  year     = {2005},
+  doi      = {10.1075/idjdd.13.1.06vre},
+  keywords = {framing-theory, stage-D-framing},
+  usedby   = {emphasis-framing, consequence-framing, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Generic vs. issue-specific frames; the typology the card definitions follow.}
+}
+
+@article{shanahan-2018-npf,
+  author   = {Shanahan, Elizabeth A. and Jones, Michael D. and McBeth, Mark K.},
+  title    = {How to Conduct a Narrative Policy Framework Study},
+  journal  = {The Social Science Journal},
+  year     = {2018},
+  doi      = {10.1016/j.soscij.2017.12.002},
+  keywords = {framing-theory, stage-D-framing},
+  usedby   = {responsibility-framing},
+  verified = {doi},
+  note     = {Hero, villain and victim roles; coding scheme comparable to SemEval-2025 entity framing.}
+}
+
+@inproceedings{card-2015-mfc,
+  author    = {Card, Dallas and Boydstun, Amber E. and Gross, Justin H. and Resnik, Philip and Smith, Noah A.},
+  title     = {The Media Frames Corpus: Annotations of Frames Across Issues},
+  booktitle = {Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 2: Short Papers)},
+  pages     = {438--444},
+  year      = {2015},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.3115/v1/P15-2072},
+  url       = {https://aclanthology.org/P15-2072},
+  keywords  = {framing-theory, stage-D-framing, stage-H-dataset},
+  usedby    = {emphasis-framing, turkish-dataset-design, site/js/v7/yontem.js},
+  verified  = {doi},
+  note      = {The 15 policy frame dimensions (Boydstun et al.'s Policy Frames Codebook) that SemEval-2023 subtask 2 reuses (14 + other).}
+}
+
+@inproceedings{field-2018-russian-framing,
+  author    = {Field, Anjalie and Kliger, Doron and Wintner, Shuly and Pan, Jennifer and Jurafsky, Dan and Tsvetkov, Yulia},
+  title     = {Framing and Agenda-setting in {R}ussian News: a Computational Analysis of Intricate Political Strategies},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2018},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/D18-1393},
+  url       = {https://aclanthology.org/D18-1393},
+  keywords  = {framing-theory, stage-D-framing, stage-B-events, stage-G-robustness},
+  usedby    = {docs/literature/README.md},
+  verified  = {doi},
+  note      = {Cross-lingual frame projection from MFC lexicons to a non-English, state-influenced press; closest methodological template for Turkish frame transfer.}
+}
+
+@inproceedings{liu-2019-headline-frames,
+  author    = {Liu, Siyi and Guo, Lei and Mays, Kate and Betke, Margrit and Wijaya, Derry Tanti},
+  title     = {Detecting Frames in News Headlines and Its Application to Analyzing News Framing Trends Surrounding {U.S.} Gun Violence},
+  booktitle = {Proceedings of the 23rd Conference on Computational Natural Language Learning (CoNLL)},
+  year      = {2019},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/K19-1047},
+  url       = {https://aclanthology.org/K19-1047},
+  keywords  = {framing-theory, stage-D-framing, stage-H-dataset},
+  usedby    = {emphasis-framing},
+  verified  = {doi},
+  note      = {Headline-level frame detection (GVFC); the unit Çapraz Manşet compares. OpenAlex renders the second author in Cyrillic; the paper lists Lei Guo.}
+}
+
+@inproceedings{akyurek-2020-multilingual-framing,
+  author    = {Aky{\"u}rek, Afra Feyza and Guo, Lei and Elanwar, Randa and Ishwar, Prakash and Betke, Margrit and Wijaya, Derry Tanti},
+  title     = {Multi-Label and Multilingual News Framing Analysis},
+  booktitle = {Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics},
+  year      = {2020},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2020.acl-main.763},
+  url       = {https://aclanthology.org/2020.acl-main.763},
+  keywords  = {framing-theory, stage-D-framing, stage-G-robustness},
+  usedby    = {emphasis-framing},
+  verified  = {doi},
+  note      = {Multilingual headline frame transfer (incl. Turkish headlines); the first Turkish evidence for frame classification.}
+}
+
+% =====================================================================================================
+% 2b. Statistics in the news. Anchors the selective-statistics card (partial match: the card's
+%     narrow-denominator definition is one case of nontransparent number framing). Searched 2026-12-10;
+%     the media-bias taxonomies (SemEval-2023, Spinde 2023, Menzner & Leidner 2026) have no such technique.
+% =====================================================================================================
+
+@article{gigerenzer-2007-health-statistics,
+  author   = {Gigerenzer, Gerd and Gaissmaier, Wolfgang and Kurz-Milcke, Elke and Schwartz, Lisa M. and Woloshin, Steven},
+  title    = {Helping Doctors and Patients Make Sense of Health Statistics},
+  journal  = {Psychological Science in the Public Interest},
+  volume   = {8},
+  number   = {2},
+  pages    = {53--96},
+  year     = {2007},
+  doi      = {10.1111/j.1539-6053.2008.00033.x},
+  keywords = {stage-C-wording, stage-D-framing},
+  usedby   = {selective-statistics, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Primary anchor for selective-statistics (partial). Nontransparent framing of numbers (relative risk without the absolute base; survival rates vs. mortality) changes what a figure means; it can be unintentional or deliberate; journalists among those who misread it. Support checked against the abstract (PubMed 26161749); full text not read.}
+}
+
+@article{moynihan-2000-medications-news,
+  author   = {Moynihan, Ray and Bero, Lisa and Ross-Degnan, Dennis and Henry, David and Lee, Kirby and Watkins, Judy and Mah, Connie and Soumerai, Stephen B.},
+  title    = {Coverage by the News Media of the Benefits and Risks of Medications},
+  journal  = {New England Journal of Medicine},
+  volume   = {342},
+  number   = {22},
+  pages    = {1645--1650},
+  year     = {2000},
+  doi      = {10.1056/NEJM200006013422206},
+  keywords = {stage-C-wording, stage-H-dataset},
+  usedby   = {selective-statistics, site/js/v7/yontem.js},
+  verified = {doi},
+  note     = {Supporting anchor: content analysis of 207 US news stories; of the 124 that quantified benefits, 103 (83%) gave relative benefits only. Evidence that the comparison-base pattern is a property of news text. Checked against the abstract (PubMed 10833211).}
+}
+
+@article{sacco-2000-crime-statistics,
+  author   = {Sacco, Vincent F.},
+  title    = {News that Counts: Newspaper Images of Crime and Victimization Statistics},
+  journal  = {Criminologie},
+  volume   = {33},
+  number   = {1},
+  pages    = {203--223},
+  year     = {2000},
+  doi      = {10.7202/004744ar},
+  keywords = {stage-C-wording, stage-B-events},
+  usedby   = {selective-statistics},
+  verified = {doi},
+  note     = {Context: crime statistics in newspapers as rhetorical devices (constructionist). OpenAlex dates it 2002; the issue is 2000 (vol. 33, no. 1).}
+}
+
+@book{best-2012-damned-lies,
+  author    = {Best, Joel},
+  title     = {Damned Lies and Statistics: Untangling Numbers from the Media, Politicians, and Activists},
+  edition   = {Updated},
+  publisher = {University of California Press},
+  year      = {2012},
+  doi       = {10.1525/9780520953512},
+  keywords  = {stage-C-wording},
+  usedby    = {selective-statistics},
+  verified  = {doi},
+  note      = {Context only: scholarly book, not peer-reviewed. First edition 2001. Classic account of how the choice of definition and base shapes social statistics.}
+}
+
+@article{kouts-klemm-2026-data-literacy,
+  author   = {K{\~o}uts-Klemm, Ragne and Yalman, Ay{\c{s}}en and Ar{\i}k, Mehmet Arif and Auv{\"a}{\"a}rt, Liis},
+  title    = {Testing Data Literacy: Numeracy, Statistical Literacy, and Sociological Knowledge among Journalists in {E}stonia and {T}urkey},
+  journal  = {Online Journal of Communication and Media Technologies},
+  volume   = {16},
+  number   = {2},
+  pages    = {e202631},
+  year     = {2026},
+  doi      = {10.30935/ojcmt/18574},
+  keywords = {tr-media-context, stage-C-wording},
+  usedby   = {selective-statistics},
+  verified = {doi},
+  note     = {Turkish context: data-literacy test with 20 Turkish journalists shows gaps in statistical literacy.}
+}
+
+% =====================================================================================================
+% 3. Media-bias detection: datasets, benchmarks, word choice (stages C, H).
+% =====================================================================================================
+
+@inproceedings{spinde-2021-babe,
+  author    = {Spinde, Timo and Plank, Manuel and Krieger, Jan-David and Ruas, Terry and Gipp, Bela and Aizawa, Akiko},
+  title     = {Neural Media Bias Detection Using Distant Supervision With {BABE} -- Bias Annotations By Experts},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2021},
+  year      = {2021},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2021.findings-emnlp.101},
+  url       = {https://aclanthology.org/2021.findings-emnlp.101/},
+  keywords  = {stage-C-wording, stage-H-dataset},
+  usedby    = {word-choice, turkish-dataset-design},
+  verified  = {doi},
+  note      = {3,700 sentences; word- and sentence-level labels. The sentence-direction label in the dataset design is adapted from it.}
+}
+
+@inproceedings{spinde-2021-mbic,
+  author        = {Spinde, Timo and Rudnitckaia, Lada and Sinha, Kanishka and Hamborg, Felix and Gipp, Bela and Donnay, Karsten},
+  title         = {{MBIC} -- A Media Bias Annotation Dataset Including Annotator Characteristics},
+  booktitle     = {Proceedings of the iConference 2021},
+  year          = {2021},
+  eprint        = {2105.11910},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2105.11910},
+  keywords      = {stage-C-wording, stage-H-dataset},
+  usedby        = {turkish-dataset-design},
+  verified      = {arxiv}
+}
+
+@article{spinde-2021-bias-words,
+  author   = {Spinde, Timo and Rudnitckaia, Lada and Mitrovi{\'c}, Jelena and Hamborg, Felix and Granitzer, Michael and Gipp, Bela and Donnay, Karsten},
+  title    = {Automated Identification of Bias Inducing Words in News Articles Using Linguistic and Context-Oriented Features},
+  journal  = {Information Processing \& Management},
+  volume   = {58},
+  number   = {3},
+  pages    = {102505},
+  year     = {2021},
+  doi      = {10.1016/j.ipm.2021.102505},
+  keywords = {stage-C-wording},
+  usedby   = {loaded-language, word-choice},
+  verified = {doi},
+  note     = {Corrected: journal was a placeholder in the 2026-12-10 review.}
+}
+
+@misc{wessel-2023-mbib,
+  author        = {Wessel, Martin and Horych, Tom{\'a}{\v{s}} and Ruas, Terry and Aizawa, Akiko and Gipp, Bela and Spinde, Timo},
+  title         = {Introducing {MBIB} -- the First Media Bias Identification Benchmark Task and Dataset Collection},
+  year          = {2023},
+  eprint        = {2304.13148},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2304.13148},
+  doi           = {10.1145/3539618.3591882},
+  keywords      = {stage-H-dataset, stage-G-robustness},
+  usedby        = {validation/reference/mlbench.json},
+  verified      = {arxiv},
+  note          = {SIGIR 2023. 115 datasets reviewed; 9 tasks; 22 datasets.}
+}
+
+@misc{spinde-2023-taxonomy,
+  author        = {Spinde, Timo and Hinterreiter, Smi and Haak, Fabian and Ruas, Terry and Giese, Helge and Meuschke, Norman and Gipp, Bela},
+  title         = {The Media Bias Taxonomy: A Systematic Literature Review on the Forms and Automated Detection of Media Bias},
+  year          = {2023},
+  eprint        = {2312.16148},
+  archivePrefix = {arXiv},
+  doi           = {10.48550/arXiv.2312.16148},
+  keywords      = {stage-C-wording, stage-D-framing},
+  usedby        = {validation/biaslab/crosswalk.json},
+  verified      = {arxiv},
+  note          = {Reviews 3,140 papers published 2019--2022.}
+}
+
+@inproceedings{horych-2025-llm-annotation,
+  author    = {Horych, Tom{\'a}{\v{s}} and Mandl, Christoph and Ruas, Terry and Greiner-Petter, Andre and Gipp, Bela and Aizawa, Akiko and Spinde, Timo},
+  title     = {The Promises and Pitfalls of {LLM} Annotations in Dataset Labeling: a Case Study on Media Bias Detection},
+  booktitle = {Findings of the Association for Computational Linguistics: NAACL 2025},
+  pages     = {1370--1386},
+  year      = {2025},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2025.findings-naacl.75},
+  keywords  = {llm-review, stage-G-robustness, stage-H-dataset},
+  usedby    = {biasguard/routing.py},
+  verified  = {doi},
+  note      = {Why AI findings are published as hypotheses until people check them.}
+}
+
+@article{hamborg-2019-review,
+  author   = {Hamborg, Felix and Donnay, Karsten and Gipp, Bela},
+  title    = {Automated Identification of Media Bias in News Articles: An Interdisciplinary Literature Review},
+  journal  = {International Journal on Digital Libraries},
+  year     = {2019},
+  doi      = {10.1007/s00799-018-0261-y},
+  keywords = {stage-C-wording, stage-D-framing},
+  usedby   = {docs/biases-and-detection.md},
+  verified = {doi},
+  note     = {Published online 2018; issue year 2019.}
+}
+
+@inproceedings{hamborg-2019-wcl50,
+  author    = {Hamborg, Felix and Zhukova, Anastasia and Gipp, Bela},
+  title     = {Automated Identification of Media Bias by Word Choice and Labeling in News Articles},
+  booktitle = {Proceedings of the ACM/IEEE Joint Conference on Digital Libraries (JCDL)},
+  pages     = {196--205},
+  year      = {2019},
+  doi       = {10.1109/JCDL.2019.00036},
+  keywords  = {stage-C-wording, stage-D-framing, stage-H-dataset},
+  usedby    = {word-choice, labeling, site/js/v7/yontem.js},
+  verified  = {doi},
+  note      = {NewsWCL50: 8,656 manual annotations in 50 articles; cross-outlet coreference of differently labelled actors.}
+}
+
+@inproceedings{hamborg-2020-wcl-srw,
+  author    = {Hamborg, Felix},
+  title     = {Media Bias, the Social Sciences, and {NLP}: Automating Frame Analyses to Identify Bias by Word Choice and Labeling},
+  booktitle = {Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop},
+  year      = {2020},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2020.acl-srw.12},
+  url       = {https://aclanthology.org/2020.acl-srw.12},
+  keywords  = {stage-C-wording, stage-D-framing},
+  usedby    = {word-choice},
+  verified  = {doi}
+}
+
+@book{hamborg-2023-pfa,
+  author    = {Hamborg, Felix},
+  title     = {Revealing Media Bias in News Articles: {NLP} Techniques for Automated Frame Analysis},
+  publisher = {Springer},
+  year      = {2023},
+  isbn      = {978-3-031-17693-7},
+  doi       = {10.1007/978-3-031-17693-7},
+  keywords  = {stage-D-framing, framing-theory},
+  usedby    = {responsibility-framing},
+  verified  = {doi},
+  note      = {Open access; person-oriented framing analysis. The review listed 2022; OpenAlex gives 2023.}
+}
+
+@book{spinde-2025-book,
+  author    = {Spinde, Timo},
+  title     = {Automated Detection of Media Bias: From the Conceptualization of Media Bias to its Computational Classification},
+  publisher = {Springer},
+  year      = {2025},
+  isbn      = {978-3-658-47797-4},
+  doi       = {10.1007/978-3-658-47798-1},
+  keywords  = {stage-C-wording, stage-H-dataset},
+  usedby    = {docs/literature/README.md},
+  verified  = {doi},
+  note      = {Imprint and open-access status not checked.}
+}
+
+@misc{ghosh-2025-bias-detector,
+  author        = {Ghosh, Himel and Mosharafa, Ahmed and Groh, Georg},
+  title         = {To Bias or Not to Bias: Detecting Bias in News with bias-detector},
+  year          = {2025},
+  eprint        = {2505.13010},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2505.13010},
+  keywords      = {stage-C-wording, stage-G-robustness},
+  usedby        = {validation/reference/mlbench.json},
+  verified      = {arxiv},
+  note          = {RoBERTa fine-tuned on BABE; model on Hugging Face.}
+}
+
+@misc{vallejo-2023-connecting-dots,
+  author        = {Vallejo, Gisela and Baldwin, Timothy and Frermann, Lea},
+  title         = {Connecting the Dots in News Analysis: Bridging the Cross-Disciplinary Disparities in Media Bias and Framing},
+  year          = {2023},
+  eprint        = {2309.08069},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2309.08069},
+  keywords      = {framing-theory, stage-D-framing},
+  usedby        = {docs/literature/README.md},
+  verified      = {arxiv},
+  note          = {Title corrected from the review. Version 2, June 2024.}
+}
+
+% =====================================================================================================
+% 4. Outlet slant and media profiling (stage A).
+% =====================================================================================================
+
+@article{gentzkow-2010-slant,
+  author   = {Gentzkow, Matthew and Shapiro, Jesse M.},
+  title    = {What Drives Media Slant? Evidence from {U.S.} Daily Newspapers},
+  journal  = {Econometrica},
+  volume   = {78},
+  number   = {1},
+  pages    = {35--71},
+  year     = {2010},
+  doi      = {10.3982/ECTA7195},
+  keywords = {stage-A-slant},
+  usedby   = {pipeline/capraz_pipeline/analyze.py},
+  verified = {doi},
+  note     = {Phrase-based slant index; template for outlet position from word use.}
+}
+
+@inproceedings{baly-2018-factuality,
+  author    = {Baly, Ramy and Karadzhov, Georgi and Alexandrov, Dimitar and Glass, James and Nakov, Preslav},
+  title     = {Predicting Factuality of Reporting and Bias of News Media Sources},
+  booktitle = {Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing},
+  pages     = {3528--3539},
+  year      = {2018},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/D18-1389},
+  keywords  = {stage-A-slant},
+  usedby    = {pipeline/capraz_pipeline/analyze.py},
+  verified  = {doi},
+  note      = {Entry type corrected from article to inproceedings.}
+}
+
+@inproceedings{azizov-2024-safari,
+  author    = {Azizov, Dilshod and Mujahid, Zain Muhammad and AlQuabeh, Hilal and Nakov, Preslav and Liang, Shangsong},
+  title     = {{SAFARI}: Cross-lingual Bias and Factuality Detection in News Media and News Articles},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2024},
+  year      = {2024},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/2024.findings-emnlp.712},
+  url       = {https://aclanthology.org/2024.findings-emnlp.712},
+  keywords  = {stage-A-slant, stage-G-robustness},
+  usedby    = {docs/literature/README.md},
+  verified  = {doi},
+  note      = {Ten languages; Turkish coverage not checked.}
+}
+
+@article{lin-2024-xmp,
+  author   = {Lin, Chichen and Wang, Yongbin and Li, Chenxin and Fan, Weijian and Xu, Junhui and Wang, Qi},
+  title    = {A Cross-Lingual Media Profiling Model for Detecting Factuality and Political Bias},
+  journal  = {Applied Sciences},
+  volume   = {14},
+  number   = {21},
+  pages    = {9837},
+  year     = {2024},
+  doi      = {10.3390/app14219837},
+  keywords = {stage-A-slant, stage-H-dataset},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {xMP dataset (Zenodo, doi 10.5281/zenodo.8340084). Title and authors resolved from the review's placeholder.}
+}
+
+@inproceedings{llnewsbias-2024,
+  author    = {{Authors not verified}},
+  title     = {{LLNewsBias}: A Multilingual News Dataset for Lifelong Learning},
+  booktitle = {Proceedings of the Slovenian KDD Conference on Data Mining and Data Warehouses (SiKDD 2024)},
+  year      = {2024},
+  doi       = {10.70314/is.2024.sikdd.8},
+  url       = {https://aile3.ijs.si/dunja/SiKDD2024/Papers/IS2024_-_SIKDD_2024_paper_8.pdf},
+  keywords  = {stage-A-slant, stage-H-dataset},
+  usedby    = {docs/literature/README.md},
+  verified  = {doi},
+  note      = {Title corrected; the DOI record has no author list. Read the PDF before citing. Headline labels from MBFC and Event Registry.}
+}
+
+% =====================================================================================================
+% 5. Turkish news, framing and the media system (context for every stage).
+% =====================================================================================================
+
+@inproceedings{ozbagriacik-2026-outlet-ideology-tr,
+  author    = {Ozbagriacik, Umut and Dubossarsky, Haim},
+  title     = {Language Matters: Target-Language Supervision for Political Bias Detection in {T}urkish News},
+  booktitle = {Proceedings of the Second Workshop on Natural Language Processing for Turkic Languages (SIGTURK 2026)},
+  pages     = {72--81},
+  year      = {2026},
+  publisher = {Association for Computational Linguistics},
+  address   = {Rabat, Morocco},
+  doi       = {10.18653/v1/2026.sigturk-1.7},
+  url       = {https://aclanthology.org/2026.sigturk-1.7/},
+  keywords  = {stage-A-slant, stage-H-dataset, tr-media-context},
+  usedby    = {pipeline/capraz_pipeline/analyze.py, turkish-dataset-design},
+  verified  = {doi},
+  note      = {Closest Turkish prior work. Corpus not released (copyright).}
+}
+
+@misc{ozdemir-2026-ai-content-tr,
+  author        = {Ozdemir, Ozancan},
+  title         = {From Perceptions to Evidence: Detecting {AI}-Generated Content in {T}urkish News Media with a Fine-Tuned {BERT} Classifier},
+  year          = {2026},
+  eprint        = {2602.13504},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2602.13504},
+  keywords      = {stage-G-robustness, tr-media-context},
+  usedby        = {docs/literature/README.md},
+  verified      = {arxiv},
+  note          = {Preprint. Dataset not released; labelling described inconsistently.}
+}
+
+@article{binici-2025-earthquake-framing,
+  author   = {Binici, Simal and Choi, Jeongho and Mitchell, Sara McLaughlin},
+  title    = {A Text Analysis of News Media Framing of Government Response to the 2023 T{\"u}rkiye--Syria Earthquake},
+  journal  = {Journal of Contingencies and Crisis Management},
+  volume   = {33},
+  number   = {1},
+  pages    = {e70023},
+  year     = {2025},
+  doi      = {10.1111/1468-5973.70023},
+  keywords = {stage-D-framing, stage-B-events, tr-media-context},
+  usedby   = {responsibility-framing},
+  verified = {doi},
+  note     = {Responsibility attribution across pro- and anti-government Turkish outlets for one event.}
+}
+
+@article{panayirci-2016-corruption-framing,
+  author   = {Panay{\i}rc{\i}, U{\u{g}}ur Cevdet and {\.I}{\c{s}}eri, Emre and {\c{S}}ekercio{\u{g}}lu, Eser},
+  title    = {Political Agency of News Outlets in a Polarized Media System: Framing the Corruption Probe in {T}urkey},
+  journal  = {European Journal of Communication},
+  year     = {2016},
+  doi      = {10.1177/0267323116669455},
+  keywords = {stage-D-framing, stage-B-events, tr-media-context},
+  usedby   = {responsibility-framing},
+  verified = {doi},
+  note     = {Authors resolved from the review's placeholder.}
+}
+
+@article{iseri-2019-sphere-consensus,
+  author   = {{\.I}{\c{s}}eri and {\c{S}}ekercio{\u{g}}lu and Panay{\i}rc{\i}},
+  title    = {The Sphere of Consensus in a Polarized Media System: The Case of {T}urkey During the Catastrophic Coup Attempt},
+  journal  = {International Journal of Communication},
+  volume   = {13},
+  year     = {2019},
+  url      = {https://ijoc.org/index.php/ijoc/article/download/8465/2607},
+  keywords = {stage-D-framing, stage-B-events, tr-media-context},
+  usedby   = {pipeline/capraz_pipeline/events.py},
+  verified = {title},
+  note     = {Surnames only; given names on the IJoC PDF. Four national newspapers on the 2016 coup attempt.}
+}
+
+@article{furman-2019-gulf-crisis,
+  author   = {Furman and Saka and Y{\i}ld{\i}r{\i}m and Elbeyi},
+  title    = {News Coverage of the {G}ulf Crisis in the {T}urkish Mediascape: Agendas, Frames, and Manufacturing Consent},
+  journal  = {International Journal of Communication},
+  volume   = {13},
+  year     = {2019},
+  url      = {https://ijoc.org/index.php/ijoc/article/download/8991/2602},
+  keywords = {stage-D-framing, stage-B-events, tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {title},
+  note     = {Surnames only; given names on the IJoC PDF. The review listed two author sets; the article has four authors.}
+}
+
+@article{benmoussa-2023-covid-turkey,
+  author   = {Ben Moussa, Mohamed and Douai, Aziz and Parmaks{\i}z, Mehmet Yal{\c{c}}{\i}n},
+  title    = {``Flattening the Curve'': Communication, Risk and {COVID}-19 Pandemic in {T}urkey},
+  journal  = {Newspaper Research Journal},
+  year     = {2023},
+  doi      = {10.1177/07395329231155149},
+  keywords = {stage-D-framing, tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {Title and authors resolved. The review's claim (elite polarisation vs. consensus) was not confirmed; read before citing for that point.}
+}
+
+@thesis{yilmaz-2023-polarization-tr,
+  author      = {Y{\i}lmaz, Cemalettin},
+  title       = {Role of Media in Fueling Affective Polarization: Analysis of Online News About {T}urkey's Opposition Party},
+  institution = {Bo{\u g}azi{\c c}i University},
+  year        = {2023},
+  type        = {Thesis},
+  url         = {https://digitalarchive.library.bogazici.edu.tr/handle/123456789/21742},
+  keywords    = {stage-A-slant, stage-E-topic-tone, tr-media-context},
+  usedby      = {docs/literature/README.md},
+  verified    = {title},
+  note        = {Degree level not checked.}
+}
+
+@article{akser-2024-capture-tr,
+  author   = {Akser, Murat and Baybars Hawks, Banu},
+  title    = {Media Systems and Media Capture in {T}urkey: A Case Study},
+  journal  = {Media and Communication},
+  volume   = {12},
+  year     = {2024},
+  pages    = {7733},
+  doi      = {10.17645/mac.7733},
+  keywords = {tr-media-context, stage-A-slant},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {Second author corrected (Baybars Hawks).}
+}
+
+@article{coskun-2020-capture-strategies,
+  author   = {Co{\c{s}}kun, G{\"u}l{\c{c}}in Balamir},
+  title    = {Media Capture Strategies in New Authoritarian States: The Case of {T}urkey},
+  journal  = {Publizistik},
+  year     = {2020},
+  doi      = {10.1007/s11616-020-00600-9},
+  keywords = {tr-media-context, stage-A-slant},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {Authors resolved from the review's placeholder.}
+}
+
+@article{yanatma-2021-state-ads,
+  author   = {Yanatma, Servet},
+  title    = {Advertising and Media Capture in {T}urkey: How Does the State Emerge as the Largest Advertiser with the Rise of Competitive Authoritarianism?},
+  journal  = {The International Journal of Press/Politics},
+  year     = {2021},
+  doi      = {10.1177/19401612211018610},
+  keywords = {tr-media-context, stage-A-slant},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {Replaces the undated Reuters Institute fellowship paper with the peer-reviewed version.}
+}
+
+@article{isik-2025-foreign-press,
+  author   = {I{\c s}{\i}k, Murat and Aydemir, Emrah},
+  title    = {Classification of News About {T}urkey in the Foreign Press Through Text Mining},
+  journal  = {Bal{\i}kesir {\"U}niversitesi Fen Bilimleri Enstit{\"u}s{\"u} Dergisi},
+  volume   = {27},
+  number   = {2},
+  pages    = {569--586},
+  year     = {2025},
+  doi      = {10.25092/baunfbed.1596321},
+  keywords = {stage-E-topic-tone, tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {doi}
+}
+
+% =====================================================================================================
+% 6. Turkish NLP resources (stages E, G, H).
+% =====================================================================================================
+
+@article{kilinc-2015-ttc3600,
+  author   = {K{\i}l{\i}n{\c{c}}, Deniz and {\"O}z{\c{c}}ift, Ak{\i}n and Bozyi{\u{g}}it, Fatma and Y{\i}ld{\i}r{\i}m Ta{\c{s}}er, Pelin and Y{\"u}calar, Fatih and Borandağ, Emin},
+  title    = {{TTC-3600}: A New Benchmark Dataset for {T}urkish Text Categorization},
+  journal  = {Journal of Information Science},
+  year     = {2015},
+  doi      = {10.1177/0165551515620551},
+  url      = {https://doi.org/10.24432/C5P32W},
+  keywords = {stage-E-topic-tone, stage-H-dataset},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {First author corrected (Kılınç). Dataset on UCI (doi 10.24432/C5P32W), CC BY 4.0; topic labels only.}
+}
+
+@misc{safaya-2022-mukayese,
+  author        = {Safaya, Ali and Kurtulu{\c{s}}, Emirhan and G{\"o}kto{\u{g}}an, Arda and Yuret, Deniz},
+  title         = {Mukayese: {T}urkish {NLP} Strikes Back},
+  year          = {2022},
+  eprint        = {2203.01215},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2203.01215},
+  keywords      = {stage-E-topic-tone, stage-G-robustness},
+  usedby        = {docs/literature/README.md},
+  verified      = {arxiv},
+  note          = {Findings of ACL 2022. Turkish benchmark suite; BERTurk baselines.}
+}
+
+@misc{mutlu-2022-tr-tsa,
+  author        = {Mutlu, M. Melih and {\"O}zg{\"u}r, Arzucan},
+  title         = {A Dataset and {BERT}-based Models for Targeted Sentiment Analysis on {T}urkish Texts},
+  year          = {2022},
+  eprint        = {2205.04185},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2205.04185},
+  keywords      = {stage-E-topic-tone, stage-H-dataset},
+  usedby        = {turkish-dataset-design},
+  verified      = {arxiv},
+  note          = {Targeted sentiment; model for the direction-toward-main-actor label.}
+}
+
+@article{zumberoglu-2025-tr-sentiment,
+  author   = {Z{\"u}mbero{\u{g}}lu, Kevser Bu{\c s}ra and Dik, S{\"u}meyye Z{\"u}lal and Karadeniz, Bu{\c s}ra Sinem and Sahmoud, Shaaban},
+  title    = {Towards Better Sentiment Analysis in the {T}urkish Language: Dataset Improvements and Model Innovations},
+  journal  = {Applied Sciences},
+  volume   = {15},
+  number   = {4},
+  pages    = {2062},
+  year     = {2025},
+  doi      = {10.3390/app15042062},
+  keywords = {stage-E-topic-tone},
+  usedby   = {docs/literature/README.md},
+  verified = {doi}
+}
+
+@misc{ozturk-2024-satire-tr,
+  author        = {Ozturk, Asli Umay and Cekinel, Recep Firat and Karagoz, Pinar},
+  title         = {Make Satire Boring Again: Reducing Stylistic Bias of Satirical Corpus by Utilizing Generative {LLMs}},
+  year          = {2024},
+  eprint        = {2412.09247},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2412.09247},
+  keywords      = {stage-G-robustness, stage-H-dataset},
+  usedby        = {docs/literature/README.md},
+  verified      = {arxiv},
+  note          = {Turkish Satirical News Dataset; stylistic shortcut learning, a risk for outlet-style leakage.}
+}
+
+@article{kulaksiz-2025-trt-fake,
+  author   = {Kulaks{\i}z, {\.I}sa and Co{\c{s}}kun{\c{c}}ay, Ahmet},
+  title    = {Fake News Detection on Mainstream Media Using Natural Language Processing},
+  journal  = {Black Sea Journal of Engineering and Science},
+  year     = {2025},
+  doi      = {10.34248/bsengineering.1527551},
+  keywords = {stage-H-dataset, tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {doi},
+  note     = {TRT RSS and Teyit.org data, 2015--2023. Title and authors resolved from the review's placeholder.}
+}
+
+@thesis{genc-nd-clickbait-tr,
+  author      = {Gen{\c{c}}, {\c{S}}ura},
+  title       = {Makine {\"O}{\u{g}}renmesi Algoritmalar{\i} ile Sosyal Medyada T{\"u}rk{\c{c}}e Clickbait Tespiti},
+  institution = {Middle East Technical University},
+  year        = {n.d.},
+  url         = {https://open.metu.edu.tr/handle/11511/92039},
+  keywords    = {stage-C-wording, stage-H-dataset},
+  usedby      = {docs/literature/README.md},
+  verified    = {unchecked},
+  note        = {Thesis; 48,060-sample clickbait dataset. Year not checked.}
+}
+
+% =====================================================================================================
+% 7. Statistics the pipeline computes (stage F). Same works as the site's reference list.
+% =====================================================================================================
+
+@article{benjamini-1995-fdr,
+  author   = {Benjamini, Yoav and Hochberg, Yosef},
+  title    = {Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing},
+  journal  = {Journal of the Royal Statistical Society: Series B (Methodological)},
+  volume   = {57},
+  number   = {1},
+  pages    = {289--300},
+  year     = {1995},
+  doi      = {10.1111/j.2517-6161.1995.tb02031.x},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/stats.py, pipeline/capraz_pipeline/lens.py},
+  verified = {doi}
+}
+
+@article{cochran-1954-chisq,
+  author   = {Cochran, William G.},
+  title    = {Some Methods for Strengthening the Common $\chi^2$ Tests},
+  journal  = {Biometrics},
+  volume   = {10},
+  number   = {4},
+  pages    = {417--451},
+  year     = {1954},
+  doi      = {10.2307/3001616},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/stats.py},
+  verified = {doi}
+}
+
+@article{cohen-1960-kappa,
+  author   = {Cohen, Jacob},
+  title    = {A Coefficient of Agreement for Nominal Scales},
+  journal  = {Educational and Psychological Measurement},
+  volume   = {20},
+  number   = {1},
+  pages    = {37--46},
+  year     = {1960},
+  doi      = {10.1177/001316446002000104},
+  keywords = {stage-F-statistics, stage-H-dataset},
+  usedby   = {pipeline/capraz_pipeline/aix.py, turkish-dataset-design},
+  verified = {doi}
+}
+
+@book{conover-1999-nonparametric,
+  author    = {Conover, W. J.},
+  title     = {Practical Nonparametric Statistics},
+  edition   = {3},
+  publisher = {Wiley},
+  year      = {1999},
+  keywords  = {stage-F-statistics},
+  usedby    = {pipeline/capraz_pipeline/events.py},
+  verified  = {unchecked},
+  note      = {Binomial test behind the blind-spot rule. Edition not indexed in OpenAlex (earlier editions are); no DOI.}
+}
+
+@book{efron-1993-bootstrap,
+  author    = {Efron, Bradley and Tibshirani, Robert J.},
+  title     = {An Introduction to the Bootstrap},
+  publisher = {Chapman \& Hall},
+  year      = {1993},
+  doi       = {10.1007/978-1-4899-4541-9},
+  keywords  = {stage-F-statistics, stage-G-robustness},
+  usedby    = {pipeline/capraz_pipeline/aix.py},
+  verified  = {doi}
+}
+
+@article{greenland-1985-mh-variance,
+  author   = {Greenland, Sander and Robins, James M.},
+  title    = {Estimation of a Common Effect Parameter from Sparse Follow-up Data},
+  journal  = {Biometrics},
+  volume   = {41},
+  number   = {1},
+  pages    = {55--68},
+  year     = {1985},
+  doi      = {10.2307/2530643},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/stats.py},
+  verified = {doi}
+}
+
+@article{hanley-1982-auc,
+  author   = {Hanley, James A. and McNeil, Barbara J.},
+  title    = {The Meaning and Use of the Area under a Receiver Operating Characteristic ({ROC}) Curve},
+  journal  = {Radiology},
+  volume   = {143},
+  number   = {1},
+  pages    = {29--36},
+  year     = {1982},
+  doi      = {10.1148/radiology.143.1.7063747},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/aix.py},
+  verified = {doi}
+}
+
+@book{krippendorff-2018-content-analysis,
+  author    = {Krippendorff, Klaus},
+  title     = {Content Analysis: An Introduction to Its Methodology},
+  edition   = {4},
+  publisher = {SAGE},
+  year      = {2018},
+  keywords  = {stage-F-statistics, stage-H-dataset},
+  usedby    = {turkish-dataset-design, site/js/app.js},
+  verified  = {unchecked},
+  note      = {Krippendorff's alpha for the dataset's token-level agreement. Edition not indexed in OpenAlex; no DOI.}
+}
+
+@article{mantel-1959-mh,
+  author   = {Mantel, Nathan and Haenszel, William},
+  title    = {Statistical Aspects of the Analysis of Data from Retrospective Studies of Disease},
+  journal  = {Journal of the National Cancer Institute},
+  volume   = {22},
+  number   = {4},
+  pages    = {719--748},
+  year     = {1959},
+  doi      = {10.1093/jnci/22.4.719},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/stats.py, pipeline/capraz_pipeline/lens.py},
+  verified = {doi}
+}
+
+@article{mantel-1967-test,
+  author   = {Mantel, Nathan},
+  title    = {The Detection of Disease Clustering and a Generalized Regression Approach},
+  journal  = {Cancer Research},
+  volume   = {27},
+  number   = {2},
+  pages    = {209--220},
+  year     = {1967},
+  url      = {https://pubmed.ncbi.nlm.nih.gov/6018555},
+  keywords = {stage-F-statistics, stage-A-slant},
+  usedby   = {pipeline/capraz_pipeline/analyze.py},
+  verified = {title},
+  note     = {Mantel test between outlet distance matrices. No DOI.}
+}
+
+@article{phipson-2010-permutation,
+  author   = {Phipson, Belinda and Smyth, Gordon K.},
+  title    = {Permutation P-values Should Never Be Zero: Calculating Exact P-values When Permutations Are Randomly Drawn},
+  journal  = {Statistical Applications in Genetics and Molecular Biology},
+  volume   = {9},
+  number   = {1},
+  pages    = {39},
+  year     = {2010},
+  doi      = {10.2202/1544-6115.1585},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/analyze.py, pipeline/capraz_pipeline/aix.py},
+  verified = {doi}
+}
+
+@article{spearman-1904-association,
+  author   = {Spearman, Charles},
+  title    = {The Proof and Measurement of Association between Two Things},
+  journal  = {The American Journal of Psychology},
+  volume   = {15},
+  number   = {1},
+  pages    = {72--101},
+  year     = {1904},
+  doi      = {10.2307/1412159},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/analyze.py, pipeline/capraz_pipeline/aix.py},
+  verified = {doi}
+}
+
+@article{wilson-1927-interval,
+  author   = {Wilson, Edwin B.},
+  title    = {Probable Inference, the Law of Succession, and Statistical Inference},
+  journal  = {Journal of the American Statistical Association},
+  volume   = {22},
+  number   = {158},
+  pages    = {209--212},
+  year     = {1927},
+  doi      = {10.1080/01621459.1927.10502953},
+  keywords = {stage-F-statistics},
+  usedby   = {pipeline/capraz_pipeline/aix.py},
+  verified = {doi}
+}
+
+% =====================================================================================================
+% 8. Annotation tooling (stage H).
+% =====================================================================================================
+
+@inproceedings{klie-2018-inception,
+  author    = {Klie, Jan-Christoph and Bugert, Michael and Boullosa, Beto and Eckart de Castilho, Richard and Gurevych, Iryna},
+  title     = {The {INCEpTION} Platform: Machine-Assisted and Knowledge-Oriented Interactive Annotation},
+  booktitle = {Proceedings of the 27th International Conference on Computational Linguistics: System Demonstrations},
+  pages     = {5--9},
+  year      = {2018},
+  url       = {http://tubiblio.ulb.tu-darmstadt.de/106270/},
+  keywords  = {stage-H-dataset},
+  usedby    = {turkish-dataset-design},
+  verified  = {title},
+  note      = {Annotation tool used for the JRC/SemEval-2023 campaign and chosen for the Turkish dataset.}
+}
+
+% =====================================================================================================
+% 9. Turkish media-freedom monitoring (grey literature; context only, not evidence for findings).
+% =====================================================================================================
+
+@techreport{rsf-2016-mom-tr,
+  author      = {{Reporters Without Borders} and {IPS Communication Foundation (bianet)}},
+  title       = {Media Ownership Monitor {T}urkey},
+  institution = {RSF and bianet},
+  year        = {2016},
+  url         = {https://turkey.mom-rsf.org/en/},
+  keywords    = {tr-media-context, stage-A-slant},
+  usedby      = {pipeline/capraz_pipeline/analyze.py},
+  verified    = {unchecked},
+  note        = {Ownership groups behind outlet blocks. Updated 2018 and 2020--2021.}
+}
+
+@misc{onderoglu-2025-bia-reports,
+  author   = {{\"O}ndero{\u{g}}lu, Erol},
+  title    = {{B{\.I}A} Media Monitoring Reports 2025 (quarterly series)},
+  year     = {2025},
+  url      = {https://bianet.org/tag/bia-media-monitoring-report-5811},
+  keywords = {tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {unchecked},
+  note     = {Press-freedom monitoring series; not indexed. Context only.}
+}
+
+@techreport{cmpf-2025-mpm-tr,
+  author      = {{Centre for Media Pluralism and Media Freedom}},
+  title       = {Media Pluralism Monitor 2025: {T}urkey},
+  institution = {European University Institute},
+  year        = {2025},
+  url         = {https://cmpf.eui.eu/country/turkey},
+  keywords    = {tr-media-context},
+  usedby      = {docs/literature/README.md},
+  verified    = {unchecked},
+  note        = {Composite risk score 78\% (high risk).}
+}
+
+@misc{rsf-2026-index-tr,
+  author   = {{Reporters Without Borders}},
+  title    = {World Press Freedom Index 2026: T{\"u}rkiye},
+  year     = {2026},
+  url      = {https://rsf.org/zh-hans/pays/turquie},
+  keywords = {tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {unchecked},
+  note     = {Rank 163 of 180 (2026); 159 of 180 (2025).}
+}
+
+@techreport{ipi-2026-mission-tr,
+  author      = {{International Press Institute and partner organisations}},
+  title       = {Systemic Siege of Independent Journalism in T{\"u}rkiye: Joint International Press Freedom Mission Report},
+  institution = {IPI, Amnesty International, ARTICLE 19 Europe, CPJ, ECPMF},
+  year        = {2026},
+  url         = {https://turkiye.ipi.media/wp-content/uploads/2026/03/2025-Turkey-mission-report.pdf},
+  keywords    = {tr-media-context},
+  usedby      = {docs/literature/README.md},
+  verified    = {unchecked},
+  note        = {Mission held 24--26 November 2025.}
+}
+
+@misc{reuters-institute-2026-dnr-tr,
+  author   = {{Reuters Institute for the Study of Journalism}},
+  title    = {Digital News Report 2026: {T}urkey},
+  year     = {2026},
+  url      = {https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/turkey},
+  keywords = {tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {unchecked},
+  note     = {Survey report country page; not indexed. Audience trust and reach figures for outlet context.}
+}
+
+@misc{reuters-nd-newsroom-control,
+  author   = {{Reuters}},
+  title    = {Special Report: Insiders Reveal How {E}rdogan Tamed {T}urkey's Newsrooms},
+  year     = {n.d.},
+  url      = {https://news.yahoo.com/special-report-insiders-reveal-erdogan-100457164.html},
+  keywords = {tr-media-context},
+  usedby   = {docs/literature/README.md},
+  verified = {unchecked},
+  note     = {Syndicated copy; year not in the retrieved text. Journalism, not research: context only.}
+}

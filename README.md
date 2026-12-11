@@ -14,37 +14,54 @@ It does not judge who is right. It shows who wrote what, and how.
 
 ## What is new in 8.2
 
-Every AI finding now carries a review status. **AI onaylı** means the AI reviewer (named AI: artificial
-intelligence, and the initials of Abdi İpekçi) left the finding standing: the skeptical review did not
-dismiss it, or confirmed at least one of the concept's conditions. It is a rule, not a measured accuracy.
-**İnsan kontrolü bekliyor** means the AI was undecided and a person should look. After review a finding
-shows **İnsan doğruladı** or **İnsan düzeltti**; a rejected finding disappears. On the 150 reviewed events:
-257 findings are AI onaylı and 182 wait for a person; none has been reviewed by a person yet.
+8.2 is the current, official build. Its data, events and analyses are those of 8.1 (51 outlets,
+1 September – 13 November 2026); what changed is how the AI review runs and how its output is shown.
+The recorded AI runs behind it are `runs/bg82` (behavioural biases) and `runs/bgm82` (media techniques).
 
-The site owner can now approve a finding as well as correct or reject it, and download all reviews as a
-file. `python -m validation.feedback import` turns that file into labels, and `status` computes per-card
-statistics that can demote or hide a concept (`validation/reference/gates.json`). A separate offline lab,
-`validation/biaslab/`, tests BiasGuard on simulated cases ([`validation/README.md`](validation/README.md)).
-Event pages now show AI findings in two groups: **Medyanın oyunları** (media techniques: what the text does)
-and **Davranışsal yanlılıklar**. Seventeen media-technique cards are written as lab candidates
-([for review](docs/validation/media-cards-for-review.md)); none is live yet, so the media group reads
-"incelenemedi" until cards are approved and pass the lab. A learning loop
-([`docs/validation/ITERATIONS.md`](docs/validation/ITERATIONS.md)) turns reviews into a replay set, error
-reports and a promotion gate for detector changes. The data, events and analyses are those of 8.1.
+### Every AI finding is a hypothesis
 
-### 8.2 test build (rerun)
+The site shows AI output as **hypotheses**, labelled **AI hipotezi**. None has been confirmed by a person,
+and no accuracy has been measured yet. Two AI reviewers read each event: an advocate and a skeptic (the same
+model in both roles). Each hypothesis carries three short texts composed from the reviewers' own fields
+(`biasguard/explain_rules.py`): Ne fark etti, Ne anlama geliyor, Neden kesin değil.
 
-Both AI passes were rerun on the 150 widest events of the 8.1 data, with the 17 media-technique cards live (taken live
-for this test build before owner approval and the lab gate). Every finding is shown alike, labelled **AI imzalı**, with
-three texts composed from the reviewers' own fields (`biasguard/explain_rules.py`): Ne fark etti, Ne anlama geliyor,
-Neden kesin değil. Örüntüler opens on **Genel bakış** (`#/oruntu?q=genel`): every outlet on nine measures
-(registry, rule-based, Anlatı haritası, AI imzalı), a Spearman matrix with permutation p-values and Benjamini-Hochberg
-q (click a cell for the scatter), and linked outlet strips. The AI analyses sit on the page their question belongs to
-(`python -m capraz_pipeline.aix`, key AIX): AI concepts, AI wording vs the rule-based loaded-language score (headline
-AUC 0.48) and technique x bloc on Nasıl anlatıyor; AI responsibility framing vs Anlatı haritası's 'sorumlu tutulan'
-(κ 0.08) on Kimi sorumlu tutuyor; where findings cluster on Kim neyi haber yapıyor. Charts use D3 7.9.0 (`public/vendor/d3.min.js`). The
-look returns to the Rebrand Proposal tokens (newsprint, Newsreader, IBM Plex, Bricolage Grotesque). **8.2'de yeni**
-(`#/yeni82`) compares this build with the earlier 8.2.
+| Group | Cards | Raised on the 150 widest events | Published |
+|---|---|---|---|
+| **Davranışsal yanlılıklar** (behavioural biases) | 116 | 387 hypotheses, 0 confirmed by both reviewers | **75** on 61 events |
+| **Medyanın oyunları** (media techniques) | 12 (1 live), 5 retired | 18 from the live card, 604 from the 11 held back | **18** on 18 events |
+
+- **Behavioural biases.** The cards ask about a person's reasoning, which a headline cannot show, so their
+  later conditions stay "unknown" and no hypothesis reaches "supported". This is a limit of the cards, not a
+  bug. A hypothesis that either reviewer rejected is no longer published: 312 of the 387 were held back
+  (`hiddenRejected` in the run summary). The 75 shown were rejected by neither reviewer.
+- **Media techniques.** These describe what the text does, and the reviewers support them far more often.
+  One card is live (`episodic-framing`). The other 11 candidates have not passed the lab gate, so their
+  hypotheses appear only on Yönetim. Five cards were retired on 2026-12-10 because no event had a finding both
+  reviewers supported (ad-hominem, cherry-picking, false-dilemma, fear-appeal, strawman; files kept in
+  `validation/biaslab/retired_cards/`); their findings are no longer shown anywhere. The gate used to refuse
+  cards that were correctly not picked on a control case (it counted that as "did not complete"); this is
+  fixed in `validation/biaslab/promote.py`, so the next lab run can promote cards. The cards:
+  [for review](docs/validation/media-cards-for-review.md).
+
+The site owner can approve, correct or reject any hypothesis and download all reviews as a file.
+`python -m validation.feedback import` turns that file into labels, and `status` computes per-card
+statistics that can demote or hide a concept (`validation/reference/gates.json`). An offline lab,
+`validation/biaslab/`, tests BiasGuard on simulated cases ([`validation/README.md`](validation/README.md)),
+and a learning loop ([`docs/validation/ITERATIONS.md`](docs/validation/ITERATIONS.md)) turns reviews into a
+replay set, error reports and a promotion gate for detector changes. The next steps for the lab are in
+[`docs/validation/lab-roadmap/ROADMAP.md`](docs/validation/lab-roadmap/ROADMAP.md).
+
+### Site
+
+Örüntüler opens on **Genel bakış** (`#/oruntu?q=genel`): every outlet on nine measures (registry, rule-based,
+Anlatı haritası, AI hipotezi), a Spearman matrix with permutation p-values and Benjamini-Hochberg q (click a
+cell for the scatter), and linked outlet strips. The AI analyses sit on the page their question belongs to
+(`python -m capraz_pipeline.aix`, key AIX): AI concepts, AI wording vs the rule-based loaded-language score
+(headline AUC 0.48) and technique x bloc on Nasıl anlatıyor; AI responsibility framing vs Anlatı haritası's
+'sorumlu tutulan' (κ 0.08) on Kimi sorumlu tutuyor; where findings cluster on Kim neyi haber yapıyor. These
+AI analyses were computed on the 8.2 test build, when all 17 media cards were live. Charts use D3 7.9.0
+(`public/vendor/d3.min.js`). The look returns to the Rebrand Proposal tokens (newsprint, Newsreader, IBM Plex,
+Bricolage Grotesque). **8.2'de yeni** (`#/yeni82`) compares this build with the earlier 8.2 test build.
 
 ## What is new in 8.1
 
@@ -468,28 +485,36 @@ cd pipeline && python -m capraz_pipeline run --from <collector export> --since 2
 <summary><b>The experimental AI review (BiasGuard)</b></summary>
 
 ```bash
-python -m biasguard.news inputs --build dist/capraz-8/build --run runs/bg --top 150
+python -m biasguard.news inputs --build dist/capraz-8/build --run runs/bg82 --top 150
 ```
 
 ```bash
-python -m biasguard.news tasks --run runs/bg --stage select
+python -m biasguard.news tasks --run runs/bg82 --stage select
 ```
 
 Run the selector agents, then:
 
 ```bash
-python -m biasguard.news tasks --run runs/bg --stage review
+python -m biasguard.news tasks --run runs/bg82 --stage review
 ```
 
 Run the advocate and skeptic agents, then:
 
 ```bash
-python -m biasguard.news apply --run runs/bg --out dist/capraz-8/build/biasguard.json
+python -m biasguard.news apply --run runs/bg82 --pack 2026-11-14 --card-status validation/reference/card_status.json --out dist/capraz-8/build/biasguard.json
+```
+
+The media-technique pass is the same with `--catalog media` and its own run folder (`runs/bgm82`, output
+`biasguard-media.json`). To put both into an existing `core.bin` without rerunning the pipeline:
+
+```bash
+python -m biasguard.news pack --build dist/capraz-8/build --run runs/bg82 --media-run runs/bgm82
 ```
 
 Each of the most widely covered events is reviewed as one case: every outlet's first headline and lede
 side by side, checked against a 116-concept catalogue by separate reviewer agents, an advocate and a
-skeptic. A missing or invalid output is recorded as incomplete, never as "no bias". See
+skeptic. A missing or invalid output is recorded as incomplete, never as "no bias". A behavioural
+hypothesis that either reviewer rejected is not published. `runs/bg` is the earlier 8.1 run, kept for its tests. See
 [`biasguard/AGENT_REVIEW.md`](biasguard/AGENT_REVIEW.md).
 
 </details>
@@ -602,7 +627,7 @@ all collected data, publish checks before every daily release, and a capped budg
 - **Closeness is not affiliation.** An outlet sitting near a party on six axes says nothing about ownership
   or allegiance; the site has no verified owner–party links.
 - **Machine output is labelled.** Automatic results say *otomatik*, AI-made content carries a **YZ** badge,
-  and the editor can reject AI output. The AI review (BiasGuard) is experimental, and an unreviewed event is
+  AI review findings are labelled **AI hipotezi**, and the editor can reject AI output. The AI review (BiasGuard) is experimental, and an unreviewed event is
   never shown as bias-free.
 - **There are coverage gaps.** 29–30 October are missing from the collector, and 4 November was a partial day
   and is left out.

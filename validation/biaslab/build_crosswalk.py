@@ -17,6 +17,10 @@ FULL_ARTICLE = {"source_selection", "one_sided_sourcing", "commission_and_omissi
 MEDIA_HEADLINE = ("ad_hominem causal_overclaim cherry_picking consequence_framing emphasis_framing episodic_framing "
                   "false_dilemma fear_appeal labeling loaded_language metaphorical_framing responsibility_framing "
                   "selective_statistics spin strawman thematic_framing word_choice").split()
+# Media cards cut on 2026-12-10 (no event where both reviewers supported them on runs/bgm82; fear-appeal is
+# also covered by the rule lexicon); their files are in
+# retired_cards/. Marked rejected so the lab no longer tests them.
+RETIRED = {"ad_hominem", "cherry_picking", "false_dilemma", "fear_appeal", "strawman"}
 HAND = {
     "illusory_truth_effect": {"review_status": "pilot"},
     "selective_statistics": {"required_evidence": [
@@ -50,6 +54,8 @@ def build() -> list[dict]:
                         "review_status": "pilot",
                         "policy": "effect_context_only" if sid in ("spin", "thematic_framing") else "media_pattern_review"})
         rec.update(HAND.get(sid, {}))
+        if sid in RETIRED:
+            rec["review_status"] = "rejected"
         out.append(rec)
     return sorted(out, key=lambda r: r["simulation_id"])
 

@@ -78,7 +78,7 @@ function blameByBloc(N, keys, bloc) {
 }
 
 /* ---- Anlatı haritası season aggregates. Empty = "başlıkta yok" (same test as the site's UNSET). */
-function anEmpty(v) { v = String(v == null ? "" : v).trim(); return !v || /belirtilmiyor|yok|^—$/i.test(v); }
+function anEmpty(v) { v = String(v == null ? "" : v).trim(); return !v || /^(belirtilmiyor|başlıkta yok|yok|—)$/i.test(v); }
 function anVal(r, d) { return anEmpty(r[d]) ? "" : String(r[d]).trim(); }
 
 /* Per outlet habits over many events, each against an event-matched expectation: in every event the outlet coded,
@@ -286,6 +286,8 @@ function whatDiffers(e, narr) {
 }
 var KURUM_TABS = { liste: 1, karsilastir: 1, partiler: 1, kayit: 1 };
 
+/* decodeURIComponent that never throws: a malformed escape ("#/ara?q=100%") stays as typed. */
+function safeDecode(s) { try { return decodeURIComponent(s); } catch (e) { return s; } }
 function redirectRoute(path, params) {
   params = params || {};
   if (path.indexOf("/bulgular") === 0) return "/oruntu?q=secim";
@@ -492,11 +494,11 @@ function anPage(q) {
 }
 
 /* Review status of an AI finding. The reviewer is named AI (artificial intelligence, and the initials of
-   Abdi İpekçi). "AI onaylı" is a rule, not a score: see biasguard/routing.py. A human review counts only on
+   Abdi İpekçi). The "Hipotez" label (tier ai_confident) is a rule, not a score: see biasguard/routing.py. A human review counts only on
    the data pack and event text it was made on. */
-var REVIEW_LABEL = { dogrulandi: "İnsan doğruladı", duzeltildi: "İnsan düzeltti", ai_onayli: "AI onaylı",
+var REVIEW_LABEL = { dogrulandi: "İnsan doğruladı", duzeltildi: "İnsan düzeltti", ai_onayli: "Hipotez",
   insan_bekliyor: "İnsan kontrolü bekliyor", reddedildi: "Reddedildi" };
-var REVIEW_TIP = { ai_onayli: "AI bu örüntüyü olası buldu: sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Kesin değil; henüz insan kontrolünden geçmedi.",
+var REVIEW_TIP = { ai_onayli: "Bu bir hipotez, doğrulanmış bir bulgu değil: AI bu örüntüyü öne sürdü ve sorgulayan inceleme reddetmedi ya da koşullardan en az birini doğruladı. Henüz insan kontrolünden geçmedi.",
   insan_bekliyor: "AI bu bulguda kararsız kaldı; bir insanın bakması bekleniyor.",
   dogrulandi: "Bir insan bu bulguyu inceledi ve doğruladı.", duzeltildi: "Bir insan bu bulguyu inceledi ve düzeltti.",
   reddedildi: "Bir insan bu bulguyu reddetti; kamu sayfalarında görünmez." };
@@ -513,7 +515,7 @@ function reviewState(finding, review, packVersion, textHash) {
 }
 function reviewOrder(state) { return ["dogrulandi", "duzeltildi", "ai_onayli", "insan_bekliyor", "reddedildi"].indexOf(state); }
 function reviewCountsLine(counts) {
-  return [["dogrulandi", "insan doğruladı"], ["duzeltildi", "insan düzeltti"], ["ai_onayli", "AI onaylı"], ["insan_bekliyor", "insan kontrolü bekliyor"]]
+  return [["dogrulandi", "insan doğruladı"], ["duzeltildi", "insan düzeltti"], ["ai_onayli", "hipotez"], ["insan_bekliyor", "insan kontrolü bekliyor"]]
     .filter(function (x) { return counts[x[0]]; })
     .map(function (x) { return counts[x[0]] + " bulgu " + x[1]; }).join(" · ");
 }
@@ -528,15 +530,16 @@ function reviewsExport(reviews, packVersion) {
 }
 
 /* Medyanın oyunları: media techniques, shown apart from behavioural biases. A finding here describes what
-   the text does; it says nothing about why. h = assessable from headline and lede; f = needs full articles,
+   the text does; it says nothing about why. h = assessable from headline and lede; r = assessable, but its AI card
+   was retired (2026-12-10: no event where both reviewers supported it); f = needs full articles,
    images or page layout, so it is not measured with this data. */
 var MEDIA_GROUP = "Medyanın oyunları", BEHAVIOURAL_GROUP = "Davranışsal yanlılıklar";
 var MEDIA_CONCEPTS = [
-  ["ad-hominem", "Kişiye saldırı", "h"], ["causal-overclaim", "Kanıtsız nedensellik", "h"], ["cherry-picking", "Seçmeci kanıt kullanımı", "h"],
+  ["ad-hominem", "Kişiye saldırı", "r"], ["causal-overclaim", "Kanıtsız nedensellik", "h"], ["cherry-picking", "Seçmeci kanıt kullanımı", "r"],
   ["consequence-framing", "Sonuç çerçevelemesi", "h"], ["emphasis-framing", "Vurgu çerçevelemesi", "h"], ["episodic-framing", "Olay odaklı çerçeveleme", "h"],
-  ["false-dilemma", "Yanlış ikilem", "h"], ["fear-appeal", "Korkuya başvurma", "h"], ["labeling", "Etiketleme", "h"],
+  ["false-dilemma", "Yanlış ikilem", "r"], ["fear-appeal", "Korkuya başvurma", "r"], ["labeling", "Etiketleme", "h"],
   ["loaded-language", "Duygu yüklü dil", "h"], ["metaphorical-framing", "Mecazi çerçeveleme", "h"], ["responsibility-framing", "Sorumluluk atfı çerçevelemesi", "h"],
-  ["selective-statistics", "Seçici istatistik", "h"], ["spin", "Genel eğilim", "h"], ["strawman", "Korkuluk safsatası", "h"],
+  ["selective-statistics", "Seçici istatistik", "h"], ["spin", "Genel eğilim", "h"], ["strawman", "Korkuluk safsatası", "r"],
   ["thematic-framing", "Bağlamsal çerçeveleme", "h"], ["word-choice", "Sözcük seçimi", "h"],
   ["source-selection", "Kaynak seçimi", "f"], ["one-sided-sourcing", "Tek taraflı kaynak kullanımı", "f"],
   ["commission-and-omission-of-information", "Bilgi ekleme ve çıkarma", "f"], ["contextual-omission", "Bağlamın çıkarılması", "f"],
@@ -555,8 +558,10 @@ function findingGroups(bg, bgm) {
 function mediaCoverage(scorerKeys, mediaCardIds) {
   var headline = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "h"; });
   var live = function (c) { return mediaCardIds.indexOf(c.id) >= 0; };
-  return { scorer: headline.filter(function (c) { return scorerKeys.indexOf(c.id) >= 0; }),
+  var retired = MEDIA_CONCEPTS.filter(function (c) { return c.tier === "r"; });
+  return { scorer: MEDIA_CONCEPTS.filter(function (c) { return (c.tier === "h" || c.tier === "r") && scorerKeys.indexOf(c.id) >= 0; }),
     ai: headline.filter(live), notLive: headline.filter(function (c) { return !live(c); }).map(function (c) { return c.tr; }),
+    retired: retired.map(function (c) { return c.tr; }),
     notMeasurable: MEDIA_CONCEPTS.filter(function (c) { return c.tier === "f"; }).map(function (c) { return c.tr; }) };
 }
 /* Rule-based scorer hits on media techniques, counted over an event's headlines. Never added to AI findings. */
@@ -716,7 +721,7 @@ function narrQualityLine(nq) {
 if (typeof module !== "undefined" && module.exports) {
   module.exports = { narrQualityLine: narrQualityLine, blindKey: blindKey, blindDone: blindDone, blindOpen: blindOpen, blindProgress: blindProgress, blindHidden: blindHidden, blindItemHtml: blindItemHtml, BLIND_FIELDS: BLIND_FIELDS,
     deskDoc: deskDoc, deskQueue: deskQueue, deskStats: deskStats, DESK_REASONS: DESK_REASONS, DESK_VERDICTS: DESK_VERDICTS, profileSig: profileSig, profileKey: profileKey, profileDistance: profileDistance, MEDIA_CONCEPTS: MEDIA_CONCEPTS, findingGroups: findingGroups, mediaCoverage: mediaCoverage, mediaRuleCounts: mediaRuleCounts, reviewValid: reviewValid, reviewState: reviewState, reviewOrder: reviewOrder, reviewCountsLine: reviewCountsLine, reviewsExport: reviewsExport, biasBrief: biasBrief, anPage: anPage, anEmpty: anEmpty, narrHabits: narrHabits, narrFindings: narrFindings, narrTimeline: narrTimeline, narrMatrix: narrMatrix, trFold: trFold, weekEvents: weekEvents, pickWeek: pickWeek, narrGroups: narrGroups, orderOutlets: orderOutlets,
-    dimShares: dimShares, blameByBloc: blameByBloc, yzText: yzText, ilanSearch: ilanSearch, redirectRoute: redirectRoute, NAV_SUB: NAV_SUB, yontemAnchor: yontemAnchor, weeklySplits: weeklySplits, outletKisaca: outletKisaca, recentSplits: recentSplits, whatDiffers: whatDiffers, GLOSSARY: GLOSSARY, glossTerms: glossTerms, pNums: pNums, pSplitPoints: pSplitPoints,
+    dimShares: dimShares, blameByBloc: blameByBloc, yzText: yzText, ilanSearch: ilanSearch, redirectRoute: redirectRoute, safeDecode: safeDecode, NAV_SUB: NAV_SUB, yontemAnchor: yontemAnchor, weeklySplits: weeklySplits, outletKisaca: outletKisaca, recentSplits: recentSplits, whatDiffers: whatDiffers, GLOSSARY: GLOSSARY, glossTerms: glossTerms, pNums: pNums, pSplitPoints: pSplitPoints,
     axisDist: axisDist, partyRank: partyRank, nearestParty: nearestParty, compileAliases: compileAliases, matchParties: matchParties, mentionStats: mentionStats, mentionShares: mentionShares, toneCell: toneCell, PARTI_ALIAS: PARTI_ALIAS,
     LENS_MEASURES: LENS_MEASURES, lensSentence: lensSentence, lensDistanceText: lensDistanceText };
 }

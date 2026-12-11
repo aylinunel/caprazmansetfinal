@@ -19,7 +19,9 @@ import argparse
 import gzip
 import hashlib
 import json
+import os
 import re
+import tempfile
 from pathlib import Path
 from typing import Any
 
@@ -29,6 +31,8 @@ from .providers import PROMPTS_VERSION, ProviderCallError, _selector_system_prom
 from .routing import in_audit_sample, review_queue, tier
 from .schemas import build_reviewer_schema
 
+# Lab candidates for the media catalogue; a run card that is not here and not live was retired.
+PROPOSED_DIR = Path(__file__).resolve().parents[1] / "validation" / "biaslab" / "proposed_cards"
 MAX_CANDIDATES = 6  # one reviewer batch per role; the 2026-10-28 run lost a case to finish_reason=length
 LEDE_CHARS = 280
 BREAKER = 5  # consecutive failed batches before the dispatcher stops (see AGENT_REVIEW.md)
@@ -36,6 +40,21 @@ BREAKER = 5  # consecutive failed batches before the dispatcher stops (see AGENT
 
 def _load(path: Path) -> Any:
     return json.loads(gzip.decompress(path.read_bytes()))
+
+
+def write_atomic(path: Path, data: bytes) -> None:
+    """Write through a temp file in the same folder, then os.replace: a crash never leaves a truncated file."""
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=f".{path.name}.", suffix=".tmp")
+    try:
+        with os.fdopen(fd, "wb") as fh:
+            fh.write(data)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.chmod(tmp, path.stat().st_mode & 0o777 if path.exists() else 0o644)
+        os.replace(tmp, path)
+    except BaseException:
+        os.unlink(tmp)
+        raise
 
 
 def event_inputs(build: Path, top: int) -> list[dict[str, Any]]:
@@ -223,9 +242,13 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     # <run>/catalog.json: findings are scored against it, but only live cards (media_cards.json) are published;
     # the rest go to result["pending"] for Yönetim.
     pending_ids: set[str] = set()
+    retired_ids: set[str] = set()
     if cards is None and catalog == "media" and (run / "catalog.json").exists():
         cards = validate_cards(json.loads((run / "catalog.json").read_text(encoding="utf-8")))
         pending_ids = {c["id"] for c in cards} - {c["id"] for c in load_media_cards()}
+        # a card that is neither live nor still a lab candidate was retired: its findings are dropped, not pending
+        if PROPOSED_DIR.is_dir():
+            retired_ids = pending_ids - {p.stem for p in PROPOSED_DIR.glob("*.json")}
     bg = BiasGuard(cards=cards if cards is not None else catalog_cards(catalog))
     results = []
     # Card statuses come from human feedback (validation/feedback); only entries marked applied count.
@@ -233,7 +256,10 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     if card_status_path and Path(card_status_path).exists():
         statuses = {cid: c["status"] for cid, c in json.loads(Path(card_status_path).read_text())["cards"].items()
                     if c.get("applied")}
-    hidden_by_gate = 0
+    hidden_by_gate = hidden_rejected = 0
+    # Owner rule (2026-12-10): a behavioural finding that either reviewer called not_supported is a rejected
+    # hypothesis and is not published; one "uncertain" no longer outweighs a rejection.
+    drop_rejected = catalog == "behavioural"
     tripped = (run / "BREAKER_TRIPPED").exists()  # written by the dispatcher when it stopped early
     for it in _inputs(run):
         ev = it["event"]
@@ -255,14 +281,17 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
         by_role = {o["role"]: {a["card_id"]: a for a in o["assessments"]} for o in r.get("reviewer_outcomes", [])}
 
         def stamped(findings: list[dict]) -> list[dict]:
-            nonlocal hidden_by_gate
+            nonlocal hidden_by_gate, hidden_rejected
             out = []
             for f in findings:
                 if statuses.get(f["id"]) == "hidden":
                     hidden_by_gate += 1
                     continue
-                level, reasons, basis = tier(by_role["advocate"][f["id"]], by_role["skeptic"][f["id"]],
-                                             statuses.get(f["id"]))
+                adv, skep = by_role["advocate"][f["id"]], by_role["skeptic"][f["id"]]
+                if drop_rejected and "not_supported" in (adv["verdict"], skep["verdict"]):
+                    hidden_rejected += 1
+                    continue
+                level, reasons, basis = tier(adv, skep, statuses.get(f["id"]))
                 out.append({**slim(f), "tier": level, "tier_reasons": reasons, "tier_basis": basis,
                             "audit": level == "ai_confident" and in_audit_sample(ev, f["id"], pack_version)})
             return out
@@ -279,9 +308,10 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
             "rejectedQuotes": len(r.get("rejected_evidence", [])),
             "quotesVerified": sum(len(a["verified_evidence"]) for o in r.get("reviewer_outcomes", []) for a in o["assessments"]),
         })
-    pending = []
+    pending, held_ids = [], pending_ids - retired_ids  # held_ids: still lab candidates, shown as pending
     for x in results if pending_ids else []:
-        held = {k: [f for f in x.get(k, []) if f["id"] in pending_ids] for k in ("supported", "uncertain", "effects")}
+        held = {k: [f for f in x.get(k, []) if f["id"] in held_ids]
+                for k in ("supported", "uncertain", "effects")}
         if any(held.values()):
             pending.append({"event": x["event"], "title": x["title"], **held})
         for k in held:
@@ -310,10 +340,12 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
         "catalog": len(live_cards), "maxCandidates": MAX_CANDIDATES,
         # the media catalogue is short and changes as cards are promoted, so the site reads its ids from here
         **({"cardIds": sorted(c["id"] for c in live_cards)} if catalog == "media" else {}),
+        **({"retiredCards": sorted(retired_ids)} if retired_ids else {}),
         # Review status (biasguard/routing.py): a rule, not a probability.
         "aiConfident": sum(f["tier"] == "ai_confident" for f in shown),
         "needsHuman": sum(f["tier"] == "needs_human" for f in shown),
         "auditSample": sum(f["audit"] for f in shown), "hiddenByGate": hidden_by_gate,
+        "hiddenRejected": hidden_rejected,
         "detector": {"card_hash": card_hash(bg.cards), "prompts_version": PROMPTS_VERSION,
                      "max_candidates": MAX_CANDIDATES},
         # outlet -> card id -> events where that outlet's headline was quoted as evidence (AI output, not a verdict)
@@ -322,7 +354,7 @@ def apply(run: Path, card_status_path: Path | None = None, pack_version: str = "
     return {"pack": pack_version, "catalog": catalog, "summary": summary, "events": results,
             "reviewQueue": review_queue(done, reviewed_counts or {}),
             **({"pending": {"cards": [{"id": c["id"], "name": c["name"]} for c in sorted(bg.cards, key=lambda c: c["id"])
-                                      if c["id"] in pending_ids], "events": pending}} if pending_ids else {})}
+                                      if c["id"] in held_ids], "events": pending}} if pending_ids else {})}
 
 
 def write_results(out: Path, res: dict[str, Any]) -> None:
@@ -428,7 +460,7 @@ def main() -> None:
         from capraz_pipeline.narratives import merge
         merge(core)
         core["BGS"] = json.loads((Path(__file__).resolve().parents[1] / "docs" / "biasguard-simulation" / "summary.json").read_text())
-        core_path.write_bytes(gzip.compress(json.dumps(core, ensure_ascii=False, separators=(",", ":")).encode()))
+        write_atomic(core_path, gzip.compress(json.dumps(core, ensure_ascii=False, separators=(",", ":")).encode()))
         print(core_path)
     else:
         res = apply(a.run, a.card_status, a.pack, catalog=a.catalog)
